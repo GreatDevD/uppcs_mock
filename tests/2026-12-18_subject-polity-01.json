@@ -1,0 +1,375 @@
+{
+  "title": "Polity – Subject Test 01 (Day 1: Historical Background, Constituent Assembly, Sources, Preamble)",
+  "kind": "subject",
+  "subject": "polity",
+  "date": "2026-12-18",
+  "durationMinutes": 20,
+  "marksPerQuestion": 1.3333,
+  "negativeFraction": 0.3333,
+  "questions": [
+    {
+      "no": 1,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Regulating Act of 1773:",
+      "statements": [
+        "It designated the Governor of Bengal as the Governor-General of Bengal.",
+        "It provided for the establishment of a Supreme Court at Calcutta, which was set up in 1774.",
+        "It made the Governors of Bombay and Madras presidencies independent of the Governor-General of Bengal."
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "answer": "B",
+      "explanation": "The Act made Warren Hastings the first Governor-General of Bengal and provided for the Supreme Court at Calcutta (1774). Statement 3 is wrong: it made the Bombay and Madras Governors subordinate to the Governor-General of Bengal."
+    },
+    {
+      "no": 2,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Charter Act of 1833:",
+      "statements": [
+        "It made the Governor-General of Bengal the Governor-General of India.",
+        "It ended the activities of the East India Company as a commercial body.",
+        "It introduced open competition for civil services, which was implemented immediately."
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "options": ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
+      "answer": "C",
+      "explanation": "Lord William Bentinck became the first Governor-General of India and the Company became a purely administrative body. Open competition was proposed in 1833 but negated by the Court of Directors; it was actually introduced by the Charter Act of 1853."
+    },
+    {
+      "no": 3,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the composition of the Constituent Assembly:",
+      "statements": [
+        "Members from the British provinces were elected indirectly by members of the provincial legislative assemblies through a single transferable vote.",
+        "Representatives of the princely states were to be nominated by the heads of those states.",
+        "The Assembly was elected on the basis of universal adult franchise."
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": "A",
+      "explanation": "Under the Cabinet Mission Plan, provincial seats were filled by indirect election (proportional representation by STV) and princely state seats by nomination. There was no universal adult franchise; the Assembly was partly elected and partly nominated."
+    },
+    {
+      "no": 4,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Preamble of the Constitution of India:",
+      "statements": [
+        "The words 'Socialist', 'Secular' and 'Integrity' were added by the 42nd Amendment Act, 1976.",
+        "In the Berubari Union case (1960), the Supreme Court held that the Preamble is not a part of the Constitution.",
+        "In the LIC of India case (1995), the Supreme Court held that the Preamble is an integral part of the Constitution.",
+        "The Preamble is enforceable in a court of law."
+      ],
+      "prompt": "Which of the statements given above are correct?",
+      "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+      "answer": "B",
+      "explanation": "Statements 1–3 are correct; Kesavananda Bharati (1973) reversed the Berubari view and LIC (1995) reaffirmed it. Statement 4 is wrong: the Preamble is non-justiciable and cannot be enforced in court."
+    },
+    {
+      "no": 5,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following pairs of features of the Indian Constitution and their sources:",
+      "statements": [
+        "Fundamental Rights — USA",
+        "Federation with a strong Centre and residuary powers with the Centre — Canada",
+        "Procedure established by law — Japan",
+        "Judicial review — Britain"
+      ],
+      "prompt": "Which of the pairs given above are correctly matched?",
+      "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 3 and 4 only"],
+      "answer": "B",
+      "explanation": "Pairs 1–3 are correct. Judicial review is borrowed from the USA, not Britain; Britain gave parliamentary government, rule of law and the single citizenship model."
+    },
+    {
+      "no": 6,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Objectives Resolution:",
+      "statements": [
+        "It was moved by Jawaharlal Nehru on 13 December 1946.",
+        "It was adopted by the Constituent Assembly on 22 January 1947.",
+        "It was moved after the Muslim League had joined the deliberations of the Constituent Assembly."
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "answer": "A",
+      "explanation": "Nehru moved it on 13 December 1946 and it was adopted on 22 January 1947; its modified form became the Preamble. The Muslim League boycotted the Assembly, so statement 3 is wrong."
+    },
+    {
+      "no": 7,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Government of India Act, 1935:",
+      "statements": [
+        "It provided for an All-India Federation, which never came into being.",
+        "It abolished dyarchy in the provinces and introduced it at the Centre.",
+        "It introduced bicameralism in all eleven provinces."
+      ],
+      "prompt": "How many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "All three", "None"],
+      "answer": "B",
+      "explanation": "Statements 1 and 2 are correct; the federation failed because princely states did not join. Bicameralism was introduced in only 6 of the 11 provinces (e.g. Bengal, Bombay, Madras, Bihar, Assam, United Provinces)."
+    },
+    {
+      "no": 8,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following provisions of the Constitution of India:",
+      "statements": [
+        "Citizenship",
+        "Elections",
+        "Provisional Parliament",
+        "Fundamental Rights"
+      ],
+      "prompt": "How many of the above came into force on 26 November 1949 itself?",
+      "options": ["Only one", "Only two", "Only three", "All four"],
+      "answer": "C",
+      "explanation": "Under Article 394, provisions on citizenship, elections, provisional Parliament, temporary and transitional provisions and the short title came into force on 26 November 1949. Fundamental Rights came into force with the rest of the Constitution on 26 January 1950."
+    },
+    {
+      "no": 9,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following functions performed by the Constituent Assembly:",
+      "statements": [
+        "It ratified India's membership of the Commonwealth in May 1949.",
+        "It adopted the national flag on 22 July 1947.",
+        "It adopted the national anthem and the national song on 24 January 1950.",
+        "It elected Dr. Rajendra Prasad as the first President of India on 24 January 1950."
+      ],
+      "prompt": "How many of the statements given above are correct?",
+      "options": ["Only one", "Only two", "Only three", "All four"],
+      "answer": "D",
+      "explanation": "All four are correct. Besides framing the Constitution, the Assembly also acted as the first Parliament (Dominion Legislature) and performed these symbolic functions."
+    },
+    {
+      "no": 10,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following committees of the Constituent Assembly and their chairmen:",
+      "statements": [
+        "Union Powers Committee — Jawaharlal Nehru",
+        "Provincial Constitution Committee — Sardar Vallabhbhai Patel",
+        "Steering Committee — Dr. Rajendra Prasad",
+        "Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas — J.B. Kripalani"
+      ],
+      "prompt": "How many of the pairs given above are correctly matched?",
+      "options": ["Only one", "Only two", "Only three", "All four"],
+      "answer": "C",
+      "explanation": "The Advisory Committee was headed by Sardar Patel; J.B. Kripalani headed only its Fundamental Rights Sub-Committee. The other three pairs are correct."
+    },
+    {
+      "no": 11,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "The Constituent Assembly was not a fully sovereign body at the time of its first meeting in December 1946.",
+      "reason": "It was created on the proposal of the British Government (Cabinet Mission Plan) and had to work within the limits laid down by that plan.",
+      "answer": "A",
+      "explanation": "The Assembly began under the Cabinet Mission's framework, which explains its limited status. It became fully sovereign only under the Indian Independence Act, 1947."
+    },
+    {
+      "no": 12,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "The Preamble can be amended under Article 368.",
+      "reason": "The Preamble is a source of power to the legislature.",
+      "answer": "C",
+      "explanation": "In Kesavananda Bharati (1973) the Court held the Preamble amendable (without touching the basic structure); it was amended once, in 1976. The Reason is false: the Preamble is neither a source of power nor a prohibition on legislative power."
+    },
+    {
+      "no": 13,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "Article 1 describes India as a 'Union of States' rather than a 'Federation of States'.",
+      "reason": "The Indian federation is not the result of an agreement among the states, and no state has the right to secede from it.",
+      "answer": "A",
+      "explanation": "Dr. Ambedkar explained that 'Union' was used precisely because the federation was not formed by agreement and is indestructible. So R correctly explains A."
+    },
+    {
+      "no": 14,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "The Constitution of India establishes a parliamentary form of government at both the Centre and the states.",
+      "reason": "The Constitution of India provides for an integrated and independent judiciary.",
+      "answer": "B",
+      "explanation": "Both are true features of the Constitution. But an integrated judiciary has nothing to do with why India chose a parliamentary (cabinet) system, so R does not explain A."
+    },
+    {
+      "no": 15,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "The Simon Commission included two Indian members, which is why the Congress boycotted it.",
+      "reason": "The Simon Commission recommended the abolition of dyarchy in the provinces.",
+      "answer": "D",
+      "explanation": "The Simon Commission (1927) was an all-British, seven-member body; its lack of Indian members caused the boycott. Its 1930 report did recommend abolishing dyarchy and extending responsible government in the provinces."
+    },
+    {
+      "no": 16,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "listIHeading": "List-I (Act)",
+      "listIIHeading": "List-II (Provision)",
+      "listI": [
+        "Charter Act, 1853",
+        "Indian Councils Act, 1861",
+        "Indian Councils Act, 1892",
+        "Government of India Act, 1919"
+      ],
+      "listII": [
+        "Bicameralism at the Centre",
+        "Recognition of the portfolio system",
+        "Open competition for civil services",
+        "Right to discuss the budget"
+      ],
+      "options": ["A-2, B-3, C-4, D-1", "A-3, B-4, C-2, D-1", "A-1, B-2, C-4, D-3", "A-3, B-2, C-4, D-1"],
+      "answer": "D",
+      "explanation": "1853 introduced open competition; 1861 recognised Canning's portfolio system; 1892 allowed discussion of the budget; 1919 introduced bicameralism and direct elections at the Centre."
+    },
+    {
+      "no": 17,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "listIHeading": "List-I (Article)",
+      "listIIHeading": "List-II (Subject)",
+      "listI": [
+        "Article 1",
+        "Article 368",
+        "Article 394A",
+        "Article 395"
+      ],
+      "listII": [
+        "Repeal of the Indian Independence Act, 1947 and the Government of India Act, 1935",
+        "Name and territory of the Union",
+        "Authoritative text of the Constitution in Hindi",
+        "Power of Parliament to amend the Constitution"
+      ],
+      "options": ["A-2, B-3, C-4, D-1", "A-1, B-4, C-3, D-2", "A-2, B-4, C-3, D-1", "A-3, B-4, C-2, D-1"],
+      "answer": "C",
+      "explanation": "Art 1 – name and territory; Art 368 – amendment; Art 394A (added by the 58th Amendment, 1987) – authoritative Hindi text; Art 395 – repeals."
+    },
+    {
+      "no": 18,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "listIHeading": "List-I (Person)",
+      "listIIHeading": "List-II (Role in making the Constitution)",
+      "listI": [
+        "B.N. Rau",
+        "S.N. Mukherjee",
+        "Prem Behari Narain Raizada",
+        "Nand Lal Bose"
+      ],
+      "listII": [
+        "Hand-wrote (calligraphed) the original English Constitution",
+        "Chief Draftsman of the Constitution",
+        "Decorated the pages of the original Constitution",
+        "Constitutional Advisor to the Constituent Assembly"
+      ],
+      "options": ["A-4, B-1, C-2, D-3", "A-2, B-4, C-1, D-3", "A-4, B-2, C-3, D-1", "A-4, B-2, C-1, D-3"],
+      "answer": "D",
+      "explanation": "B.N. Rau was the Constitutional Advisor and S.N. Mukherjee the Chief Draftsman. Raizada calligraphed the English original, while Nand Lal Bose and artists of Shantiniketan illuminated its pages."
+    },
+    {
+      "no": 19,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "listIHeading": "List-I (Schedule)",
+      "listIIHeading": "List-II (Subject)",
+      "listI": [
+        "Eighth Schedule",
+        "Tenth Schedule",
+        "Fifth Schedule",
+        "Eleventh Schedule"
+      ],
+      "listII": [
+        "Powers and functions of Panchayats",
+        "Languages recognised by the Constitution",
+        "Disqualification on the ground of defection",
+        "Administration of Scheduled Areas outside Assam, Meghalaya, Tripura and Mizoram"
+      ],
+      "options": ["A-2, B-3, C-4, D-1", "A-2, B-4, C-3, D-1", "A-3, B-2, C-4, D-1", "A-1, B-3, C-4, D-2"],
+      "answer": "A",
+      "explanation": "8th – 22 languages; 10th – anti-defection (52nd Amendment, 1985); 5th – Scheduled Areas in states other than the four north-eastern states covered by the 6th Schedule; 11th – 29 subjects of Panchayats."
+    },
+    {
+      "no": 20,
+      "type": "chronology",
+      "subject": "polity",
+      "question": "Arrange the following in chronological order:",
+      "items": [
+        "Morley-Minto Reforms",
+        "Montagu's August Declaration",
+        "Communal Award",
+        "Nehru Report"
+      ],
+      "options": ["2, 1, 4, 3", "1, 4, 2, 3", "1, 2, 3, 4", "1, 2, 4, 3"],
+      "answer": "D",
+      "explanation": "Morley-Minto Reforms (1909) → August Declaration (20 August 1917) → Nehru Report (1928) → Communal Award (August 1932)."
+    },
+    {
+      "no": 21,
+      "type": "chronology",
+      "subject": "polity",
+      "question": "Arrange the following events in chronological order:",
+      "items": [
+        "Setting up of the Drafting Committee",
+        "Announcement of the Mountbatten Plan",
+        "Adoption of the national flag by the Constituent Assembly",
+        "Adoption of the Objectives Resolution"
+      ],
+      "options": ["4, 3, 2, 1", "2, 4, 3, 1", "4, 2, 3, 1", "4, 2, 1, 3"],
+      "answer": "C",
+      "explanation": "Objectives Resolution adopted (22 January 1947) → Mountbatten Plan (3 June 1947) → national flag adopted (22 July 1947) → Drafting Committee set up (29 August 1947)."
+    },
+    {
+      "no": 22,
+      "type": "chronology",
+      "subject": "polity",
+      "question": "Arrange the following in chronological order:",
+      "items": [
+        "Cabinet Mission",
+        "August Offer",
+        "Wavell Plan",
+        "Cripps Mission"
+      ],
+      "options": ["2, 4, 3, 1", "4, 2, 3, 1", "2, 3, 4, 1", "2, 4, 1, 3"],
+      "answer": "A",
+      "explanation": "August Offer (1940) → Cripps Mission (1942) → Wavell Plan and Simla Conference (1945) → Cabinet Mission (1946). The August Offer first conceded Indians' right to frame their own constitution."
+    },
+    {
+      "no": 23,
+      "type": "mcq",
+      "subject": "polity",
+      "question": "Who described the Preamble of the Indian Constitution as the 'horoscope of our sovereign democratic republic'?",
+      "options": ["Ernest Barker", "K.M. Munshi", "Thakurdas Bhargava", "N.A. Palkhivala"],
+      "answer": "B",
+      "explanation": "K.M. Munshi called it the 'horoscope'. Thakurdas Bhargava called it the 'soul' of the Constitution, Ernest Barker its 'key-note' and N.A. Palkhivala its 'identity card'."
+    },
+    {
+      "no": 24,
+      "type": "mcq",
+      "subject": "polity",
+      "question": "Who presided over the first meeting of the Constituent Assembly held on 9 December 1946?",
+      "options": ["Dr. Rajendra Prasad", "H.C. Mukherjee", "Frank Anthony", "Dr. Sachchidananda Sinha"],
+      "answer": "D",
+      "explanation": "Following the French practice, the oldest member, Dr. Sachchidananda Sinha, was the temporary President. Dr. Rajendra Prasad was elected President on 11 December 1946, and H.C. Mukherjee was Vice-President."
+    },
+    {
+      "no": 25,
+      "type": "mcq",
+      "subject": "polity",
+      "question": "Which one of the following was NOT a member of the Drafting Committee of the Constitution?",
+      "options": ["N. Gopalaswamy Ayyangar", "Alladi Krishnaswamy Ayyar", "Jawaharlal Nehru", "K.M. Munshi"],
+      "answer": "C",
+      "explanation": "The seven-member Drafting Committee (chaired by Dr. B.R. Ambedkar) included Ayyangar, Ayyar, Munshi, Syed Mohammad Saadullah, N. Madhava Rau and T.T. Krishnamachari. Nehru headed the Union Powers and Union Constitution Committees instead."
+    }
+  ]
+}
