@@ -67,7 +67,8 @@ table.tb th{font-size:13px;color:var(--mut);font-weight:600}
 .qtext p{margin:0 0 6px;white-space:pre-wrap}
 .qtext ol{margin:4px 0 10px;padding-inline-start:26px}
 .qtext .ar p{margin:4px 0}
-.hi{color:light-dark(#2a3a7a,#c4d0ff)}.qtext .hi p{margin:0 0 6px}.qtext li .hi{display:inline-block;margin-top:2px}
+.hi{color:light-dark(#2a3a7a,#c4d0ff)}.qtext .hi p{margin:0 0 6px}
+.lsep{border:0;border-top:1.5px dashed var(--line);margin:14px 0}
 table.mt{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:16px}
 table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}table.mt th{background:var(--pale)}
 .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;cursor:pointer;min-height:52px}
@@ -179,24 +180,28 @@ let LANG=LS.get('uppcs_lang','both');if(!LANGS[LANG])LANG='both';
 const hasHi=q=>!!q&&Object.keys(q).some(k=>k.endsWith('_hi')&&q[k]&&(!Array.isArray(q[k])||q[k].length));
 const testHasHi=t=>!!t&&t.qs.some(hasHi);
 const HP=s=>`<div class="hi">${P(s)}</div>`;
-function qHtml(q){
- const hi=hasHi(q),en=!hi||LANG!=='hi',hn=hi&&LANG!=='en';
- // A text line: English, Hindi, or both. A standard line gets the standard Hindi only when the English is also standard.
- const T=(k,defE,defH)=>{const e=q[k]||defE||'';const h=q[k+'_hi']||(!q[k]&&hi?defH:'')||'';
-  if(!hn||!h)return P(e);if(!en)return HP(h);return P(e)+HP(h)};
- const item=(k,i)=>{const e=(q[k]||[])[i],h=(q[k+'_hi']||[])[i];
-  if(!hn||h==null||h==='')return esc(e??'');if(!en)return `<span class="hi">${esc(h)}</span>`;return esc(e??'')+`<br><span class="hi">${esc(h)}</span>`};
+// One full block of the question in one language. In Hindi, a missing _hi field falls back to the English text.
+function qBlock(q,L){
+ const hn=L==='hi';
+ const T=(k,defE,defH)=>{let v;if(hn)v=q[k+'_hi']||(q[k]?q[k]:defH);else v=q[k]||defE;return P(v||'')};
+ const item=(k,i)=>{const e=(q[k]||[])[i],h=(q[k+'_hi']||[])[i];return esc(hn&&h!=null&&h!==''?h:(e??''))};
  const list=k=>`<ol>${(q[k]||[]).map((_,i)=>`<li>${item(k,i)}</li>`).join('')}</ol>`;
- const lab=(e,h,v,vh)=>{const pe=`<p><b>${e}</b> ${esc(v)}</p>`,ph=vh?`<p class="hi"><b>${h}</b> ${esc(vh)}</p>`:'';return !hn||!vh?pe:!en?ph:pe+ph};
- const head=(e,h,k)=>{const he=q[k],hh=q[k+'_hi'];const E=e+(he?' ('+esc(he)+')':''),H=h+(hh?' ('+esc(hh)+')':'');return !hn?E:!en?`<span class="hi">${H}</span>`:E+`<br><span class="hi">${H}</span>`};
+ const lab=(e,h,k)=>`<p><b>${hn?h:e}</b> ${esc(hn&&q[k+'_hi']?q[k+'_hi']:q[k])}</p>`;
+ const head=(e,h,k)=>{const v=hn?(q[k+'_hi']||q[k]):q[k];return (hn?h:e)+(v?' ('+esc(v)+')':'')};
  let h='';
  if(q.type==='statements')h+=T('question','Consider the following statements:',HI.st_q)+list('statements')+T('prompt','Which of the statements given above is/are correct?',HI.st_p);
- else if(q.type==='assertion_reason')h+=T('question','Given below are two statements:',HI.ar_q)+`<div class="ar">${lab('Assertion (A):',HI.ar_a,q.assertion,q.assertion_hi)}${lab('Reason (R):',HI.ar_r,q.reason,q.reason_hi)}</div>`+T('prompt','Select the correct answer using the code given below:',HI.code);
+ else if(q.type==='assertion_reason')h+=T('question','Given below are two statements:',HI.ar_q)+`<div class="ar">${lab('Assertion (A):',HI.ar_a,'assertion')}${lab('Reason (R):',HI.ar_r,'reason')}</div>`+T('prompt','Select the correct answer using the code given below:',HI.code);
  else if(q.type==='match'){const n=Math.max((q.listI||[]).length,(q.listII||[]).length);
   h+=T('question','Match List-I with List-II and select the correct answer using the code given below:',HI.mt_q)+`<table class="mt"><tr><th>${head('List-I',HI.l1,'listIHeading')}</th><th>${head('List-II',HI.l2,'listIIHeading')}</th></tr>${Array.from({length:n},(_,i)=>`<tr><td>${(q.listI||[])[i]!=null?LET[i]+'. '+item('listI',i):''}</td><td>${(q.listII||[])[i]!=null?(i+1)+'. '+item('listII',i):''}</td></tr>`).join('')}</table>`+(q.prompt||q.prompt_hi?T('prompt','',''):'')}
  else if(q.type==='chronology')h+=T('question','Arrange the following in chronological order:',HI.ch_q)+list('items')+T('prompt','Select the correct answer using the code given below:',HI.code);
  else h+=T('question','','');
  return h;
+}
+// Both: the whole question in English, then the whole question in Hindi, then the options (English).
+function qHtml(q){
+ if(!hasHi(q)||LANG==='en')return qBlock(q,'en');
+ const hb=`<div class="hi">${qBlock(q,'hi')}</div>`;
+ return LANG==='hi'?hb:qBlock(q,'en')+'<hr class="lsep">'+hb;
 }
 function expHtml(q){const e=q.explanation,h=q.explanation_hi;if(!e&&!h)return '';
  const showH=h&&LANG!=='en',showE=e&&(LANG!=='hi'||!h);

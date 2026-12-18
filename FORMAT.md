@@ -97,7 +97,7 @@ Use `\n` inside a string for a line break.
 
 ## Hindi (bilingual questions)
 
-Every text field of the question can have a Hindi twin with `_hi` added to its name. The site shows English and Hindi together, and a button in the test switches between both, English only and Hindi only. **Options stay in English only.**
+Every text field of the question can have a Hindi twin with `_hi` added to its name. The site shows the whole question in English, then the whole question in Hindi, then the options. A button in the test switches between both, English only and Hindi only. **Options stay in English only.**
 
 | English field | Hindi field |
 |---|---|
