@@ -8,10 +8,11 @@ Each test is one JSON file in the `tests/` folder. The site lists every `.json` 
 
 | Test | File name |
 |---|---|
-| Daily sectional test | `2026-12-19_polity-01.json` |
-| Weekly full mock | `2026-12-20_full-mock-01.json` |
+| Full Length (weekly, 150 questions) | `2026-12-20_full-length-01.json` |
+| Sectional (a few subjects together) | `2026-12-19_sectional-history-geography-01.json` |
+| Subject-wise (one subject, daily) | `2026-12-19_subject-polity-01.json` |
 
-Starting with the date keeps the newest test at the top. A file whose name contains `full` is counted as a full mock if `kind` is missing.
+Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
 
 ## Test fields
 
@@ -19,7 +20,7 @@ Starting with the date keeps the newest test at the top. A file whose name conta
 |---|---|---|
 | `id` | no | Defaults to the file name without `.json`. Attempts are stored under `attempts/<id>/`, so do not change it after the test has been attempted. |
 | `title` | yes | Shown on the site. |
-| `kind` | yes | `full`, `subject` or `practice`. Only `full` counts toward the 100 full mocks. |
+| `kind` | yes | `full` (Full Length), `sectional` (Sectional), `subject` (Subject-wise) or `practice`. Only `full` counts toward the 100 full-length mocks. |
 | `subject` | no | Default subject for questions that do not set their own. |
 | `date` | no | `YYYY-MM-DD`. |
 | `durationMinutes` | no | Defaults to 0.8 min per question (150 questions = 120 min). |
@@ -96,9 +97,11 @@ Text can be in English or Hindi. Use `\n` inside a string for a line break.
 
 ## Where attempts are saved
 
-| Path | Contents |
-|---|---|
-| `attempts/<test id>/<attempt id>.json` | One full attempt: every response (selected option, correct option, status, marked for review, time spent per question), score and breakdowns. |
-| `progress/summary.json` | One summary line per attempt. The progress board reads this file. |
+Attempts are saved to the Google Sheet set in `config.json` (see `SHEETS_SETUP.md`):
 
-Do not edit these by hand unless you are fixing a mistake.
+| Tab | Contents |
+|---|---|
+| **Attempts** | One row per attempt: test, type, attempt number, score, correct, wrong, unanswered, accuracy, time taken, subject and type breakdowns. |
+| **Responses** | One row per question of every attempt: answer chosen, correct answer, status, marked for review, time spent. |
+
+Reviews match responses to questions by `no`, so do not renumber questions in a test that has already been attempted.

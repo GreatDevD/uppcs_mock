@@ -4,7 +4,8 @@ This repository is a static UPPCS Prelims mock test site served by GitHub Pages 
 
 - `index.html` is the entire app (plain HTML/CSS/JS, no build step). The UI language is English.
 - Tests are JSON files in `tests/`, named `YYYY-MM-DD_short-name.json`. The format is defined in `FORMAT.md`. Follow it exactly: every question needs a unique `no`, one of the five `type` values, one of the listed `subject` keys, exactly 4 `options` (optional for `assertion_reason`), and `answer` as "A"–"D".
+- Every test sets `kind` to `full` (Full Length, 150 questions), `sectional` (several subjects, shorter) or `subject` (one subject). Put the kind in the file name too, e.g. `2026-12-20_full-length-01.json`, `2026-12-19_sectional-history-geography-01.json`, `2026-12-19_subject-polity-01.json`.
 - Questions should match the UPPCS pattern: mostly statements, assertion–reason, match the following and chronology, with plausible distractors and a short explanation for each.
 - Validate every new test file (JSON parses, field rules above) before committing.
-- `attempts/` and `progress/summary.json` are written by the site. Never edit, rewrite or delete them unless the owner asks.
+- Attempts are stored in the owner's Google Sheet via the Apps Script in `google-apps-script/Code.gs`; its URL is in `config.json`. Do not change the sheet's column layout without updating both the script and `index.html`.
 - Never commit tokens or credentials.

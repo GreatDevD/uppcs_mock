@@ -96,6 +96,10 @@ const TYPES={mcq:'Single answer',statements:'Statements',assertion_reason:'Asser
 const TALIAS={mcq:'mcq',single:'mcq',st:'statements',statement:'statements',statements:'statements',ar:'assertion_reason',assertion_reason:'assertion_reason','assertion-reason':'assertion_reason',mt:'match',match:'match',matching:'match',ch:'chronology',chronology:'chronology'};
 const AROPT=['Both A and R are true and R is the correct explanation of A','Both A and R are true but R is not the correct explanation of A','A is true but R is false','A is false but R is true'];
 const LET='ABCD';
+const KINDS={full:'Full Length',sectional:'Sectional',subject:'Subject-wise',practice:'Practice'};
+const kindOf=(k,file)=>{k=String(k||'').toLowerCase();if(/full/.test(k))return 'full';if(/section/.test(k))return 'sectional';if(/subject/.test(k))return 'subject';if(/practice|demo/.test(k))return 'practice';file=String(file||'').toLowerCase();return /full/.test(file)?'full':/section/.test(file)?'sectional':/practice|demo/.test(file)?'practice':'subject'};
+const kindLabel=k=>KINDS[k]||KINDS.subject;
+const kindChip=k=>`<span class="chip"${k==='full'?' style="background:var(--blue);color:#fff"':''}>${kindLabel(k)}</span>`;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -107,28 +111,36 @@ const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}c
 function toast(m){$('toast').innerHTML=`<div class="toast">${esc(m)}</div>`;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').innerHTML='',3500)}
 
 // ===== GitHub API =====
-const token=()=>LS.get('uppcs_token','');
-const b64e=s=>{const b=new TextEncoder().encode(s);let x='';for(let i=0;i<b.length;i+=0x8000)x+=String.fromCharCode(...b.subarray(i,i+0x8000));return btoa(x)};
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 const enc=p=>p.split('/').map(encodeURIComponent).join('/');
 async function gh(path,opt={}){
  const h={'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
- if(token())h.Authorization='Bearer '+token();
- if(opt.body)h['Content-Type']='application/json';
- const r=await fetch(`https://api.github.com/repos/${CFG.owner}/${CFG.repo}${path}`,{method:opt.method||'GET',headers:h,body:opt.body?JSON.stringify(opt.body):undefined,cache:'no-store'});
- if(r.status===404&&!opt.method)return null;
- if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const e=new Error(r.status===401?'The saved access token is not valid.':r.status===403&&/rate limit/i.test(m)?'GitHub rate limit reached. Add an access token in Settings.':m||('GitHub error '+r.status));e.status=r.status;throw e}
- return r.status===204?null:r.json();
+ const r=await fetch(`https://api.github.com/repos/${CFG.owner}/${CFG.repo}${path}`,{headers:h,cache:'no-store'});
+ if(r.status===404)return null;
+ if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const e=new Error(r.status===403&&/rate limit/i.test(m)?'GitHub is limiting requests from this network. Try again in a few minutes.':m||('GitHub error '+r.status));e.status=r.status;throw e}
+ return r.json();
 }
 async function getFile(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);if(!j)return null;
  if(j.content==null||j.encoding!=='base64'){const raw=await fetch(j.download_url,{cache:'no-store'});return {sha:j.sha,text:await raw.text()}}
  return {sha:j.sha,text:b64d(j.content)}}
-async function putFile(path,text,sha,msg){return gh('/contents/'+enc(path),{method:'PUT',body:{message:msg,content:b64e(text),branch:CFG.branch,...(sha?{sha}:{})}})}
+
+// ===== Google Sheets storage (URL comes from config.json) =====
+let SHEET='';
+async function loadConfig(){try{const r=await fetch('config.json',{cache:'no-store'});if(r.ok){SHEET=((await r.json()).sheetsUrl||'').trim();return}}catch(e){}
+ try{const f=await getFile('config.json');if(f)SHEET=(JSON.parse(f.text).sheetsUrl||'').trim()}catch(e){}}
+async function sheetGet(params){if(!SHEET)throw new Error('Google Sheet is not connected yet.');
+ const r=await fetch(SHEET+'?'+new URLSearchParams(params),{cache:'no-store',redirect:'follow'});
+ let j;try{j=await r.json()}catch(e){throw new Error('The Google Sheet did not answer correctly. Check the web app deployment.')}
+ if(!j.ok)throw new Error(j.error||'Google Sheet error');return j}
+async function sheetPost(body){if(!SHEET)throw new Error('Google Sheet is not connected yet.');
+ const r=await fetch(SHEET,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body),redirect:'follow'});
+ let j;try{j=await r.json()}catch(e){throw new Error('The Google Sheet did not answer correctly.')}
+ if(!j.ok)throw new Error(j.error||'Google Sheet error');return j}
 async function listDir(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);return Array.isArray(j)?j:[]}
 
 // ===== Test file format =====
 function normTest(raw,file){
- const t={file,id:raw.id||file.replace(/\.json$/i,''),title:raw.title||file.replace(/\.json$/i,''),kind:(raw.kind||(/full/i.test(file)?'full':'subject')).toLowerCase(),subject:raw.subject||'general',date:raw.date||(file.match(/^\d{4}-\d{2}-\d{2}/)||[''])[0],instructions:raw.instructions||''};
+ const t={file,id:raw.id||file.replace(/\.json$/i,''),title:raw.title||file.replace(/\.json$/i,''),kind:kindOf(raw.kind,file),subject:raw.subject||'general',date:raw.date||(file.match(/^\d{4}-\d{2}-\d{2}/)||[''])[0],instructions:raw.instructions||''};
  const qs=Array.isArray(raw.questions)?raw.questions:[];
  t.marks=+raw.marksPerQuestion||200/150;t.neg=raw.negativeFraction!=null?+raw.negativeFraction:1/3;
  const problems=[];
@@ -159,40 +171,30 @@ function qHtml(q){
 const chips=q=>`<span class="chip">${esc(SUBJ[q.subject]||q.subject)}</span><span class="chip">${esc(TYPES[q.type])}</span>`;
 
 // ===== State =====
-let tests=null,summary=null,summarySha=null,cache={},live=LS.get('uppcs_live',null),pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
+let tests=null,summary=null,tf='all',cache={},live=LS.get('uppcs_live',null),pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
 const testsCache={};
 async function loadTests(force){if(tests&&!force)return tests;const l=await listDir('tests');
  tests=l.filter(x=>x.type==='file'&&/\.json$/i.test(x.name)).map(x=>{const n=x.name.replace(/\.json$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const rest=(m?m[2]:n).replace(/[_-]+/g,' ').trim();
-  return {file:x.name,id:n,date:m?m[1]:'',kind:/full/i.test(n)?'full':'subject',name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()):n}}).sort((a,b)=>b.file.localeCompare(a.file));
+  return {file:x.name,id:n,date:m?m[1]:'',kind:kindOf('',n),name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()):n}}).sort((a,b)=>b.file.localeCompare(a.file));
  return tests}
 async function loadTest(file){if(testsCache[file])return testsCache[file];const f=await getFile('tests/'+file);if(!f)throw new Error('Test file not found: '+file);
  let raw;try{raw=JSON.parse(f.text)}catch(e){throw new Error('The file '+file+' is not valid JSON: '+e.message)}
  return testsCache[file]=normTest(raw,file)}
-async function loadSummary(force){if(summary&&!force)return summary;const f=await getFile('progress/summary.json');
- summary=[];summarySha=null;if(f){summarySha=f.sha;try{summary=JSON.parse(f.text).attempts||[]}catch(e){summary=[]}}return summary}
+async function loadSummary(force){if(summary&&!force)return summary;if(!SHEET){summary=[];return summary}
+ summary=(await sheetGet({action:'summary'})).attempts||[];return summary}
 const allAttempts=()=>{const s=summary||[],ids=new Set(s.map(a=>a.id));return [...s,...pending.filter(p=>!ids.has(p.summary.id)).map(p=>({...p.summary,unsaved:true}))]};
 
-// ===== Saving to GitHub =====
+// ===== Saving attempts to the Google Sheet =====
 let syncing=false;
-async function sync(){if(syncing||!pending.length)return;if(!token())return;syncing=true;
- try{
-  while(pending.length){const p=pending[0];
-   const path=`attempts/${p.full.testId}/${p.full.id}.json`;
-   const ex=await getFile(path);
-   if(!ex)await putFile(path,JSON.stringify(p.full,null,1),null,`Attempt: ${p.full.title} (${p.full.id})`);
-   for(let tries=0;tries<3;tries++){await loadSummary(true);
-    if(summary.some(a=>a.id===p.summary.id))break;
-    const s={...p.summary,attemptNo:summary.filter(a=>a.testId===p.summary.testId).length+1};
-    const next=[...summary,s];
-    try{await putFile('progress/summary.json',JSON.stringify({updatedAt:new Date().toISOString(),attempts:next},null,1),summarySha,`Progress: ${s.title} attempt ${s.attemptNo}`);summary=next;break}
-    catch(e){if(e.status!==409&&e.status!==422)throw e}}
-   pending.shift();LS.set('uppcs_pending',pending);
-  }
- }catch(e){toast('Not saved to GitHub yet: '+e.message)}
+async function sync(){if(syncing||!pending.length||!SHEET)return;syncing=true;
+ try{while(pending.length){const p=pending[0];const r=await sheetPost({action:'save',attempt:p.full});
+   p.summary.attemptNo=r.attemptNo;if(summary&&!summary.some(a=>a.id===p.summary.id))summary.push({...p.summary,attemptNo:r.attemptNo});
+   pending.shift();LS.set('uppcs_pending',pending)}}
+ catch(e){toast('Not saved yet: '+e.message)}
  finally{syncing=false;const el=$('savestate');if(el)el.innerHTML=saveState()}
 }
 function saveState(){if(!rv)return '';const un=pending.some(p=>p.full.id===rv.a.id);
- return un?`<div class="notice bad">This attempt is stored on this device only. ${token()?'<button class="btn s" data-act="sync">Retry saving</button>':'<a href="#/settings">Add an access token</a> to save it to GitHub.'}</div>`:`<div class="notice">Saved to GitHub ✓</div>`}
+ return un?`<div class="notice bad">This attempt has not reached the Google Sheet yet. It is kept on this device until it does. ${SHEET?'<button class="btn s" data-act="sync">Retry saving</button>':'The sheet is not connected; see <a href="#/settings">Settings</a>.'}</div>`:`<div class="notice">Saved to Google Sheet ✓</div>`}
 
 // ===== Router =====
 function stop(){clearInterval(tick);tick=null}
@@ -211,13 +213,13 @@ addEventListener('hashchange',()=>{if(live&&cur&&cur.taking)return;route()});
 
 // ===== Tests list =====
 async function vTests(){nav('tests');
- $('app').innerHTML=`<div class="wrap"><div id="lv"></div><div class="card"><h2>Tests</h2><div id="tl"><p class="mut">Loading tests…</p></div></div></div>`;
+ $('app').innerHTML=`<div class="wrap"><div id="lv"></div><div class="row" style="margin:16px 0 0">${[['all','All'],['full','Full Length'],['sectional','Sectional'],['subject','Subject-wise']].map(([k,n])=>`<button class="btn s${tf===k?' p':''}" data-act="tf" data-v="${k}">${n}</button>`).join('')}</div><div class="card"><h2>Tests</h2><div id="tl"><p class="mut">Loading tests…</p></div></div></div>`;
  if(live)$('lv').innerHTML=`<div class="card" style="border-color:var(--acc)"><h3>Test in progress</h3><div class="tl"><span>${esc(live.title)}<br><span class="mut small">${hms(live.startedAt+live.dur*60000-Date.now()>0?(live.startedAt+live.dur*60000-Date.now())/1000:0)} remaining</span></span><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume</a></div></div>`;
- const [T]=await Promise.all([loadTests(true),loadSummary(true).catch(()=>[])]);
+ const [T0]=await Promise.all([loadTests(true),loadSummary(true).catch(e=>{toast(e.message);return []})]);const T=T0.filter(t=>tf==='all'||t.kind===tf);
  const A=allAttempts();
- $('tl').innerHTML=T.map(t=>{const at=A.filter(a=>a.file===t.file).sort((a,b)=>b.submittedAt-a.submittedAt);const best=at.reduce((m,a)=>Math.max(m,a.score),-Infinity);
-  return `<div class="tl"><span><b>${esc(at[0]?.title||t.name)}</b><br><span class="mut small">${t.date?nice(t.date)+' · ':''}${t.kind==='full'?'Full mock':'Test'}${at.length?` · ${at.length} attempt${at.length>1?'s':''} · best <span class="num">${best.toFixed(1)}</span>`:''}</span></span>
-  <span class="row" style="gap:6px;flex-wrap:nowrap">${at.length?`<a class="btn s" href="#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(at[0].id)}">Review</a>`:''}<a class="btn ${at.length?'s':'p'}" href="#/test/${encodeURIComponent(t.file)}">${at.length?'Retake':'Start'}</a></span></div>`}).join('')||'<p class="mut">No tests yet. Add a .json file to the <b>tests</b> folder of the repository.</p>';
+ $('tl').innerHTML=T.map(t=>{const at=A.filter(a=>a.testId===t.id).sort((a,b)=>b.submittedAt-a.submittedAt);const best=at.reduce((m,a)=>Math.max(m,a.score),-Infinity);
+  return `<div class="tl"><span><b>${esc(at[0]?.title||t.name)}</b><br><span class="small">${kindChip(t.kind)}</span> <span class="mut small">${t.date?nice(t.date):''}${at.length?` · ${at.length} attempt${at.length>1?'s':''} · best <span class="num">${best.toFixed(1)}</span>`:''}</span></span>
+  <span class="row" style="gap:6px;flex-wrap:nowrap">${at.length?`<a class="btn s" href="#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(at[0].id)}">Review</a>`:''}<a class="btn ${at.length?'s':'p'}" href="#/test/${encodeURIComponent(t.file)}">${at.length?'Retake':'Start'}</a></span></div>`}).join('')||(tf==='all'?'<p class="mut">No tests yet. Add a .json file to the <b>tests</b> folder of the repository.</p>':'<p class="mut">No tests of this type yet.</p>');
 }
 
 // ===== Start / take =====
@@ -226,15 +228,15 @@ async function vStart(file){nav('');
  $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading test…</p></div>`;
  const t=await loadTest(file);
  if(live&&live.file===file){cur={t,taking:true};if(left()<=0)return submit(true);return drawQ()}
- const A=(await loadSummary().catch(()=>[]),allAttempts()).filter(a=>a.file===file);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(t.title)}</h1><p style="opacity:.85;margin:8px 0 0">${t.qs.length} questions · ${t.dur} minutes${t.date?' · '+nice(t.date):''}</p></div></section>
+ const A=(await loadSummary().catch(()=>[]),allAttempts()).filter(a=>a.testId===t.id);
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(t.title)}</h1><p style="margin:10px 0 0">${kindChip(t.kind)}</p><p style="opacity:.85;margin:8px 0 0">${t.qs.length} questions · ${t.dur} minutes${t.date?' · '+nice(t.date):''}</p></div></section>
  <div class="wrap"><div class="card">
  <p style="margin-top:0">Correct: <b>+${t.marks.toFixed(2)}</b> · Wrong: <b>−${(t.marks*t.neg).toFixed(2)}</b> · Unanswered: <b>0</b></p>
  ${t.instructions?P(t.instructions):''}
  <p class="mut small">The timer keeps running if you close the page; open the test again to resume. The test is submitted automatically when time runs out.</p>
  ${t.problems.length?`<div class="notice bad">${t.problems.length} problem(s) in this file. Questions with errors are left out.<br>${t.problems.slice(0,6).map(esc).join('<br>')}</div>`:''}
  ${A.length?`<p class="small">You have attempted this test ${A.length} time${A.length>1?'s':''}. Best score: <b class="num">${A.reduce((m,a)=>Math.max(m,a.score),-Infinity).toFixed(1)}</b></p>`:''}
- ${token()?'':'<div class="notice bad">No access token is set on this device, so this attempt will not be saved to GitHub until you add one in <a href="#/settings">Settings</a>.</div>'}
+ ${SHEET?'':'<div class="notice bad">The Google Sheet is not connected, so this attempt will stay on this device only. See <a href="#/settings">Settings</a>.</div>'}
  <div class="row"><button class="btn p" data-act="begin"${t.qs.length?'':' disabled'}>Start test</button><a class="btn" href="#/">Back</a></div></div></div>`;
  cur={t,taking:false};
 }
@@ -281,7 +283,7 @@ function submit(auto){closeSheet();stop();if(!live)return;account();
 async function vReview(testId,aid){nav('');
  $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading attempt…</p></div>`;
  let a=pending.find(p=>p.full.id===aid)?.full;
- if(!a){const f=await getFile(`attempts/${testId}/${aid}.json`);if(!f)throw new Error('This attempt was not found in the repository.');a=JSON.parse(f.text)}
+ if(!a)a=(await sheetGet({action:'attempt',id:aid})).attempt;
  let t=null;try{t=await loadTest(a.file)}catch(e){}
  rv={a,t};rvf='all';drawReview();
 }
@@ -290,7 +292,7 @@ function bars(o,names){const ks=Object.keys(o||{});if(!ks.length)return '<p clas
 function drawReview(){nav('');stop();const {a,t}=rv;const R=a.responses||[];
  const qs=t?t.qs:[];const byNo=Object.fromEntries(qs.map(q=>[q.no,q]));
  const keep=r=>rvf==='all'||(rvf==='w'&&r.status==='wrong')||(rvf==='s'&&r.status==='skipped')||(rvf==='c'&&r.status==='correct')||(rvf==='f'&&r.markedForReview);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(a.title)} · ${dshort(a.submittedAt)}</p>
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(a.title)} · ${kindLabel(a.kind)} · ${dshort(a.submittedAt)}</p>
  <div class="row" style="align-items:flex-end;gap:10px"><span class="big num">${a.score.toFixed(1)}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">/ ${a.max.toFixed(0)}</span></div>
  <div class="res"><div><b class="num">${a.correct}</b>Correct</div><div><b class="num">${a.wrong}</b>Wrong</div><div><b class="num">${a.skipped}</b>Unanswered</div><div><b class="num">${a.accuracy}%</b>Accuracy</div><div><b class="num">${hms(a.timeSec)}</b>Time taken</div></div></div></section>
  <div class="wrap"><div id="savestate">${saveState()}</div>
@@ -310,7 +312,7 @@ function drawReview(){nav('');stop();const {a,t}=rv;const R=a.responses||[];
 function agg(list,key){const o={};for(const a of list)for(const [k,v] of Object.entries(a[key]||{})){o[k]=o[k]||{c:0,w:0,s:0};o[k].c+=v.c||0;o[k].w+=v.w||0;o[k].s+=v.s||0}return o}
 async function vProgress(){nav('progress');
  $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading progress…</p></div>`;
- await Promise.all([loadSummary(true),loadTests().catch(()=>[])]);
+ await Promise.all([loadSummary(true).catch(e=>{toast(e.message);return []}),loadTests().catch(()=>[])]);
  const A=allAttempts().sort((a,b)=>a.submittedAt-b.submittedAt);
  const fulls=A.filter(a=>a.kind==='full'),nf=new Set(fulls.map(a=>a.testId)).size;
  const cor=A.reduce((s,a)=>s+a.correct,0),att=A.reduce((s,a)=>s+a.correct+a.wrong,0),qsum=A.reduce((s,a)=>s+a.total,0),tsum=A.reduce((s,a)=>s+a.timeSec,0);
@@ -330,32 +332,26 @@ async function vProgress(){nav('progress');
   <div class="stat"><span class="mut small">Day streak</span><b class="num">${streak}</b></div>
   <div class="stat"><span class="mut small">Time spent</span><b class="num">${tsum<3600?Math.round(tsum/60)+'m':Math.round(tsum/360)/10+'h'}</b></div>
   <div class="stat"><span class="mut small">Tests pending</span><b class="num">${notTaken.length}</b></div></div>
- ${pending.length?`<div class="notice bad">${pending.length} attempt(s) are stored on this device only and not yet saved to GitHub. ${token()?'<button class="btn s" data-act="sync">Retry saving</button>':'<a href="#/settings">Add an access token</a>.'}</div>`:''}
+ <div class="card"><h2>By test type</h2>${['full','sectional','subject'].map(k=>{const l=A.filter(a=>a.kind===k);const c=l.reduce((s,a)=>s+a.correct,0),w=l.reduce((s,a)=>s+a.wrong,0);const tot=(tests||[]).filter(t=>t.kind===k).length,done=new Set(l.map(a=>a.testId)).size;return `<div class="tl"><span><b>${kindLabel(k)}</b><br><span class="mut small">${done} of ${tot} tests taken · ${l.length} attempts</span></span><span class="num">${c+w?Math.round(c/(c+w)*100)+'%':'–'}</span></div>`}).join('')}</div>
+ ${!SHEET?'<div class="notice bad">The Google Sheet is not connected yet, so attempts cannot be shared. See <a href="#/settings">Settings</a>.</div>':''}${pending.length?`<div class="notice bad">${pending.length} attempt(s) on this device have not reached the Google Sheet yet. <button class="btn s" data-act="sync">Retry saving</button></div>`:''}
  <div class="card"><h2>Last 4 weeks</h2><p class="mut small">Each square is a day; darker means more tests.</p><div class="days">${last28.map(d=>`<i class="${days[d]>1?'l2':days[d]?'l1':''}" title="${d}: ${days[d]||0} test(s)"></i>`).join('')}</div></div>
  <div class="card"><h2>Full mock scores</h2>${fulls.length?`<div class="cols">${fulls.slice(-30).map(a=>`<div title="${esc(a.title)}"><span class="num">${a.score.toFixed(0)}</span><i style="height:${Math.round(Math.max(0,a.score/a.max)*100)}%"></i><span class="mut">${dshort(a.submittedAt).split(' ')[0]}</span></div>`).join('')}</div><p class="mut small">Marks after negative marking, out of ${fulls[fulls.length-1].max.toFixed(0)}.</p>`:'<p class="mut">Scores will appear after the first full mock.</p>'}</div>
  <div class="card"><h2>Subject accuracy</h2><p class="mut small">Share of attempted questions answered correctly. Weakest first.</p>${bars(agg(A,'bySubject'),SUBJ)}</div>
  <div class="card"><h2>Question type accuracy</h2>${bars(agg(A,'byType'),TYPES)}</div>
- <div class="card"><h2>Every test</h2>${rows.length?`<div class="scroll"><table class="tb"><tr><th>Test</th><th>Attempts</th><th>Best</th><th class="hide-sm">Last</th><th class="hide-sm">Average</th><th></th></tr>${rows.map(r=>`<tr><td>${esc(r.title)}<br><span class="mut small">${r.kind==='full'?'Full mock':r.kind==='practice'?'Practice':'Sectional'} · ${dshort(r.lastAt)}</span></td><td class="num">${r.n}</td><td class="num">${r.best.toFixed(1)}</td><td class="num hide-sm">${r.last.toFixed(1)}</td><td class="num hide-sm">${r.avg.toFixed(1)}</td><td><a class="btn s" href="#/review/${encodeURIComponent(r.testId)}/${encodeURIComponent(r.lastId)}">Review</a></td></tr>`).join('')}</table></div>`:'<p class="mut">No attempts yet.</p>'}
+ <div class="card"><h2>Every test</h2>${rows.length?`<div class="scroll"><table class="tb"><tr><th>Test</th><th>Attempts</th><th>Best</th><th class="hide-sm">Last</th><th class="hide-sm">Average</th><th></th></tr>${rows.map(r=>`<tr><td>${esc(r.title)}<br><span class="mut small">${kindLabel(r.kind)} · ${dshort(r.lastAt)}</span></td><td class="num">${r.n}</td><td class="num">${r.best.toFixed(1)}</td><td class="num hide-sm">${r.last.toFixed(1)}</td><td class="num hide-sm">${r.avg.toFixed(1)}</td><td><a class="btn s" href="#/review/${encodeURIComponent(r.testId)}/${encodeURIComponent(r.lastId)}">Review</a></td></tr>`).join('')}</table></div>`:'<p class="mut">No attempts yet.</p>'}
  ${notTaken.length?`<p class="small mut">Not attempted yet: ${notTaken.map(t=>`<a href="#/test/${encodeURIComponent(t.file)}">${esc(t.name)}</a>`).join(', ')}</p>`:''}</div>
- <div class="card"><h2>All attempts</h2>${[...A].reverse().slice(0,50).map(a=>`<div class="tl"><span>${esc(a.title)}${a.attemptNo>1?` <span class="chip">Attempt ${a.attemptNo}</span>`:''}${a.unsaved?' <span class="chip" style="color:var(--bad)">not saved</span>':''}<br><span class="mut small">${new Date(a.submittedAt).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})} · ${a.correct} correct · ${a.wrong} wrong · ${a.skipped} unanswered · ${hms(a.timeSec)}</span></span><a class="btn s" href="#/review/${encodeURIComponent(a.testId)}/${encodeURIComponent(a.id)}"><span class="num">${a.score.toFixed(1)}</span>/${a.max.toFixed(0)}</a></div>`).join('')||'<p class="mut">No attempts yet.</p>'}</div>
+ <div class="card"><h2>All attempts</h2>${[...A].reverse().slice(0,50).map(a=>`<div class="tl"><span>${esc(a.title)}${a.attemptNo>1?` <span class="chip">Attempt ${a.attemptNo}</span>`:''}${a.unsaved?' <span class="chip" style="color:var(--bad)">not saved</span>':''}<br><span class="mut small">${kindLabel(a.kind)} · ${new Date(a.submittedAt).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})} · ${a.correct} correct · ${a.wrong} wrong · ${a.skipped} unanswered · ${hms(a.timeSec)}</span></span><a class="btn s" href="#/review/${encodeURIComponent(a.testId)}/${encodeURIComponent(a.id)}"><span class="num">${a.score.toFixed(1)}</span>/${a.max.toFixed(0)}</a></div>`).join('')||'<p class="mut">No attempts yet.</p>'}</div>
  </div>`;
 }
 
 // ===== Settings =====
 function vSettings(){nav('settings');
- $('app').innerHTML=`<div class="wrap"><div class="card"><h2>Save attempts to GitHub</h2>
- <p>Attempts are saved in the <b>${esc(CFG.owner)}/${esc(CFG.repo)}</b> repository. To allow this, each browser that takes tests needs a GitHub access token with write access to this repository only.</p>
- <p class="small mut">Status: <b id="tstat">${token()?'A token is saved on this device.':'No token on this device.'}</b></p>
- <label class="small mut" for="tok"><b>Access token</b></label>
- <input id="tok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" style="margin:6px 0 10px">
- <div class="row"><button class="btn p" data-act="saveTok">Save token</button><button class="btn" data-act="testTok">Check connection</button>${token()?'<button class="btn" data-act="delTok">Remove token</button>':''}</div>
- <div id="tout"></div></div>
- <details class="card"><summary><b>How to create the token</b></summary><ol>
- <li>On GitHub, open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</b>.</li>
- <li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick <b>${esc(CFG.repo)}</b>.</li>
- <li>Under <b>Permissions → Repository permissions</b> set <b>Contents</b> to <b>Read and write</b>.</li>
- <li>Set an expiry date, generate the token, and paste it above.</li></ol>
- <p class="small mut">The token is stored only in this browser. Anyone who has it can change this repository, so do not post it publicly.</p></details></div>`;
+ $('app').innerHTML=`<div class="wrap"><div class="card"><h2>Where attempts are saved</h2>
+ <p>Every attempt is saved to a Google Sheet: one row per attempt in the <b>Attempts</b> tab and one row per question in the <b>Responses</b> tab. The progress board reads from the same sheet, so it shows the same data on every device.</p>
+ <p class="small mut">Status: <b>${SHEET?'Connected to a Google Sheet web app.':'Not connected. Add the web app URL to config.json in the repository.'}</b></p>
+ <div class="row"><button class="btn p" data-act="ping"${SHEET?'':' disabled'}>Check connection</button>${pending.length?`<button class="btn" data-act="sync">Send ${pending.length} unsaved attempt(s)</button>`:''}</div><div id="tout"></div></div>
+ <details class="card"><summary><b>How to connect the Google Sheet</b></summary>
+ <p>Follow <a href="https://github.com/${esc(CFG.owner)}/${esc(CFG.repo)}/blob/${esc(CFG.branch)}/SHEETS_SETUP.md" target="_blank" rel="noopener">SHEETS_SETUP.md</a> in the repository. In short: create a sheet, paste the script from <code>google-apps-script/Code.gs</code> into Extensions → Apps Script, deploy it as a web app, and put its URL in <code>config.json</code>.</p></details></div>`;
 }
 
 // ===== Sheet =====
@@ -378,15 +374,14 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   case 'doSub':submit(false);break;
   case 'close':closeSheet();break;
   case 'rvf':rvf=b.dataset.v;drawReview();break;
-  case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();break;
-  case 'saveTok':{const v=$('tok').value.trim();if(!v)return toast('Paste a token first');LS.set('uppcs_token',v);$('tok').value='';toast('Token saved on this device');vSettings();sync();break}
-  case 'delTok':LS.del('uppcs_token');vSettings();break;
-  case 'testTok':{const o=$('tout');o.innerHTML='<p class="mut">Checking…</p>';try{const r=await gh('');const ok=r&&r.permissions&&r.permissions.push;o.innerHTML=`<div class="notice${ok?'':' bad'}">${!token()?'No token saved. Tests can be read, but attempts cannot be saved.':ok?'Connected. This browser can save attempts to '+esc(r.full_name)+'.':'The token can read the repository but cannot write to it. Set Contents to “Read and write”.'}</div>`}catch(err){o.innerHTML=`<div class="notice bad">${esc(err.message)}</div>`}break}
+  case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();else if(location.hash.startsWith('#/settings'))vSettings();break;
+  case 'tf':tf=b.dataset.v;vTests();break;
+  case 'ping':{const o=$('tout');o.innerHTML='<p class="mut">Checking…</p>';try{const r=await sheetGet({action:'ping'});o.innerHTML=`<div class="notice">Connected to the sheet “${esc(r.sheet)}”.</div>`}catch(err){o.innerHTML=`<div class="notice bad">${esc(err.message)}</div>`}break}
  }});
 addEventListener('keydown',e=>{if(!(cur&&cur.taking&&live)||$('ov').innerHTML)return;if(e.key==='ArrowRight'&&live.i<cur.t.qs.length-1)moveTo(live.i+1);else if(e.key==='ArrowLeft'&&live.i>0)moveTo(live.i-1)});
 addEventListener('visibilitychange',()=>{if(document.hidden&&live){account();save()}else if(!document.hidden&&live)live.enteredAt=Date.now()});
 
-route();sync();
+loadConfig().then(()=>{route();sync()});
 }
 </script>
 </body>
