@@ -41,6 +41,15 @@ EVERY QUESTION HAS
 - "answer": "A", "B", "C" or "D"
 - "explanation": 1–3 sentences on why the answer is right
 
+HINDI (REQUIRED): the question part must be in English AND Hindi; the options stay
+English only. For every English text field below, add a Hindi twin with "_hi" at the
+end of its name, with the same number of items in the same order:
+question_hi, statements_hi, prompt_hi, assertion_hi, reason_hi, listIHeading_hi,
+listIIHeading_hi, listI_hi, listII_hi, items_hi, explanation_hi.
+Use the standard Hindi of UPPCS papers (e.g. "निम्नलिखित कथनों पर विचार कीजिए:",
+"उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?", "अभिकथन (A)", "कारण (R)", "सूची-I", "सूची-II").
+Leave out listII_hi when List-II is only numbers or years. Never translate "options".
+
 TYPE-SPECIFIC FIELDS (do not number items yourself; the site numbers them)
 1. statements:  "question" (intro line), "statements": [ ... ],
                 "prompt": "Which of the statements given above is/are correct?"
@@ -59,20 +68,30 @@ RULES
 - If my question has no answer or explanation, work it out, and start that
   explanation with "[Check] ".
 - Do not drop any question. If one cannot fit the format, still include it as "mcq".
+- If my questions are only in English, translate the question part into Hindi yourself.
+  If they are only in Hindi, translate the question part and options into English
+  (options in English only).
 - Output must be valid JSON: double quotes, no comments, no trailing commas.
 
-EXAMPLE OF ONE QUESTION OF EACH TYPE
+EXAMPLE OF ONE QUESTION OF EACH TYPE (Hindi shown on the first two; add it to every question)
 [
  {"no":1,"type":"statements","subject":"polity",
   "question":"Consider the following statements regarding the Finance Commission:",
+  "question_hi":"वित्त आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
   "statements":["It is constituted under Article 280.","Its recommendations are binding on the Union."],
+  "statements_hi":["इसका गठन अनुच्छेद 280 के अंतर्गत होता है।","इसकी सिफारिशें केंद्र पर बाध्यकारी हैं।"],
   "prompt":"Which of the statements given above is/are correct?",
+  "prompt_hi":"उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
   "options":["1 only","2 only","Both 1 and 2","Neither 1 nor 2"],
-  "answer":"A","explanation":"Article 280 creates it; its recommendations are advisory."},
+  "answer":"A","explanation":"Article 280 creates it; its recommendations are advisory.",
+  "explanation_hi":"अनुच्छेद 280 इसका प्रावधान करता है; इसकी सिफारिशें सलाहकारी हैं।"},
  {"no":2,"type":"assertion_reason","subject":"environment",
   "assertion":"Lichens are used as indicators of air pollution.",
+  "assertion_hi":"लाइकेन का उपयोग वायु प्रदूषण के संकेतक के रूप में किया जाता है।",
   "reason":"Lichens are highly sensitive to sulphur dioxide.",
-  "answer":"A","explanation":"Lichens die out in SO2-polluted air, so R explains A."},
+  "reason_hi":"लाइकेन सल्फर डाइऑक्साइड के प्रति अत्यधिक संवेदनशील होते हैं।",
+  "answer":"A","explanation":"Lichens die out in SO2-polluted air, so R explains A.",
+  "explanation_hi":"SO2 वाली वायु में लाइकेन नहीं पनपते, इसलिए R, A की सही व्याख्या है।"},
  {"no":3,"type":"match","subject":"history","listIHeading":"Battle","listIIHeading":"Year",
   "listI":["First Battle of Panipat","Battle of Khanwa","Battle of Chausa","Second Battle of Panipat"],
   "listII":["1556","1539","1526","1527"],

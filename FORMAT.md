@@ -93,7 +93,33 @@ D. A is false but R is true
 
 **mcq**: just `question` and `options`.
 
-Text can be in English or Hindi. Use `\n` inside a string for a line break.
+Use `\n` inside a string for a line break.
+
+## Hindi (bilingual questions)
+
+Every text field of the question can have a Hindi twin with `_hi` added to its name. The site shows English and Hindi together, and a button in the test switches between both, English only and Hindi only. **Options stay in English only.**
+
+| English field | Hindi field |
+|---|---|
+| `question` | `question_hi` |
+| `statements` | `statements_hi` (same number of items, same order) |
+| `prompt` | `prompt_hi` |
+| `assertion` / `reason` | `assertion_hi` / `reason_hi` |
+| `listI` / `listII` | `listI_hi` / `listII_hi` (same order; leave out for numbers or years) |
+| `listIHeading` / `listIIHeading` | `listIHeading_hi` / `listIIHeading_hi` |
+| `items` | `items_hi` |
+| `explanation` | `explanation_hi` |
+
+Standard lines left out in English ("Consider the following statements:", "Which of the statements given above is/are correct?", the assertion–reason and match instructions) get their standard Hindi automatically.
+
+```json
+{"no": 2, "type": "assertion_reason", "subject": "environment",
+ "assertion": "Lichens are used as indicators of air pollution.",
+ "assertion_hi": "लाइकेन का उपयोग वायु प्रदूषण के संकेतक के रूप में किया जाता है।",
+ "reason": "Lichens are highly sensitive to sulphur dioxide.",
+ "reason_hi": "लाइकेन सल्फर डाइऑक्साइड के प्रति अत्यधिक संवेदनशील होते हैं।",
+ "answer": "A"}
+```
 
 ## Where attempts are saved
 

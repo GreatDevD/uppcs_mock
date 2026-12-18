@@ -1,6 +1,6 @@
 {
   "id": "2026-12-18_demo-test",
-  "title": "Demo Test – UPPCS Format",
+  "title": "Demo Test – UPPCS Format (English + Hindi)",
   "kind": "practice",
   "subject": "general",
   "date": "2026-12-18",
@@ -9,7 +9,9 @@
   "negativeFraction": 0.3333,
   "questions": [
     {
-      "no": 1, "type": "statements", "subject": "polity",
+      "no": 1,
+      "type": "statements",
+      "subject": "polity",
       "question": "Consider the following statements regarding the Finance Commission of India:",
       "statements": [
         "It is constituted under Article 280 of the Constitution.",
@@ -17,87 +19,246 @@
         "Its recommendations are binding on the Union Government."
       ],
       "prompt": "Which of the statements given above is/are correct?",
-      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
       "answer": "B",
-      "explanation": "Article 280 provides for the Finance Commission. Parliament fixed the qualifications through the Finance Commission (Miscellaneous Provisions) Act, 1951. Its recommendations are advisory, not binding."
+      "explanation": "Article 280 provides for the Finance Commission. Parliament fixed the qualifications through the Finance Commission (Miscellaneous Provisions) Act, 1951. Its recommendations are advisory, not binding.",
+      "question_hi": "भारत के वित्त आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "इसका गठन संविधान के अनुच्छेद 280 के अंतर्गत किया जाता है।",
+        "इसके सदस्यों की योग्यताएँ संसद विधि द्वारा निर्धारित करती है।",
+        "इसकी सिफारिशें केंद्र सरकार पर बाध्यकारी होती हैं।"
+      ],
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "explanation_hi": "अनुच्छेद 280 वित्त आयोग का प्रावधान करता है। संसद ने वित्त आयोग (प्रकीर्ण उपबंध) अधिनियम, 1951 द्वारा योग्यताएँ तय कीं। इसकी सिफारिशें सलाहकारी हैं, बाध्यकारी नहीं।"
     },
     {
-      "no": 2, "type": "assertion_reason", "subject": "environment",
+      "no": 2,
+      "type": "assertion_reason",
+      "subject": "environment",
       "assertion": "Lichens are used as indicators of air pollution.",
       "reason": "Lichens are highly sensitive to sulphur dioxide.",
       "answer": "A",
-      "explanation": "Lichens do not survive in SO2-polluted air, so their presence or absence indicates air quality. R correctly explains A."
+      "explanation": "Lichens do not survive in SO2-polluted air, so their presence or absence indicates air quality. R correctly explains A.",
+      "assertion_hi": "लाइकेन का उपयोग वायु प्रदूषण के संकेतक के रूप में किया जाता है।",
+      "reason_hi": "लाइकेन सल्फर डाइऑक्साइड के प्रति अत्यधिक संवेदनशील होते हैं।",
+      "explanation_hi": "SO2 से प्रदूषित वायु में लाइकेन जीवित नहीं रहते, इसलिए उनकी उपस्थिति या अनुपस्थिति वायु गुणवत्ता दर्शाती है। R, A की सही व्याख्या है।"
     },
     {
-      "no": 3, "type": "match", "subject": "history",
-      "listIHeading": "Battle", "listIIHeading": "Year",
-      "listI": ["First Battle of Panipat", "Battle of Khanwa", "Battle of Chausa", "Second Battle of Panipat"],
-      "listII": ["1556", "1539", "1526", "1527"],
-      "options": ["A-3, B-4, C-2, D-1", "A-4, B-3, C-2, D-1", "A-3, B-2, C-4, D-1", "A-1, B-4, C-2, D-3"],
+      "no": 3,
+      "type": "match",
+      "subject": "history",
+      "listIHeading": "Battle",
+      "listIIHeading": "Year",
+      "listI": [
+        "First Battle of Panipat",
+        "Battle of Khanwa",
+        "Battle of Chausa",
+        "Second Battle of Panipat"
+      ],
+      "listII": [
+        "1556",
+        "1539",
+        "1526",
+        "1527"
+      ],
+      "options": [
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-1, B-4, C-2, D-3"
+      ],
       "answer": "A",
-      "explanation": "Panipat I 1526, Khanwa 1527, Chausa 1539, Panipat II 1556."
+      "explanation": "Panipat I 1526, Khanwa 1527, Chausa 1539, Panipat II 1556.",
+      "listIHeading_hi": "युद्ध",
+      "listIIHeading_hi": "वर्ष",
+      "listI_hi": [
+        "पानीपत का प्रथम युद्ध",
+        "खानवा का युद्ध",
+        "चौसा का युद्ध",
+        "पानीपत का द्वितीय युद्ध"
+      ],
+      "explanation_hi": "पानीपत प्रथम 1526, खानवा 1527, चौसा 1539, पानीपत द्वितीय 1556।"
     },
     {
-      "no": 4, "type": "chronology", "subject": "history",
+      "no": 4,
+      "type": "chronology",
+      "subject": "history",
       "question": "Arrange the following events in chronological order:",
-      "items": ["Jallianwala Bagh massacre", "Partition of Bengal", "Lucknow Pact", "Arrival of the Simon Commission in India"],
-      "options": ["2, 3, 1, 4", "3, 2, 1, 4", "2, 1, 3, 4", "1, 2, 3, 4"],
+      "items": [
+        "Jallianwala Bagh massacre",
+        "Partition of Bengal",
+        "Lucknow Pact",
+        "Arrival of the Simon Commission in India"
+      ],
+      "options": [
+        "2, 3, 1, 4",
+        "3, 2, 1, 4",
+        "2, 1, 3, 4",
+        "1, 2, 3, 4"
+      ],
       "answer": "A",
-      "explanation": "Partition of Bengal 1905 → Lucknow Pact 1916 → Jallianwala Bagh 1919 → Simon Commission 1928."
+      "explanation": "Partition of Bengal 1905 → Lucknow Pact 1916 → Jallianwala Bagh 1919 → Simon Commission 1928.",
+      "question_hi": "निम्नलिखित घटनाओं को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:",
+      "items_hi": [
+        "जलियाँवाला बाग हत्याकांड",
+        "बंगाल विभाजन",
+        "लखनऊ समझौता",
+        "साइमन कमीशन का भारत आगमन"
+      ],
+      "explanation_hi": "बंगाल विभाजन 1905 → लखनऊ समझौता 1916 → जलियाँवाला बाग 1919 → साइमन कमीशन 1928।"
     },
     {
-      "no": 5, "type": "statements", "subject": "environment",
+      "no": 5,
+      "type": "statements",
+      "subject": "environment",
       "question": "Consider the following statements about the Ramsar Convention:",
       "statements": [
         "It was signed in 1971 at Ramsar, Iran.",
         "India became a party to it in 1982.",
         "The Montreux Record lists wetland sites where changes in ecological character have occurred, are occurring or are likely to occur."
       ],
-      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
       "answer": "D",
-      "explanation": "All three statements are correct. India acceded to the Convention in February 1982."
+      "explanation": "All three statements are correct. India acceded to the Convention in February 1982.",
+      "question_hi": "रामसर अभिसमय के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "इस पर 1971 में रामसर, ईरान में हस्ताक्षर किए गए थे।",
+        "भारत 1982 में इसका पक्षकार बना।",
+        "मॉन्ट्रो रिकॉर्ड उन आर्द्रभूमि स्थलों की सूची है जिनके पारिस्थितिक स्वरूप में परिवर्तन हुआ है, हो रहा है या होने की संभावना है।"
+      ],
+      "explanation_hi": "तीनों कथन सही हैं। भारत फरवरी 1982 में इस अभिसमय में शामिल हुआ।"
     },
     {
-      "no": 6, "type": "mcq", "subject": "up_special",
+      "no": 6,
+      "type": "mcq",
+      "subject": "up_special",
       "question": "Dudhwa National Park is located in which district of Uttar Pradesh?",
-      "options": ["Bahraich", "Lakhimpur Kheri", "Pilibhit", "Shravasti"],
+      "options": [
+        "Bahraich",
+        "Lakhimpur Kheri",
+        "Pilibhit",
+        "Shravasti"
+      ],
       "answer": "B",
-      "explanation": "Dudhwa National Park is in Lakhimpur Kheri, along the Indo-Nepal border. Katarniaghat Wildlife Sanctuary is in Bahraich."
+      "explanation": "Dudhwa National Park is in Lakhimpur Kheri, along the Indo-Nepal border. Katarniaghat Wildlife Sanctuary is in Bahraich.",
+      "question_hi": "दुधवा राष्ट्रीय उद्यान उत्तर प्रदेश के किस जिले में स्थित है?",
+      "explanation_hi": "दुधवा राष्ट्रीय उद्यान लखीमपुर खीरी में भारत-नेपाल सीमा के पास है। कतर्नियाघाट वन्यजीव अभयारण्य बहराइच में है।"
     },
     {
-      "no": 7, "type": "assertion_reason", "subject": "economy",
+      "no": 7,
+      "type": "assertion_reason",
+      "subject": "economy",
       "assertion": "An increase in the repo rate generally helps to control inflation.",
       "reason": "An increase in the repo rate makes it costlier for commercial banks to borrow from the RBI.",
       "answer": "A",
-      "explanation": "Costlier borrowing for banks leads to higher lending rates and lower demand, which eases inflation. R correctly explains A."
+      "explanation": "Costlier borrowing for banks leads to higher lending rates and lower demand, which eases inflation. R correctly explains A.",
+      "assertion_hi": "रेपो दर में वृद्धि सामान्यतः मुद्रास्फीति को नियंत्रित करने में सहायक होती है।",
+      "reason_hi": "रेपो दर में वृद्धि से वाणिज्यिक बैंकों के लिए RBI से उधार लेना महँगा हो जाता है।",
+      "explanation_hi": "बैंकों के लिए महँगा उधार → ऊँची ऋण दरें → कम माँग → मुद्रास्फीति में कमी। R, A की सही व्याख्या है।"
     },
     {
-      "no": 8, "type": "statements", "subject": "science",
+      "no": 8,
+      "type": "statements",
+      "subject": "science",
       "statements": [
         "The main constituents of LPG are butane and propane.",
         "The main constituent of CNG is methane.",
         "Biogas mainly consists of methane and carbon dioxide."
       ],
-      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
       "answer": "D",
-      "explanation": "All three are correct. Fuel composition was asked four times in UPPCS 2021–2025."
+      "explanation": "All three are correct. Fuel composition was asked four times in UPPCS 2021–2025.",
+      "statements_hi": [
+        "LPG के मुख्य घटक ब्यूटेन और प्रोपेन हैं।",
+        "CNG का मुख्य घटक मीथेन है।",
+        "बायोगैस में मुख्यतः मीथेन और कार्बन डाइऑक्साइड होती है।"
+      ],
+      "explanation_hi": "तीनों सही हैं। ईंधन संघटन UPPCS 2021–2025 में चार बार पूछा गया।"
     },
     {
-      "no": 9, "type": "match", "subject": "polity",
-      "listIHeading": "Schedule", "listIIHeading": "Subject",
-      "listI": ["Fourth Schedule", "Seventh Schedule", "Eighth Schedule", "Tenth Schedule"],
-      "listII": ["Languages", "Anti-defection", "Allocation of seats in Rajya Sabha", "Union, State and Concurrent Lists"],
-      "options": ["A-3, B-4, C-1, D-2", "A-4, B-3, C-1, D-2", "A-3, B-4, C-2, D-1", "A-1, B-4, C-3, D-2"],
+      "no": 9,
+      "type": "match",
+      "subject": "polity",
+      "listIHeading": "Schedule",
+      "listIIHeading": "Subject",
+      "listI": [
+        "Fourth Schedule",
+        "Seventh Schedule",
+        "Eighth Schedule",
+        "Tenth Schedule"
+      ],
+      "listII": [
+        "Languages",
+        "Anti-defection",
+        "Allocation of seats in Rajya Sabha",
+        "Union, State and Concurrent Lists"
+      ],
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-4, C-3, D-2"
+      ],
       "answer": "A",
-      "explanation": "Fourth – Rajya Sabha seats; Seventh – the three Lists; Eighth – languages; Tenth – anti-defection (52nd Amendment, 1985)."
+      "explanation": "Fourth – Rajya Sabha seats; Seventh – the three Lists; Eighth – languages; Tenth – anti-defection (52nd Amendment, 1985).",
+      "listIHeading_hi": "अनुसूची",
+      "listIIHeading_hi": "विषय",
+      "listI_hi": [
+        "चौथी अनुसूची",
+        "सातवीं अनुसूची",
+        "आठवीं अनुसूची",
+        "दसवीं अनुसूची"
+      ],
+      "listII_hi": [
+        "भाषाएँ",
+        "दल-बदल विरोधी",
+        "राज्यसभा में सीटों का आवंटन",
+        "संघ, राज्य एवं समवर्ती सूचियाँ"
+      ],
+      "explanation_hi": "चौथी – राज्यसभा सीटें; सातवीं – तीन सूचियाँ; आठवीं – भाषाएँ; दसवीं – दल-बदल विरोधी (52वाँ संशोधन, 1985)।"
     },
     {
-      "no": 10, "type": "chronology", "subject": "polity",
+      "no": 10,
+      "type": "chronology",
+      "subject": "polity",
       "question": "Arrange the following committees on Panchayati Raj in chronological order:",
-      "items": ["Ashok Mehta Committee", "L.M. Singhvi Committee", "Balwant Rai Mehta Committee", "G.V.K. Rao Committee"],
-      "options": ["3, 1, 4, 2", "3, 4, 1, 2", "1, 3, 4, 2", "3, 1, 2, 4"],
+      "items": [
+        "Ashok Mehta Committee",
+        "L.M. Singhvi Committee",
+        "Balwant Rai Mehta Committee",
+        "G.V.K. Rao Committee"
+      ],
+      "options": [
+        "3, 1, 4, 2",
+        "3, 4, 1, 2",
+        "1, 3, 4, 2",
+        "3, 1, 2, 4"
+      ],
       "answer": "A",
-      "explanation": "Balwant Rai Mehta 1957 → Ashok Mehta 1977 → G.V.K. Rao 1985 → L.M. Singhvi 1986."
+      "explanation": "Balwant Rai Mehta 1957 → Ashok Mehta 1977 → G.V.K. Rao 1985 → L.M. Singhvi 1986.",
+      "question_hi": "पंचायती राज संबंधी निम्नलिखित समितियों को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:",
+      "items_hi": [
+        "अशोक मेहता समिति",
+        "एल.एम. सिंघवी समिति",
+        "बलवंत राय मेहता समिति",
+        "जी.वी.के. राव समिति"
+      ],
+      "explanation_hi": "बलवंत राय मेहता 1957 → अशोक मेहता 1977 → जी.वी.के. राव 1985 → एल.एम. सिंघवी 1986।"
     }
   ]
 }

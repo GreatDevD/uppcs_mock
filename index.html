@@ -67,6 +67,7 @@ table.tb th{font-size:13px;color:var(--mut);font-weight:600}
 .qtext p{margin:0 0 6px;white-space:pre-wrap}
 .qtext ol{margin:4px 0 10px;padding-inline-start:26px}
 .qtext .ar p{margin:4px 0}
+.hi{color:light-dark(#2a3a7a,#c4d0ff)}.qtext .hi p{margin:0 0 6px}.qtext li .hi{display:inline-block;margin-top:2px}
 table.mt{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:16px}
 table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}table.mt th{background:var(--pale)}
 .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;cursor:pointer;min-height:52px}
@@ -169,16 +170,38 @@ function normTest(raw,file){
  return t;
 }
 const P=s=>String(s??'').split('\n').filter(l=>l.trim()).map(l=>`<p>${esc(l)}</p>`).join('');
+// Optional Hindi: any question field may have a twin ending in _hi (question_hi, statements_hi, prompt_hi,
+// assertion_hi, reason_hi, listI_hi, listII_hi, listIHeading_hi, listIIHeading_hi, items_hi, explanation_hi).
+// Options are always shown in English.
+const HI={st_q:'निम्नलिखित कथनों पर विचार कीजिए:',st_p:'उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?',ar_q:'नीचे दो कथन दिए गए हैं:',ar_a:'अभिकथन (A):',ar_r:'कारण (R):',code:'नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:',mt_q:'सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:',l1:'सूची-I',l2:'सूची-II',ch_q:'निम्नलिखित को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:'};
+const LANGS={both:'EN + हिं',en:'EN',hi:'हिंदी'};
+let LANG=LS.get('uppcs_lang','both');if(!LANGS[LANG])LANG='both';
+const hasHi=q=>!!q&&Object.keys(q).some(k=>k.endsWith('_hi')&&q[k]&&(!Array.isArray(q[k])||q[k].length));
+const testHasHi=t=>!!t&&t.qs.some(hasHi);
+const HP=s=>`<div class="hi">${P(s)}</div>`;
 function qHtml(q){
+ const hi=hasHi(q),en=!hi||LANG!=='hi',hn=hi&&LANG!=='en';
+ // A text line: English, Hindi, or both. A standard line gets the standard Hindi only when the English is also standard.
+ const T=(k,defE,defH)=>{const e=q[k]||defE||'';const h=q[k+'_hi']||(!q[k]&&hi?defH:'')||'';
+  if(!hn||!h)return P(e);if(!en)return HP(h);return P(e)+HP(h)};
+ const item=(k,i)=>{const e=(q[k]||[])[i],h=(q[k+'_hi']||[])[i];
+  if(!hn||h==null||h==='')return esc(e??'');if(!en)return `<span class="hi">${esc(h)}</span>`;return esc(e??'')+`<br><span class="hi">${esc(h)}</span>`};
+ const list=k=>`<ol>${(q[k]||[]).map((_,i)=>`<li>${item(k,i)}</li>`).join('')}</ol>`;
+ const lab=(e,h,v,vh)=>{const pe=`<p><b>${e}</b> ${esc(v)}</p>`,ph=vh?`<p class="hi"><b>${h}</b> ${esc(vh)}</p>`:'';return !hn||!vh?pe:!en?ph:pe+ph};
+ const head=(e,h,k)=>{const he=q[k],hh=q[k+'_hi'];const E=e+(he?' ('+esc(he)+')':''),H=h+(hh?' ('+esc(hh)+')':'');return !hn?E:!en?`<span class="hi">${H}</span>`:E+`<br><span class="hi">${H}</span>`};
  let h='';
- if(q.type==='statements'){h+=P(q.question||'Consider the following statements:')+`<ol>${(q.statements||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`+P(q.prompt||'Which of the statements given above is/are correct?')}
- else if(q.type==='assertion_reason'){h+=P(q.question||'Given below are two statements:')+`<div class="ar"><p><b>Assertion (A):</b> ${esc(q.assertion)}</p><p><b>Reason (R):</b> ${esc(q.reason)}</p></div>`+P(q.prompt||'Select the correct answer using the code given below:')}
- else if(q.type==='match'){const a=q.listI||[],b=q.listII||[],n=Math.max(a.length,b.length);
-  h+=P(q.question||'Match List-I with List-II and select the correct answer using the code given below:')+`<table class="mt"><tr><th>List-I${q.listIHeading?' ('+esc(q.listIHeading)+')':''}</th><th>List-II${q.listIIHeading?' ('+esc(q.listIIHeading)+')':''}</th></tr>${Array.from({length:n},(_,i)=>`<tr><td>${a[i]!=null?LET[i]+'. '+esc(a[i]):''}</td><td>${b[i]!=null?(i+1)+'. '+esc(b[i]):''}</td></tr>`).join('')}</table>`+P(q.prompt||'')}
- else if(q.type==='chronology'){h+=P(q.question||'Arrange the following in chronological order:')+`<ol>${(q.items||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`+P(q.prompt||'Select the correct answer using the code given below:')}
- else h+=P(q.question);
+ if(q.type==='statements')h+=T('question','Consider the following statements:',HI.st_q)+list('statements')+T('prompt','Which of the statements given above is/are correct?',HI.st_p);
+ else if(q.type==='assertion_reason')h+=T('question','Given below are two statements:',HI.ar_q)+`<div class="ar">${lab('Assertion (A):',HI.ar_a,q.assertion,q.assertion_hi)}${lab('Reason (R):',HI.ar_r,q.reason,q.reason_hi)}</div>`+T('prompt','Select the correct answer using the code given below:',HI.code);
+ else if(q.type==='match'){const n=Math.max((q.listI||[]).length,(q.listII||[]).length);
+  h+=T('question','Match List-I with List-II and select the correct answer using the code given below:',HI.mt_q)+`<table class="mt"><tr><th>${head('List-I',HI.l1,'listIHeading')}</th><th>${head('List-II',HI.l2,'listIIHeading')}</th></tr>${Array.from({length:n},(_,i)=>`<tr><td>${(q.listI||[])[i]!=null?LET[i]+'. '+item('listI',i):''}</td><td>${(q.listII||[])[i]!=null?(i+1)+'. '+item('listII',i):''}</td></tr>`).join('')}</table>`+(q.prompt||q.prompt_hi?T('prompt','',''):'')}
+ else if(q.type==='chronology')h+=T('question','Arrange the following in chronological order:',HI.ch_q)+list('items')+T('prompt','Select the correct answer using the code given below:',HI.code);
+ else h+=T('question','','');
  return h;
 }
+function expHtml(q){const e=q.explanation,h=q.explanation_hi;if(!e&&!h)return '';
+ const showH=h&&LANG!=='en',showE=e&&(LANG!=='hi'||!h);
+ return `<div class="exp">${showE?`<b>Explanation:</b> ${esc(e)}`:''}${showE&&showH?'<br><br>':''}${showH?`<span class="hi"><b>व्याख्या:</b> ${esc(h)}</span>`:''}</div>`}
+const langBtn=t=>testHasHi(t)?`<button class="btn s" data-act="lang" title="Question language: both, English or Hindi" style="white-space:nowrap">${LANGS[LANG]}</button>`:'';
 const chips=q=>`<span class="chip">${esc(SUBJ[q.subject]||q.subject)}</span><span class="chip">${esc(TYPES[q.type])}</span>`;
 
 // ===== State =====
@@ -269,7 +292,7 @@ async function vStart(file){nav('');
  $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(t.title)}</h1><p style="margin:10px 0 0">${kindChip(t.kind)}</p><p style="opacity:.85;margin:8px 0 0">${t.qs.length} questions · ${t.dur} minutes${t.date?' · '+nice(t.date):''}</p></div></section>
  <div class="wrap"><div class="card">
  <p style="margin-top:0">Correct: <b>+${t.marks.toFixed(2)}</b> · Wrong: <b>−${(t.marks*t.neg).toFixed(2)}</b> · Unanswered: <b>0</b></p>
- ${t.instructions?P(t.instructions):''}
+ ${t.instructions?P(t.instructions):''}${testHasHi(t)?'<p class="small mut">Questions are shown in English and Hindi; options are in English. The language button at the top of the test switches between both, English only and Hindi only.</p>':''}
  <p class="mut small">The timer keeps running if you close the page; open the test again to resume. The test is submitted automatically when time runs out.</p>
  ${t.problems.length?`<div class="notice bad">${t.problems.length} problem(s) in this file. Questions with errors are left out.<br>${t.problems.slice(0,6).map(esc).join('<br>')}</div>`:''}
  ${A.length?`<p class="small">You have attempted this test ${A.length} time${A.length>1?'s':''}. Best score: <b class="num">${A.reduce((m,a)=>Math.max(m,a.score),-Infinity).toFixed(1)}</b></p>`:''}
@@ -285,7 +308,7 @@ function moveTo(i){account();live.i=i;live.visited[i]=1;save();drawQ()}
 function drawQ(keep){stop();$('hdr').style.display='none';
  const qs=cur.t.qs,i=Math.min(live.i,qs.length-1),q=qs[i],sel=live.ans[i];live.visited[i]=1;
  if(!live.enteredAt)live.enteredAt=Date.now();
- $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm num"></span><button class="btn s a" data-act="askSub">Submit</button></div></div>
+ $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm num"></span>${langBtn(cur.t)}<button class="btn s a" data-act="askSub">Submit</button></div></div>
  <div class="wrap"><article class="card"><div class="row" style="gap:6px;margin-bottom:10px">${chips(q)}${live.flag[i]?'<span class="chip" style="color:var(--warn)">Marked for review</span>':''}</div>
  <div class="qtext"><p><b>Q${i+1}.</b></p>${qHtml(q)}</div>
  ${q.options.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${esc(o)}</span></button>`).join('')}
@@ -335,12 +358,12 @@ function drawReview(){nav('');stop();const {a,t}=rv;const R=a.responses||[];
  <div class="wrap"><div id="savestate">${saveState()}</div>
  <div class="card"><h3>Subject-wise</h3>${bars(a.bySubject,SUBJ)}</div>
  <div class="card"><h3>Question type</h3>${bars(a.byType,TYPES)}</div>
- <div class="row" style="margin:16px 0 4px">${[['all','All'],['w','Wrong'],['s','Unanswered'],['c','Correct'],['f','Marked']].map(([k,n])=>`<button class="btn s${rvf===k?' p':''}" data-act="rvf" data-v="${k}">${n}</button>`).join('')}</div>
+ <div class="row" style="margin:16px 0 4px">${t?langBtn(t):''}${[['all','All'],['w','Wrong'],['s','Unanswered'],['c','Correct'],['f','Marked']].map(([k,n])=>`<button class="btn s${rvf===k?' p':''}" data-act="rvf" data-v="${k}">${n}</button>`).join('')}</div>
  ${t?'':'<div class="notice bad">The test file for this attempt is no longer in the repository, so only your responses are shown.</div>'}
  ${R.filter(keep).map(r=>{const q=byNo[r.no];const sel=r.selected?LET.indexOf(r.selected):-1,cor=LET.indexOf(r.correctAnswer);
   const col=r.status==='correct'?'var(--ok)':r.status==='wrong'?'var(--bad)':'var(--mut)';
   return `<article class="card"><div class="row" style="gap:6px;margin-bottom:8px">${q?chips(q):''}<span class="chip" style="color:${col}">${r.status==='skipped'?'Unanswered':r.status==='correct'?'Correct':'Wrong'}</span><span class="chip">${hms(r.timeSpentSec)}</span></div>
-  ${q?`<div class="qtext"><p><b>Q${r.no}.</b></p>${qHtml(q)}</div>${q.options.map((o,k)=>`<div class="opt${k===cor?' ok':k===sel?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===sel?' <span class="mut small">(your answer)</span>':''}${k===cor?' <span class="small" style="color:var(--ok)">(correct answer)</span>':''}</span></div>`).join('')}${q.explanation?`<div class="exp"><b>Explanation:</b> ${esc(q.explanation)}</div>`:''}`:`<p><b>Q${r.no}</b> · Your answer: ${r.selected||'—'} · Correct answer: ${r.correctAnswer}</p>`}</article>`}).join('')||'<p class="mut">No questions in this filter.</p>'}
+  ${q?`<div class="qtext"><p><b>Q${r.no}.</b></p>${qHtml(q)}</div>${q.options.map((o,k)=>`<div class="opt${k===cor?' ok':k===sel?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===sel?' <span class="mut small">(your answer)</span>':''}${k===cor?' <span class="small" style="color:var(--ok)">(correct answer)</span>':''}</span></div>`).join('')}${expHtml(q)}`:`<p><b>Q${r.no}</b> · Your answer: ${r.selected||'—'} · Correct answer: ${r.correctAnswer}</p>`}</article>`}).join('')||'<p class="mut">No questions in this filter.</p>'}
  <div class="row" style="margin:20px 0 40px"><a class="btn p" href="#/">Back to tests</a><a class="btn" href="#/progress">Progress board</a>${t?`<a class="btn" href="#/test/${encodeURIComponent(a.file)}">Retake</a>`:''}</div></div>`;
  scrollTo(0,0);
 }
@@ -414,6 +437,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   case 'rvf':rvf=b.dataset.v;drawReview();break;
   case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();else if(location.hash.startsWith('#/settings'))vSettings();break;
   case 'tf':tf=b.dataset.v;vTests();break;
+  case 'lang':{LANG={both:'en',en:'hi',hi:'both'}[LANG];LS.set('uppcs_lang',LANG);if(cur&&cur.taking&&live)drawQ(1);else if(rv)drawReview();break}
   case 'forgetPin':LS.del('uppcs_pin');summary=null;location.hash='#/pin';break;
   case 'pick':{const u=b.dataset.v;if(live&&cur&&cur.taking)return;setUser(u);location.hash='#/';route();break}
   case 'ping':{const o=$('tout');o.innerHTML='<p class="mut">Checking…</p>';try{const r=await sheetGet({action:'ping'});o.innerHTML=`<div class="notice">Connected to the sheet “${esc(r.sheet)}”.</div>`}catch(err){o.innerHTML=`<div class="notice bad">${esc(err.message)}</div>`}break}
