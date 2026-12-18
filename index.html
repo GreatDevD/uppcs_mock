@@ -187,7 +187,7 @@ function qBlock(q,L){
  const item=(k,i)=>{const e=(q[k]||[])[i],h=(q[k+'_hi']||[])[i];return esc(hn&&h!=null&&h!==''?h:(e??''))};
  const list=k=>`<ol>${(q[k]||[]).map((_,i)=>`<li>${item(k,i)}</li>`).join('')}</ol>`;
  const lab=(e,h,k)=>`<p><b>${hn?h:e}</b> ${esc(hn&&q[k+'_hi']?q[k+'_hi']:q[k])}</p>`;
- const head=(e,h,k)=>{const v=hn?(q[k+'_hi']||q[k]):q[k];return (hn?h:e)+(v?' ('+esc(v)+')':'')};
+ const head=(e,h,k)=>{const v=hn?(q[k+'_hi']||q[k]):q[k];if(v&&/^\s*(list|सूची)/i.test(v))return esc(v);return (hn?h:e)+(v?' ('+esc(v)+')':'')};
  let h='';
  if(q.type==='statements')h+=T('question','Consider the following statements:',HI.st_q)+list('statements')+T('prompt','Which of the statements given above is/are correct?',HI.st_p);
  else if(q.type==='assertion_reason')h+=T('question','Given below are two statements:',HI.ar_q)+`<div class="ar">${lab('Assertion (A):',HI.ar_a,'assertion')}${lab('Reason (R):',HI.ar_r,'reason')}</div>`+T('prompt','Select the correct answer using the code given below:',HI.code);
