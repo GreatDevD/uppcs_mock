@@ -19,9 +19,13 @@ Site: https://greatdevd.github.io/uppcs_mock/
 
 No login or token is needed on the device used to take tests.
 
+## People
+
+When the site opens, it asks who is taking tests (names come from `users` in `config.json`). Each person sees only their own attempts, reviews and progress; the device remembers the choice, and the name at the top right switches it.
+
 ## Adding a test
 
-Add a JSON file to `tests/`, named like `2026-12-19_polity-01.json`. The full format is in [FORMAT.md](FORMAT.md), and `tests/2026-12-18_demo-test.json` is a complete example.
+Use [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) to have any AI turn a set of questions into a test file. Add the JSON file to `tests/`, named like `2026-12-19_polity-01.json`. The full format is in [FORMAT.md](FORMAT.md), and `tests/2026-12-18_demo-test.json` is a complete example.
 
 ## Files
 

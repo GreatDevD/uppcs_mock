@@ -40,8 +40,8 @@ The script creates two tabs on the first save:
 
 | Tab | One row per | Columns include |
 |---|---|---|
-| **Attempts** | attempt | date, test, type, attempt number, score, correct, wrong, unanswered, accuracy, time taken |
-| **Responses** | question of every attempt | question number, type, subject, answer chosen, correct answer, status, marked for review, time spent |
+| **Attempts** | attempt | date, person, test, type, attempt number, score, correct, wrong, unanswered, accuracy, time taken |
+| **Responses** | question of every attempt | person, question number, type, subject, answer chosen, correct answer, status, marked for review, time spent |
 
 You can sort, filter and make charts in these tabs. Do not rename the tabs or the header row, because the site reads them.
 

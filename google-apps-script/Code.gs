@@ -12,9 +12,9 @@
 
 var ATTEMPTS = 'Attempts';
 var RESPONSES = 'Responses';
-var ATT_HEAD = ['submittedOn', 'id', 'testId', 'file', 'title', 'kind', 'attemptNo', 'score', 'max', 'correct', 'wrong', 'skipped', 'total', 'accuracy', 'timeSec', 'durationMin', 'autoSubmitted', 'marksPerQuestion', 'negativeFraction', 'startedAt', 'submittedAt', 'bySubject', 'byType'];
-var RES_HEAD = ['submittedOn', 'attemptId', 'testId', 'title', 'no', 'type', 'subject', 'selected', 'correctAnswer', 'status', 'markedForReview', 'visited', 'timeSpentSec'];
-var TEXT_COLS = ['id', 'testId', 'file', 'title', 'attemptId', 'selected', 'correctAnswer', 'bySubject', 'byType'];
+var ATT_HEAD = ['submittedOn', 'user', 'id', 'testId', 'file', 'title', 'kind', 'attemptNo', 'score', 'max', 'correct', 'wrong', 'skipped', 'total', 'accuracy', 'timeSec', 'durationMin', 'autoSubmitted', 'marksPerQuestion', 'negativeFraction', 'startedAt', 'submittedAt', 'bySubject', 'byType'];
+var RES_HEAD = ['submittedOn', 'user', 'attemptId', 'testId', 'title', 'no', 'type', 'subject', 'selected', 'correctAnswer', 'status', 'markedForReview', 'visited', 'timeSpentSec'];
+var TEXT_COLS = ['user', 'id', 'testId', 'file', 'title', 'attemptId', 'selected', 'correctAnswer', 'bySubject', 'byType'];
 
 function sheet_(name, head) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -27,8 +27,19 @@ function sheet_(name, head) {
     head.forEach(function (h, i) {
       if (TEXT_COLS.indexOf(h) >= 0) sh.getRange(2, i + 1, sh.getMaxRows() - 1, 1).setNumberFormat('@');
     });
+    return sh;
+  }
+  // Sheets made by an older version of this script: add any missing columns at the end.
+  var have = sh.getRange(1, 1, 1, Math.max(1, sh.getLastColumn())).getValues()[0].map(String);
+  var missing = head.filter(function (h) { return have.indexOf(h) < 0; });
+  if (missing.length) {
+    sh.getRange(1, have.length + 1, 1, missing.length).setValues([missing]).setFontWeight('bold');
   }
   return sh;
+}
+
+function header_(sh) {
+  return sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String);
 }
 
 function rows_(sh) {
@@ -51,7 +62,7 @@ function parse_(s) {
 
 function cleanAttempt_(r) {
   return {
-    id: String(r.id), testId: String(r.testId), file: String(r.file), title: String(r.title), kind: String(r.kind),
+    user: String(r.user || ''), id: String(r.id), testId: String(r.testId), file: String(r.file), title: String(r.title), kind: String(r.kind),
     attemptNo: Number(r.attemptNo) || 1, score: Number(r.score), max: Number(r.max),
     correct: Number(r.correct), wrong: Number(r.wrong), skipped: Number(r.skipped), total: Number(r.total),
     accuracy: Number(r.accuracy), timeSec: Number(r.timeSec), durationMin: Number(r.durationMin),
@@ -105,7 +116,8 @@ function doPost(e) {
     var dup = existing.filter(function (r) { return String(r.id) === String(a.id); })[0];
     if (dup) return json_({ ok: true, attemptNo: Number(dup.attemptNo), duplicate: true });
 
-    var attemptNo = existing.filter(function (r) { return String(r.testId) === String(a.testId); }).length + 1;
+    var user = String(a.user || '');
+    var attemptNo = existing.filter(function (r) { return String(r.testId) === String(a.testId) && String(r.user || '') === user; }).length + 1;
     var tz = Session.getScriptTimeZone();
     var on = Utilities.formatDate(new Date(Number(a.submittedAt) || Date.now()), tz, 'yyyy-MM-dd HH:mm');
 
@@ -115,15 +127,16 @@ function doPost(e) {
     rec.attemptNo = attemptNo;
     rec.bySubject = JSON.stringify(a.bySubject || {});
     rec.byType = JSON.stringify(a.byType || {});
-    att.appendRow(ATT_HEAD.map(function (k) { return rec[k] == null ? '' : rec[k]; }));
+    att.appendRow(header_(att).map(function (k) { return rec[k] == null ? '' : rec[k]; }));
 
     var res = sheet_(RESPONSES, RES_HEAD);
+    var resHead = header_(res);
     var rows = a.responses.map(function (r) {
-      var o = { submittedOn: on, attemptId: a.id, testId: a.testId, title: a.title };
+      var o = { submittedOn: on, user: user, attemptId: a.id, testId: a.testId, title: a.title };
       Object.keys(r).forEach(function (k) { o[k] = r[k]; });
-      return RES_HEAD.map(function (k) { return o[k] == null ? '' : o[k]; });
+      return resHead.map(function (k) { return o[k] == null ? '' : o[k]; });
     });
-    if (rows.length) res.getRange(res.getLastRow() + 1, 1, rows.length, RES_HEAD.length).setValues(rows);
+    if (rows.length) res.getRange(res.getLastRow() + 1, 1, rows.length, resHead.length).setValues(rows);
 
     return json_({ ok: true, attemptNo: attemptNo });
   } catch (err) {

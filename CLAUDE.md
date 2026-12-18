@@ -8,4 +8,6 @@ This repository is a static UPPCS Prelims mock test site served by GitHub Pages 
 - Questions should match the UPPCS pattern: mostly statements, assertion–reason, match the following and chronology, with plausible distractors and a short explanation for each.
 - Validate every new test file (JSON parses, field rules above) before committing.
 - Attempts are stored in the owner's Google Sheet via the Apps Script in `google-apps-script/Code.gs`; its URL is in `config.json`. Do not change the sheet's column layout without updating both the script and `index.html`.
+- People who use the site are listed in `config.json` under `users`; each attempt carries a `user` field and each person sees only their own attempts.
+- The owner prepares test JSON himself (see `PROMPT_TEMPLATE.md`). When he hands over a file, validate it, report problems, fix only formatting issues he approves, and add it to `tests/`. Do not write or change question content unless he asks.
 - Never commit tokens or credentials.

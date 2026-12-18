@@ -30,7 +30,14 @@ input{font-size:16px;background:var(--card);border:1.5px solid var(--line);borde
 header.top{background:var(--blue);color:#fff;position:sticky;top:0;z-index:20}
 header.top .wrap{display:flex;align-items:center;min-height:54px;gap:4px}
 header.top .brand{color:#fff;text-decoration:none;font-weight:700;font-size:19px;margin-inline-end:auto;white-space:nowrap}
-header.top nav{display:flex}header.top nav a{white-space:nowrap}
+header.top nav{display:flex}
+.who{color:#fff;text-decoration:none;font-weight:700;background:#ffffff26;border-radius:99px;padding:4px 12px;margin-inline-start:6px;white-space:nowrap;font-size:15px}
+.who:empty{display:none}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:20px 0}
+.person{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 16px;border-radius:18px;border:2px solid var(--line);background:var(--card);cursor:pointer;font-size:22px;font-weight:700}
+.person:hover,.person.on{border-color:var(--blue)}
+.person i{width:72px;height:72px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-size:32px}
+.person small{font-size:14px;font-weight:500;color:var(--mut)}header.top nav a{white-space:nowrap}
 .tl>a,.tl>button,.tl>.row{flex:none}
 header.top nav a{color:#ffffffcc;text-decoration:none;font-weight:600;padding:14px 10px;border-bottom:3px solid transparent}
 header.top nav a.on{color:#fff;border-color:#fff}
@@ -77,12 +84,12 @@ table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px;margin-top:12px}
 .res div{background:#ffffff1f;border-radius:12px;padding:10px}.res b{display:block;font-size:26px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:99;max-width:90vw}
-@media (max-width:600px){.hide-sm{display:none}header.top nav a{padding:14px 7px}}
+@media (max-width:600px){.hide-sm{display:none}header.top .wrap{flex-wrap:wrap;padding-top:8px}header.top nav{order:3;width:100%}header.top nav a{padding:8px 14px 10px 0;margin-inline-end:8px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header class="top" id="hdr"><div class="wrap"><a class="brand" href="#/">UPPCS Mock</a><nav id="nav"></nav></div></header>
+<header class="top" id="hdr"><div class="wrap"><a class="brand" href="#/">UPPCS Mock</a><nav id="nav"></nav><a id="whoami" class="who" href="#/who" title="Switch person"></a></div></header>
 <main id="app"><div class="wrap"><p class="mut" style="padding:40px 0">Loading…</p></div></main>
 <div id="ov"></div><div id="toast"></div>
 <script>
@@ -125,9 +132,10 @@ async function getFile(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG
  return {sha:j.sha,text:b64d(j.content)}}
 
 // ===== Google Sheets storage (URL comes from config.json) =====
-let SHEET='';
-async function loadConfig(){try{const r=await fetch('config.json',{cache:'no-store'});if(r.ok){SHEET=((await r.json()).sheetsUrl||'').trim();return}}catch(e){}
- try{const f=await getFile('config.json');if(f)SHEET=(JSON.parse(f.text).sheetsUrl||'').trim()}catch(e){}}
+let SHEET='',USERS=['Devashish','Anamika'];
+function applyConfig(j){SHEET=(j.sheetsUrl||'').trim();if(Array.isArray(j.users)&&j.users.length)USERS=j.users.map(String)}
+async function loadConfig(){try{const r=await fetch('config.json',{cache:'no-store'});if(r.ok){applyConfig(await r.json());return}}catch(e){}
+ try{const f=await getFile('config.json');if(f)applyConfig(JSON.parse(f.text))}catch(e){}}
 async function sheetGet(params){if(!SHEET)throw new Error('Google Sheet is not connected yet.');
  const r=await fetch(SHEET+'?'+new URLSearchParams(params),{cache:'no-store',redirect:'follow'});
  let j;try{j=await r.json()}catch(e){throw new Error('The Google Sheet did not answer correctly. Check the web app deployment.')}
@@ -171,7 +179,7 @@ function qHtml(q){
 const chips=q=>`<span class="chip">${esc(SUBJ[q.subject]||q.subject)}</span><span class="chip">${esc(TYPES[q.type])}</span>`;
 
 // ===== State =====
-let tests=null,summary=null,tf='all',cache={},live=LS.get('uppcs_live',null),pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
+let tests=null,summary=null,tf='all',cache={},me=LS.get('uppcs_user',''),live=null,pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
 const testsCache={};
 async function loadTests(force){if(tests&&!force)return tests;const l=await listDir('tests');
  tests=l.filter(x=>x.type==='file'&&/\.json$/i.test(x.name)).map(x=>{const n=x.name.replace(/\.json$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const rest=(m?m[2]:n).replace(/[_-]+/g,' ').trim();
@@ -182,7 +190,10 @@ async function loadTest(file){if(testsCache[file])return testsCache[file];const 
  return testsCache[file]=normTest(raw,file)}
 async function loadSummary(force){if(summary&&!force)return summary;if(!SHEET){summary=[];return summary}
  summary=(await sheetGet({action:'summary'})).attempts||[];return summary}
-const allAttempts=()=>{const s=summary||[],ids=new Set(s.map(a=>a.id));return [...s,...pending.filter(p=>!ids.has(p.summary.id)).map(p=>({...p.summary,unsaved:true}))]};
+const liveKey=()=>'uppcs_live_'+me;
+const mine=a=>(a.user||'')===me;
+const allAttempts=()=>{const s=summary||[],ids=new Set(s.map(a=>a.id));return [...s,...pending.filter(p=>!ids.has(p.summary.id)).map(p=>({...p.summary,unsaved:true}))].filter(mine)};
+function setUser(u){me=u;LS.set('uppcs_user',u);live=LS.get(liveKey(),null)}
 
 // ===== Saving attempts to the Google Sheet =====
 let syncing=false;
@@ -198,10 +209,11 @@ function saveState(){if(!rv)return '';const un=pending.some(p=>p.full.id===rv.a.
 
 // ===== Router =====
 function stop(){clearInterval(tick);tick=null}
-function nav(on){$('hdr').style.display='';$('nav').innerHTML=[['#/','Tests','tests'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
+function nav(on){$('hdr').style.display='';$('whoami').textContent=me?me+' ▾':'';$('nav').innerHTML=[['#/','Tests','tests'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
 function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to tests</a></div></div>`}
 async function route(){stop();closeSheet();const h=decodeURIComponent(location.hash.slice(1)||'/');const p=h.split('/').filter(Boolean);
  try{
+  if(p[0]==='who'||!me||!USERS.includes(me))return vWho();
   if(p[0]==='test'&&p[1])return await vStart(p[1]);
   if(p[0]==='review'&&p[2])return await vReview(p[1],p[2]);
   if(p[0]==='progress')return await vProgress();
@@ -210,6 +222,13 @@ async function route(){stop();closeSheet();const h=decodeURIComponent(location.h
  }catch(e){err(e)}
 }
 addEventListener('hashchange',()=>{if(live&&cur&&cur.taking)return;route()});
+
+// ===== Who is using the site =====
+function vWho(){nav('');
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(30px,7vw,46px)">Who is taking tests?</h1><p style="opacity:.85;margin:8px 0 0">Each person sees only their own attempts and progress.</p></div></section>
+ <div class="wrap"><div class="people">${USERS.map(u=>`<button class="person${u===me?' on':''}" data-act="pick" data-v="${esc(u)}"><i>${esc(u.charAt(0).toUpperCase())}</i>${esc(u)}<small>${u===me?'Current':'Tap to continue'}</small></button>`).join('')}</div>
+ <p class="mut small">This device remembers the choice. Tap the name at the top right to switch.</p></div>`;
+}
 
 // ===== Tests list =====
 async function vTests(){nav('tests');
@@ -242,7 +261,7 @@ async function vStart(file){nav('');
 }
 function begin(){const t=cur.t;live={file:t.file,testId:t.id,title:t.title,kind:t.kind,marks:t.marks,neg:t.neg,dur:t.dur,startedAt:Date.now(),ans:{},flag:{},spent:{},visited:{},i:0,enteredAt:Date.now()};save();cur.taking=true;drawQ()}
 const left=()=>(live.startedAt+live.dur*60000-Date.now())/1000;
-function save(){LS.set('uppcs_live',live)}
+function save(){LS.set(liveKey(),live)}
 function account(){if(!live)return;const now=Date.now(),i=live.i;live.spent[i]=(live.spent[i]||0)+Math.max(0,(now-(live.enteredAt||now))/1000);live.enteredAt=now}
 function moveTo(i){account();live.i=i;live.visited[i]=1;save();drawQ()}
 function drawQ(keep){stop();$('hdr').style.display='none';
@@ -269,10 +288,10 @@ function submit(auto){closeSheet();stop();if(!live)return;account();
   return {no:q.no,type:q.type,subject:q.subject,selected:v==null?null:LET[v],correctAnswer:LET[q.ans],status:st,markedForReview:!!live.flag[i],visited:!!live.visited[i],timeSpentSec:Math.round(live.spent[i]||0)}});
  const id='a'+new Date(now).toISOString().replace(/[-:T]/g,'').slice(0,14)+Math.random().toString(36).slice(2,5);
  const score=+(c*t.marks-w*t.marks*t.neg).toFixed(2),max=+(qs.length*t.marks).toFixed(2),timeSec=Math.min(t.dur*60,Math.round((now-live.startedAt)/1000));
- const base={id,testId:t.id,file:t.file,title:t.title,kind:t.kind,startedAt:live.startedAt,submittedAt:now,autoSubmitted:!!auto,timeSec,durationMin:t.dur,total:qs.length,correct:c,wrong:w,skipped:s,score,max,accuracy:c+w?+(c/(c+w)*100).toFixed(1):0,bySubject,byType};
+ const base={id,user:me,testId:t.id,file:t.file,title:t.title,kind:t.kind,startedAt:live.startedAt,submittedAt:now,autoSubmitted:!!auto,timeSec,durationMin:t.dur,total:qs.length,correct:c,wrong:w,skipped:s,score,max,accuracy:c+w?+(c/(c+w)*100).toFixed(1):0,bySubject,byType};
  const full={...base,marksPerQuestion:t.marks,negativeFraction:t.neg,responses};
  pending.push({full,summary:base});LS.set('uppcs_pending',pending);
- live=null;LS.del('uppcs_live');cur=null;
+ live=null;LS.del(liveKey());cur=null;
  if(auto)toast('Time is up. Your test has been submitted.');
  rv={a:full,t};rvf='all';
  history.replaceState(null,'',`#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(id)}`);
@@ -322,7 +341,7 @@ async function vProgress(){nav('progress');
  const per={};A.forEach(a=>{(per[a.testId]=per[a.testId]||[]).push(a)});
  const rows=Object.values(per).map(l=>{const last=l[l.length-1];return {title:last.title,testId:last.testId,kind:last.kind,n:l.length,best:Math.max(...l.map(x=>x.score)),last:last.score,max:last.max,avg:l.reduce((s,x)=>s+x.score,0)/l.length,lastId:last.id,lastAt:last.submittedAt}}).sort((a,b)=>b.lastAt-a.lastAt);
  const notTaken=(tests||[]).filter(t=>!per[t.id]);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">Full-length mocks completed</p>
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(me)} · Full-length mocks completed</p>
  <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${nf}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of 100</span></div>
  <div class="bub" aria-label="${nf} of 100 full mocks completed">${Array.from({length:100},(_,i)=>`<i class="${i<nf?'f':''}"></i>`).join('')}</div></div></section>
  <div class="wrap"><div class="stats">
@@ -376,12 +395,13 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   case 'rvf':rvf=b.dataset.v;drawReview();break;
   case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();else if(location.hash.startsWith('#/settings'))vSettings();break;
   case 'tf':tf=b.dataset.v;vTests();break;
+  case 'pick':{const u=b.dataset.v;if(live&&cur&&cur.taking)return;setUser(u);location.hash='#/';route();break}
   case 'ping':{const o=$('tout');o.innerHTML='<p class="mut">Checking…</p>';try{const r=await sheetGet({action:'ping'});o.innerHTML=`<div class="notice">Connected to the sheet “${esc(r.sheet)}”.</div>`}catch(err){o.innerHTML=`<div class="notice bad">${esc(err.message)}</div>`}break}
  }});
 addEventListener('keydown',e=>{if(!(cur&&cur.taking&&live)||$('ov').innerHTML)return;if(e.key==='ArrowRight'&&live.i<cur.t.qs.length-1)moveTo(live.i+1);else if(e.key==='ArrowLeft'&&live.i>0)moveTo(live.i-1)});
 addEventListener('visibilitychange',()=>{if(document.hidden&&live){account();save()}else if(!document.hidden&&live)live.enteredAt=Date.now()});
 
-loadConfig().then(()=>{route();sync()});
+loadConfig().then(()=>{if(me&&USERS.includes(me))setUser(me);route();sync()});
 }
 </script>
 </body>
