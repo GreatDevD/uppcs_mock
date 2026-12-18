@@ -5,6 +5,10 @@
  * then Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone).
  * Copy the Web app URL into config.json in the GitHub repository.
  *
+ * PIN: in Apps Script open Project Settings (gear icon) → Script Properties →
+ * Add script property, name PIN, value = your PIN (6 or more characters).
+ * Every request must carry this PIN; without it nothing is read or written.
+ *
  * The script creates two tabs:
  *   Attempts  – one row per attempt (score, time, breakdowns)
  *   Responses – one row per question of every attempt
@@ -82,39 +86,46 @@ function cleanResponse_(r) {
   };
 }
 
-function doGet(e) {
-  try {
-    var p = (e && e.parameter) || {};
-    if (p.action === 'ping') {
-      return json_({ ok: true, sheet: SpreadsheetApp.getActiveSpreadsheet().getName() });
-    }
-    if (p.action === 'attempt') {
-      var a = rows_(sheet_(ATTEMPTS, ATT_HEAD)).filter(function (r) { return String(r.id) === p.id; })[0];
-      if (!a) return json_({ ok: false, error: 'Attempt not found' });
-      var out = cleanAttempt_(a);
-      out.responses = rows_(sheet_(RESPONSES, RES_HEAD))
-        .filter(function (r) { return String(r.attemptId) === p.id; })
-        .map(cleanResponse_);
-      return json_({ ok: true, attempt: out });
-    }
-    return json_({ ok: true, attempts: rows_(sheet_(ATTEMPTS, ATT_HEAD)).map(cleanAttempt_) });
-  } catch (err) {
-    return json_({ ok: false, error: String(err) });
+// ===== PIN check =====
+// After 15 wrong PINs within 15 minutes, all requests are refused for 15 minutes.
+function checkPin_(pin) {
+  var real = PropertiesService.getScriptProperties().getProperty('PIN');
+  if (!real) return { ok: false, code: 'no_pin', error: 'No PIN is set up in the Apps Script yet (Project Settings → Script Properties → PIN).' };
+  var cache = CacheService.getScriptCache();
+  var fails = Number(cache.get('pin_fails') || 0);
+  if (fails >= 15) return { ok: false, code: 'locked', error: 'Too many wrong PINs. Try again in 15 minutes.' };
+  if (String(pin || '') !== String(real)) {
+    cache.put('pin_fails', String(fails + 1), 900);
+    return { ok: false, code: 'bad_pin', error: 'Wrong PIN.' };
   }
+  return null;
 }
 
-function doPost(e) {
+function read_(p) {
+  if (p.action === 'ping') {
+    return { ok: true, sheet: SpreadsheetApp.getActiveSpreadsheet().getName() };
+  }
+  if (p.action === 'attempt') {
+    var a = rows_(sheet_(ATTEMPTS, ATT_HEAD)).filter(function (r) { return String(r.id) === String(p.id); })[0];
+    if (!a) return { ok: false, error: 'Attempt not found' };
+    var out = cleanAttempt_(a);
+    out.responses = rows_(sheet_(RESPONSES, RES_HEAD))
+      .filter(function (r) { return String(r.attemptId) === String(p.id); })
+      .map(cleanResponse_);
+    return { ok: true, attempt: out };
+  }
+  return { ok: true, attempts: rows_(sheet_(ATTEMPTS, ATT_HEAD)).map(cleanAttempt_) };
+}
+
+function save_(a) {
+  if (!a || !a.id || !a.testId || !Array.isArray(a.responses)) return { ok: false, error: 'Invalid attempt' };
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
-    var body = JSON.parse(e.postData.contents);
-    var a = body.attempt;
-    if (!a || !a.id || !a.testId || !Array.isArray(a.responses)) return json_({ ok: false, error: 'Invalid attempt' });
-
     var att = sheet_(ATTEMPTS, ATT_HEAD);
     var existing = rows_(att);
     var dup = existing.filter(function (r) { return String(r.id) === String(a.id); })[0];
-    if (dup) return json_({ ok: true, attemptNo: Number(dup.attemptNo), duplicate: true });
+    if (dup) return { ok: true, attemptNo: Number(dup.attemptNo), duplicate: true };
 
     var user = String(a.user || '');
     var attemptNo = existing.filter(function (r) { return String(r.testId) === String(a.testId) && String(r.user || '') === user; }).length + 1;
@@ -138,10 +149,25 @@ function doPost(e) {
     });
     if (rows.length) res.getRange(res.getLastRow() + 1, 1, rows.length, resHead.length).setValues(rows);
 
-    return json_({ ok: true, attemptNo: attemptNo });
-  } catch (err) {
-    return json_({ ok: false, error: String(err) });
+    return { ok: true, attemptNo: attemptNo };
   } finally {
     lock.releaseLock();
   }
+}
+
+// Requests come only as POST, so the PIN never appears in a web address.
+function doPost(e) {
+  try {
+    var body = JSON.parse(e.postData.contents);
+    var bad = checkPin_(body.pin);
+    if (bad) return json_(bad);
+    if (body.action === 'save') return json_(save_(body.attempt));
+    return json_(read_(body));
+  } catch (err) {
+    return json_({ ok: false, error: String(err) });
+  }
+}
+
+function doGet() {
+  return json_({ ok: false, code: 'use_post', error: 'This web app only answers the UPPCS mock test site.' });
 }

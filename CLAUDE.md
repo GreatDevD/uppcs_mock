@@ -10,4 +10,5 @@ This repository is a static UPPCS Prelims mock test site served by GitHub Pages 
 - Attempts are stored in the owner's Google Sheet via the Apps Script in `google-apps-script/Code.gs`; its URL is in `config.json`. Do not change the sheet's column layout without updating both the script and `index.html`.
 - People who use the site are listed in `config.json` under `users`; each attempt carries a `user` field and each person sees only their own attempts.
 - The owner prepares test JSON himself (see `PROMPT_TEMPLATE.md`). When he hands over a file, validate it, report problems, fix only formatting issues he approves, and add it to `tests/`. Do not write or change question content unless he asks.
+- The sheet web app requires a PIN, stored only in the Apps Script's Script Properties (`PIN`) and in each browser's localStorage. All requests are POSTs with the PIN in the body. Never put the PIN in the repository.
 - Never commit tokens or credentials.
