@@ -1,0 +1,104 @@
+# Test file format
+
+Each test is one JSON file in the `tests/` folder. The site lists every `.json` file in that folder automatically, so a new file is a new test.
+
+## File name
+
+`YYYY-MM-DD_short-name.json`, for example:
+
+| Test | File name |
+|---|---|
+| Daily sectional test | `2026-12-19_polity-01.json` |
+| Weekly full mock | `2026-12-20_full-mock-01.json` |
+
+Starting with the date keeps the newest test at the top. A file whose name contains `full` is counted as a full mock if `kind` is missing.
+
+## Test fields
+
+| Field | Required | Meaning |
+|---|---|---|
+| `id` | no | Defaults to the file name without `.json`. Attempts are stored under `attempts/<id>/`, so do not change it after the test has been attempted. |
+| `title` | yes | Shown on the site. |
+| `kind` | yes | `full`, `subject` or `practice`. Only `full` counts toward the 100 full mocks. |
+| `subject` | no | Default subject for questions that do not set their own. |
+| `date` | no | `YYYY-MM-DD`. |
+| `durationMinutes` | no | Defaults to 0.8 min per question (150 questions = 120 min). |
+| `marksPerQuestion` | no | Default `1.3333` (200 marks / 150 questions). |
+| `negativeFraction` | no | Default `0.3333` (one-third of the marks). |
+| `instructions` | no | Text shown before the test starts. |
+| `questions` | yes | List of questions (below). |
+
+## Question fields (all types)
+
+| Field | Required | Meaning |
+|---|---|---|
+| `no` | yes | Question number. Must be unique within the test; reviews match responses by it. |
+| `type` | yes | `mcq`, `statements`, `assertion_reason`, `match` or `chronology`. |
+| `subject` | yes | One of: `polity`, `history`, `geography`, `environment`, `science`, `economy`, `current_affairs`, `schemes`, `up_special`, `international_relations`, `csat`, `general`. |
+| `options` | yes* | Exactly 4 strings, in order A, B, C, D. *Optional for `assertion_reason`, which uses the standard four options. |
+| `answer` | yes | `"A"`, `"B"`, `"C"` or `"D"`. |
+| `explanation` | no | Shown in review after the test. |
+| `question` | depends | Main question text. Required for `mcq`. Optional for others (a standard line is used). |
+| `prompt` | no | Line shown after the list, e.g. "Which of the statements given above is/are correct?" |
+
+## Type-specific fields
+
+**statements**: `statements`: list of strings, numbered 1, 2, 3 on screen.
+
+```json
+{"no": 1, "type": "statements", "subject": "polity",
+ "question": "Consider the following statements regarding the Finance Commission:",
+ "statements": ["It is constituted under Article 280.", "Its recommendations are binding."],
+ "prompt": "Which of the statements given above is/are correct?",
+ "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+ "answer": "A", "explanation": "..."}
+```
+
+**assertion_reason**: `assertion` and `reason`.
+
+```json
+{"no": 2, "type": "assertion_reason", "subject": "environment",
+ "assertion": "Lichens are used as indicators of air pollution.",
+ "reason": "Lichens are highly sensitive to sulphur dioxide.",
+ "answer": "A", "explanation": "..."}
+```
+
+The standard options are:
+A. Both A and R are true and R is the correct explanation of A
+B. Both A and R are true but R is not the correct explanation of A
+C. A is true but R is false
+D. A is false but R is true
+
+**match**: `listI` (lettered A, B, C, D) and `listII` (numbered 1, 2, 3, 4), with optional `listIHeading` and `listIIHeading`.
+
+```json
+{"no": 3, "type": "match", "subject": "history",
+ "listIHeading": "Battle", "listIIHeading": "Year",
+ "listI": ["First Battle of Panipat", "Battle of Khanwa", "Battle of Chausa", "Second Battle of Panipat"],
+ "listII": ["1556", "1539", "1526", "1527"],
+ "options": ["A-3, B-4, C-2, D-1", "A-4, B-3, C-2, D-1", "A-3, B-2, C-4, D-1", "A-1, B-4, C-2, D-3"],
+ "answer": "A"}
+```
+
+**chronology**: `items`, numbered 1, 2, 3, 4 on screen.
+
+```json
+{"no": 4, "type": "chronology", "subject": "history",
+ "question": "Arrange the following events in chronological order:",
+ "items": ["Jallianwala Bagh massacre", "Partition of Bengal", "Lucknow Pact", "Simon Commission"],
+ "options": ["2, 3, 1, 4", "3, 2, 1, 4", "2, 1, 3, 4", "1, 2, 3, 4"],
+ "answer": "A"}
+```
+
+**mcq**: just `question` and `options`.
+
+Text can be in English or Hindi. Use `\n` inside a string for a line break.
+
+## Where attempts are saved
+
+| Path | Contents |
+|---|---|
+| `attempts/<test id>/<attempt id>.json` | One full attempt: every response (selected option, correct option, status, marked for review, time spent per question), score and breakdowns. |
+| `progress/summary.json` | One summary line per attempt. The progress board reads this file. |
+
+Do not edit these by hand unless you are fixing a mistake.

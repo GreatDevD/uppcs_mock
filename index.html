@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,36 +14,52 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Hind,system-u
 h1,h2,h3{line-height:1.1;margin:0}h2{font-size:22px}h3{font-size:18px}
 a{color:var(--blue)}
 .num{font-family:"Space Grotesk",Hind,sans-serif;font-variant-numeric:tabular-nums}
-.wrap{max-width:900px;margin:0 auto;padding:0 16px}
-button{font:inherit;color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+button,input{font:inherit;color:inherit}
+input{font-size:16px;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--ink)}
 .btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.a{background:var(--acc);border-color:var(--acc);color:#fff}.btn.s{min-height:36px;padding:4px 12px;font-size:15px}
-.btn:disabled{opacity:.45}
+.btn:disabled{opacity:.45;cursor:default}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
 .mut{color:var(--mut)}.small{font-size:14px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .chip{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--pale);color:var(--blue);font-size:14px;font-weight:600}
+.notice{border-radius:12px;padding:10px 14px;margin:12px 0;font-size:15px;background:var(--pale)}
+.notice.bad{background:light-dark(#fde8e5,#3a1712);color:var(--bad)}
 header.top{background:var(--blue);color:#fff;position:sticky;top:0;z-index:20}
-header.top .wrap{display:flex;align-items:center;min-height:54px}
-header.top a{color:#fff;text-decoration:none;font-weight:700;font-size:19px}
+header.top .wrap{display:flex;align-items:center;min-height:54px;gap:4px}
+header.top .brand{color:#fff;text-decoration:none;font-weight:700;font-size:19px;margin-inline-end:auto;white-space:nowrap}
+header.top nav{display:flex}header.top nav a{white-space:nowrap}
+.tl>a,.tl>button,.tl>.row{flex:none}
+header.top nav a{color:#ffffffcc;text-decoration:none;font-weight:600;padding:14px 10px;border-bottom:3px solid transparent}
+header.top nav a.on{color:#fff;border-color:#fff}
 .hero{background:var(--blue);color:#fff;padding:20px 0 28px}
 .hero .big{font-size:clamp(52px,14vw,84px);font-weight:700;line-height:1}
 .bub{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;margin-top:14px;max-width:620px}
 .bub i{aspect-ratio:1;border-radius:50%;border:1.5px solid #ffffff88}.bub i.f{background:#fff;border-color:#fff}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-top:-14px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.stat b{display:block;font-size:28px}
-.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.bar{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
 .bar .t{height:12px;background:var(--pale);border-radius:99px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--blue)}
 .bar .t i.lo{background:var(--acc)}.bar .t i.mid{background:var(--warn)}
-.cols{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:1.5px solid var(--line);overflow-x:auto;padding-top:20px}
-.cols div{flex:0 0 30px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px}
+.cols{display:flex;align-items:flex-end;gap:6px;height:160px;border-bottom:1.5px solid var(--line);overflow-x:auto;padding-top:20px}
+.cols div{flex:0 0 32px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px}
 .cols div i{width:22px;background:var(--blue);border-radius:6px 6px 0 0}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;max-width:520px}
+.days i{aspect-ratio:1;border-radius:5px;background:var(--pale);display:block}
+.days i.l1{background:light-dark(#9db4f2,#2e4590)}.days i.l2{background:var(--blue)}
 .tl{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}.tl:first-child{border-top:0}
+table.tb{border-collapse:collapse;width:100%;font-size:15px}
+table.tb th,table.tb td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.tb th{font-size:13px;color:var(--mut);font-weight:600}
+.scroll{overflow-x:auto}
 .tbar{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line)}
 .tbar .wrap{display:flex;align-items:center;gap:8px;min-height:58px}
 .tm{font-size:22px;font-weight:700;margin-inline:auto}.tm.low{color:var(--acc)}
-.stem p{margin:0 0 6px;white-space:pre-wrap}
+.qtext p{margin:0 0 6px;white-space:pre-wrap}
+.qtext ol{margin:4px 0 10px;padding-inline-start:26px}
+.qtext .ar p{margin:4px 0}
 table.mt{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:16px}
 table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}table.mt th{background:var(--pale)}
 .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;cursor:pointer;min-height:52px}
@@ -61,205 +77,316 @@ table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px;margin-top:12px}
 .res div{background:#ffffff1f;border-radius:12px;padding:10px}.res b{display:block;font-size:26px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:99;max-width:90vw}
+@media (max-width:600px){.hide-sm{display:none}header.top nav a{padding:14px 7px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header class="top" id="hdr"><div class="wrap"><a href="./">UPPCS Mock</a></div></header>
+<header class="top" id="hdr"><div class="wrap"><a class="brand" href="#/">UPPCS Mock</a><nav id="nav"></nav></div></header>
 <main id="app"><div class="wrap"><p class="mut" style="padding:40px 0">Loading…</p></div></main>
 <div id="ov"></div><div id="toast"></div>
 <script>
 {
-const SUBJ={geo:'Geography',pol:'Polity & Governance',his:'History & Culture',env:'Environment & Ecology',sci:'Science & Technology',eco:'Economy',ca:'Current Affairs',sch:'Schemes & Social',up:'UP Special',ir:'International Relations',csat:'CSAT',mix:'General'};
-const TN={mcq:'Single answer',st:'Statements',ar:'Assertion–Reason',mt:'Match the following',ch:'Chronology'};
+// ===== Config: repository where tests live and attempts are saved =====
+const CFG={owner:'GreatDevD',repo:'uppcs_mock',branch:'main'};
+(()=>{const h=location.hostname;if(h.endsWith('.github.io')){CFG.owner=h.split('.')[0];const s=location.pathname.split('/').filter(Boolean)[0];if(s&&!/\.html?$/.test(s))CFG.repo=s}})();
+
+const SUBJ={polity:'Polity & Governance',history:'History & Culture',geography:'Geography',environment:'Environment & Ecology',science:'Science & Technology',economy:'Economy',current_affairs:'Current Affairs',schemes:'Schemes & Social Development',up_special:'UP Special',international_relations:'International Relations',csat:'CSAT',general:'General'};
+const TYPES={mcq:'Single answer',statements:'Statements',assertion_reason:'Assertion–Reason',match:'Match the following',chronology:'Chronology'};
+const TALIAS={mcq:'mcq',single:'mcq',st:'statements',statement:'statements',statements:'statements',ar:'assertion_reason',assertion_reason:'assertion_reason','assertion-reason':'assertion_reason',mt:'match',match:'match',matching:'match',ch:'chronology',chronology:'chronology'};
 const AROPT=['Both A and R are true and R is the correct explanation of A','Both A and R are true but R is not the correct explanation of A','A is true but R is false','A is false but R is true'];
 const LET='ABCD';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const ymd=d=>{d=new Date(d);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
-const hms=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return (h?h+':'+pad(m):m)+':'+pad(s%60)};
-const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){toast('Could not save on this phone')}}};
-function toast(m){$('toast').innerHTML=`<div class="toast">${esc(m)}</div>`;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').innerHTML='',3200)}
+const hms=s=>{s=Math.max(0,Math.round(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return (h?h+':'+pad(m):m)+':'+pad(s%60)};
+const dshort=t=>new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+const nice=s=>{if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})};
+const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+function toast(m){$('toast').innerHTML=`<div class="toast">${esc(m)}</div>`;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').innerHTML='',3500)}
 
-let atts=LS.get('uppcs_atts',[]),live=LS.get('uppcs_live',null),files=[],cur=null,rv=null,rvf='all',tick=null;
+// ===== GitHub API =====
+const token=()=>LS.get('uppcs_token','');
+const b64e=s=>{const b=new TextEncoder().encode(s);let x='';for(let i=0;i<b.length;i+=0x8000)x+=String.fromCharCode(...b.subarray(i,i+0x8000));return btoa(x)};
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const enc=p=>p.split('/').map(encodeURIComponent).join('/');
+async function gh(path,opt={}){
+ const h={'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+ if(token())h.Authorization='Bearer '+token();
+ if(opt.body)h['Content-Type']='application/json';
+ const r=await fetch(`https://api.github.com/repos/${CFG.owner}/${CFG.repo}${path}`,{method:opt.method||'GET',headers:h,body:opt.body?JSON.stringify(opt.body):undefined,cache:'no-store'});
+ if(r.status===404&&!opt.method)return null;
+ if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const e=new Error(r.status===401?'The saved access token is not valid.':r.status===403&&/rate limit/i.test(m)?'GitHub rate limit reached. Add an access token in Settings.':m||('GitHub error '+r.status));e.status=r.status;throw e}
+ return r.status===204?null:r.json();
+}
+async function getFile(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);if(!j)return null;
+ if(j.content==null||j.encoding!=='base64'){const raw=await fetch(j.download_url,{cache:'no-store'});return {sha:j.sha,text:await raw.text()}}
+ return {sha:j.sha,text:b64d(j.content)}}
+async function putFile(path,text,sha,msg){return gh('/contents/'+enc(path),{method:'PUT',body:{message:msg,content:b64e(text),branch:CFG.branch,...(sha?{sha}:{})}})}
+async function listDir(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);return Array.isArray(j)?j:[]}
 
-// ---------- question file format ----------
-function subOf(s){s=(s||'').toLowerCase().trim();const al=[['geo','geo'],['भूगोल','geo'],['pol','pol'],['राज','pol'],['his','his'],['इति','his'],['env','env'],['पर्या','env'],['eco','eco'],['अर्थ','eco'],['sci','sci'],['s&t','sci'],['विज्ञान','sci'],['cur','ca'],['ca','ca'],['sch','sch'],['soc','sch'],['up','up'],['u.p','up'],['उत्तर','up'],['ir','ir'],['int','ir'],['csat','csat']];for(const [k,v] of al)if(s.startsWith(k))return v;return 'mix'}
-function detect(s){s=s.toLowerCase();if(/assertion|अभिकथन/.test(s))return 'ar';if(/list-i|list i|सूची|\|/.test(s))return 'mt';if(/chronolog|correct order|sequence|कालानुक्रम/.test(s))return 'ch';if(/statement|कथन/.test(s))return 'st';return 'mcq'}
-function typeOf(t){t=t.toLowerCase();return /^a/.test(t)?'ar':/^mcq|^single/.test(t)?'mcq':/^m/.test(t)?'mt':/^c/.test(t)?'ch':/^s/.test(t)?'st':''}
-const QRE=/^\s*(Q|प्र)\s*\.?\s*\d*\s*[:.)]/i;
-function parseTest(txt){
- const lines=txt.replace(/^\uFEFF/,'').replace(/\r/g,'').split('\n');const meta={};const blocks=[];let b=null;
- for(const l of lines){
-  if(QRE.test(l)){b=[l.replace(/^\s*(Q|प्र)\s*\.?\s*\d*\s*[:.)]\s*/i,'')];blocks.push(b);continue}
-  if(b){b.push(l);continue}
-  const m=l.match(/^\s*([A-Za-z]+)\s*:\s*(.*)$/);if(m)meta[m[1].toLowerCase()]=m[2].trim();
- }
- const qs=[],bad=[];
- blocks.forEach((bl,bi)=>{
-  let stem=[],op=[],ans=-1,sub='',type='',exp=[],mode='s',m;
-  for(const l of bl){
-   if(mode==='e'){exp.push(l);continue}
-   if(m=l.match(/^\s*(Ans|Answer|उत्तर)\s*[:\-]\s*\(?([A-Da-d1-4])/i)){const c=m[2].toUpperCase();ans=/\d/.test(c)?+c-1:LET.indexOf(c);continue}
-   if(m=l.match(/^\s*(Sub|Subject|विषय)\s*:\s*(.*)$/i)){sub=subOf(m[2]);continue}
-   if(m=l.match(/^\s*Type\s*:\s*(.*)$/i)){type=typeOf(m[1]);continue}
-   if(m=l.match(/^\s*(Exp|Explanation|व्याख्या)\s*[:\-]\s*(.*)$/i)){mode='e';exp.push(m[2]);continue}
-   if(!l.includes('|')&&(m=l.match(/^\s*\(?([A-Da-d])\s*[).:]\s*(.*)$/))&&m[1].toUpperCase()===LET[op.length]){op.push(m[2].trim());mode='o';continue}
-   if(mode==='o'&&l.trim()){op[op.length-1]+=' '+l.trim();continue}
-   stem.push(l);
+// ===== Test file format =====
+function normTest(raw,file){
+ const t={file,id:raw.id||file.replace(/\.json$/i,''),title:raw.title||file.replace(/\.json$/i,''),kind:(raw.kind||(/full/i.test(file)?'full':'subject')).toLowerCase(),subject:raw.subject||'general',date:raw.date||(file.match(/^\d{4}-\d{2}-\d{2}/)||[''])[0],instructions:raw.instructions||''};
+ const qs=Array.isArray(raw.questions)?raw.questions:[];
+ t.marks=+raw.marksPerQuestion||200/150;t.neg=raw.negativeFraction!=null?+raw.negativeFraction:1/3;
+ const problems=[];
+ t.qs=qs.map((q,i)=>{const n=q.no??i+1;const type=TALIAS[String(q.type||'mcq').toLowerCase()]||'mcq';
+  let opts=Array.isArray(q.options)?q.options.map(String):[];if(type==='assertion_reason'&&opts.length!==4)opts=AROPT.slice();
+  let a=q.answer;if(typeof a==='string'){a=a.trim().toUpperCase().replace(/[()]/g,'');a=/^[1-4]$/.test(a)?+a-1:LET.indexOf(a)}else if(typeof a==='number')a=a-1;
+  const nq={...q,no:n,type,subject:(q.subject||t.subject||'general').toLowerCase(),options:opts,ans:a};
+  if(opts.length!==4)problems.push(`Q${n}: needs exactly 4 options`);
+  if(!(a>=0&&a<=3))problems.push(`Q${n}: answer must be A, B, C or D`);
+  if(type==='match'&&(!Array.isArray(q.listI)||!Array.isArray(q.listII)))problems.push(`Q${n}: match needs listI and listII`);
+  if(type==='assertion_reason'&&(!q.assertion||!q.reason))problems.push(`Q${n}: needs assertion and reason`);
+  return nq}).filter(q=>q.options.length===4&&q.ans>=0&&q.ans<=3);
+ t.problems=problems;
+ t.dur=+raw.durationMinutes||Math.max(1,Math.round(t.qs.length*0.8));
+ return t;
+}
+const P=s=>String(s??'').split('\n').filter(l=>l.trim()).map(l=>`<p>${esc(l)}</p>`).join('');
+function qHtml(q){
+ let h='';
+ if(q.type==='statements'){h+=P(q.question||'Consider the following statements:')+`<ol>${(q.statements||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`+P(q.prompt||'Which of the statements given above is/are correct?')}
+ else if(q.type==='assertion_reason'){h+=P(q.question||'Given below are two statements:')+`<div class="ar"><p><b>Assertion (A):</b> ${esc(q.assertion)}</p><p><b>Reason (R):</b> ${esc(q.reason)}</p></div>`+P(q.prompt||'Select the correct answer using the code given below:')}
+ else if(q.type==='match'){const a=q.listI||[],b=q.listII||[],n=Math.max(a.length,b.length);
+  h+=P(q.question||'Match List-I with List-II and select the correct answer using the code given below:')+`<table class="mt"><tr><th>List-I${q.listIHeading?' ('+esc(q.listIHeading)+')':''}</th><th>List-II${q.listIIHeading?' ('+esc(q.listIIHeading)+')':''}</th></tr>${Array.from({length:n},(_,i)=>`<tr><td>${a[i]!=null?LET[i]+'. '+esc(a[i]):''}</td><td>${b[i]!=null?(i+1)+'. '+esc(b[i]):''}</td></tr>`).join('')}</table>`+P(q.prompt||'')}
+ else if(q.type==='chronology'){h+=P(q.question||'Arrange the following in chronological order:')+`<ol>${(q.items||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`+P(q.prompt||'Select the correct answer using the code given below:')}
+ else h+=P(q.question);
+ return h;
+}
+const chips=q=>`<span class="chip">${esc(SUBJ[q.subject]||q.subject)}</span><span class="chip">${esc(TYPES[q.type])}</span>`;
+
+// ===== State =====
+let tests=null,summary=null,summarySha=null,cache={},live=LS.get('uppcs_live',null),pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
+const testsCache={};
+async function loadTests(force){if(tests&&!force)return tests;const l=await listDir('tests');
+ tests=l.filter(x=>x.type==='file'&&/\.json$/i.test(x.name)).map(x=>{const n=x.name.replace(/\.json$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const rest=(m?m[2]:n).replace(/[_-]+/g,' ').trim();
+  return {file:x.name,id:n,date:m?m[1]:'',kind:/full/i.test(n)?'full':'subject',name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()):n}}).sort((a,b)=>b.file.localeCompare(a.file));
+ return tests}
+async function loadTest(file){if(testsCache[file])return testsCache[file];const f=await getFile('tests/'+file);if(!f)throw new Error('Test file not found: '+file);
+ let raw;try{raw=JSON.parse(f.text)}catch(e){throw new Error('The file '+file+' is not valid JSON: '+e.message)}
+ return testsCache[file]=normTest(raw,file)}
+async function loadSummary(force){if(summary&&!force)return summary;const f=await getFile('progress/summary.json');
+ summary=[];summarySha=null;if(f){summarySha=f.sha;try{summary=JSON.parse(f.text).attempts||[]}catch(e){summary=[]}}return summary}
+const allAttempts=()=>{const s=summary||[],ids=new Set(s.map(a=>a.id));return [...s,...pending.filter(p=>!ids.has(p.summary.id)).map(p=>({...p.summary,unsaved:true}))]};
+
+// ===== Saving to GitHub =====
+let syncing=false;
+async function sync(){if(syncing||!pending.length)return;if(!token())return;syncing=true;
+ try{
+  while(pending.length){const p=pending[0];
+   const path=`attempts/${p.full.testId}/${p.full.id}.json`;
+   const ex=await getFile(path);
+   if(!ex)await putFile(path,JSON.stringify(p.full,null,1),null,`Attempt: ${p.full.title} (${p.full.id})`);
+   for(let tries=0;tries<3;tries++){await loadSummary(true);
+    if(summary.some(a=>a.id===p.summary.id))break;
+    const s={...p.summary,attemptNo:summary.filter(a=>a.testId===p.summary.testId).length+1};
+    const next=[...summary,s];
+    try{await putFile('progress/summary.json',JSON.stringify({updatedAt:new Date().toISOString(),attempts:next},null,1),summarySha,`Progress: ${s.title} attempt ${s.attemptNo}`);summary=next;break}
+    catch(e){if(e.status!==409&&e.status!==422)throw e}}
+   pending.shift();LS.set('uppcs_pending',pending);
   }
-  const st=stem.join('\n').trim();if(!st)return;
-  type=type||detect(st);if(type==='ar'&&op.length<4)op=AROPT.slice();
-  if(op.length!==4||ans<0){bad.push(bi+1);return}
-  qs.push({stem:st,opts:op,ans,sub:sub||subOf(meta.subject),type,exp:exp.join('\n').trim()});
- });
- return {meta,qs,bad};
+ }catch(e){toast('Not saved to GitHub yet: '+e.message)}
+ finally{syncing=false;const el=$('savestate');if(el)el.innerHTML=saveState()}
 }
-function fmt(txt){
- const lines=String(txt||'').split('\n');let h='',rows=[];
- const flush=()=>{if(!rows.length)return;h+='<table class="mt">'+rows.map((r,i)=>{const tg=i===0&&/list|सूची/i.test(r.join(''))?'th':'td';return '<tr>'+r.map(c=>`<${tg}>${esc(c.trim())}</${tg}>`).join('')+'</tr>'}).join('')+'</table>';rows=[]};
- for(const l of lines){if(l.includes('|')){rows.push(l.split('|'));continue}flush();if(l.trim())h+=`<p>${esc(l)}</p>`}
- flush();return h;
-}
+function saveState(){if(!rv)return '';const un=pending.some(p=>p.full.id===rv.a.id);
+ return un?`<div class="notice bad">This attempt is stored on this device only. ${token()?'<button class="btn s" data-act="sync">Retry saving</button>':'<a href="#/settings">Add an access token</a> to save it to GitHub.'}</div>`:`<div class="notice">Saved to GitHub ✓</div>`}
 
-// ---------- file list ----------
-function repoInfo(){const h=location.hostname;if(!h.endsWith('.github.io'))return null;const owner=h.split('.')[0];const seg=location.pathname.split('/').filter(Boolean);const repo=seg.length&&!/\.html?$/.test(seg[0])?seg[0]:h;return {owner,repo}}
-async function listFiles(){
- const ri=repoInfo();
- if(ri){try{const r=await fetch(`https://api.github.com/repos/${ri.owner}/${ri.repo}/contents/tests`,{cache:'no-store'});if(r.ok){const j=await r.json();const l=j.filter(x=>x.type==='file'&&/\.txt$/i.test(x.name)&&x.name!=='list.txt').map(x=>x.name);if(l.length)return l}}catch(e){}}
- try{const r=await fetch('tests/list.txt',{cache:'no-store'});if(r.ok)return (await r.text()).split('\n').map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))}catch(e){}
- return [];
-}
-function info(f){const n=f.replace(/\.txt$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const date=m?m[1]:'';const rest=(m?m[2]:n).replace(/[_-]+/g,' ').trim();
- return {f,date,kind:/full|mock/i.test(n)?'full':'subject',name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()):'Test'}}
-const nice=s=>{if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{day:'numeric',month:'short',weekday:'short'})};
-async function loadFile(f){const r=await fetch('tests/'+encodeURIComponent(f),{cache:'no-cache'});if(!r.ok)throw new Error('File not found: '+f);return parseTest(await r.text())}
-
-// ---------- stats ----------
-function agg(key){const o={};for(const a of atts)for(const [k,v] of Object.entries(a[key]||{})){o[k]=o[k]||{c:0,w:0,s:0};o[k].c+=v.c;o[k].w+=v.w;o[k].s+=v.s}return o}
-function bars(o,names){const ks=Object.keys(o);if(!ks.length)return '<p class="mut">Test dene ke baad yahan dikhega.</p>';
- return ks.map(k=>{const v=o[k],at=v.c+v.w;return {k,v,p:at?Math.round(v.c/at*100):0}}).sort((a,b)=>a.p-b.p).map(({k,v,p})=>`<div class="bar"><span>${esc(names[k]||k)}</span><span class="t"><i class="${p<50?'lo':p<70?'mid':''}" style="width:${p}%"></i></span><span class="num">${p}% <span class="mut small">${v.c}/${v.c+v.w+v.s}</span></span></div>`).join('')}
-function streak(){const days=new Set(atts.map(a=>ymd(a.submittedAt)));let n=0,d=new Date();if(!days.has(ymd(d)))d.setDate(d.getDate()-1);while(days.has(ymd(d))){n++;d.setDate(d.getDate()-1)}return n}
-const lastFor=f=>atts.filter(a=>a.file===f).sort((a,b)=>b.submittedAt-a.submittedAt)[0];
-
-// ---------- views ----------
+// ===== Router =====
 function stop(){clearInterval(tick);tick=null}
-function hdr(show){$('hdr').style.display=show?'':'none'}
-async function vHome(){
- stop();hdr(1);
- const fulls=atts.filter(a=>a.kind==='full').sort((a,b)=>a.submittedAt-b.submittedAt);
- const nf=new Set(fulls.map(a=>a.file)).size;const tot=atts.reduce((s,a)=>s+a.correct+a.wrong,0),cor=atts.reduce((s,a)=>s+a.correct,0);
- const best=fulls.reduce((m,a)=>Math.max(m,a.score),0);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">UPPCS 2027 · Full mocks</p>
- <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${nf}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of 100 done</span></div>
- <div class="bub">${Array.from({length:100},(_,i)=>`<i class="${i<nf?'f':''}"></i>`).join('')}</div></div></section>
- <div class="wrap"><div class="stats">
-  <div class="stat"><span class="mut small">Tests diye</span><b class="num">${atts.length}</b></div>
-  <div class="stat"><span class="mut small">Accuracy</span><b class="num">${tot?Math.round(cor/tot*100)+'%':'–'}</b></div>
-  <div class="stat"><span class="mut small">Day streak</span><b class="num">${streak()}</b></div>
-  <div class="stat"><span class="mut small">Best full mock</span><b class="num">${fulls.length?best.toFixed(1):'–'}</b></div></div>
- ${live?`<div class="card" style="border-color:var(--acc)"><h3>Test chal raha hai</h3><div class="tl"><span>${esc(live.title)}<br><span class="mut small">${hms((live.startedAt+live.dur*60000-Date.now())/1000)} baaki</span></span><a class="btn a" href="?t=${encodeURIComponent(live.file)}">Resume</a></div></div>`:''}
- <div class="card"><h2>Tests</h2><div id="flist"><p class="mut">Loading list…</p></div></div>
- <div class="card"><h2>Full mock scores</h2>${fulls.length?`<div class="cols">${fulls.slice(-30).map((a,i)=>`<div title="${esc(a.title)}"><span class="num">${a.score.toFixed(0)}</span><i style="height:${Math.round(Math.max(0,a.score/a.max)*100)}%"></i><span class="mut">${i+1}</span></div>`).join('')}</div><p class="mut small">Negative marking ke baad marks.</p>`:'<p class="mut">Pehla full mock dene ke baad yahan graph aayega.</p>'}</div>
- <div class="card"><h2>Subject accuracy</h2><p class="mut small">Attempt kiye sawalon mein. Sabse kamzor upar.</p>${bars(agg('bySub'),SUBJ)}</div>
- <div class="card"><h2>Question type</h2>${bars(agg('byType'),TN)}</div>
- <div class="card"><h2>Recent results</h2>${[...atts].sort((a,b)=>b.submittedAt-a.submittedAt).slice(0,10).map(a=>`<div class="tl"><span>${esc(a.title)}<br><span class="mut small">${new Date(a.submittedAt).toLocaleDateString('en-IN',{day:'numeric',month:'short'})} · ${a.correct}✓ ${a.wrong}✗ ${a.skipped} skip</span></span><button class="btn s" data-act="review" data-id="${esc(a.id)}"><span class="num">${a.score.toFixed(1)}</span>/${a.max.toFixed(0)}</button></div>`).join('')||'<p class="mut">Abhi koi nahi.</p>'}</div>
- <details class="card"><summary><b>Backup</b></summary><p class="small mut">Saara record isi phone ke browser mein save hai. Browser ka data clear kiya to record chala jayega, isliye kabhi-kabhi backup le lo.</p>
- <div class="row"><button class="btn s" data-act="exp">Backup download</button><label class="btn s">Backup restore<input type="file" accept=".json" id="imp" hidden></label></div></details></div>`;
- try{files=await listFiles()}catch(e){files=[]}
- const el=$('flist');if(!el)return;
- const l=files.map(info).sort((a,b)=>b.f.localeCompare(a.f));
- el.innerHTML=l.map(t=>{const ld=lastFor(t.f);return `<div class="tl"><span><b>${esc(t.name)}</b><br><span class="mut small">${t.date?nice(t.date)+' · ':''}${t.kind==='full'?'Full mock':'Subject test'}</span></span>${ld?`<button class="btn s" data-act="review" data-id="${esc(ld.id)}"><span class="num">${ld.score.toFixed(1)}</span>/${ld.max.toFixed(0)}</button>`:`<a class="btn p" href="?t=${encodeURIComponent(t.f)}">Start</a>`}</div>`}).join('')||'<p class="mut">Abhi koi test nahi mila. Repo ke <b>tests</b> folder mein .txt file daalo.</p>';
+function nav(on){$('hdr').style.display='';$('nav').innerHTML=[['#/','Tests','tests'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
+function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to tests</a></div></div>`}
+async function route(){stop();closeSheet();const h=decodeURIComponent(location.hash.slice(1)||'/');const p=h.split('/').filter(Boolean);
+ try{
+  if(p[0]==='test'&&p[1])return await vStart(p[1]);
+  if(p[0]==='review'&&p[2])return await vReview(p[1],p[2]);
+  if(p[0]==='progress')return await vProgress();
+  if(p[0]==='settings')return vSettings();
+  return await vTests();
+ }catch(e){err(e)}
+}
+addEventListener('hashchange',()=>{if(live&&cur&&cur.taking)return;route()});
+
+// ===== Tests list =====
+async function vTests(){nav('tests');
+ $('app').innerHTML=`<div class="wrap"><div id="lv"></div><div class="card"><h2>Tests</h2><div id="tl"><p class="mut">Loading tests…</p></div></div></div>`;
+ if(live)$('lv').innerHTML=`<div class="card" style="border-color:var(--acc)"><h3>Test in progress</h3><div class="tl"><span>${esc(live.title)}<br><span class="mut small">${hms(live.startedAt+live.dur*60000-Date.now()>0?(live.startedAt+live.dur*60000-Date.now())/1000:0)} remaining</span></span><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume</a></div></div>`;
+ const [T]=await Promise.all([loadTests(true),loadSummary(true).catch(()=>[])]);
+ const A=allAttempts();
+ $('tl').innerHTML=T.map(t=>{const at=A.filter(a=>a.file===t.file).sort((a,b)=>b.submittedAt-a.submittedAt);const best=at.reduce((m,a)=>Math.max(m,a.score),-Infinity);
+  return `<div class="tl"><span><b>${esc(at[0]?.title||t.name)}</b><br><span class="mut small">${t.date?nice(t.date)+' · ':''}${t.kind==='full'?'Full mock':'Test'}${at.length?` · ${at.length} attempt${at.length>1?'s':''} · best <span class="num">${best.toFixed(1)}</span>`:''}</span></span>
+  <span class="row" style="gap:6px;flex-wrap:nowrap">${at.length?`<a class="btn s" href="#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(at[0].id)}">Review</a>`:''}<a class="btn ${at.length?'s':'p'}" href="#/test/${encodeURIComponent(t.file)}">${at.length?'Retake':'Start'}</a></span></div>`}).join('')||'<p class="mut">No tests yet. Add a .json file to the <b>tests</b> folder of the repository.</p>';
 }
 
-async function vStart(f){
- stop();hdr(1);let T;
- try{T=await loadFile(f)}catch(e){$('app').innerHTML=`<div class="wrap card"><h2>Test nahi mila</h2><p class="mut">${esc(e.message)}</p><a class="btn" href="./">← Home</a></div>`;return}
- if(live&&live.file===f){return take(T,f)}
- const n=T.qs.length,meta=T.meta,m=+meta.marks||200/150,neg=meta.negative!=null?+meta.negative:1/3,dur=+meta.time||Math.max(1,Math.round(n*0.8));
- const title=meta.title||info(f).name,ld=lastFor(f);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(title)}</h1><p style="opacity:.85;margin:8px 0 0">${n} questions · ${dur} minutes</p></div></section>
- <div class="wrap"><div class="card"><p style="margin:0">Sahi: <b>+${m.toFixed(2)}</b> · Galat: <b>−${(m*neg).toFixed(2)}</b> · Chhoda: <b>0</b></p>
- <p class="mut small">Timer chalta rahega chahe page band ho jaye. Wapas khologe to wahi se resume hoga. Time khatam hote hi test khud submit ho jayega.</p>
- ${T.bad.length?`<p class="small" style="color:var(--bad)">${T.bad.length} sawal file mein adhoore the (options ya Ans missing), wo hata diye gaye.</p>`:''}
- ${ld?`<p class="small">Ye test pehle diya ja chuka hai: <b class="num">${ld.score.toFixed(1)}</b>/${ld.max.toFixed(0)}</p>`:''}
- <div class="row"><button class="btn p" data-act="begin"${n?'':' disabled'}>Test shuru karo</button><a class="btn" href="./">Baad mein</a></div></div></div>`;
- cur={T,f,meta:{title,kind:meta.kind?(/full/i.test(meta.kind)?'full':'subject'):info(f).kind,m,neg,dur}};
+// ===== Start / take =====
+async function vStart(file){nav('');
+ if(live&&live.file!==file){$('app').innerHTML=`<div class="wrap card"><h2>Another test is in progress</h2><p>Finish <b>${esc(live.title)}</b> first.</p><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume it</a></div>`;return}
+ $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading test…</p></div>`;
+ const t=await loadTest(file);
+ if(live&&live.file===file){cur={t,taking:true};if(left()<=0)return submit(true);return drawQ()}
+ const A=(await loadSummary().catch(()=>[]),allAttempts()).filter(a=>a.file===file);
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(t.title)}</h1><p style="opacity:.85;margin:8px 0 0">${t.qs.length} questions · ${t.dur} minutes${t.date?' · '+nice(t.date):''}</p></div></section>
+ <div class="wrap"><div class="card">
+ <p style="margin-top:0">Correct: <b>+${t.marks.toFixed(2)}</b> · Wrong: <b>−${(t.marks*t.neg).toFixed(2)}</b> · Unanswered: <b>0</b></p>
+ ${t.instructions?P(t.instructions):''}
+ <p class="mut small">The timer keeps running if you close the page; open the test again to resume. The test is submitted automatically when time runs out.</p>
+ ${t.problems.length?`<div class="notice bad">${t.problems.length} problem(s) in this file. Questions with errors are left out.<br>${t.problems.slice(0,6).map(esc).join('<br>')}</div>`:''}
+ ${A.length?`<p class="small">You have attempted this test ${A.length} time${A.length>1?'s':''}. Best score: <b class="num">${A.reduce((m,a)=>Math.max(m,a.score),-Infinity).toFixed(1)}</b></p>`:''}
+ ${token()?'':'<div class="notice bad">No access token is set on this device, so this attempt will not be saved to GitHub until you add one in <a href="#/settings">Settings</a>.</div>'}
+ <div class="row"><button class="btn p" data-act="begin"${t.qs.length?'':' disabled'}>Start test</button><a class="btn" href="#/">Back</a></div></div></div>`;
+ cur={t,taking:false};
 }
-function begin(){if(live&&live.file!==cur.f){toast('Pehle chal raha test poora karo');return}
- live={file:cur.f,title:cur.meta.title,kind:cur.meta.kind,m:cur.meta.m,neg:cur.meta.neg,dur:cur.meta.dur,startedAt:Date.now(),ans:{},flag:{},i:0};LS.set('uppcs_live',live);take(cur.T,cur.f)}
-function take(T,f){cur={T,f};if(left()<=0)return submit(true);drawQ()}
+function begin(){const t=cur.t;live={file:t.file,testId:t.id,title:t.title,kind:t.kind,marks:t.marks,neg:t.neg,dur:t.dur,startedAt:Date.now(),ans:{},flag:{},spent:{},visited:{},i:0,enteredAt:Date.now()};save();cur.taking=true;drawQ()}
 const left=()=>(live.startedAt+live.dur*60000-Date.now())/1000;
 function save(){LS.set('uppcs_live',live)}
-function drawQ(keep){stop();hdr(0);
- const qs=cur.T.qs,i=Math.min(live.i,qs.length-1),q=qs[i],sel=live.ans[i];
+function account(){if(!live)return;const now=Date.now(),i=live.i;live.spent[i]=(live.spent[i]||0)+Math.max(0,(now-(live.enteredAt||now))/1000);live.enteredAt=now}
+function moveTo(i){account();live.i=i;live.visited[i]=1;save();drawQ()}
+function drawQ(keep){stop();$('hdr').style.display='none';
+ const qs=cur.t.qs,i=Math.min(live.i,qs.length-1),q=qs[i],sel=live.ans[i];live.visited[i]=1;
+ if(!live.enteredAt)live.enteredAt=Date.now();
  $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm num"></span><button class="btn s a" data-act="askSub">Submit</button></div></div>
- <div class="wrap"><article class="card"><div class="row" style="gap:6px;margin-bottom:10px"><span class="chip">${esc(SUBJ[q.sub])}</span><span class="chip">${esc(TN[q.type])}</span>${live.flag[i]?'<span class="chip" style="color:var(--warn)">Review</span>':''}</div>
- <div class="stem"><b>Q${i+1}.</b> ${fmt(q.stem)}</div>
- ${q.opts.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${esc(o)}</span></button>`).join('')}
- <div class="row" style="margin-top:10px"><button class="btn s" data-act="clr"${sel==null?' disabled':''}>Answer hatao</button><button class="btn s" data-act="flg">${live.flag[i]?'Unmark':'Mark for review'}</button></div></article>
- <div class="row" style="justify-content:space-between;margin-bottom:30px"><button class="btn" data-act="prv"${i?'':' disabled'}>← Pichhla</button><button class="btn p" data-act="nxt">${i<qs.length-1?'Agla →':'Submit karo'}</button></div></div>`;
+ <div class="wrap"><article class="card"><div class="row" style="gap:6px;margin-bottom:10px">${chips(q)}${live.flag[i]?'<span class="chip" style="color:var(--warn)">Marked for review</span>':''}</div>
+ <div class="qtext"><p><b>Q${i+1}.</b></p>${qHtml(q)}</div>
+ ${q.options.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${esc(o)}</span></button>`).join('')}
+ <div class="row" style="margin-top:10px"><button class="btn s" data-act="clr"${sel==null?' disabled':''}>Clear response</button><button class="btn s" data-act="flg">${live.flag[i]?'Unmark':'Mark for review'}</button></div></article>
+ <div class="row" style="justify-content:space-between;margin-bottom:30px"><button class="btn" data-act="prv"${i?'':' disabled'}>← Previous</button><button class="btn p" data-act="nxt">${i<qs.length-1?'Save &amp; next →':'Finish'}</button></div></div>`;
  const up=()=>{const s=left(),el=$('tm');if(!el)return;el.textContent=hms(s);el.classList.toggle('low',s<300);if(s<=0){stop();submit(true)}};up();tick=setInterval(up,1000);
  if(!keep)scrollTo(0,0);
 }
-function sheet(h){$('ov').innerHTML=`<div class="sheet" data-act="bg"><div role="dialog" aria-modal="true">${h}</div></div>`}
-function close(){$('ov').innerHTML=''}
-function palette(){const n=cur.T.qs.length,na=Object.keys(live.ans).length;
- sheet(`<div class="row" style="justify-content:space-between"><h3>Questions</h3><button class="btn s" data-act="close">Band karo</button></div><p class="mut small">${na} answered · ${n-na} baaki · ${Object.keys(live.flag).length} marked</p>
- <div class="pal">${cur.T.qs.map((q,i)=>`<button class="${i in live.ans?'a ':''}${live.flag[i]?'f ':''}${i===live.i?'c':''}" data-act="jump" data-k="${i}">${i+1}</button>`).join('')}</div>`)}
-function askSub(){const n=cur.T.qs.length,na=Object.keys(live.ans).length;
- sheet(`<h2>Submit karein?</h2><p>${na} answered, <b>${n-na} chhode</b>, ${Object.keys(live.flag).length} marked.<br><span class="mut">${hms(left())} abhi baaki hai.</span></p><div class="row"><button class="btn a" data-act="doSub">Submit</button><button class="btn" data-act="close">Aur time lo</button></div>`)}
-function submit(auto){close();stop();if(!live)return;const qs=cur.T.qs;
- let c=0,w=0,s=0;const bySub={},byType={};const b=(o,k,x)=>{o[k]=o[k]||{c:0,w:0,s:0};o[k][x]++};
- qs.forEach((q,i)=>{const v=live.ans[i];const x=v==null?'s':v===q.ans?'c':'w';x==='c'?c++:x==='w'?w++:s++;b(bySub,q.sub,x);b(byType,q.type,x)});
- const now=Date.now();
- const a={id:'a'+now.toString(36),file:live.file,title:live.title,kind:live.kind,submittedAt:now,timeSec:Math.min(live.dur*60,Math.round((now-live.startedAt)/1000)),ans:live.ans,correct:c,wrong:w,skipped:s,score:+(c*live.m-w*live.m*live.neg).toFixed(2),max:+(qs.length*live.m).toFixed(2),bySub,byType};
- atts.push(a);LS.set('uppcs_atts',atts);live=null;try{localStorage.removeItem('uppcs_live')}catch(e){}
- if(auto)toast('Time khatam. Test submit ho gaya.');
- rv={a,qs};rvf='all';history.replaceState(null,'','./');vReview();
+function palette(){const n=cur.t.qs.length,na=Object.keys(live.ans).length;
+ sheet(`<div class="row" style="justify-content:space-between"><h3>Question palette</h3><button class="btn s" data-act="close">Close</button></div>
+ <p class="mut small">${na} answered · ${n-na} not answered · ${Object.keys(live.flag).length} marked for review</p>
+ <div class="pal">${cur.t.qs.map((q,i)=>`<button class="${i in live.ans?'a ':''}${live.flag[i]?'f ':''}${i===live.i?'c':''}" data-act="jump" data-k="${i}">${i+1}</button>`).join('')}</div>`)}
+function askSub(){const n=cur.t.qs.length,na=Object.keys(live.ans).length;
+ sheet(`<h2>Submit the test?</h2><p>${na} answered, <b>${n-na} not answered</b>, ${Object.keys(live.flag).length} marked for review.<br><span class="mut">${hms(left())} remaining.</span></p><div class="row"><button class="btn a" data-act="doSub">Submit</button><button class="btn" data-act="close">Continue test</button></div>`)}
+function submit(auto){closeSheet();stop();if(!live)return;account();
+ const t=cur.t,qs=t.qs,now=Date.now();let c=0,w=0,s=0;const bySubject={},byType={};const b=(o,k,x)=>{o[k]=o[k]||{c:0,w:0,s:0};o[k][x]++};
+ const responses=qs.map((q,i)=>{const v=live.ans[i];const st=v==null?'skipped':v===q.ans?'correct':'wrong';st==='correct'?c++:st==='wrong'?w++:s++;b(bySubject,q.subject,st[0]);b(byType,q.type,st[0]);
+  return {no:q.no,type:q.type,subject:q.subject,selected:v==null?null:LET[v],correctAnswer:LET[q.ans],status:st,markedForReview:!!live.flag[i],visited:!!live.visited[i],timeSpentSec:Math.round(live.spent[i]||0)}});
+ const id='a'+new Date(now).toISOString().replace(/[-:T]/g,'').slice(0,14)+Math.random().toString(36).slice(2,5);
+ const score=+(c*t.marks-w*t.marks*t.neg).toFixed(2),max=+(qs.length*t.marks).toFixed(2),timeSec=Math.min(t.dur*60,Math.round((now-live.startedAt)/1000));
+ const base={id,testId:t.id,file:t.file,title:t.title,kind:t.kind,startedAt:live.startedAt,submittedAt:now,autoSubmitted:!!auto,timeSec,durationMin:t.dur,total:qs.length,correct:c,wrong:w,skipped:s,score,max,accuracy:c+w?+(c/(c+w)*100).toFixed(1):0,bySubject,byType};
+ const full={...base,marksPerQuestion:t.marks,negativeFraction:t.neg,responses};
+ pending.push({full,summary:base});LS.set('uppcs_pending',pending);
+ live=null;LS.del('uppcs_live');cur=null;
+ if(auto)toast('Time is up. Your test has been submitted.');
+ rv={a:full,t};rvf='all';
+ history.replaceState(null,'',`#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(id)}`);
+ drawReview();sync();
 }
-async function openReview(id){const a=atts.find(x=>x.id===id);if(!a)return;let qs=[];try{qs=(await loadFile(a.file)).qs}catch(e){}rv={a,qs};rvf='all';vReview()}
-function shareText(a){const sub=Object.entries(a.bySub||{}).map(([k,v])=>`${SUBJ[k]||k}: ${v.c}/${v.c+v.w+v.s}`).join('\n');return `📝 ${a.title}\nScore: ${a.score.toFixed(2)} / ${a.max.toFixed(0)}\n✓ ${a.correct}  ✗ ${a.wrong}  – ${a.skipped}\nTime: ${hms(a.timeSec)}\n\n${sub}`}
-function vReview(){stop();hdr(1);const {a,qs}=rv;const acc=a.correct+a.wrong?Math.round(a.correct/(a.correct+a.wrong)*100):0;
- const keep=(q,i)=>{const v=a.ans[i];return rvf==='all'||(rvf==='w'&&v!=null&&v!==q.ans)||(rvf==='s'&&v==null)||(rvf==='c'&&v===q.ans)};
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(a.title)}</p>
+
+// ===== Review =====
+async function vReview(testId,aid){nav('');
+ $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading attempt…</p></div>`;
+ let a=pending.find(p=>p.full.id===aid)?.full;
+ if(!a){const f=await getFile(`attempts/${testId}/${aid}.json`);if(!f)throw new Error('This attempt was not found in the repository.');a=JSON.parse(f.text)}
+ let t=null;try{t=await loadTest(a.file)}catch(e){}
+ rv={a,t};rvf='all';drawReview();
+}
+function bars(o,names){const ks=Object.keys(o||{});if(!ks.length)return '<p class="mut">No data yet.</p>';
+ return ks.map(k=>{const v=o[k],at=v.c+v.w;return {k,v,p:at?Math.round(v.c/at*100):0,at}}).sort((a,b)=>a.p-b.p).map(({k,v,p,at})=>`<div class="bar"><span>${esc(names[k]||k)}</span><span class="t"><i class="${!at?'':p<50?'lo':p<70?'mid':''}" style="width:${p}%"></i></span><span class="num">${at?p+'%':'–'} <span class="mut small">${v.c}/${v.c+v.w+v.s}</span></span></div>`).join('')}
+function drawReview(){nav('');stop();const {a,t}=rv;const R=a.responses||[];
+ const qs=t?t.qs:[];const byNo=Object.fromEntries(qs.map(q=>[q.no,q]));
+ const keep=r=>rvf==='all'||(rvf==='w'&&r.status==='wrong')||(rvf==='s'&&r.status==='skipped')||(rvf==='c'&&r.status==='correct')||(rvf==='f'&&r.markedForReview);
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(a.title)} · ${dshort(a.submittedAt)}</p>
  <div class="row" style="align-items:flex-end;gap:10px"><span class="big num">${a.score.toFixed(1)}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">/ ${a.max.toFixed(0)}</span></div>
- <div class="res"><div><b class="num">${a.correct}</b>Sahi</div><div><b class="num">${a.wrong}</b>Galat</div><div><b class="num">${a.skipped}</b>Chhode</div><div><b class="num">${acc}%</b>Accuracy</div><div><b class="num">${hms(a.timeSec)}</b>Time</div></div>
- <div class="row" style="margin-top:14px"><a class="btn" style="background:#fff;color:#1f4fd1;border-color:#fff" href="https://wa.me/?text=${encodeURIComponent(shareText(a))}" target="_blank" rel="noopener">WhatsApp par result bhejo</a></div></div></section>
- <div class="wrap"><div class="card"><h3>Is test ke subjects</h3>${bars(a.bySub,SUBJ)}</div>
- <div class="row" style="margin:16px 0 4px">${[['all','Sab'],['w','Galat'],['s','Chhode'],['c','Sahi']].map(([k,n])=>`<button class="btn s${rvf===k?' p':''}" data-act="rvf" data-v="${k}">${n}</button>`).join('')}</div>
- ${qs.length?qs.map((q,i)=>[q,i]).filter(([q,i])=>keep(q,i)).map(([q,i])=>{const v=a.ans[i];return `<article class="card"><div class="row" style="gap:6px;margin-bottom:8px"><span class="chip">${esc(SUBJ[q.sub])}</span><span class="chip">${esc(TN[q.type])}</span><span class="chip" style="color:${v==null?'var(--mut)':v===q.ans?'var(--ok)':'var(--bad)'}">${v==null?'Chhoda':v===q.ans?'Sahi':'Galat'}</span></div>
- <div class="stem"><b>Q${i+1}.</b> ${fmt(q.stem)}</div>${q.opts.map((o,k)=>`<div class="opt${k===q.ans?' ok':k===v?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===v?' <span class="mut small">(aapka jawab)</span>':''}</span></div>`).join('')}${q.exp?`<div class="exp">${esc(q.exp)}</div>`:''}</article>`}).join('')||'<p class="mut">Is filter mein kuch nahi.</p>':'<p class="card mut">Is test ki file ab nahi mili.</p>'}
- <div class="row" style="margin:20px 0 40px"><a class="btn p" href="./">← Home</a></div></div>`;
+ <div class="res"><div><b class="num">${a.correct}</b>Correct</div><div><b class="num">${a.wrong}</b>Wrong</div><div><b class="num">${a.skipped}</b>Unanswered</div><div><b class="num">${a.accuracy}%</b>Accuracy</div><div><b class="num">${hms(a.timeSec)}</b>Time taken</div></div></div></section>
+ <div class="wrap"><div id="savestate">${saveState()}</div>
+ <div class="card"><h3>Subject-wise</h3>${bars(a.bySubject,SUBJ)}</div>
+ <div class="card"><h3>Question type</h3>${bars(a.byType,TYPES)}</div>
+ <div class="row" style="margin:16px 0 4px">${[['all','All'],['w','Wrong'],['s','Unanswered'],['c','Correct'],['f','Marked']].map(([k,n])=>`<button class="btn s${rvf===k?' p':''}" data-act="rvf" data-v="${k}">${n}</button>`).join('')}</div>
+ ${t?'':'<div class="notice bad">The test file for this attempt is no longer in the repository, so only your responses are shown.</div>'}
+ ${R.filter(keep).map(r=>{const q=byNo[r.no];const sel=r.selected?LET.indexOf(r.selected):-1,cor=LET.indexOf(r.correctAnswer);
+  const col=r.status==='correct'?'var(--ok)':r.status==='wrong'?'var(--bad)':'var(--mut)';
+  return `<article class="card"><div class="row" style="gap:6px;margin-bottom:8px">${q?chips(q):''}<span class="chip" style="color:${col}">${r.status==='skipped'?'Unanswered':r.status==='correct'?'Correct':'Wrong'}</span><span class="chip">${hms(r.timeSpentSec)}</span></div>
+  ${q?`<div class="qtext"><p><b>Q${r.no}.</b></p>${qHtml(q)}</div>${q.options.map((o,k)=>`<div class="opt${k===cor?' ok':k===sel?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===sel?' <span class="mut small">(your answer)</span>':''}${k===cor?' <span class="small" style="color:var(--ok)">(correct answer)</span>':''}</span></div>`).join('')}${q.explanation?`<div class="exp"><b>Explanation:</b> ${esc(q.explanation)}</div>`:''}`:`<p><b>Q${r.no}</b> · Your answer: ${r.selected||'—'} · Correct answer: ${r.correctAnswer}</p>`}</article>`}).join('')||'<p class="mut">No questions in this filter.</p>'}
+ <div class="row" style="margin:20px 0 40px"><a class="btn p" href="#/">Back to tests</a><a class="btn" href="#/progress">Progress board</a>${t?`<a class="btn" href="#/test/${encodeURIComponent(a.file)}">Retake</a>`:''}</div></div>`;
  scrollTo(0,0);
 }
 
-// ---------- events ----------
-document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const act=b.dataset.act;
- if(act==='bg'){if(e.target===b)close();return}
+// ===== Progress board =====
+function agg(list,key){const o={};for(const a of list)for(const [k,v] of Object.entries(a[key]||{})){o[k]=o[k]||{c:0,w:0,s:0};o[k].c+=v.c||0;o[k].w+=v.w||0;o[k].s+=v.s||0}return o}
+async function vProgress(){nav('progress');
+ $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading progress…</p></div>`;
+ await Promise.all([loadSummary(true),loadTests().catch(()=>[])]);
+ const A=allAttempts().sort((a,b)=>a.submittedAt-b.submittedAt);
+ const fulls=A.filter(a=>a.kind==='full'),nf=new Set(fulls.map(a=>a.testId)).size;
+ const cor=A.reduce((s,a)=>s+a.correct,0),att=A.reduce((s,a)=>s+a.correct+a.wrong,0),qsum=A.reduce((s,a)=>s+a.total,0),tsum=A.reduce((s,a)=>s+a.timeSec,0);
+ const days={};A.forEach(a=>{const d=ymd(a.submittedAt);days[d]=(days[d]||0)+1});
+ let streak=0;{const d=new Date();if(!days[ymd(d)])d.setDate(d.getDate()-1);while(days[ymd(d)]){streak++;d.setDate(d.getDate()-1)}}
+ const last28=Array.from({length:28},(_,i)=>{const d=new Date();d.setDate(d.getDate()-27+i);return ymd(d)});
+ const per={};A.forEach(a=>{(per[a.testId]=per[a.testId]||[]).push(a)});
+ const rows=Object.values(per).map(l=>{const last=l[l.length-1];return {title:last.title,testId:last.testId,kind:last.kind,n:l.length,best:Math.max(...l.map(x=>x.score)),last:last.score,max:last.max,avg:l.reduce((s,x)=>s+x.score,0)/l.length,lastId:last.id,lastAt:last.submittedAt}}).sort((a,b)=>b.lastAt-a.lastAt);
+ const notTaken=(tests||[]).filter(t=>!per[t.id]);
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">Full-length mocks completed</p>
+ <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${nf}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of 100</span></div>
+ <div class="bub" aria-label="${nf} of 100 full mocks completed">${Array.from({length:100},(_,i)=>`<i class="${i<nf?'f':''}"></i>`).join('')}</div></div></section>
+ <div class="wrap"><div class="stats">
+  <div class="stat"><span class="mut small">Attempts</span><b class="num">${A.length}</b></div>
+  <div class="stat"><span class="mut small">Questions solved</span><b class="num">${qsum}</b></div>
+  <div class="stat"><span class="mut small">Accuracy</span><b class="num">${att?Math.round(cor/att*100)+'%':'–'}</b></div>
+  <div class="stat"><span class="mut small">Day streak</span><b class="num">${streak}</b></div>
+  <div class="stat"><span class="mut small">Time spent</span><b class="num">${tsum<3600?Math.round(tsum/60)+'m':Math.round(tsum/360)/10+'h'}</b></div>
+  <div class="stat"><span class="mut small">Tests pending</span><b class="num">${notTaken.length}</b></div></div>
+ ${pending.length?`<div class="notice bad">${pending.length} attempt(s) are stored on this device only and not yet saved to GitHub. ${token()?'<button class="btn s" data-act="sync">Retry saving</button>':'<a href="#/settings">Add an access token</a>.'}</div>`:''}
+ <div class="card"><h2>Last 4 weeks</h2><p class="mut small">Each square is a day; darker means more tests.</p><div class="days">${last28.map(d=>`<i class="${days[d]>1?'l2':days[d]?'l1':''}" title="${d}: ${days[d]||0} test(s)"></i>`).join('')}</div></div>
+ <div class="card"><h2>Full mock scores</h2>${fulls.length?`<div class="cols">${fulls.slice(-30).map(a=>`<div title="${esc(a.title)}"><span class="num">${a.score.toFixed(0)}</span><i style="height:${Math.round(Math.max(0,a.score/a.max)*100)}%"></i><span class="mut">${dshort(a.submittedAt).split(' ')[0]}</span></div>`).join('')}</div><p class="mut small">Marks after negative marking, out of ${fulls[fulls.length-1].max.toFixed(0)}.</p>`:'<p class="mut">Scores will appear after the first full mock.</p>'}</div>
+ <div class="card"><h2>Subject accuracy</h2><p class="mut small">Share of attempted questions answered correctly. Weakest first.</p>${bars(agg(A,'bySubject'),SUBJ)}</div>
+ <div class="card"><h2>Question type accuracy</h2>${bars(agg(A,'byType'),TYPES)}</div>
+ <div class="card"><h2>Every test</h2>${rows.length?`<div class="scroll"><table class="tb"><tr><th>Test</th><th>Attempts</th><th>Best</th><th class="hide-sm">Last</th><th class="hide-sm">Average</th><th></th></tr>${rows.map(r=>`<tr><td>${esc(r.title)}<br><span class="mut small">${r.kind==='full'?'Full mock':r.kind==='practice'?'Practice':'Sectional'} · ${dshort(r.lastAt)}</span></td><td class="num">${r.n}</td><td class="num">${r.best.toFixed(1)}</td><td class="num hide-sm">${r.last.toFixed(1)}</td><td class="num hide-sm">${r.avg.toFixed(1)}</td><td><a class="btn s" href="#/review/${encodeURIComponent(r.testId)}/${encodeURIComponent(r.lastId)}">Review</a></td></tr>`).join('')}</table></div>`:'<p class="mut">No attempts yet.</p>'}
+ ${notTaken.length?`<p class="small mut">Not attempted yet: ${notTaken.map(t=>`<a href="#/test/${encodeURIComponent(t.file)}">${esc(t.name)}</a>`).join(', ')}</p>`:''}</div>
+ <div class="card"><h2>All attempts</h2>${[...A].reverse().slice(0,50).map(a=>`<div class="tl"><span>${esc(a.title)}${a.attemptNo>1?` <span class="chip">Attempt ${a.attemptNo}</span>`:''}${a.unsaved?' <span class="chip" style="color:var(--bad)">not saved</span>':''}<br><span class="mut small">${new Date(a.submittedAt).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})} · ${a.correct} correct · ${a.wrong} wrong · ${a.skipped} unanswered · ${hms(a.timeSec)}</span></span><a class="btn s" href="#/review/${encodeURIComponent(a.testId)}/${encodeURIComponent(a.id)}"><span class="num">${a.score.toFixed(1)}</span>/${a.max.toFixed(0)}</a></div>`).join('')||'<p class="mut">No attempts yet.</p>'}</div>
+ </div>`;
+}
+
+// ===== Settings =====
+function vSettings(){nav('settings');
+ $('app').innerHTML=`<div class="wrap"><div class="card"><h2>Save attempts to GitHub</h2>
+ <p>Attempts are saved in the <b>${esc(CFG.owner)}/${esc(CFG.repo)}</b> repository. To allow this, each browser that takes tests needs a GitHub access token with write access to this repository only.</p>
+ <p class="small mut">Status: <b id="tstat">${token()?'A token is saved on this device.':'No token on this device.'}</b></p>
+ <label class="small mut" for="tok"><b>Access token</b></label>
+ <input id="tok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" style="margin:6px 0 10px">
+ <div class="row"><button class="btn p" data-act="saveTok">Save token</button><button class="btn" data-act="testTok">Check connection</button>${token()?'<button class="btn" data-act="delTok">Remove token</button>':''}</div>
+ <div id="tout"></div></div>
+ <details class="card"><summary><b>How to create the token</b></summary><ol>
+ <li>On GitHub, open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</b>.</li>
+ <li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick <b>${esc(CFG.repo)}</b>.</li>
+ <li>Under <b>Permissions → Repository permissions</b> set <b>Contents</b> to <b>Read and write</b>.</li>
+ <li>Set an expiry date, generate the token, and paste it above.</li></ol>
+ <p class="small mut">The token is stored only in this browser. Anyone who has it can change this repository, so do not post it publicly.</p></details></div>`;
+}
+
+// ===== Sheet =====
+function sheet(h){$('ov').innerHTML=`<div class="sheet" data-act="bg"><div role="dialog" aria-modal="true">${h}</div></div>`}
+function closeSheet(){$('ov').innerHTML=''}
+
+// ===== Events =====
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const act=b.dataset.act;
+ if(act==='bg'){if(e.target===b)closeSheet();return}
  switch(act){
   case 'begin':begin();break;
   case 'opt':live.ans[live.i]=+b.dataset.k;save();drawQ(1);break;
   case 'clr':delete live.ans[live.i];save();drawQ(1);break;
   case 'flg':live.flag[live.i]?delete live.flag[live.i]:live.flag[live.i]=1;save();drawQ(1);break;
-  case 'prv':live.i--;save();drawQ();break;
-  case 'nxt':if(live.i<cur.T.qs.length-1){live.i++;save();drawQ()}else askSub();break;
+  case 'prv':moveTo(live.i-1);break;
+  case 'nxt':if(live.i<cur.t.qs.length-1)moveTo(live.i+1);else askSub();break;
   case 'pal':palette();break;
-  case 'jump':close();live.i=+b.dataset.k;save();drawQ();break;
+  case 'jump':closeSheet();moveTo(+b.dataset.k);break;
   case 'askSub':askSub();break;
   case 'doSub':submit(false);break;
-  case 'close':close();break;
-  case 'review':openReview(b.dataset.id);break;
-  case 'rvf':rvf=b.dataset.v;vReview();break;
-  case 'exp':{const blob=new Blob([JSON.stringify({atts},null,1)],{type:'application/json'});const u=URL.createObjectURL(blob);const x=document.createElement('a');x.href=u;x.download='uppcs-backup-'+ymd(Date.now())+'.json';document.body.appendChild(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);break}
+  case 'close':closeSheet();break;
+  case 'rvf':rvf=b.dataset.v;drawReview();break;
+  case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();break;
+  case 'saveTok':{const v=$('tok').value.trim();if(!v)return toast('Paste a token first');LS.set('uppcs_token',v);$('tok').value='';toast('Token saved on this device');vSettings();sync();break}
+  case 'delTok':LS.del('uppcs_token');vSettings();break;
+  case 'testTok':{const o=$('tout');o.innerHTML='<p class="mut">Checking…</p>';try{const r=await gh('');const ok=r&&r.permissions&&r.permissions.push;o.innerHTML=`<div class="notice${ok?'':' bad'}">${!token()?'No token saved. Tests can be read, but attempts cannot be saved.':ok?'Connected. This browser can save attempts to '+esc(r.full_name)+'.':'The token can read the repository but cannot write to it. Set Contents to “Read and write”.'}</div>`}catch(err){o.innerHTML=`<div class="notice bad">${esc(err.message)}</div>`}break}
  }});
-document.addEventListener('change',async e=>{if(e.target.id!=='imp'||!e.target.files[0])return;
- try{const j=JSON.parse(await e.target.files[0].text());const have=new Set(atts.map(a=>a.id));(j.atts||[]).forEach(a=>{if(a&&a.id&&!have.has(a.id))atts.push(a)});LS.set('uppcs_atts',atts);toast('Backup restore ho gaya');vHome()}catch(err){toast('Ye backup file sahi nahi hai')}});
+addEventListener('keydown',e=>{if(!(cur&&cur.taking&&live)||$('ov').innerHTML)return;if(e.key==='ArrowRight'&&live.i<cur.t.qs.length-1)moveTo(live.i+1);else if(e.key==='ArrowLeft'&&live.i>0)moveTo(live.i-1)});
+addEventListener('visibilitychange',()=>{if(document.hidden&&live){account();save()}else if(!document.hidden&&live)live.enteredAt=Date.now()});
 
-// ---------- start ----------
-const t=new URLSearchParams(location.search).get('t');
-if(t)vStart(t);else vHome();
+route();sync();
 }
 </script>
 </body>
