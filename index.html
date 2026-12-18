@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UPPCS Mock Tests</title>
+<meta name="theme-color" content="#1f4fd1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fb,#0c101b);--card:light-dark(#fff,#151b2b);--ink:light-dark(#14161c,#e9ecf5);--mut:light-dark(#5b6275,#9aa3b8);--line:light-dark(#d9dfec,#283149);--blue:light-dark(#1f4fd1,#5b82ff);--pale:light-dark(#e6edfd,#1a2443);--acc:light-dark(#e2412b,#ff6b55);--ok:light-dark(#178a4b,#3ccf7e);--bad:light-dark(#d23a26,#ff6b55);--warn:light-dark(#b97800,#f2b33d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Hind,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}h2{font-size:22px}h3{font-size:18px}
+a{color:var(--blue)}
+.num{font-family:"Space Grotesk",Hind,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.a{background:var(--acc);border-color:var(--acc);color:#fff}.btn.s{min-height:36px;padding:4px 12px;font-size:15px}
+.btn:disabled{opacity:.45}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.mut{color:var(--mut)}.small{font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chip{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--pale);color:var(--blue);font-size:14px;font-weight:600}
+header.top{background:var(--blue);color:#fff;position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;min-height:54px}
+header.top a{color:#fff;text-decoration:none;font-weight:700;font-size:19px}
+.hero{background:var(--blue);color:#fff;padding:20px 0 28px}
+.hero .big{font-size:clamp(52px,14vw,84px);font-weight:700;line-height:1}
+.bub{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;margin-top:14px;max-width:620px}
+.bub i{aspect-ratio:1;border-radius:50%;border:1.5px solid #ffffff88}.bub i.f{background:#fff;border-color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-top:-14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.stat b{display:block;font-size:28px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.bar .t{height:12px;background:var(--pale);border-radius:99px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--blue)}
+.bar .t i.lo{background:var(--acc)}.bar .t i.mid{background:var(--warn)}
+.cols{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:1.5px solid var(--line);overflow-x:auto;padding-top:20px}
+.cols div{flex:0 0 30px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px}
+.cols div i{width:22px;background:var(--blue);border-radius:6px 6px 0 0}
+.tl{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}.tl:first-child{border-top:0}
+.tbar{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line)}
+.tbar .wrap{display:flex;align-items:center;gap:8px;min-height:58px}
+.tm{font-size:22px;font-weight:700;margin-inline:auto}.tm.low{color:var(--acc)}
+.stem p{margin:0 0 6px;white-space:pre-wrap}
+table.mt{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:16px}
+table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}table.mt th{background:var(--pale)}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;cursor:pointer;min-height:52px}
+.opt .o{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font-weight:700;color:var(--blue);font-size:15px}
+.opt.on{border-color:var(--blue);background:var(--pale)}.opt.on .o{background:var(--blue);color:#fff}
+.opt.ok{border-color:var(--ok)}.opt.ok .o{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.no{border-color:var(--bad)}.opt.no .o{background:var(--bad);border-color:var(--bad);color:#fff}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px}
+.pal button{height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer}
+.pal .a{background:var(--blue);color:#fff;border-color:var(--blue)}.pal .f{box-shadow:inset 0 0 0 3px var(--warn)}.pal .c{outline:3px solid var(--ink)}
+.sheet{position:fixed;inset:0;background:#0008;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{background:var(--bg);width:min(100%,640px);max-height:86vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px}
+@media(min-width:700px){.sheet{align-items:center}.sheet>div{border-radius:20px}}
+.exp{background:var(--pale);border-radius:12px;padding:10px 12px;margin-top:8px;white-space:pre-wrap;font-size:16px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px;margin-top:12px}
+.res div{background:#ffffff1f;border-radius:12px;padding:10px}.res b{display:block;font-size:26px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:99;max-width:90vw}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="hdr"><div class="wrap"><a href="./">UPPCS Mock</a></div></header>
+<main id="app"><div class="wrap"><p class="mut" style="padding:40px 0">Loading…</p></div></main>
+<div id="ov"></div><div id="toast"></div>
+<script>
+{
+const SUBJ={geo:'Geography',pol:'Polity & Governance',his:'History & Culture',env:'Environment & Ecology',sci:'Science & Technology',eco:'Economy',ca:'Current Affairs',sch:'Schemes & Social',up:'UP Special',ir:'International Relations',csat:'CSAT',mix:'General'};
+const TN={mcq:'Single answer',st:'Statements',ar:'Assertion–Reason',mt:'Match the following',ch:'Chronology'};
+const AROPT=['Both A and R are true and R is the correct explanation of A','Both A and R are true but R is not the correct explanation of A','A is true but R is false','A is false but R is true'];
+const LET='ABCD';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>{d=new Date(d);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const hms=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return (h?h+':'+pad(m):m)+':'+pad(s%60)};
+const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){toast('Could not save on this phone')}}};
+function toast(m){$('toast').innerHTML=`<div class="toast">${esc(m)}</div>`;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').innerHTML='',3200)}
+
+let atts=LS.get('uppcs_atts',[]),live=LS.get('uppcs_live',null),files=[],cur=null,rv=null,rvf='all',tick=null;
+
+// ---------- question file format ----------
+function subOf(s){s=(s||'').toLowerCase().trim();const al=[['geo','geo'],['भूगोल','geo'],['pol','pol'],['राज','pol'],['his','his'],['इति','his'],['env','env'],['पर्या','env'],['eco','eco'],['अर्थ','eco'],['sci','sci'],['s&t','sci'],['विज्ञान','sci'],['cur','ca'],['ca','ca'],['sch','sch'],['soc','sch'],['up','up'],['u.p','up'],['उत्तर','up'],['ir','ir'],['int','ir'],['csat','csat']];for(const [k,v] of al)if(s.startsWith(k))return v;return 'mix'}
+function detect(s){s=s.toLowerCase();if(/assertion|अभिकथन/.test(s))return 'ar';if(/list-i|list i|सूची|\|/.test(s))return 'mt';if(/chronolog|correct order|sequence|कालानुक्रम/.test(s))return 'ch';if(/statement|कथन/.test(s))return 'st';return 'mcq'}
+function typeOf(t){t=t.toLowerCase();return /^a/.test(t)?'ar':/^mcq|^single/.test(t)?'mcq':/^m/.test(t)?'mt':/^c/.test(t)?'ch':/^s/.test(t)?'st':''}
+const QRE=/^\s*(Q|प्र)\s*\.?\s*\d*\s*[:.)]/i;
+function parseTest(txt){
+ const lines=txt.replace(/^\uFEFF/,'').replace(/\r/g,'').split('\n');const meta={};const blocks=[];let b=null;
+ for(const l of lines){
+  if(QRE.test(l)){b=[l.replace(/^\s*(Q|प्र)\s*\.?\s*\d*\s*[:.)]\s*/i,'')];blocks.push(b);continue}
+  if(b){b.push(l);continue}
+  const m=l.match(/^\s*([A-Za-z]+)\s*:\s*(.*)$/);if(m)meta[m[1].toLowerCase()]=m[2].trim();
+ }
+ const qs=[],bad=[];
+ blocks.forEach((bl,bi)=>{
+  let stem=[],op=[],ans=-1,sub='',type='',exp=[],mode='s',m;
+  for(const l of bl){
+   if(mode==='e'){exp.push(l);continue}
+   if(m=l.match(/^\s*(Ans|Answer|उत्तर)\s*[:\-]\s*\(?([A-Da-d1-4])/i)){const c=m[2].toUpperCase();ans=/\d/.test(c)?+c-1:LET.indexOf(c);continue}
+   if(m=l.match(/^\s*(Sub|Subject|विषय)\s*:\s*(.*)$/i)){sub=subOf(m[2]);continue}
+   if(m=l.match(/^\s*Type\s*:\s*(.*)$/i)){type=typeOf(m[1]);continue}
+   if(m=l.match(/^\s*(Exp|Explanation|व्याख्या)\s*[:\-]\s*(.*)$/i)){mode='e';exp.push(m[2]);continue}
+   if(!l.includes('|')&&(m=l.match(/^\s*\(?([A-Da-d])\s*[).:]\s*(.*)$/))&&m[1].toUpperCase()===LET[op.length]){op.push(m[2].trim());mode='o';continue}
+   if(mode==='o'&&l.trim()){op[op.length-1]+=' '+l.trim();continue}
+   stem.push(l);
+  }
+  const st=stem.join('\n').trim();if(!st)return;
+  type=type||detect(st);if(type==='ar'&&op.length<4)op=AROPT.slice();
+  if(op.length!==4||ans<0){bad.push(bi+1);return}
+  qs.push({stem:st,opts:op,ans,sub:sub||subOf(meta.subject),type,exp:exp.join('\n').trim()});
+ });
+ return {meta,qs,bad};
+}
+function fmt(txt){
+ const lines=String(txt||'').split('\n');let h='',rows=[];
+ const flush=()=>{if(!rows.length)return;h+='<table class="mt">'+rows.map((r,i)=>{const tg=i===0&&/list|सूची/i.test(r.join(''))?'th':'td';return '<tr>'+r.map(c=>`<${tg}>${esc(c.trim())}</${tg}>`).join('')+'</tr>'}).join('')+'</table>';rows=[]};
+ for(const l of lines){if(l.includes('|')){rows.push(l.split('|'));continue}flush();if(l.trim())h+=`<p>${esc(l)}</p>`}
+ flush();return h;
+}
+
+// ---------- file list ----------
+function repoInfo(){const h=location.hostname;if(!h.endsWith('.github.io'))return null;const owner=h.split('.')[0];const seg=location.pathname.split('/').filter(Boolean);const repo=seg.length&&!/\.html?$/.test(seg[0])?seg[0]:h;return {owner,repo}}
+async function listFiles(){
+ const ri=repoInfo();
+ if(ri){try{const r=await fetch(`https://api.github.com/repos/${ri.owner}/${ri.repo}/contents/tests`,{cache:'no-store'});if(r.ok){const j=await r.json();const l=j.filter(x=>x.type==='file'&&/\.txt$/i.test(x.name)&&x.name!=='list.txt').map(x=>x.name);if(l.length)return l}}catch(e){}}
+ try{const r=await fetch('tests/list.txt',{cache:'no-store'});if(r.ok)return (await r.text()).split('\n').map(s=>s.trim()).filter(s=>s&&!s.startsWith('#'))}catch(e){}
+ return [];
+}
+function info(f){const n=f.replace(/\.txt$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const date=m?m[1]:'';const rest=(m?m[2]:n).replace(/[_-]+/g,' ').trim();
+ return {f,date,kind:/full|mock/i.test(n)?'full':'subject',name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()):'Test'}}
+const nice=s=>{if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{day:'numeric',month:'short',weekday:'short'})};
+async function loadFile(f){const r=await fetch('tests/'+encodeURIComponent(f),{cache:'no-cache'});if(!r.ok)throw new Error('File not found: '+f);return parseTest(await r.text())}
+
+// ---------- stats ----------
+function agg(key){const o={};for(const a of atts)for(const [k,v] of Object.entries(a[key]||{})){o[k]=o[k]||{c:0,w:0,s:0};o[k].c+=v.c;o[k].w+=v.w;o[k].s+=v.s}return o}
+function bars(o,names){const ks=Object.keys(o);if(!ks.length)return '<p class="mut">Test dene ke baad yahan dikhega.</p>';
+ return ks.map(k=>{const v=o[k],at=v.c+v.w;return {k,v,p:at?Math.round(v.c/at*100):0}}).sort((a,b)=>a.p-b.p).map(({k,v,p})=>`<div class="bar"><span>${esc(names[k]||k)}</span><span class="t"><i class="${p<50?'lo':p<70?'mid':''}" style="width:${p}%"></i></span><span class="num">${p}% <span class="mut small">${v.c}/${v.c+v.w+v.s}</span></span></div>`).join('')}
+function streak(){const days=new Set(atts.map(a=>ymd(a.submittedAt)));let n=0,d=new Date();if(!days.has(ymd(d)))d.setDate(d.getDate()-1);while(days.has(ymd(d))){n++;d.setDate(d.getDate()-1)}return n}
+const lastFor=f=>atts.filter(a=>a.file===f).sort((a,b)=>b.submittedAt-a.submittedAt)[0];
+
+// ---------- views ----------
+function stop(){clearInterval(tick);tick=null}
+function hdr(show){$('hdr').style.display=show?'':'none'}
+async function vHome(){
+ stop();hdr(1);
+ const fulls=atts.filter(a=>a.kind==='full').sort((a,b)=>a.submittedAt-b.submittedAt);
+ const nf=new Set(fulls.map(a=>a.file)).size;const tot=atts.reduce((s,a)=>s+a.correct+a.wrong,0),cor=atts.reduce((s,a)=>s+a.correct,0);
+ const best=fulls.reduce((m,a)=>Math.max(m,a.score),0);
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">UPPCS 2027 · Full mocks</p>
+ <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${nf}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of 100 done</span></div>
+ <div class="bub">${Array.from({length:100},(_,i)=>`<i class="${i<nf?'f':''}"></i>`).join('')}</div></div></section>
+ <div class="wrap"><div class="stats">
+  <div class="stat"><span class="mut small">Tests diye</span><b class="num">${atts.length}</b></div>
+  <div class="stat"><span class="mut small">Accuracy</span><b class="num">${tot?Math.round(cor/tot*100)+'%':'–'}</b></div>
+  <div class="stat"><span class="mut small">Day streak</span><b class="num">${streak()}</b></div>
+  <div class="stat"><span class="mut small">Best full mock</span><b class="num">${fulls.length?best.toFixed(1):'–'}</b></div></div>
+ ${live?`<div class="card" style="border-color:var(--acc)"><h3>Test chal raha hai</h3><div class="tl"><span>${esc(live.title)}<br><span class="mut small">${hms((live.startedAt+live.dur*60000-Date.now())/1000)} baaki</span></span><a class="btn a" href="?t=${encodeURIComponent(live.file)}">Resume</a></div></div>`:''}
+ <div class="card"><h2>Tests</h2><div id="flist"><p class="mut">Loading list…</p></div></div>
+ <div class="card"><h2>Full mock scores</h2>${fulls.length?`<div class="cols">${fulls.slice(-30).map((a,i)=>`<div title="${esc(a.title)}"><span class="num">${a.score.toFixed(0)}</span><i style="height:${Math.round(Math.max(0,a.score/a.max)*100)}%"></i><span class="mut">${i+1}</span></div>`).join('')}</div><p class="mut small">Negative marking ke baad marks.</p>`:'<p class="mut">Pehla full mock dene ke baad yahan graph aayega.</p>'}</div>
+ <div class="card"><h2>Subject accuracy</h2><p class="mut small">Attempt kiye sawalon mein. Sabse kamzor upar.</p>${bars(agg('bySub'),SUBJ)}</div>
+ <div class="card"><h2>Question type</h2>${bars(agg('byType'),TN)}</div>
+ <div class="card"><h2>Recent results</h2>${[...atts].sort((a,b)=>b.submittedAt-a.submittedAt).slice(0,10).map(a=>`<div class="tl"><span>${esc(a.title)}<br><span class="mut small">${new Date(a.submittedAt).toLocaleDateString('en-IN',{day:'numeric',month:'short'})} · ${a.correct}✓ ${a.wrong}✗ ${a.skipped} skip</span></span><button class="btn s" data-act="review" data-id="${esc(a.id)}"><span class="num">${a.score.toFixed(1)}</span>/${a.max.toFixed(0)}</button></div>`).join('')||'<p class="mut">Abhi koi nahi.</p>'}</div>
+ <details class="card"><summary><b>Backup</b></summary><p class="small mut">Saara record isi phone ke browser mein save hai. Browser ka data clear kiya to record chala jayega, isliye kabhi-kabhi backup le lo.</p>
+ <div class="row"><button class="btn s" data-act="exp">Backup download</button><label class="btn s">Backup restore<input type="file" accept=".json" id="imp" hidden></label></div></details></div>`;
+ try{files=await listFiles()}catch(e){files=[]}
+ const el=$('flist');if(!el)return;
+ const l=files.map(info).sort((a,b)=>b.f.localeCompare(a.f));
+ el.innerHTML=l.map(t=>{const ld=lastFor(t.f);return `<div class="tl"><span><b>${esc(t.name)}</b><br><span class="mut small">${t.date?nice(t.date)+' · ':''}${t.kind==='full'?'Full mock':'Subject test'}</span></span>${ld?`<button class="btn s" data-act="review" data-id="${esc(ld.id)}"><span class="num">${ld.score.toFixed(1)}</span>/${ld.max.toFixed(0)}</button>`:`<a class="btn p" href="?t=${encodeURIComponent(t.f)}">Start</a>`}</div>`}).join('')||'<p class="mut">Abhi koi test nahi mila. Repo ke <b>tests</b> folder mein .txt file daalo.</p>';
+}
+
+async function vStart(f){
+ stop();hdr(1);let T;
+ try{T=await loadFile(f)}catch(e){$('app').innerHTML=`<div class="wrap card"><h2>Test nahi mila</h2><p class="mut">${esc(e.message)}</p><a class="btn" href="./">← Home</a></div>`;return}
+ if(live&&live.file===f){return take(T,f)}
+ const n=T.qs.length,meta=T.meta,m=+meta.marks||200/150,neg=meta.negative!=null?+meta.negative:1/3,dur=+meta.time||Math.max(1,Math.round(n*0.8));
+ const title=meta.title||info(f).name,ld=lastFor(f);
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(title)}</h1><p style="opacity:.85;margin:8px 0 0">${n} questions · ${dur} minutes</p></div></section>
+ <div class="wrap"><div class="card"><p style="margin:0">Sahi: <b>+${m.toFixed(2)}</b> · Galat: <b>−${(m*neg).toFixed(2)}</b> · Chhoda: <b>0</b></p>
+ <p class="mut small">Timer chalta rahega chahe page band ho jaye. Wapas khologe to wahi se resume hoga. Time khatam hote hi test khud submit ho jayega.</p>
+ ${T.bad.length?`<p class="small" style="color:var(--bad)">${T.bad.length} sawal file mein adhoore the (options ya Ans missing), wo hata diye gaye.</p>`:''}
+ ${ld?`<p class="small">Ye test pehle diya ja chuka hai: <b class="num">${ld.score.toFixed(1)}</b>/${ld.max.toFixed(0)}</p>`:''}
+ <div class="row"><button class="btn p" data-act="begin"${n?'':' disabled'}>Test shuru karo</button><a class="btn" href="./">Baad mein</a></div></div></div>`;
+ cur={T,f,meta:{title,kind:meta.kind?(/full/i.test(meta.kind)?'full':'subject'):info(f).kind,m,neg,dur}};
+}
+function begin(){if(live&&live.file!==cur.f){toast('Pehle chal raha test poora karo');return}
+ live={file:cur.f,title:cur.meta.title,kind:cur.meta.kind,m:cur.meta.m,neg:cur.meta.neg,dur:cur.meta.dur,startedAt:Date.now(),ans:{},flag:{},i:0};LS.set('uppcs_live',live);take(cur.T,cur.f)}
+function take(T,f){cur={T,f};if(left()<=0)return submit(true);drawQ()}
+const left=()=>(live.startedAt+live.dur*60000-Date.now())/1000;
+function save(){LS.set('uppcs_live',live)}
+function drawQ(keep){stop();hdr(0);
+ const qs=cur.T.qs,i=Math.min(live.i,qs.length-1),q=qs[i],sel=live.ans[i];
+ $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm num"></span><button class="btn s a" data-act="askSub">Submit</button></div></div>
+ <div class="wrap"><article class="card"><div class="row" style="gap:6px;margin-bottom:10px"><span class="chip">${esc(SUBJ[q.sub])}</span><span class="chip">${esc(TN[q.type])}</span>${live.flag[i]?'<span class="chip" style="color:var(--warn)">Review</span>':''}</div>
+ <div class="stem"><b>Q${i+1}.</b> ${fmt(q.stem)}</div>
+ ${q.opts.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${esc(o)}</span></button>`).join('')}
+ <div class="row" style="margin-top:10px"><button class="btn s" data-act="clr"${sel==null?' disabled':''}>Answer hatao</button><button class="btn s" data-act="flg">${live.flag[i]?'Unmark':'Mark for review'}</button></div></article>
+ <div class="row" style="justify-content:space-between;margin-bottom:30px"><button class="btn" data-act="prv"${i?'':' disabled'}>← Pichhla</button><button class="btn p" data-act="nxt">${i<qs.length-1?'Agla →':'Submit karo'}</button></div></div>`;
+ const up=()=>{const s=left(),el=$('tm');if(!el)return;el.textContent=hms(s);el.classList.toggle('low',s<300);if(s<=0){stop();submit(true)}};up();tick=setInterval(up,1000);
+ if(!keep)scrollTo(0,0);
+}
+function sheet(h){$('ov').innerHTML=`<div class="sheet" data-act="bg"><div role="dialog" aria-modal="true">${h}</div></div>`}
+function close(){$('ov').innerHTML=''}
+function palette(){const n=cur.T.qs.length,na=Object.keys(live.ans).length;
+ sheet(`<div class="row" style="justify-content:space-between"><h3>Questions</h3><button class="btn s" data-act="close">Band karo</button></div><p class="mut small">${na} answered · ${n-na} baaki · ${Object.keys(live.flag).length} marked</p>
+ <div class="pal">${cur.T.qs.map((q,i)=>`<button class="${i in live.ans?'a ':''}${live.flag[i]?'f ':''}${i===live.i?'c':''}" data-act="jump" data-k="${i}">${i+1}</button>`).join('')}</div>`)}
+function askSub(){const n=cur.T.qs.length,na=Object.keys(live.ans).length;
+ sheet(`<h2>Submit karein?</h2><p>${na} answered, <b>${n-na} chhode</b>, ${Object.keys(live.flag).length} marked.<br><span class="mut">${hms(left())} abhi baaki hai.</span></p><div class="row"><button class="btn a" data-act="doSub">Submit</button><button class="btn" data-act="close">Aur time lo</button></div>`)}
+function submit(auto){close();stop();if(!live)return;const qs=cur.T.qs;
+ let c=0,w=0,s=0;const bySub={},byType={};const b=(o,k,x)=>{o[k]=o[k]||{c:0,w:0,s:0};o[k][x]++};
+ qs.forEach((q,i)=>{const v=live.ans[i];const x=v==null?'s':v===q.ans?'c':'w';x==='c'?c++:x==='w'?w++:s++;b(bySub,q.sub,x);b(byType,q.type,x)});
+ const now=Date.now();
+ const a={id:'a'+now.toString(36),file:live.file,title:live.title,kind:live.kind,submittedAt:now,timeSec:Math.min(live.dur*60,Math.round((now-live.startedAt)/1000)),ans:live.ans,correct:c,wrong:w,skipped:s,score:+(c*live.m-w*live.m*live.neg).toFixed(2),max:+(qs.length*live.m).toFixed(2),bySub,byType};
+ atts.push(a);LS.set('uppcs_atts',atts);live=null;try{localStorage.removeItem('uppcs_live')}catch(e){}
+ if(auto)toast('Time khatam. Test submit ho gaya.');
+ rv={a,qs};rvf='all';history.replaceState(null,'','./');vReview();
+}
+async function openReview(id){const a=atts.find(x=>x.id===id);if(!a)return;let qs=[];try{qs=(await loadFile(a.file)).qs}catch(e){}rv={a,qs};rvf='all';vReview()}
+function shareText(a){const sub=Object.entries(a.bySub||{}).map(([k,v])=>`${SUBJ[k]||k}: ${v.c}/${v.c+v.w+v.s}`).join('\n');return `📝 ${a.title}\nScore: ${a.score.toFixed(2)} / ${a.max.toFixed(0)}\n✓ ${a.correct}  ✗ ${a.wrong}  – ${a.skipped}\nTime: ${hms(a.timeSec)}\n\n${sub}`}
+function vReview(){stop();hdr(1);const {a,qs}=rv;const acc=a.correct+a.wrong?Math.round(a.correct/(a.correct+a.wrong)*100):0;
+ const keep=(q,i)=>{const v=a.ans[i];return rvf==='all'||(rvf==='w'&&v!=null&&v!==q.ans)||(rvf==='s'&&v==null)||(rvf==='c'&&v===q.ans)};
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(a.title)}</p>
+ <div class="row" style="align-items:flex-end;gap:10px"><span class="big num">${a.score.toFixed(1)}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">/ ${a.max.toFixed(0)}</span></div>
+ <div class="res"><div><b class="num">${a.correct}</b>Sahi</div><div><b class="num">${a.wrong}</b>Galat</div><div><b class="num">${a.skipped}</b>Chhode</div><div><b class="num">${acc}%</b>Accuracy</div><div><b class="num">${hms(a.timeSec)}</b>Time</div></div>
+ <div class="row" style="margin-top:14px"><a class="btn" style="background:#fff;color:#1f4fd1;border-color:#fff" href="https://wa.me/?text=${encodeURIComponent(shareText(a))}" target="_blank" rel="noopener">WhatsApp par result bhejo</a></div></div></section>
+ <div class="wrap"><div class="card"><h3>Is test ke subjects</h3>${bars(a.bySub,SUBJ)}</div>
+ <div class="row" style="margin:16px 0 4px">${[['all','Sab'],['w','Galat'],['s','Chhode'],['c','Sahi']].map(([k,n])=>`<button class="btn s${rvf===k?' p':''}" data-act="rvf" data-v="${k}">${n}</button>`).join('')}</div>
+ ${qs.length?qs.map((q,i)=>[q,i]).filter(([q,i])=>keep(q,i)).map(([q,i])=>{const v=a.ans[i];return `<article class="card"><div class="row" style="gap:6px;margin-bottom:8px"><span class="chip">${esc(SUBJ[q.sub])}</span><span class="chip">${esc(TN[q.type])}</span><span class="chip" style="color:${v==null?'var(--mut)':v===q.ans?'var(--ok)':'var(--bad)'}">${v==null?'Chhoda':v===q.ans?'Sahi':'Galat'}</span></div>
+ <div class="stem"><b>Q${i+1}.</b> ${fmt(q.stem)}</div>${q.opts.map((o,k)=>`<div class="opt${k===q.ans?' ok':k===v?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===v?' <span class="mut small">(aapka jawab)</span>':''}</span></div>`).join('')}${q.exp?`<div class="exp">${esc(q.exp)}</div>`:''}</article>`}).join('')||'<p class="mut">Is filter mein kuch nahi.</p>':'<p class="card mut">Is test ki file ab nahi mili.</p>'}
+ <div class="row" style="margin:20px 0 40px"><a class="btn p" href="./">← Home</a></div></div>`;
+ scrollTo(0,0);
+}
+
+// ---------- events ----------
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const act=b.dataset.act;
+ if(act==='bg'){if(e.target===b)close();return}
+ switch(act){
+  case 'begin':begin();break;
+  case 'opt':live.ans[live.i]=+b.dataset.k;save();drawQ(1);break;
+  case 'clr':delete live.ans[live.i];save();drawQ(1);break;
+  case 'flg':live.flag[live.i]?delete live.flag[live.i]:live.flag[live.i]=1;save();drawQ(1);break;
+  case 'prv':live.i--;save();drawQ();break;
+  case 'nxt':if(live.i<cur.T.qs.length-1){live.i++;save();drawQ()}else askSub();break;
+  case 'pal':palette();break;
+  case 'jump':close();live.i=+b.dataset.k;save();drawQ();break;
+  case 'askSub':askSub();break;
+  case 'doSub':submit(false);break;
+  case 'close':close();break;
+  case 'review':openReview(b.dataset.id);break;
+  case 'rvf':rvf=b.dataset.v;vReview();break;
+  case 'exp':{const blob=new Blob([JSON.stringify({atts},null,1)],{type:'application/json'});const u=URL.createObjectURL(blob);const x=document.createElement('a');x.href=u;x.download='uppcs-backup-'+ymd(Date.now())+'.json';document.body.appendChild(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);break}
+ }});
+document.addEventListener('change',async e=>{if(e.target.id!=='imp'||!e.target.files[0])return;
+ try{const j=JSON.parse(await e.target.files[0].text());const have=new Set(atts.map(a=>a.id));(j.atts||[]).forEach(a=>{if(a&&a.id&&!have.has(a.id))atts.push(a)});LS.set('uppcs_atts',atts);toast('Backup restore ho gaya');vHome()}catch(err){toast('Ye backup file sahi nahi hai')}});
+
+// ---------- start ----------
+const t=new URLSearchParams(location.search).get('t');
+if(t)vStart(t);else vHome();
+}
+</script>
+</body>
+</html>

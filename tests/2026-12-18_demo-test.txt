@@ -1,0 +1,123 @@
+Title: Demo Test – UPPCS format
+Kind: practice
+Time: 10
+
+Q: Consider the following statements regarding the Finance Commission of India:
+1. It is constituted under Article 280 of the Constitution.
+2. The qualifications of its members are determined by Parliament by law.
+3. Its recommendations are binding on the Union Government.
+Which of the statements given above is/are correct?
+A) 1 only
+B) 1 and 2 only
+C) 2 and 3 only
+D) 1, 2 and 3
+Ans: B
+Sub: Polity
+Exp: Art 280 provides for the Finance Commission. Parliament fixed the qualifications through the Finance Commission (Miscellaneous Provisions) Act, 1951. Its recommendations are advisory, not binding.
+
+Q: Given below are two statements:
+Assertion (A): Lichens are used as indicators of air pollution.
+Reason (R): Lichens are highly sensitive to sulphur dioxide.
+Select the correct answer using the code given below:
+Ans: A
+Sub: Environment
+Exp: Lichens do not survive in SO2-polluted air, so they indicate air quality. R explains A.
+
+Q: Match List-I with List-II and select the correct answer using the code given below:
+List-I (Battle) | List-II (Year)
+A. First Battle of Panipat | 1. 1556
+B. Battle of Khanwa | 2. 1539
+C. Battle of Chausa | 3. 1526
+D. Second Battle of Panipat | 4. 1527
+A) A-3, B-4, C-2, D-1
+B) A-4, B-3, C-2, D-1
+C) A-3, B-2, C-4, D-1
+D) A-1, B-4, C-2, D-3
+Ans: A
+Sub: History
+Exp: Panipat I 1526, Khanwa 1527, Chausa 1539, Panipat II 1556.
+
+Q: Arrange the following events in chronological order:
+1. Jallianwala Bagh massacre
+2. Partition of Bengal
+3. Lucknow Pact
+4. Arrival of the Simon Commission in India
+Select the correct answer using the code given below:
+A) 2, 3, 1, 4
+B) 3, 2, 1, 4
+C) 2, 1, 3, 4
+D) 1, 2, 3, 4
+Ans: A
+Sub: History
+Exp: Partition of Bengal 1905 → Lucknow Pact 1916 → Jallianwala Bagh 1919 → Simon Commission 1928.
+
+Q: Consider the following statements about the Ramsar Convention:
+1. It was signed in 1971 at Ramsar, Iran.
+2. India became a party to it in 1982.
+3. The Montreux Record lists wetland sites where changes in ecological character have occurred, are occurring or are likely to occur.
+Which of the statements given above is/are correct?
+A) 1 only
+B) 1 and 2 only
+C) 2 and 3 only
+D) 1, 2 and 3
+Ans: D
+Sub: Environment
+Exp: All three are correct. India acceded in February 1982.
+
+Q: Dudhwa National Park is located in which district of Uttar Pradesh?
+A) Bahraich
+B) Lakhimpur Kheri
+C) Pilibhit
+D) Shravasti
+Ans: B
+Sub: UP
+Exp: Dudhwa NP is in Lakhimpur Kheri, along the Indo-Nepal border. Katarniaghat WLS is in Bahraich.
+
+Q: Given below are two statements:
+Assertion (A): An increase in the repo rate generally helps to control inflation.
+Reason (R): An increase in the repo rate makes it costlier for commercial banks to borrow from the RBI.
+Select the correct answer using the code given below:
+Ans: A
+Sub: Economy
+Exp: Costlier borrowing for banks → higher lending rates → lower demand → lower inflation. R explains A.
+
+Q: Consider the following statements:
+1. The main constituents of LPG are butane and propane.
+2. The main constituent of CNG is methane.
+3. Biogas mainly consists of methane and carbon dioxide.
+Which of the statements given above is/are correct?
+A) 1 and 2 only
+B) 2 and 3 only
+C) 1 and 3 only
+D) 1, 2 and 3
+Ans: D
+Sub: Science
+Exp: All correct. Fuel composition has been asked 4 times in UPPCS 2021–2025.
+
+Q: Match List-I with List-II and select the correct answer using the code given below:
+List-I (Schedule) | List-II (Subject)
+A. Fourth Schedule | 1. Languages
+B. Seventh Schedule | 2. Anti-defection
+C. Eighth Schedule | 3. Allocation of seats in Rajya Sabha
+D. Tenth Schedule | 4. Union, State and Concurrent Lists
+A) A-3, B-4, C-1, D-2
+B) A-4, B-3, C-1, D-2
+C) A-3, B-4, C-2, D-1
+D) A-1, B-4, C-3, D-2
+Ans: A
+Sub: Polity
+Exp: 4th – Rajya Sabha seats; 7th – three Lists; 8th – languages; 10th – anti-defection (52nd Amendment, 1985).
+
+Q: Arrange the following committees on Panchayati Raj in chronological order:
+1. Ashok Mehta Committee
+2. L.M. Singhvi Committee
+3. Balwant Rai Mehta Committee
+4. G.V.K. Rao Committee
+Select the correct answer using the code given below:
+A) 3, 1, 4, 2
+B) 3, 4, 1, 2
+C) 1, 3, 4, 2
+D) 3, 1, 2, 4
+Ans: A
+Sub: Polity
+Exp: Balwant Rai Mehta 1957 → Ashok Mehta 1977 → G.V.K. Rao 1985 → L.M. Singhvi 1986.
