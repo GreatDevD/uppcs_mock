@@ -1,5 +1,5 @@
 {
-  "title": "Polity – Subject Test 01 (Day 1: Historical Background, Constituent Assembly, Sources, Preamble)",
+  "title": "Polity – Subject Test 01 (Historical Background, Constituent Assembly, Sources, Preamble)",
   "kind": "subject",
   "subject": "polity",
   "date": "2026-12-18",
@@ -18,9 +18,22 @@
         "It made the Governors of Bombay and Madras presidencies independent of the Governor-General of Bengal."
       ],
       "prompt": "Which of the statements given above is/are correct?",
-      "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "options": [
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
       "answer": "B",
-      "explanation": "The Act made Warren Hastings the first Governor-General of Bengal and provided for the Supreme Court at Calcutta (1774). Statement 3 is wrong: it made the Bombay and Madras Governors subordinate to the Governor-General of Bengal."
+      "explanation": "The Act made Warren Hastings the first Governor-General of Bengal and provided for the Supreme Court at Calcutta (1774). Statement 3 is wrong: it made the Bombay and Madras Governors subordinate to the Governor-General of Bengal.",
+      "question_hi": "रेग्युलेटिंग एक्ट, 1773 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "इसने बंगाल के गवर्नर को बंगाल का गवर्नर-जनरल पदनामित किया।",
+        "इसने कलकत्ता में एक सर्वोच्च न्यायालय की स्थापना का प्रावधान किया, जिसकी स्थापना 1774 में हुई।",
+        "इसने बंबई और मद्रास प्रेसीडेंसियों के गवर्नरों को बंगाल के गवर्नर-जनरल से स्वतंत्र कर दिया।"
+      ],
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "explanation_hi": "इस अधिनियम से वारेन हेस्टिंग्स बंगाल के पहले गवर्नर-जनरल बने और कलकत्ता में सर्वोच्च न्यायालय (1774) का प्रावधान हुआ। कथन 3 गलत है: इसने बंबई और मद्रास के गवर्नरों को बंगाल के गवर्नर-जनरल के अधीन कर दिया।"
     },
     {
       "no": 2,
@@ -33,9 +46,22 @@
         "It introduced open competition for civil services, which was implemented immediately."
       ],
       "prompt": "Which of the statements given above is/are correct?",
-      "options": ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
       "answer": "C",
-      "explanation": "Lord William Bentinck became the first Governor-General of India and the Company became a purely administrative body. Open competition was proposed in 1833 but negated by the Court of Directors; it was actually introduced by the Charter Act of 1853."
+      "explanation": "Lord William Bentinck became the first Governor-General of India and the Company became a purely administrative body. Open competition was proposed in 1833 but negated by the Court of Directors; it was actually introduced by the Charter Act of 1853.",
+      "question_hi": "चार्टर एक्ट, 1833 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "इसने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बना दिया।",
+        "इसने ईस्ट इंडिया कंपनी की एक व्यापारिक निकाय के रूप में गतिविधियों को समाप्त कर दिया।",
+        "इसने सिविल सेवाओं के लिए खुली प्रतियोगिता शुरू की, जिसे तत्काल लागू कर दिया गया।"
+      ],
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "explanation_hi": "लॉर्ड विलियम बेंटिंक भारत के पहले गवर्नर-जनरल बने और कंपनी पूर्णतः प्रशासनिक निकाय बन गई। खुली प्रतियोगिता का प्रस्ताव 1833 में आया, पर कोर्ट ऑफ डायरेक्टर्स के विरोध से लागू नहीं हुआ; यह वास्तव में चार्टर एक्ट, 1853 से शुरू हुई।"
     },
     {
       "no": 3,
@@ -48,9 +74,22 @@
         "The Assembly was elected on the basis of universal adult franchise."
       ],
       "prompt": "Which of the statements given above is/are correct?",
-      "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
       "answer": "A",
-      "explanation": "Under the Cabinet Mission Plan, provincial seats were filled by indirect election (proportional representation by STV) and princely state seats by nomination. There was no universal adult franchise; the Assembly was partly elected and partly nominated."
+      "explanation": "Under the Cabinet Mission Plan, provincial seats were filled by indirect election (proportional representation by STV) and princely state seats by nomination. There was no universal adult franchise; the Assembly was partly elected and partly nominated.",
+      "question_hi": "संविधान सभा की संरचना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "ब्रिटिश प्रांतों के सदस्यों का चुनाव प्रांतीय विधानसभाओं के सदस्यों द्वारा एकल संक्रमणीय मत के माध्यम से अप्रत्यक्ष रूप से हुआ।",
+        "देसी रियासतों के प्रतिनिधियों को उन रियासतों के प्रमुखों द्वारा मनोनीत किया जाना था।",
+        "संविधान सभा का चुनाव सार्वभौमिक वयस्क मताधिकार के आधार पर हुआ था।"
+      ],
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "explanation_hi": "कैबिनेट मिशन योजना के तहत प्रांतीय सीटें अप्रत्यक्ष चुनाव (एकल संक्रमणीय मत द्वारा आनुपातिक प्रतिनिधित्व) से और रियासतों की सीटें मनोनयन से भरी गईं। सार्वभौमिक वयस्क मताधिकार नहीं था; सभा आंशिक रूप से निर्वाचित और आंशिक रूप से मनोनीत थी।"
     },
     {
       "no": 4,
@@ -64,9 +103,23 @@
         "The Preamble is enforceable in a court of law."
       ],
       "prompt": "Which of the statements given above are correct?",
-      "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 2, 3 and 4"],
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
       "answer": "B",
-      "explanation": "Statements 1–3 are correct; Kesavananda Bharati (1973) reversed the Berubari view and LIC (1995) reaffirmed it. Statement 4 is wrong: the Preamble is non-justiciable and cannot be enforced in court."
+      "explanation": "Statements 1–3 are correct; Kesavananda Bharati (1973) reversed the Berubari view and LIC (1995) reaffirmed it. Statement 4 is wrong: the Preamble is non-justiciable and cannot be enforced in court.",
+      "question_hi": "भारतीय संविधान की उद्देशिका (प्रस्तावना) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द 42वें संशोधन अधिनियम, 1976 द्वारा जोड़े गए।",
+        "बेरुबारी यूनियन मामले (1960) में सर्वोच्च न्यायालय ने कहा कि उद्देशिका संविधान का भाग नहीं है।",
+        "एलआईसी ऑफ इंडिया मामले (1995) में सर्वोच्च न्यायालय ने कहा कि उद्देशिका संविधान का अभिन्न अंग है।",
+        "उद्देशिका न्यायालय में प्रवर्तनीय है।"
+      ],
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+      "explanation_hi": "कथन 1–3 सही हैं; केशवानंद भारती (1973) ने बेरुबारी का मत पलटा और एलआईसी (1995) ने इसकी पुष्टि की। कथन 4 गलत है: उद्देशिका गैर-न्यायोचित है, इसे न्यायालय में लागू नहीं कराया जा सकता।"
     },
     {
       "no": 5,
@@ -80,9 +133,23 @@
         "Judicial review — Britain"
       ],
       "prompt": "Which of the pairs given above are correctly matched?",
-      "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 3 and 4 only"],
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only"
+      ],
       "answer": "B",
-      "explanation": "Pairs 1–3 are correct. Judicial review is borrowed from the USA, not Britain; Britain gave parliamentary government, rule of law and the single citizenship model."
+      "explanation": "Pairs 1–3 are correct. Judicial review is borrowed from the USA, not Britain; Britain gave parliamentary government, rule of law and the single citizenship model.",
+      "question_hi": "भारतीय संविधान की विशेषताओं और उनके स्रोतों के निम्नलिखित युग्मों पर विचार कीजिए:",
+      "statements_hi": [
+        "मौलिक अधिकार — संयुक्त राज्य अमेरिका",
+        "सशक्त केंद्र वाला संघ और अवशिष्ट शक्तियाँ केंद्र के पास — कनाडा",
+        "विधि द्वारा स्थापित प्रक्रिया — जापान",
+        "न्यायिक पुनरावलोकन — ब्रिटेन"
+      ],
+      "prompt_hi": "उपर्युक्त युग्मों में से कौन-से सही सुमेलित हैं?",
+      "explanation_hi": "युग्म 1–3 सही हैं। न्यायिक पुनरावलोकन अमेरिका से लिया गया है, ब्रिटेन से नहीं; ब्रिटेन से संसदीय शासन, विधि का शासन और एकल नागरिकता ली गई।"
     },
     {
       "no": 6,
@@ -95,9 +162,22 @@
         "It was moved after the Muslim League had joined the deliberations of the Constituent Assembly."
       ],
       "prompt": "Which of the statements given above is/are correct?",
-      "options": ["1 and 2 only", "2 only", "1 and 3 only", "1, 2 and 3"],
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
       "answer": "A",
-      "explanation": "Nehru moved it on 13 December 1946 and it was adopted on 22 January 1947; its modified form became the Preamble. The Muslim League boycotted the Assembly, so statement 3 is wrong."
+      "explanation": "Nehru moved it on 13 December 1946 and it was adopted on 22 January 1947; its modified form became the Preamble. The Muslim League boycotted the Assembly, so statement 3 is wrong.",
+      "question_hi": "उद्देश्य प्रस्ताव के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "इसे जवाहरलाल नेहरू ने 13 दिसंबर 1946 को प्रस्तुत किया।",
+        "संविधान सभा ने इसे 22 जनवरी 1947 को स्वीकार किया।",
+        "इसे मुस्लिम लीग के संविधान सभा की कार्यवाही में शामिल होने के बाद प्रस्तुत किया गया।"
+      ],
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "explanation_hi": "नेहरू ने इसे 13 दिसंबर 1946 को प्रस्तुत किया और 22 जनवरी 1947 को यह स्वीकार हुआ; इसका संशोधित रूप ही उद्देशिका बना। मुस्लिम लीग ने सभा का बहिष्कार किया था, इसलिए कथन 3 गलत है।"
     },
     {
       "no": 7,
@@ -110,9 +190,22 @@
         "It introduced bicameralism in all eleven provinces."
       ],
       "prompt": "How many of the statements given above are correct?",
-      "options": ["Only one", "Only two", "All three", "None"],
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
       "answer": "B",
-      "explanation": "Statements 1 and 2 are correct; the federation failed because princely states did not join. Bicameralism was introduced in only 6 of the 11 provinces (e.g. Bengal, Bombay, Madras, Bihar, Assam, United Provinces)."
+      "explanation": "Statements 1 and 2 are correct; the federation failed because princely states did not join. Bicameralism was introduced in only 6 of the 11 provinces (e.g. Bengal, Bombay, Madras, Bihar, Assam, United Provinces).",
+      "question_hi": "भारत शासन अधिनियम, 1935 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements_hi": [
+        "इसने अखिल भारतीय संघ का प्रावधान किया, जो कभी अस्तित्व में नहीं आया।",
+        "इसने प्रांतों में द्वैध शासन समाप्त कर उसे केंद्र में लागू किया।",
+        "इसने सभी ग्यारह प्रांतों में द्विसदनीय व्यवस्था लागू की।"
+      ],
+      "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+      "explanation_hi": "कथन 1 और 2 सही हैं; रियासतों के शामिल न होने से संघ नहीं बन सका। द्विसदनीय व्यवस्था 11 में से केवल 6 प्रांतों (जैसे बंगाल, बंबई, मद्रास, बिहार, असम, संयुक्त प्रांत) में लागू हुई।"
     },
     {
       "no": 8,
@@ -126,9 +219,23 @@
         "Fundamental Rights"
       ],
       "prompt": "How many of the above came into force on 26 November 1949 itself?",
-      "options": ["Only one", "Only two", "Only three", "All four"],
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
       "answer": "C",
-      "explanation": "Under Article 394, provisions on citizenship, elections, provisional Parliament, temporary and transitional provisions and the short title came into force on 26 November 1949. Fundamental Rights came into force with the rest of the Constitution on 26 January 1950."
+      "explanation": "Under Article 394, provisions on citizenship, elections, provisional Parliament, temporary and transitional provisions and the short title came into force on 26 November 1949. Fundamental Rights came into force with the rest of the Constitution on 26 January 1950.",
+      "question_hi": "भारतीय संविधान के निम्नलिखित उपबंधों पर विचार कीजिए:",
+      "statements_hi": [
+        "नागरिकता",
+        "निर्वाचन",
+        "अस्थायी संसद",
+        "मौलिक अधिकार"
+      ],
+      "prompt_hi": "उपर्युक्त में से कितने उपबंध 26 नवंबर 1949 को ही लागू हो गए थे?",
+      "explanation_hi": "अनुच्छेद 394 के तहत नागरिकता, निर्वाचन, अस्थायी संसद, अस्थायी एवं संक्रमणकालीन उपबंध और संक्षिप्त नाम 26 नवंबर 1949 को लागू हुए। मौलिक अधिकार शेष संविधान के साथ 26 जनवरी 1950 को लागू हुए।"
     },
     {
       "no": 9,
@@ -142,9 +249,23 @@
         "It elected Dr. Rajendra Prasad as the first President of India on 24 January 1950."
       ],
       "prompt": "How many of the statements given above are correct?",
-      "options": ["Only one", "Only two", "Only three", "All four"],
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
       "answer": "D",
-      "explanation": "All four are correct. Besides framing the Constitution, the Assembly also acted as the first Parliament (Dominion Legislature) and performed these symbolic functions."
+      "explanation": "All four are correct. Besides framing the Constitution, the Assembly also acted as the first Parliament (Dominion Legislature) and performed these symbolic functions.",
+      "question_hi": "संविधान सभा द्वारा किए गए निम्नलिखित कार्यों पर विचार कीजिए:",
+      "statements_hi": [
+        "इसने मई 1949 में राष्ट्रमंडल में भारत की सदस्यता का अनुसमर्थन किया।",
+        "इसने 22 जुलाई 1947 को राष्ट्रीय ध्वज को अपनाया।",
+        "इसने 24 जनवरी 1950 को राष्ट्रगान और राष्ट्रगीत को अपनाया।",
+        "इसने 24 जनवरी 1950 को डॉ. राजेंद्र प्रसाद को भारत का पहला राष्ट्रपति चुना।"
+      ],
+      "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+      "explanation_hi": "चारों कथन सही हैं। संविधान निर्माण के साथ-साथ सभा ने पहली संसद (डोमिनियन विधायिका) के रूप में भी कार्य किया और ये प्रतीकात्मक कार्य भी किए।"
     },
     {
       "no": 10,
@@ -158,9 +279,23 @@
         "Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas — J.B. Kripalani"
       ],
       "prompt": "How many of the pairs given above are correctly matched?",
-      "options": ["Only one", "Only two", "Only three", "All four"],
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
       "answer": "C",
-      "explanation": "The Advisory Committee was headed by Sardar Patel; J.B. Kripalani headed only its Fundamental Rights Sub-Committee. The other three pairs are correct."
+      "explanation": "The Advisory Committee was headed by Sardar Patel; J.B. Kripalani headed only its Fundamental Rights Sub-Committee. The other three pairs are correct.",
+      "question_hi": "संविधान सभा की समितियों और उनके अध्यक्षों के निम्नलिखित युग्मों पर विचार कीजिए:",
+      "statements_hi": [
+        "संघ शक्ति समिति — जवाहरलाल नेहरू",
+        "प्रांतीय संविधान समिति — सरदार वल्लभभाई पटेल",
+        "संचालन समिति — डॉ. राजेंद्र प्रसाद",
+        "मौलिक अधिकार, अल्पसंख्यक एवं जनजातीय तथा अपवर्जित क्षेत्रों संबंधी परामर्श समिति — जे.बी. कृपलानी"
+      ],
+      "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+      "explanation_hi": "परामर्श समिति के अध्यक्ष सरदार पटेल थे; जे.बी. कृपलानी केवल इसकी मौलिक अधिकार उप-समिति के अध्यक्ष थे। शेष तीन युग्म सही हैं।"
     },
     {
       "no": 11,
@@ -169,7 +304,10 @@
       "assertion": "The Constituent Assembly was not a fully sovereign body at the time of its first meeting in December 1946.",
       "reason": "It was created on the proposal of the British Government (Cabinet Mission Plan) and had to work within the limits laid down by that plan.",
       "answer": "A",
-      "explanation": "The Assembly began under the Cabinet Mission's framework, which explains its limited status. It became fully sovereign only under the Indian Independence Act, 1947."
+      "explanation": "The Assembly began under the Cabinet Mission's framework, which explains its limited status. It became fully sovereign only under the Indian Independence Act, 1947.",
+      "assertion_hi": "दिसंबर 1946 में अपनी पहली बैठक के समय संविधान सभा पूर्णतः संप्रभु निकाय नहीं थी।",
+      "reason_hi": "इसका गठन ब्रिटिश सरकार के प्रस्ताव (कैबिनेट मिशन योजना) पर हुआ था और इसे उसी योजना की सीमाओं में कार्य करना था।",
+      "explanation_hi": "सभा ने कैबिनेट मिशन के ढाँचे में कार्य आरंभ किया, जो इसकी सीमित स्थिति को स्पष्ट करता है। यह भारतीय स्वतंत्रता अधिनियम, 1947 से ही पूर्ण संप्रभु बनी।"
     },
     {
       "no": 12,
@@ -178,7 +316,10 @@
       "assertion": "The Preamble can be amended under Article 368.",
       "reason": "The Preamble is a source of power to the legislature.",
       "answer": "C",
-      "explanation": "In Kesavananda Bharati (1973) the Court held the Preamble amendable (without touching the basic structure); it was amended once, in 1976. The Reason is false: the Preamble is neither a source of power nor a prohibition on legislative power."
+      "explanation": "In Kesavananda Bharati (1973) the Court held the Preamble amendable (without touching the basic structure); it was amended once, in 1976. The Reason is false: the Preamble is neither a source of power nor a prohibition on legislative power.",
+      "assertion_hi": "उद्देशिका में अनुच्छेद 368 के अंतर्गत संशोधन किया जा सकता है।",
+      "reason_hi": "उद्देशिका विधायिका की शक्ति का स्रोत है।",
+      "explanation_hi": "केशवानंद भारती (1973) में न्यायालय ने कहा कि मूल ढाँचे को छुए बिना उद्देशिका में संशोधन हो सकता है; 1976 में इसमें एक बार संशोधन हुआ। कारण गलत है: उद्देशिका न तो शक्ति का स्रोत है और न ही विधायी शक्ति पर प्रतिबंध।"
     },
     {
       "no": 13,
@@ -187,7 +328,10 @@
       "assertion": "Article 1 describes India as a 'Union of States' rather than a 'Federation of States'.",
       "reason": "The Indian federation is not the result of an agreement among the states, and no state has the right to secede from it.",
       "answer": "A",
-      "explanation": "Dr. Ambedkar explained that 'Union' was used precisely because the federation was not formed by agreement and is indestructible. So R correctly explains A."
+      "explanation": "Dr. Ambedkar explained that 'Union' was used precisely because the federation was not formed by agreement and is indestructible. So R correctly explains A.",
+      "assertion_hi": "अनुच्छेद 1 भारत को 'राज्यों का संघ' (Union of States) कहता है, न कि 'राज्यों का परिसंघ' (Federation of States)।",
+      "reason_hi": "भारतीय संघ राज्यों के बीच किसी समझौते का परिणाम नहीं है और किसी भी राज्य को इससे अलग होने का अधिकार नहीं है।",
+      "explanation_hi": "डॉ. आंबेडकर ने स्पष्ट किया कि 'Union' शब्द इसीलिए प्रयोग हुआ क्योंकि यह संघ समझौते से नहीं बना और अविनाशी है। अतः R, A की सही व्याख्या है।"
     },
     {
       "no": 14,
@@ -196,7 +340,10 @@
       "assertion": "The Constitution of India establishes a parliamentary form of government at both the Centre and the states.",
       "reason": "The Constitution of India provides for an integrated and independent judiciary.",
       "answer": "B",
-      "explanation": "Both are true features of the Constitution. But an integrated judiciary has nothing to do with why India chose a parliamentary (cabinet) system, so R does not explain A."
+      "explanation": "Both are true features of the Constitution. But an integrated judiciary has nothing to do with why India chose a parliamentary (cabinet) system, so R does not explain A.",
+      "assertion_hi": "भारतीय संविधान केंद्र और राज्यों दोनों में संसदीय शासन प्रणाली स्थापित करता है।",
+      "reason_hi": "भारतीय संविधान एकीकृत और स्वतंत्र न्यायपालिका का प्रावधान करता है।",
+      "explanation_hi": "दोनों संविधान की सही विशेषताएँ हैं। परंतु एकीकृत न्यायपालिका का इस बात से कोई संबंध नहीं कि भारत ने संसदीय (मंत्रिमंडलीय) प्रणाली क्यों चुनी, अतः R, A की व्याख्या नहीं करता।"
     },
     {
       "no": 15,
@@ -205,7 +352,10 @@
       "assertion": "The Simon Commission included two Indian members, which is why the Congress boycotted it.",
       "reason": "The Simon Commission recommended the abolition of dyarchy in the provinces.",
       "answer": "D",
-      "explanation": "The Simon Commission (1927) was an all-British, seven-member body; its lack of Indian members caused the boycott. Its 1930 report did recommend abolishing dyarchy and extending responsible government in the provinces."
+      "explanation": "The Simon Commission (1927) was an all-British, seven-member body; its lack of Indian members caused the boycott. Its 1930 report did recommend abolishing dyarchy and extending responsible government in the provinces.",
+      "assertion_hi": "साइमन कमीशन में दो भारतीय सदस्य थे, इसी कारण कांग्रेस ने इसका बहिष्कार किया।",
+      "reason_hi": "साइमन कमीशन ने प्रांतों में द्वैध शासन समाप्त करने की सिफारिश की।",
+      "explanation_hi": "साइमन कमीशन (1927) सात सदस्यीय, पूर्णतः ब्रिटिश निकाय था; भारतीय सदस्य न होने के कारण ही बहिष्कार हुआ। इसकी 1930 की रिपोर्ट ने प्रांतों में द्वैध शासन समाप्त कर उत्तरदायी सरकार के विस्तार की सिफारिश की।"
     },
     {
       "no": 16,
@@ -226,9 +376,30 @@
         "Open competition for civil services",
         "Right to discuss the budget"
       ],
-      "options": ["A-2, B-3, C-4, D-1", "A-3, B-4, C-2, D-1", "A-1, B-2, C-4, D-3", "A-3, B-2, C-4, D-1"],
+      "options": [
+        "A-2, B-3, C-4, D-1",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-4, D-3",
+        "A-3, B-2, C-4, D-1"
+      ],
       "answer": "D",
-      "explanation": "1853 introduced open competition; 1861 recognised Canning's portfolio system; 1892 allowed discussion of the budget; 1919 introduced bicameralism and direct elections at the Centre."
+      "explanation": "1853 introduced open competition; 1861 recognised Canning's portfolio system; 1892 allowed discussion of the budget; 1919 introduced bicameralism and direct elections at the Centre.",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading_hi": "सूची-I (अधिनियम)",
+      "listIIHeading_hi": "सूची-II (प्रावधान)",
+      "listI_hi": [
+        "चार्टर एक्ट, 1853",
+        "भारतीय परिषद अधिनियम, 1861",
+        "भारतीय परिषद अधिनियम, 1892",
+        "भारत शासन अधिनियम, 1919"
+      ],
+      "listII_hi": [
+        "केंद्र में द्विसदनीय व्यवस्था",
+        "विभागीय (पोर्टफोलियो) प्रणाली को मान्यता",
+        "सिविल सेवाओं के लिए खुली प्रतियोगिता",
+        "बजट पर चर्चा का अधिकार"
+      ],
+      "explanation_hi": "1853 – खुली प्रतियोगिता; 1861 – कैनिंग की विभागीय प्रणाली को मान्यता; 1892 – बजट पर चर्चा; 1919 – केंद्र में द्विसदनीय व्यवस्था और प्रत्यक्ष चुनाव।"
     },
     {
       "no": 17,
@@ -249,9 +420,30 @@
         "Authoritative text of the Constitution in Hindi",
         "Power of Parliament to amend the Constitution"
       ],
-      "options": ["A-2, B-3, C-4, D-1", "A-1, B-4, C-3, D-2", "A-2, B-4, C-3, D-1", "A-3, B-4, C-2, D-1"],
+      "options": [
+        "A-2, B-3, C-4, D-1",
+        "A-1, B-4, C-3, D-2",
+        "A-2, B-4, C-3, D-1",
+        "A-3, B-4, C-2, D-1"
+      ],
       "answer": "C",
-      "explanation": "Art 1 – name and territory; Art 368 – amendment; Art 394A (added by the 58th Amendment, 1987) – authoritative Hindi text; Art 395 – repeals."
+      "explanation": "Art 1 – name and territory; Art 368 – amendment; Art 394A (added by the 58th Amendment, 1987) – authoritative Hindi text; Art 395 – repeals.",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading_hi": "सूची-I (अनुच्छेद)",
+      "listIIHeading_hi": "सूची-II (विषय)",
+      "listI_hi": [
+        "अनुच्छेद 1",
+        "अनुच्छेद 368",
+        "अनुच्छेद 394क",
+        "अनुच्छेद 395"
+      ],
+      "listII_hi": [
+        "भारतीय स्वतंत्रता अधिनियम, 1947 और भारत शासन अधिनियम, 1935 का निरसन",
+        "संघ का नाम और राज्यक्षेत्र",
+        "संविधान का हिंदी में प्राधिकृत पाठ",
+        "संविधान में संशोधन की संसद की शक्ति"
+      ],
+      "explanation_hi": "अनुच्छेद 1 – नाम और राज्यक्षेत्र; अनुच्छेद 368 – संशोधन; अनुच्छेद 394क (58वाँ संशोधन, 1987) – हिंदी प्राधिकृत पाठ; अनुच्छेद 395 – निरसन।"
     },
     {
       "no": 18,
@@ -272,9 +464,30 @@
         "Decorated the pages of the original Constitution",
         "Constitutional Advisor to the Constituent Assembly"
       ],
-      "options": ["A-4, B-1, C-2, D-3", "A-2, B-4, C-1, D-3", "A-4, B-2, C-3, D-1", "A-4, B-2, C-1, D-3"],
+      "options": [
+        "A-4, B-1, C-2, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-4, B-2, C-3, D-1",
+        "A-4, B-2, C-1, D-3"
+      ],
       "answer": "D",
-      "explanation": "B.N. Rau was the Constitutional Advisor and S.N. Mukherjee the Chief Draftsman. Raizada calligraphed the English original, while Nand Lal Bose and artists of Shantiniketan illuminated its pages."
+      "explanation": "B.N. Rau was the Constitutional Advisor and S.N. Mukherjee the Chief Draftsman. Raizada calligraphed the English original, while Nand Lal Bose and artists of Shantiniketan illuminated its pages.",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading_hi": "सूची-I (व्यक्ति)",
+      "listIIHeading_hi": "सूची-II (संविधान निर्माण में भूमिका)",
+      "listI_hi": [
+        "बी.एन. राव",
+        "एस.एन. मुखर्जी",
+        "प्रेम बिहारी नारायण रायज़ादा",
+        "नंदलाल बोस"
+      ],
+      "listII_hi": [
+        "मूल अंग्रेज़ी संविधान को हाथ से लिखा (सुलेखन)",
+        "संविधान के मुख्य प्रारूपकार",
+        "मूल संविधान के पृष्ठों को सजाया",
+        "संविधान सभा के संवैधानिक सलाहकार"
+      ],
+      "explanation_hi": "बी.एन. राव संवैधानिक सलाहकार और एस.एन. मुखर्जी मुख्य प्रारूपकार थे। रायज़ादा ने अंग्रेज़ी मूल प्रति का सुलेखन किया, जबकि नंदलाल बोस और शांतिनिकेतन के कलाकारों ने इसके पृष्ठ सजाए।"
     },
     {
       "no": 19,
@@ -295,9 +508,30 @@
         "Disqualification on the ground of defection",
         "Administration of Scheduled Areas outside Assam, Meghalaya, Tripura and Mizoram"
       ],
-      "options": ["A-2, B-3, C-4, D-1", "A-2, B-4, C-3, D-1", "A-3, B-2, C-4, D-1", "A-1, B-3, C-4, D-2"],
+      "options": [
+        "A-2, B-3, C-4, D-1",
+        "A-2, B-4, C-3, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-1, B-3, C-4, D-2"
+      ],
       "answer": "A",
-      "explanation": "8th – 22 languages; 10th – anti-defection (52nd Amendment, 1985); 5th – Scheduled Areas in states other than the four north-eastern states covered by the 6th Schedule; 11th – 29 subjects of Panchayats."
+      "explanation": "8th – 22 languages; 10th – anti-defection (52nd Amendment, 1985); 5th – Scheduled Areas in states other than the four north-eastern states covered by the 6th Schedule; 11th – 29 subjects of Panchayats.",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading_hi": "सूची-I (अनुसूची)",
+      "listIIHeading_hi": "सूची-II (विषय)",
+      "listI_hi": [
+        "आठवीं अनुसूची",
+        "दसवीं अनुसूची",
+        "पाँचवीं अनुसूची",
+        "ग्यारहवीं अनुसूची"
+      ],
+      "listII_hi": [
+        "पंचायतों की शक्तियाँ और कार्य",
+        "संविधान द्वारा मान्य भाषाएँ",
+        "दल-बदल के आधार पर निरर्हता",
+        "असम, मेघालय, त्रिपुरा और मिज़ोरम से भिन्न राज्यों के अनुसूचित क्षेत्रों का प्रशासन"
+      ],
+      "explanation_hi": "8वीं – 22 भाषाएँ; 10वीं – दल-बदल विरोधी (52वाँ संशोधन, 1985); 5वीं – छठी अनुसूची वाले चार पूर्वोत्तर राज्यों के अलावा अन्य राज्यों के अनुसूचित क्षेत्र; 11वीं – पंचायतों के 29 विषय।"
     },
     {
       "no": 20,
@@ -310,9 +544,22 @@
         "Communal Award",
         "Nehru Report"
       ],
-      "options": ["2, 1, 4, 3", "1, 4, 2, 3", "1, 2, 3, 4", "1, 2, 4, 3"],
+      "options": [
+        "2, 1, 4, 3",
+        "1, 4, 2, 3",
+        "1, 2, 3, 4",
+        "1, 2, 4, 3"
+      ],
       "answer": "D",
-      "explanation": "Morley-Minto Reforms (1909) → August Declaration (20 August 1917) → Nehru Report (1928) → Communal Award (August 1932)."
+      "explanation": "Morley-Minto Reforms (1909) → August Declaration (20 August 1917) → Nehru Report (1928) → Communal Award (August 1932).",
+      "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+      "items_hi": [
+        "मॉर्ले-मिंटो सुधार",
+        "मॉन्टेग्यू की अगस्त घोषणा",
+        "सांप्रदायिक पंचाट",
+        "नेहरू रिपोर्ट"
+      ],
+      "explanation_hi": "मॉर्ले-मिंटो सुधार (1909) → अगस्त घोषणा (20 अगस्त 1917) → नेहरू रिपोर्ट (1928) → सांप्रदायिक पंचाट (अगस्त 1932)।"
     },
     {
       "no": 21,
@@ -325,9 +572,22 @@
         "Adoption of the national flag by the Constituent Assembly",
         "Adoption of the Objectives Resolution"
       ],
-      "options": ["4, 3, 2, 1", "2, 4, 3, 1", "4, 2, 3, 1", "4, 2, 1, 3"],
+      "options": [
+        "4, 3, 2, 1",
+        "2, 4, 3, 1",
+        "4, 2, 3, 1",
+        "4, 2, 1, 3"
+      ],
       "answer": "C",
-      "explanation": "Objectives Resolution adopted (22 January 1947) → Mountbatten Plan (3 June 1947) → national flag adopted (22 July 1947) → Drafting Committee set up (29 August 1947)."
+      "explanation": "Objectives Resolution adopted (22 January 1947) → Mountbatten Plan (3 June 1947) → national flag adopted (22 July 1947) → Drafting Committee set up (29 August 1947).",
+      "question_hi": "निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:",
+      "items_hi": [
+        "प्रारूप समिति का गठन",
+        "माउंटबेटन योजना की घोषणा",
+        "संविधान सभा द्वारा राष्ट्रीय ध्वज को अपनाना",
+        "उद्देश्य प्रस्ताव को स्वीकार करना"
+      ],
+      "explanation_hi": "उद्देश्य प्रस्ताव स्वीकृत (22 जनवरी 1947) → माउंटबेटन योजना (3 जून 1947) → राष्ट्रीय ध्वज अपनाया (22 जुलाई 1947) → प्रारूप समिति गठित (29 अगस्त 1947)।"
     },
     {
       "no": 22,
@@ -340,36 +600,71 @@
         "Wavell Plan",
         "Cripps Mission"
       ],
-      "options": ["2, 4, 3, 1", "4, 2, 3, 1", "2, 3, 4, 1", "2, 4, 1, 3"],
+      "options": [
+        "2, 4, 3, 1",
+        "4, 2, 3, 1",
+        "2, 3, 4, 1",
+        "2, 4, 1, 3"
+      ],
       "answer": "A",
-      "explanation": "August Offer (1940) → Cripps Mission (1942) → Wavell Plan and Simla Conference (1945) → Cabinet Mission (1946). The August Offer first conceded Indians' right to frame their own constitution."
+      "explanation": "August Offer (1940) → Cripps Mission (1942) → Wavell Plan and Simla Conference (1945) → Cabinet Mission (1946). The August Offer first conceded Indians' right to frame their own constitution.",
+      "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+      "items_hi": [
+        "कैबिनेट मिशन",
+        "अगस्त प्रस्ताव",
+        "वेवेल योजना",
+        "क्रिप्स मिशन"
+      ],
+      "explanation_hi": "अगस्त प्रस्ताव (1940) → क्रिप्स मिशन (1942) → वेवेल योजना और शिमला सम्मेलन (1945) → कैबिनेट मिशन (1946)। अगस्त प्रस्ताव ने पहली बार भारतीयों के अपना संविधान बनाने के अधिकार को स्वीकार किया।"
     },
     {
       "no": 23,
       "type": "mcq",
       "subject": "polity",
       "question": "Who described the Preamble of the Indian Constitution as the 'horoscope of our sovereign democratic republic'?",
-      "options": ["Ernest Barker", "K.M. Munshi", "Thakurdas Bhargava", "N.A. Palkhivala"],
+      "options": [
+        "Ernest Barker",
+        "K.M. Munshi",
+        "Thakurdas Bhargava",
+        "N.A. Palkhivala"
+      ],
       "answer": "B",
-      "explanation": "K.M. Munshi called it the 'horoscope'. Thakurdas Bhargava called it the 'soul' of the Constitution, Ernest Barker its 'key-note' and N.A. Palkhivala its 'identity card'."
+      "explanation": "K.M. Munshi called it the 'horoscope'. Thakurdas Bhargava called it the 'soul' of the Constitution, Ernest Barker its 'key-note' and N.A. Palkhivala its 'identity card'.",
+      "question_hi": "भारतीय संविधान की उद्देशिका को 'हमारे संप्रभु लोकतांत्रिक गणराज्य की जन्मकुंडली' किसने कहा?",
+      "explanation_hi": "के.एम. मुंशी ने इसे 'जन्मकुंडली' कहा। ठाकुरदास भार्गव ने इसे संविधान की 'आत्मा', अर्नेस्ट बार्कर ने 'मूल स्वर' (की-नोट) और एन.ए. पालकीवाला ने 'पहचान पत्र' कहा।"
     },
     {
       "no": 24,
       "type": "mcq",
       "subject": "polity",
       "question": "Who presided over the first meeting of the Constituent Assembly held on 9 December 1946?",
-      "options": ["Dr. Rajendra Prasad", "H.C. Mukherjee", "Frank Anthony", "Dr. Sachchidananda Sinha"],
+      "options": [
+        "Dr. Rajendra Prasad",
+        "H.C. Mukherjee",
+        "Frank Anthony",
+        "Dr. Sachchidananda Sinha"
+      ],
       "answer": "D",
-      "explanation": "Following the French practice, the oldest member, Dr. Sachchidananda Sinha, was the temporary President. Dr. Rajendra Prasad was elected President on 11 December 1946, and H.C. Mukherjee was Vice-President."
+      "explanation": "Following the French practice, the oldest member, Dr. Sachchidananda Sinha, was the temporary President. Dr. Rajendra Prasad was elected President on 11 December 1946, and H.C. Mukherjee was Vice-President.",
+      "question_hi": "9 दिसंबर 1946 को संविधान सभा की पहली बैठक की अध्यक्षता किसने की?",
+      "explanation_hi": "फ्रांसीसी परंपरा के अनुसार सबसे वरिष्ठ सदस्य डॉ. सच्चिदानंद सिन्हा अस्थायी अध्यक्ष बने। डॉ. राजेंद्र प्रसाद 11 दिसंबर 1946 को अध्यक्ष चुने गए और एच.सी. मुखर्जी उपाध्यक्ष थे।"
     },
     {
       "no": 25,
       "type": "mcq",
       "subject": "polity",
       "question": "Which one of the following was NOT a member of the Drafting Committee of the Constitution?",
-      "options": ["N. Gopalaswamy Ayyangar", "Alladi Krishnaswamy Ayyar", "Jawaharlal Nehru", "K.M. Munshi"],
+      "options": [
+        "N. Gopalaswamy Ayyangar",
+        "Alladi Krishnaswamy Ayyar",
+        "Jawaharlal Nehru",
+        "K.M. Munshi"
+      ],
       "answer": "C",
-      "explanation": "The seven-member Drafting Committee (chaired by Dr. B.R. Ambedkar) included Ayyangar, Ayyar, Munshi, Syed Mohammad Saadullah, N. Madhava Rau and T.T. Krishnamachari. Nehru headed the Union Powers and Union Constitution Committees instead."
+      "explanation": "The seven-member Drafting Committee (chaired by Dr. B.R. Ambedkar) included Ayyangar, Ayyar, Munshi, Syed Mohammad Saadullah, N. Madhava Rau and T.T. Krishnamachari. Nehru headed the Union Powers and Union Constitution Committees instead.",
+      "question_hi": "निम्नलिखित में से कौन संविधान की प्रारूप समिति का सदस्य नहीं था?",
+      "explanation_hi": "सात सदस्यीय प्रारूप समिति (अध्यक्ष डॉ. बी.आर. आंबेडकर) में अय्यंगार, अय्यर, मुंशी, सैयद मोहम्मद सादुल्ला, एन. माधव राव और टी.टी. कृष्णमाचारी थे। नेहरू संघ शक्ति समिति और संघ संविधान समिति के अध्यक्ष थे।"
     }
-  ]
+  ],
+  "id": "2026-12-18_subject-polity-01"
 }
