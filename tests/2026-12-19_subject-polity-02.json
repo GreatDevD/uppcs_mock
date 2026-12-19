@@ -1,0 +1,666 @@
+{
+  "id": "2026-12-19_subject-polity-02",
+  "title": "Polity – Subject Test 02 (Union & its Territory, Reorganisation of States, Citizenship)",
+  "kind": "subject",
+  "subject": "polity",
+  "date": "2026-12-19",
+  "durationMinutes": 20,
+  "marksPerQuestion": 1.3333,
+  "negativeFraction": 0.3333,
+  "questions": [
+    {
+      "no": 1,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding Article 3 of the Constitution of India:",
+      "question_hi": "भारतीय संविधान के अनुच्छेद 3 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "A bill to form a new state can be introduced in Parliament only on the recommendation of the President.",
+        "The President must refer such a bill to the state legislature concerned, and its views are binding on Parliament.",
+        "A law made under Article 3 is not deemed to be an amendment of the Constitution under Article 368."
+      ],
+      "statements_hi": [
+        "नए राज्य के गठन संबंधी विधेयक संसद में केवल राष्ट्रपति की सिफारिश पर ही पेश किया जा सकता है।",
+        "राष्ट्रपति को ऐसा विधेयक संबंधित राज्य विधानमंडल को भेजना होता है और उसके विचार संसद पर बाध्यकारी होते हैं।",
+        "अनुच्छेद 3 के अंतर्गत बनाई गई विधि को अनुच्छेद 368 के अंतर्गत संविधान संशोधन नहीं माना जाता।"
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "1 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "B",
+      "explanation": "Statements 1 and 3 are correct; such laws need only a simple majority (Article 4). Statement 2 is wrong: the state legislature's views are not binding on Parliament, which can act even if the views are not received in time.",
+      "explanation_hi": "कथन 1 और 3 सही हैं; ऐसी विधियाँ साधारण बहुमत से पारित होती हैं (अनुच्छेद 4)। कथन 2 गलत है: राज्य विधानमंडल के विचार संसद पर बाध्यकारी नहीं हैं, और समय पर विचार न मिलने पर भी संसद आगे बढ़ सकती है।"
+    },
+    {
+      "no": 2,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Union and its territory:",
+      "question_hi": "संघ और उसके राज्यक्षेत्र के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "Article 2 empowers Parliament to admit into the Union, or establish, new states that are not part of the Union of India.",
+        "Parliament can cede a part of Indian territory to a foreign country by an ordinary law made under Article 3.",
+        "The territory of India includes the states, the union territories and any territories that may be acquired."
+      ],
+      "statements_hi": [
+        "अनुच्छेद 2 संसद को ऐसे नए राज्यों को संघ में शामिल करने या स्थापित करने की शक्ति देता है जो भारत संघ का भाग नहीं हैं।",
+        "संसद अनुच्छेद 3 के अंतर्गत बनाई गई साधारण विधि द्वारा भारतीय राज्यक्षेत्र का कोई भाग किसी विदेशी राष्ट्र को सौंप सकती है।",
+        "भारत के राज्यक्षेत्र में राज्य, संघ राज्यक्षेत्र और अर्जित किए जाने वाले अन्य राज्यक्षेत्र शामिल हैं।"
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "C",
+      "explanation": "Statements 1 and 3 are correct (Article 1(3) defines the territory of India). In the Berubari reference (1960) the Supreme Court held that ceding territory needs a constitutional amendment under Article 368, so statement 2 is wrong.",
+      "explanation_hi": "कथन 1 और 3 सही हैं (अनुच्छेद 1(3) भारत के राज्यक्षेत्र को परिभाषित करता है)। बेरुबारी संदर्भ (1960) में सर्वोच्च न्यायालय ने कहा कि राज्यक्षेत्र सौंपने के लिए अनुच्छेद 368 के तहत संविधान संशोधन आवश्यक है, इसलिए कथन 2 गलत है।"
+    },
+    {
+      "no": 3,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding citizenship by birth under the Citizenship Act, 1955:",
+      "question_hi": "नागरिकता अधिनियम, 1955 के अंतर्गत जन्म द्वारा नागरिकता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "A person born in India on or after 1 July 1987 but before 3 December 2004 is a citizen if either parent was a citizen of India at the time of birth.",
+        "A person born in India on or after 3 December 2004 is a citizen by birth only if both parents are Indian citizens, or one parent is a citizen and the other is not an illegal migrant.",
+        "Children born in India to foreign diplomats posted in India acquire Indian citizenship by birth."
+      ],
+      "statements_hi": [
+        "1 जुलाई 1987 को या उसके बाद, परंतु 3 दिसंबर 2004 से पहले भारत में जन्मा व्यक्ति नागरिक है, यदि जन्म के समय माता-पिता में से कोई एक भारत का नागरिक था।",
+        "3 दिसंबर 2004 को या उसके बाद भारत में जन्मा व्यक्ति जन्म से तभी नागरिक है जब माता-पिता दोनों भारतीय नागरिक हों, या एक नागरिक हो और दूसरा अवैध प्रवासी न हो।",
+        "भारत में तैनात विदेशी राजनयिकों के भारत में जन्मे बच्चे जन्म द्वारा भारतीय नागरिकता प्राप्त कर लेते हैं।"
+      ],
+      "prompt": "Which of the statements given above is/are correct?",
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Statements 1 and 2 reflect the 1986 and 2003 amendments. Children of foreign diplomats and of enemy aliens cannot acquire citizenship by birth, so statement 3 is wrong.",
+      "explanation_hi": "कथन 1 और 2 क्रमशः 1986 और 2003 के संशोधनों को दर्शाते हैं। विदेशी राजनयिकों और शत्रु विदेशियों के बच्चे जन्म द्वारा नागरिकता प्राप्त नहीं कर सकते, इसलिए कथन 3 गलत है।"
+    },
+    {
+      "no": 4,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Citizenship (Amendment) Act, 2019:",
+      "question_hi": "नागरिकता (संशोधन) अधिनियम, 2019 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "It covers Hindus, Sikhs, Buddhists, Jains, Parsis and Christians from Afghanistan, Bangladesh and Pakistan.",
+        "The cut-off date for entry into India under it is 31 December 2014.",
+        "For these persons, it reduced the residence requirement for naturalisation from 11 years to 5 years.",
+        "It applies to the tribal areas of Assam, Meghalaya, Mizoram and Tripura included in the Sixth Schedule."
+      ],
+      "statements_hi": [
+        "यह अफगानिस्तान, बांग्लादेश और पाकिस्तान के हिंदू, सिख, बौद्ध, जैन, पारसी और ईसाई समुदायों पर लागू होता है।",
+        "इसके अंतर्गत भारत में प्रवेश की अंतिम तिथि 31 दिसंबर 2014 है।",
+        "इन व्यक्तियों के लिए इसने देशीकरण हेतु निवास की अवधि 11 वर्ष से घटाकर 5 वर्ष कर दी।",
+        "यह असम, मेघालय, मिज़ोरम और त्रिपुरा के छठी अनुसूची में शामिल जनजातीय क्षेत्रों पर लागू होता है।"
+      ],
+      "prompt": "Which of the statements given above are correct?",
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+      "options": [
+        "1 and 2 only",
+        "2 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2 and 3 only"
+      ],
+      "answer": "D",
+      "explanation": "Statements 1–3 are correct; its rules were notified in March 2024. Sixth Schedule tribal areas and Inner Line Permit areas are exempted, so statement 4 is wrong.",
+      "explanation_hi": "कथन 1–3 सही हैं; इसके नियम मार्च 2024 में अधिसूचित हुए। छठी अनुसूची के जनजातीय क्षेत्र और इनर लाइन परमिट वाले क्षेत्र इससे बाहर हैं, इसलिए कथन 4 गलत है।"
+    },
+    {
+      "no": 5,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the Overseas Citizenship of India (OCI):",
+      "question_hi": "भारत की प्रवासी नागरिकता (OCI) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "An OCI cardholder is not a citizen of India.",
+        "OCI cardholders have the right to vote in Lok Sabha elections.",
+        "The Person of Indian Origin (PIO) card scheme was merged with OCI in 2015.",
+        "A person who, or whose parents or grandparents, have been a citizen of Pakistan or Bangladesh is not eligible for OCI."
+      ],
+      "statements_hi": [
+        "OCI कार्डधारक भारत का नागरिक नहीं होता।",
+        "OCI कार्डधारकों को लोकसभा चुनावों में मतदान का अधिकार है।",
+        "भारतीय मूल के व्यक्ति (PIO) कार्ड योजना का 2015 में OCI में विलय कर दिया गया।",
+        "जो व्यक्ति स्वयं, या जिसके माता-पिता या दादा-दादी, पाकिस्तान या बांग्लादेश के नागरिक रहे हों, वह OCI के लिए पात्र नहीं है।"
+      ],
+      "prompt": "Which of the statements given above are correct?",
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+      "options": [
+        "1, 3 and 4 only",
+        "1 and 3 only",
+        "2 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "A",
+      "explanation": "OCI is a lifelong visa-like status, not citizenship. OCI cardholders cannot vote, contest elections or hold constitutional posts, so statement 2 is wrong.",
+      "explanation_hi": "OCI आजीवन वीज़ा जैसी स्थिति है, नागरिकता नहीं। OCI कार्डधारक न मतदान कर सकते हैं, न चुनाव लड़ सकते हैं, न संवैधानिक पद धारण कर सकते हैं, इसलिए कथन 2 गलत है।"
+    },
+    {
+      "no": 6,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding the States Reorganisation Commission (Fazl Ali Commission):",
+      "question_hi": "राज्य पुनर्गठन आयोग (फज़ल अली आयोग) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "It was appointed in December 1953.",
+        "Its other two members were K.M. Panikkar and H.N. Kunzru.",
+        "It rejected the theory of 'one language, one state'.",
+        "It recommended abolishing the four-fold classification of states into Part A, B, C and D."
+      ],
+      "statements_hi": [
+        "इसका गठन दिसंबर 1953 में किया गया।",
+        "इसके अन्य दो सदस्य के.एम. पणिक्कर और एच.एन. कुंज़रू थे।",
+        "इसने 'एक भाषा, एक राज्य' के सिद्धांत को अस्वीकार किया।",
+        "इसने राज्यों के भाग क, ख, ग और घ के चतुर्विध वर्गीकरण को समाप्त करने की सिफारिश की।"
+      ],
+      "prompt": "Which of the statements given above are correct?",
+      "prompt_hi": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "answer": "D",
+      "explanation": "All four are correct. Its 1955 report accepted language as a broad basis but stressed national unity; it led to the States Reorganisation Act and the 7th Amendment, 1956 (14 states and 6 UTs).",
+      "explanation_hi": "चारों कथन सही हैं। इसकी 1955 की रिपोर्ट ने भाषा को व्यापक आधार माना पर राष्ट्रीय एकता पर बल दिया; इसके आधार पर राज्य पुनर्गठन अधिनियम और 7वाँ संशोधन, 1956 आया (14 राज्य और 6 संघ राज्यक्षेत्र)।"
+    },
+    {
+      "no": 7,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following Articles of the Constitution of India:",
+      "question_hi": "भारतीय संविधान के निम्नलिखित अनुच्छेदों पर विचार कीजिए:",
+      "statements": [
+        "Article 15",
+        "Article 19",
+        "Article 21",
+        "Article 29"
+      ],
+      "statements_hi": [
+        "अनुच्छेद 15",
+        "अनुच्छेद 19",
+        "अनुच्छेद 21",
+        "अनुच्छेद 29"
+      ],
+      "prompt": "How many of the above confer Fundamental Rights available only to citizens of India?",
+      "prompt_hi": "उपर्युक्त में से कितने अनुच्छेद केवल भारत के नागरिकों को उपलब्ध मौलिक अधिकार प्रदान करते हैं?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "C",
+      "explanation": "Articles 15, 16, 19, 29 and 30 are available only to citizens. Article 21 (life and personal liberty) is available to citizens and foreigners alike.",
+      "explanation_hi": "अनुच्छेद 15, 16, 19, 29 और 30 केवल नागरिकों को उपलब्ध हैं। अनुच्छेद 21 (प्राण और दैहिक स्वतंत्रता) नागरिकों और विदेशियों दोनों को उपलब्ध है।"
+    },
+    {
+      "no": 8,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding loss of Indian citizenship under the Citizenship Act, 1955:",
+      "question_hi": "नागरिकता अधिनियम, 1955 के अंतर्गत भारतीय नागरिकता की समाप्ति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "A citizen of full age and capacity can renounce citizenship by making a declaration.",
+        "Citizenship is terminated when a citizen voluntarily acquires the citizenship of another country.",
+        "Deprivation of citizenship is ordered by the Supreme Court on a petition by the Election Commission."
+      ],
+      "statements_hi": [
+        "पूर्ण आयु और क्षमता वाला नागरिक घोषणा करके नागरिकता का त्याग कर सकता है।",
+        "जब कोई नागरिक स्वेच्छा से किसी अन्य देश की नागरिकता प्राप्त कर लेता है तो उसकी नागरिकता समाप्त हो जाती है।",
+        "नागरिकता से वंचित करने का आदेश निर्वाचन आयोग की याचिका पर सर्वोच्च न्यायालय देता है।"
+      ],
+      "prompt": "How many of the statements given above are correct?",
+      "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "answer": "B",
+      "explanation": "Renunciation and termination are correct. Deprivation is ordered by the Central Government (e.g. citizenship obtained by fraud, disloyalty to the Constitution), not by the Supreme Court.",
+      "explanation_hi": "त्याग और समाप्ति सही हैं। नागरिकता से वंचित करने का आदेश केंद्र सरकार देती है (जैसे धोखे से प्राप्त नागरिकता, संविधान के प्रति अनिष्ठा), सर्वोच्च न्यायालय नहीं।"
+    },
+    {
+      "no": 9,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following statements regarding citizenship in India:",
+      "question_hi": "भारत में नागरिकता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+      "statements": [
+        "The Constitution of India provides for single citizenship.",
+        "The USA has dual citizenship, of the federation and of the state.",
+        "A State Legislature can prescribe residence within the state as a condition for public employment in that state.",
+        "The rights under Article 19 are available to foreigners as well."
+      ],
+      "statements_hi": [
+        "भारतीय संविधान एकल नागरिकता का प्रावधान करता है।",
+        "अमेरिका में संघ और राज्य की दोहरी नागरिकता है।",
+        "राज्य विधानमंडल उस राज्य में सार्वजनिक नियोजन के लिए राज्य में निवास की शर्त निर्धारित कर सकता है।",
+        "अनुच्छेद 19 के अधिकार विदेशियों को भी उपलब्ध हैं।"
+      ],
+      "prompt": "How many of the statements given above are correct?",
+      "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "B",
+      "explanation": "Statements 1 and 2 are correct. Under Article 16(3) only Parliament, not a state legislature, can prescribe residence as a condition; Article 19 rights are for citizens only.",
+      "explanation_hi": "कथन 1 और 2 सही हैं। अनुच्छेद 16(3) के तहत केवल संसद, न कि राज्य विधानमंडल, निवास की शर्त निर्धारित कर सकती है; अनुच्छेद 19 के अधिकार केवल नागरिकों के लिए हैं।"
+    },
+    {
+      "no": 10,
+      "type": "statements",
+      "subject": "polity",
+      "question": "Consider the following pairs of states and the year in which they attained statehood:",
+      "question_hi": "राज्यों और उन्हें राज्य का दर्जा मिलने के वर्ष के निम्नलिखित युग्मों पर विचार कीजिए:",
+      "statements": [
+        "Nagaland — 1963",
+        "Sikkim — 1975",
+        "Goa — 1987",
+        "Arunachal Pradesh — 1972"
+      ],
+      "statements_hi": [
+        "नागालैंड — 1963",
+        "सिक्किम — 1975",
+        "गोवा — 1987",
+        "अरुणाचल प्रदेश — 1972"
+      ],
+      "prompt": "How many of the pairs given above are correctly matched?",
+      "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": "C",
+      "explanation": "The first three are correct. Arunachal Pradesh became a union territory in 1972 and a full state only in 1987.",
+      "explanation_hi": "पहले तीन युग्म सही हैं। अरुणाचल प्रदेश 1972 में संघ राज्यक्षेत्र बना और 1987 में पूर्ण राज्य बना।"
+    },
+    {
+      "no": 11,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "Parliament can reduce the area of a state without the consent of that state.",
+      "assertion_hi": "संसद किसी राज्य की सहमति के बिना उसका क्षेत्रफल घटा सकती है।",
+      "reason": "The views of the state legislature on a reorganisation bill under Article 3 are not binding on Parliament.",
+      "reason_hi": "अनुच्छेद 3 के अंतर्गत पुनर्गठन विधेयक पर राज्य विधानमंडल के विचार संसद पर बाध्यकारी नहीं हैं।",
+      "answer": "A",
+      "explanation": "Because the state's views are only advisory, Parliament can alter its area or boundaries unilaterally. This is why India is called an 'indestructible union of destructible states'.",
+      "explanation_hi": "चूँकि राज्य के विचार केवल परामर्शी हैं, संसद एकतरफा उसका क्षेत्रफल या सीमाएँ बदल सकती है। इसीलिए भारत को 'विनाशी राज्यों का अविनाशी संघ' कहा जाता है।"
+    },
+    {
+      "no": 12,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "The transfer of part of Berubari Union to Pakistan required a constitutional amendment.",
+      "assertion_hi": "बेरुबारी यूनियन के एक भाग को पाकिस्तान को हस्तांतरित करने के लिए संविधान संशोधन आवश्यक था।",
+      "reason": "The 100th Constitutional Amendment Act, 2015 gave effect to the exchange of enclaves between India and Bangladesh.",
+      "reason_hi": "100वें संविधान संशोधन अधिनियम, 2015 ने भारत और बांग्लादेश के बीच बस्तियों (एन्क्लेव) के आदान-प्रदान को प्रभावी बनाया।",
+      "answer": "B",
+      "explanation": "The Berubari reference (1960) led to the 9th Amendment because cession is beyond Article 3. The 100th Amendment is also true, but it does not explain the Berubari requirement.",
+      "explanation_hi": "बेरुबारी संदर्भ (1960) के कारण 9वाँ संशोधन हुआ क्योंकि राज्यक्षेत्र सौंपना अनुच्छेद 3 के दायरे से बाहर है। 100वाँ संशोधन भी सही है, पर यह बेरुबारी की आवश्यकता की व्याख्या नहीं करता।"
+    },
+    {
+      "no": 13,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "Andhra State, created in 1953, was the first state formed on a linguistic basis.",
+      "assertion_hi": "1953 में बना आंध्र राज्य भाषाई आधार पर गठित पहला राज्य था।",
+      "reason": "The JVP Committee of 1948 strongly favoured the reorganisation of states on a linguistic basis.",
+      "reason_hi": "1948 की जेवीपी समिति ने भाषाई आधार पर राज्यों के पुनर्गठन का पुरज़ोर समर्थन किया।",
+      "answer": "C",
+      "explanation": "Andhra State was carved out of Madras in October 1953 after Potti Sriramulu's death. The JVP Committee (Nehru, Patel, Pattabhi Sitaramayya) formally rejected language as the basis, so R is false.",
+      "explanation_hi": "पोट्टि श्रीरामुलु की मृत्यु के बाद अक्टूबर 1953 में मद्रास से आंध्र राज्य बनाया गया। जेवीपी समिति (नेहरू, पटेल, पट्टाभि सीतारमैया) ने भाषा को आधार मानने को औपचारिक रूप से अस्वीकार किया, इसलिए R गलत है।"
+    },
+    {
+      "no": 14,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "India follows the principle of jus soli (citizenship by place of birth) in its pure form.",
+      "assertion_hi": "भारत जन्म-स्थान द्वारा नागरिकता (jus soli) के सिद्धांत का शुद्ध रूप में पालन करता है।",
+      "reason": "Since 2004, citizenship by birth in India also depends on the citizenship or legal status of the parents.",
+      "reason_hi": "2004 से भारत में जन्म द्वारा नागरिकता माता-पिता की नागरिकता या वैध स्थिति पर भी निर्भर करती है।",
+      "answer": "D",
+      "explanation": "Pure jus soli applied only to those born between 26 January 1950 and 1 July 1987. The 1986 and 2003 amendments added parental conditions, so A is false and R is true.",
+      "explanation_hi": "शुद्ध jus soli केवल 26 जनवरी 1950 से 1 जुलाई 1987 के बीच जन्मे लोगों पर लागू था। 1986 और 2003 के संशोधनों ने माता-पिता संबंधी शर्तें जोड़ीं, इसलिए A गलत और R सही है।"
+    },
+    {
+      "no": 15,
+      "type": "assertion_reason",
+      "subject": "polity",
+      "assertion": "A citizen of India who voluntarily acquires the citizenship of another country ceases to be a citizen of India.",
+      "assertion_hi": "जो भारतीय नागरिक स्वेच्छा से किसी अन्य देश की नागरिकता प्राप्त कर लेता है, वह भारत का नागरिक नहीं रहता।",
+      "reason": "Section 9 of the Citizenship Act, 1955 provides for termination of citizenship on voluntary acquisition of foreign citizenship.",
+      "reason_hi": "नागरिकता अधिनियम, 1955 की धारा 9 विदेशी नागरिकता स्वेच्छा से प्राप्त करने पर नागरिकता की समाप्ति का प्रावधान करती है।",
+      "answer": "A",
+      "explanation": "Section 9 is the legal basis for termination, so R explains A. (An exception applies while India is at war.)",
+      "explanation_hi": "धारा 9 नागरिकता समाप्ति का विधिक आधार है, इसलिए R, A की सही व्याख्या है। (भारत के युद्ध में होने के दौरान इसका अपवाद लागू होता है।)"
+    },
+    {
+      "no": 16,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading": "Article",
+      "listIHeading_hi": "अनुच्छेद",
+      "listIIHeading": "Subject",
+      "listIIHeading_hi": "विषय",
+      "listI": [
+        "Article 5",
+        "Article 6",
+        "Article 7",
+        "Article 8"
+      ],
+      "listI_hi": [
+        "अनुच्छेद 5",
+        "अनुच्छेद 6",
+        "अनुच्छेद 7",
+        "अनुच्छेद 8"
+      ],
+      "listII": [
+        "Rights of certain migrants to Pakistan",
+        "Citizenship at the commencement of the Constitution",
+        "Rights of certain persons of Indian origin residing outside India",
+        "Rights of certain persons who migrated from Pakistan"
+      ],
+      "listII_hi": [
+        "पाकिस्तान को प्रव्रजन करने वाले कुछ व्यक्तियों के अधिकार",
+        "संविधान के प्रारंभ पर नागरिकता",
+        "भारत के बाहर रहने वाले भारतीय मूल के कुछ व्यक्तियों के अधिकार",
+        "पाकिस्तान से प्रव्रजन करके आए कुछ व्यक्तियों के अधिकार"
+      ],
+      "options": [
+        "A-2, B-1, C-4, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-2, B-4, C-1, D-3"
+      ],
+      "answer": "D",
+      "explanation": "Art 5 – citizenship at commencement (domicile); Art 6 – migrants from Pakistan; Art 7 – migrants to Pakistan; Art 8 – persons of Indian origin abroad.",
+      "explanation_hi": "अनुच्छेद 5 – प्रारंभ पर नागरिकता (अधिवास); अनुच्छेद 6 – पाकिस्तान से आए प्रवासी; अनुच्छेद 7 – पाकिस्तान गए प्रवासी; अनुच्छेद 8 – विदेश में भारतीय मूल के व्यक्ति।"
+    },
+    {
+      "no": 17,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading": "State (new name)",
+      "listIHeading_hi": "राज्य (नया नाम)",
+      "listIIHeading": "Year of renaming",
+      "listIIHeading_hi": "नाम परिवर्तन का वर्ष",
+      "listI": [
+        "Odisha",
+        "Puducherry",
+        "Uttarakhand",
+        "Karnataka"
+      ],
+      "listI_hi": [
+        "ओडिशा",
+        "पुदुचेरी",
+        "उत्तराखंड",
+        "कर्नाटक"
+      ],
+      "listII": [
+        "1973",
+        "2006",
+        "2007",
+        "2011"
+      ],
+      "options": [
+        "A-3, B-2, C-4, D-1",
+        "A-4, B-2, C-3, D-1",
+        "A-4, B-3, C-2, D-1",
+        "A-2, B-4, C-3, D-1"
+      ],
+      "answer": "B",
+      "explanation": "Mysore became Karnataka in 1973, Pondicherry became Puducherry in 2006, Uttaranchal became Uttarakhand in 2007 and Orissa became Odisha in 2011.",
+      "explanation_hi": "मैसूर 1973 में कर्नाटक, पांडिचेरी 2006 में पुदुचेरी, उत्तरांचल 2007 में उत्तराखंड और उड़ीसा 2011 में ओडिशा बना।"
+    },
+    {
+      "no": 18,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading": "Constitutional Amendment",
+      "listIHeading_hi": "संविधान संशोधन",
+      "listIIHeading": "Subject",
+      "listIIHeading_hi": "विषय",
+      "listI": [
+        "7th Amendment, 1956",
+        "36th Amendment, 1975",
+        "100th Amendment, 2015",
+        "9th Amendment, 1960"
+      ],
+      "listI_hi": [
+        "7वाँ संशोधन, 1956",
+        "36वाँ संशोधन, 1975",
+        "100वाँ संशोधन, 2015",
+        "9वाँ संशोधन, 1960"
+      ],
+      "listII": [
+        "Transfer of Berubari Union territory to Pakistan",
+        "Exchange of enclaves with Bangladesh",
+        "Abolition of Part A, B, C and D states",
+        "Sikkim made a full-fledged state"
+      ],
+      "listII_hi": [
+        "बेरुबारी यूनियन क्षेत्र का पाकिस्तान को हस्तांतरण",
+        "बांग्लादेश के साथ बस्तियों का आदान-प्रदान",
+        "भाग क, ख, ग और घ राज्यों की समाप्ति",
+        "सिक्किम को पूर्ण राज्य बनाया गया"
+      ],
+      "options": [
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-4, D-1",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-4, C-2, D-1"
+      ],
+      "answer": "D",
+      "explanation": "7th – reorganisation and abolition of the four-fold classification; 36th – Sikkim a full state (35th had made it an associate state); 100th – Land Boundary Agreement; 9th – Berubari.",
+      "explanation_hi": "7वाँ – पुनर्गठन और चतुर्विध वर्गीकरण की समाप्ति; 36वाँ – सिक्किम पूर्ण राज्य (35वें ने इसे सहयोगी राज्य बनाया था); 100वाँ – भूमि सीमा समझौता; 9वाँ – बेरुबारी।"
+    },
+    {
+      "no": 19,
+      "type": "match",
+      "subject": "polity",
+      "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+      "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+      "listIHeading": "Body / Person",
+      "listIHeading_hi": "निकाय / व्यक्ति",
+      "listIIHeading": "Contribution",
+      "listIIHeading_hi": "योगदान",
+      "listI": [
+        "S.K. Dhar Commission",
+        "JVP Committee",
+        "Fazl Ali Commission",
+        "Potti Sriramulu"
+      ],
+      "listI_hi": [
+        "एस.के. धर आयोग",
+        "जेवीपी समिति",
+        "फज़ल अली आयोग",
+        "पोट्टि श्रीरामुलु"
+      ],
+      "listII": [
+        "Died after a prolonged fast demanding a separate Telugu state",
+        "Preferred administrative convenience to language as the basis (1948)",
+        "Accepted language as a major factor but rejected 'one language, one state'",
+        "Formally rejected language; its members were Nehru, Patel and Pattabhi Sitaramayya"
+      ],
+      "listII_hi": [
+        "पृथक तेलुगु राज्य की माँग पर लंबे अनशन के बाद मृत्यु",
+        "भाषा के स्थान पर प्रशासनिक सुविधा को आधार माना (1948)",
+        "भाषा को प्रमुख कारक माना पर 'एक भाषा, एक राज्य' को अस्वीकार किया",
+        "भाषा को औपचारिक रूप से अस्वीकार किया; सदस्य नेहरू, पटेल और पट्टाभि सीतारमैया"
+      ],
+      "options": [
+        "A-2, B-4, C-3, D-1",
+        "A-4, B-2, C-3, D-1",
+        "A-2, B-3, C-4, D-1",
+        "A-1, B-4, C-3, D-2"
+      ],
+      "answer": "A",
+      "explanation": "Dhar Commission (June 1948) favoured administrative convenience; JVP Committee (December 1948) rejected language; Fazl Ali Commission (1953–55) took a balanced view; Sriramulu's death in December 1952 led to Andhra State.",
+      "explanation_hi": "धर आयोग (जून 1948) ने प्रशासनिक सुविधा को महत्व दिया; जेवीपी समिति (दिसंबर 1948) ने भाषा को अस्वीकार किया; फज़ल अली आयोग (1953–55) ने संतुलित दृष्टिकोण अपनाया; दिसंबर 1952 में श्रीरामुलु की मृत्यु से आंध्र राज्य बना।"
+    },
+    {
+      "no": 20,
+      "type": "chronology",
+      "subject": "polity",
+      "question": "Arrange the following in chronological order:",
+      "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+      "items": [
+        "Formation of Meghalaya",
+        "Formation of Gujarat",
+        "Formation of Haryana",
+        "Formation of Nagaland"
+      ],
+      "items_hi": [
+        "मेघालय का गठन",
+        "गुजरात का गठन",
+        "हरियाणा का गठन",
+        "नागालैंड का गठन"
+      ],
+      "options": [
+        "2, 3, 4, 1",
+        "2, 4, 3, 1",
+        "4, 2, 3, 1",
+        "2, 4, 1, 3"
+      ],
+      "answer": "B",
+      "explanation": "Gujarat (1 May 1960) → Nagaland (1 December 1963) → Haryana (1 November 1966) → Meghalaya (21 January 1972).",
+      "explanation_hi": "गुजरात (1 मई 1960) → नागालैंड (1 दिसंबर 1963) → हरियाणा (1 नवंबर 1966) → मेघालय (21 जनवरी 1972)।"
+    },
+    {
+      "no": 21,
+      "type": "chronology",
+      "subject": "polity",
+      "question": "Arrange the following in chronological order:",
+      "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+      "items": [
+        "Formation of Telangana",
+        "Formation of Jharkhand",
+        "Formation of Chhattisgarh",
+        "Formation of Uttarakhand (Uttaranchal)"
+      ],
+      "items_hi": [
+        "तेलंगाना का गठन",
+        "झारखंड का गठन",
+        "छत्तीसगढ़ का गठन",
+        "उत्तराखंड (उत्तरांचल) का गठन"
+      ],
+      "options": [
+        "4, 3, 2, 1",
+        "3, 2, 4, 1",
+        "2, 3, 4, 1",
+        "3, 4, 2, 1"
+      ],
+      "answer": "D",
+      "explanation": "Chhattisgarh (1 November 2000) → Uttaranchal (9 November 2000) → Jharkhand (15 November 2000) → Telangana (2 June 2014).",
+      "explanation_hi": "छत्तीसगढ़ (1 नवंबर 2000) → उत्तरांचल (9 नवंबर 2000) → झारखंड (15 नवंबर 2000) → तेलंगाना (2 जून 2014)।"
+    },
+    {
+      "no": 22,
+      "type": "chronology",
+      "subject": "polity",
+      "question": "Arrange the following in chronological order:",
+      "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+      "items": [
+        "Supreme Court upholds Section 6A of the Citizenship Act",
+        "Launch of the OCI scheme",
+        "Insertion of Section 6A after the Assam Accord",
+        "Enactment of the Citizenship (Amendment) Act, 2019"
+      ],
+      "items_hi": [
+        "सर्वोच्च न्यायालय द्वारा नागरिकता अधिनियम की धारा 6A को वैध ठहराना",
+        "OCI योजना की शुरुआत",
+        "असम समझौते के बाद धारा 6A का जोड़ा जाना",
+        "नागरिकता (संशोधन) अधिनियम, 2019 का अधिनियमन"
+      ],
+      "options": [
+        "2, 3, 4, 1",
+        "3, 2, 4, 1",
+        "3, 4, 2, 1",
+        "3, 2, 1, 4"
+      ],
+      "answer": "B",
+      "explanation": "Section 6A inserted (1985) → OCI launched (2005) → CAA enacted (December 2019) → Supreme Court upheld Section 6A by 4:1 (October 2024).",
+      "explanation_hi": "धारा 6A जोड़ी गई (1985) → OCI शुरू (2005) → CAA अधिनियमित (दिसंबर 2019) → सर्वोच्च न्यायालय ने 4:1 से धारा 6A को वैध ठहराया (अक्टूबर 2024)।"
+    },
+    {
+      "no": 23,
+      "type": "mcq",
+      "subject": "polity",
+      "question": "Under Section 6A of the Citizenship Act, 1955 (Assam Accord), migrants who entered Assam on or after which date are not eligible for citizenship under that section?",
+      "question_hi": "नागरिकता अधिनियम, 1955 की धारा 6A (असम समझौता) के अंतर्गत किस तिथि को या उसके बाद असम में प्रवेश करने वाले प्रवासी उस धारा के तहत नागरिकता के पात्र नहीं हैं?",
+      "options": [
+        "1 January 1966",
+        "15 August 1947",
+        "25 March 1971",
+        "31 December 2014"
+      ],
+      "answer": "C",
+      "explanation": "Entrants before 1 January 1966 were deemed citizens; those entering between 1 January 1966 and 25 March 1971 could register and get full rights after 10 years. Entry on or after 25 March 1971 is illegal under this section.",
+      "explanation_hi": "1 जनवरी 1966 से पहले आए लोग नागरिक माने गए; 1 जनवरी 1966 से 25 मार्च 1971 के बीच आए लोग पंजीकरण कर 10 वर्ष बाद पूर्ण अधिकार पा सकते थे। 25 मार्च 1971 को या उसके बाद का प्रवेश इस धारा के तहत अवैध है।"
+    },
+    {
+      "no": 24,
+      "type": "mcq",
+      "subject": "polity",
+      "question": "Pravasi Bharatiya Divas is observed every year on which date?",
+      "question_hi": "प्रवासी भारतीय दिवस प्रति वर्ष किस तिथि को मनाया जाता है?",
+      "options": [
+        "9 January",
+        "26 November",
+        "12 January",
+        "24 April"
+      ],
+      "answer": "A",
+      "explanation": "It marks Mahatma Gandhi's return from South Africa on 9 January 1915. 26 November is Constitution Day, 12 January National Youth Day and 24 April National Panchayati Raj Day.",
+      "explanation_hi": "यह 9 जनवरी 1915 को महात्मा गांधी की दक्षिण अफ्रीका से वापसी की याद में मनाया जाता है। 26 नवंबर संविधान दिवस, 12 जनवरी राष्ट्रीय युवा दिवस और 24 अप्रैल राष्ट्रीय पंचायती राज दिवस है।"
+    },
+    {
+      "no": 25,
+      "type": "mcq",
+      "subject": "polity",
+      "question": "Which Article of the Constitution of India empowers Parliament to regulate the right of citizenship by law?",
+      "question_hi": "भारतीय संविधान का कौन-सा अनुच्छेद संसद को विधि द्वारा नागरिकता के अधिकार का विनियमन करने की शक्ति देता है?",
+      "options": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12"
+      ],
+      "answer": "C",
+      "explanation": "Article 11 gives Parliament this power, used to enact the Citizenship Act, 1955. Article 9 bars those who voluntarily acquired foreign citizenship, Article 10 continues citizenship, and Article 12 defines 'State'.",
+      "explanation_hi": "अनुच्छेद 11 संसद को यह शक्ति देता है, जिसके तहत नागरिकता अधिनियम, 1955 बना। अनुच्छेद 9 स्वेच्छा से विदेशी नागरिकता लेने वालों को वंचित करता है, अनुच्छेद 10 नागरिकता को जारी रखता है और अनुच्छेद 12 'राज्य' को परिभाषित करता है।"
+    }
+  ]
+}
