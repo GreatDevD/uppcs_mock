@@ -2,68 +2,162 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>UPPCS Mock Tests</title>
-<meta name="theme-color" content="#1f4fd1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UPPCS Prep</title>
+<meta name="description" content="UPPCS Prelims preparation: notes, mock tests and previous year papers.">
+<meta name="theme-color" content="#4338ca">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f6fb,#0c101b);--card:light-dark(#fff,#151b2b);--ink:light-dark(#14161c,#e9ecf5);--mut:light-dark(#5b6275,#9aa3b8);--line:light-dark(#d9dfec,#283149);--blue:light-dark(#1f4fd1,#5b82ff);--pale:light-dark(#e6edfd,#1a2443);--acc:light-dark(#e2412b,#ff6b55);--ok:light-dark(#178a4b,#3ccf7e);--bad:light-dark(#d23a26,#ff6b55);--warn:light-dark(#b97800,#f2b33d)}
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f4fa,#0d0f1c);--card:light-dark(#fff,#161a2e);--ink:light-dark(#171a2b,#eceefa);--mut:light-dark(#5d6378,#9aa1bb);
+ --line:light-dark(#e2e5f0,#262c47);--blue:light-dark(#4338ca,#8b85ff);--pale:light-dark(#eef0ff,#1d2142);
+ --acc:light-dark(#e5482f,#ff7a63);--ok:light-dark(#15803d,#4ade80);--bad:light-dark(#d1341f,#ff7a63);--warn:light-dark(#b45309,#fbbf24);
+ --notes:#0f9b8e;--mock:#4f46e5;--pyq:#ea7a12;
+ --sh:0 1px 2px light-dark(#1b1f3b14,#0006),0 10px 30px -14px light-dark(#1b1f3b40,#000c)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Hind,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.1;margin:0}h2{font-size:22px}h3{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Hind,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3,.disp{font-family:"Baloo 2",Hind,system-ui,sans-serif;line-height:1.1;margin:0;font-weight:700}
+h2{font-size:23px}h3{font-size:19px}
 a{color:var(--blue)}
-.num{font-family:"Space Grotesk",Hind,sans-serif;font-variant-numeric:tabular-nums}
-.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+.num{font-family:"Baloo 2",Hind,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
 button,input{font:inherit;color:inherit}
-input{font-size:16px;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+input{font-size:16px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;width:100%}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.btn{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--ink)}
-.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.a{background:var(--acc);border-color:var(--acc);color:#fff}.btn.s{min-height:36px;padding:4px 12px;font-size:15px}
+svg.i{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}
+.btn{min-height:44px;padding:8px 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.a{background:var(--acc);border-color:var(--acc);color:#fff}.btn.s{min-height:38px;padding:4px 14px;font-size:15px;border-radius:12px}
 .btn:disabled{opacity:.45;cursor:default}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:16px 0;box-shadow:var(--sh)}
 .mut{color:var(--mut)}.small{font-size:14px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.chip{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--pale);color:var(--blue);font-size:14px;font-weight:600}
-.notice{border-radius:12px;padding:10px 14px;margin:12px 0;font-size:15px;background:var(--pale)}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:2px 10px;border-radius:99px;background:var(--pale);color:var(--blue);font-size:13.5px;font-weight:600}
+.notice{border-radius:14px;padding:10px 14px;margin:12px 0;font-size:15px;background:var(--pale)}
 .notice.bad{background:light-dark(#fde8e5,#3a1712);color:var(--bad)}
-header.top{background:var(--blue);color:#fff;position:sticky;top:0;z-index:20}
-header.top .wrap{display:flex;align-items:center;min-height:54px;gap:4px}
-header.top .brand{color:#fff;text-decoration:none;font-weight:700;font-size:19px;margin-inline-end:auto;white-space:nowrap}
-header.top nav{display:flex}
-.who{color:#fff;text-decoration:none;font-weight:700;background:#ffffff26;border-radius:99px;padding:4px 12px;margin-inline-start:6px;white-space:nowrap;font-size:15px}
-.who:empty{display:none}
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:20px 0}
-.person{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 16px;border-radius:18px;border:2px solid var(--line);background:var(--card);cursor:pointer;font-size:22px;font-weight:700}
-.person:hover,.person.on{border-color:var(--blue)}
-.person i{width:72px;height:72px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-size:32px}
-.person small{font-size:14px;font-weight:500;color:var(--mut)}header.top nav a{white-space:nowrap}
-.tl>a,.tl>button,.tl>.row{flex:none}
-header.top nav a{color:#ffffffcc;text-decoration:none;font-weight:600;padding:14px 10px;border-bottom:3px solid transparent}
-header.top nav a.on{color:#fff;border-color:#fff}
-.hero{background:var(--blue);color:#fff;padding:20px 0 28px}
-.hero .big{font-size:clamp(52px,14vw,84px);font-weight:700;line-height:1}
+.scroll{overflow-x:auto}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:14px;z-index:99;max-width:90vw}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header.top{position:sticky;top:0;z-index:20;background:light-dark(#ffffffe6,#11142aee);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:10px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-inline-end:auto}
+.logo{width:38px;height:38px;border-radius:12px;background:var(--blue);display:grid;place-items:center;color:#fff;font:800 20px/1 "Baloo 2",sans-serif;box-shadow:0 6px 16px -6px var(--blue)}
+.brand b{font:800 21px/1 "Baloo 2",sans-serif;letter-spacing:.2px}.brand small{display:block;font-size:12px;color:var(--mut);font-weight:500;margin-top:2px}
+nav.top{display:flex;gap:4px}
+nav.top a{display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:12px;text-decoration:none;color:var(--mut);font-weight:600}
+nav.top a.on{background:var(--pale);color:var(--blue)}
+.avatar{width:40px;height:40px;border-radius:50%;border:0;background:var(--pale);color:var(--blue);font:800 18px/1 "Baloo 2",sans-serif;cursor:pointer;flex:none}
+.tabbar{position:fixed;inset:auto 0 0 0;z-index:30;background:light-dark(#fffffff2,#141831f2);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:none;padding-bottom:env(safe-area-inset-bottom)}
+.tabbar .in{display:grid;grid-template-columns:repeat(3,1fr);max-width:520px;margin:0 auto}
+.tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 8px;text-decoration:none;color:var(--mut);font-size:13px;font-weight:600}
+.tabbar a svg.i{width:25px;height:25px}
+.tabbar a.on{color:var(--tc,var(--blue))}
+@media(max-width:720px){nav.top{display:none}.tabbar{display:block}}
+@media(min-width:721px){body{padding-bottom:0}.toast{bottom:24px}}
+</style>
+<header class="top" id="hdr"><div class="wrap"><a class="brand" href="#/"><span class="logo">U</span><span><b>UPPCS Prep</b><small>Prelims · Notes · Mock · PYQs</small></span></a><nav class="top" id="nav"></nav><button class="avatar" id="avatar" data-act="menu" aria-label="Person and settings"></button></div></header>
+<nav class="tabbar" id="tabbar"><div class="in" id="tabs"></div></nav>
+<main id="app"><div class="wrap"><p class="mut" style="padding:40px 0">Loading…</p></div></main>
+<div id="ov"></div><div id="toast"></div>
+
+<style>
+.hero{--hc:var(--blue);background:var(--hc);color:#fff;padding:26px 0 46px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:#ffffff14;pointer-events:none}
+.hero::before{width:320px;height:320px;right:-90px;top:-150px}.hero::after{width:180px;height:180px;right:120px;bottom:-110px;background:#ffffff0f}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(32px,8vw,50px);font-weight:800}
+.hero .kick{margin:0 0 4px;opacity:.85;font-weight:600}
+.hero .big{font:800 clamp(54px,15vw,86px)/1 "Baloo 2",sans-serif}
+.hero.notes{--hc:var(--notes)}.hero.mock{--hc:var(--mock)}.hero.pyq{--hc:var(--pyq)}
+.lift{margin-top:-30px;position:relative}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.pills span{background:#ffffff26;border-radius:99px;padding:6px 12px;font-weight:600;font-size:15px;display:inline-flex;gap:6px;align-items:center}
+.sec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.secc{display:flex;gap:14px;align-items:center;padding:18px;border-radius:22px;text-decoration:none;color:#fff;background:var(--sc);box-shadow:var(--sh);position:relative;overflow:hidden;min-height:110px}
+.secc::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#ffffff1a;right:-50px;bottom:-70px}
+.secc .ico{width:54px;height:54px;border-radius:16px;background:#ffffff2e;display:grid;place-items:center;flex:none}.secc .ico svg{width:30px;height:30px}
+.secc h3{font-size:24px}.secc p{margin:2px 0 0;opacity:.9;font-size:15px}
+.secc .go{margin-inline-start:auto;opacity:.9}
+.tile{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--sc) 16%,transparent);color:var(--sc)}
+.tile svg{width:24px;height:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--sh)}.stat b{display:block;font:800 30px/1.1 "Baloo 2",sans-serif}
 .bub{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;margin-top:14px;max-width:620px}
 .bub i{aspect-ratio:1;border-radius:50%;border:1.5px solid #ffffff88}.bub i.f{background:#fff;border-color:#fff}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-top:-14px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.stat b{display:block;font-size:28px}
 .bar{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
-.bar .t{height:12px;background:var(--pale);border-radius:99px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--blue)}
+.bar .t{height:12px;background:var(--pale);border-radius:99px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--blue);border-radius:99px}
 .bar .t i.lo{background:var(--acc)}.bar .t i.mid{background:var(--warn)}
+.prog{height:7px;background:var(--pale);border-radius:99px;overflow:hidden}.prog i{display:block;height:100%;background:var(--sc,var(--blue));border-radius:99px}
 .cols{display:flex;align-items:flex-end;gap:6px;height:160px;border-bottom:1.5px solid var(--line);overflow-x:auto;padding-top:20px}
 .cols div{flex:0 0 32px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px}
 .cols div i{width:22px;background:var(--blue);border-radius:6px 6px 0 0}
 .days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;max-width:520px}
 .days i{aspect-ratio:1;border-radius:5px;background:var(--pale);display:block}
-.days i.l1{background:light-dark(#9db4f2,#2e4590)}.days i.l2{background:var(--blue)}
-.tl{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}.tl:first-child{border-top:0}
+.days i.l1{background:light-dark(#a5b4fc,#3730a3)}.days i.l2{background:var(--blue)}
+.tl{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:13px 0;border-top:1px solid var(--line)}.tl:first-child{border-top:0}
+.tl>a,.tl>button,.tl>.row{flex:none}
 table.tb{border-collapse:collapse;width:100%;font-size:15px}
 table.tb th,table.tb td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
 table.tb th{font-size:13px;color:var(--mut);font-weight:600}
-.scroll{overflow-x:auto}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px;box-shadow:var(--sh)}
+.seg a,.seg button{border:0;background:none;padding:8px 16px;border-radius:10px;font-weight:600;color:var(--mut);text-decoration:none;cursor:pointer}
+.seg .on{background:var(--blue);color:#fff}
+.tcard{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.tcard:first-child{border-top:0}
+.tcard .tx{flex:1}.tcard b{font-size:17px}
+.k-full{--sc:#4f46e5}.k-sectional{--sc:#0891b2}.k-subject{--sc:#7c3aed}.k-practice{--sc:#64748b}.k-pyq{--sc:#ea7a12}
+.kchip{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 9px;border-radius:99px;background:color-mix(in srgb,var(--sc) 15%,transparent);color:var(--sc)}
+.empty{text-align:center;padding:26px 10px}.empty .tile{margin:0 auto 10px;width:64px;height:64px;border-radius:20px}.empty .tile svg{width:34px;height:34px}
+</style>
+
+<style>
+.subj{background:var(--card);border:1px solid var(--line);border-radius:20px;margin:12px 0;box-shadow:var(--sh);overflow:hidden}
+.shead{display:flex;gap:14px;align-items:center;width:100%;padding:16px;border:0;background:none;text-align:start;cursor:pointer}
+.shead .tx{flex:1}.shead b{font:700 20px/1.15 "Baloo 2",sans-serif;display:block}
+.chev{transition:transform .2s;color:var(--mut)}.open>.shead .chev,.open>.thead .chev{transform:rotate(90deg)}
+.sbody{padding:0 10px 10px}
+.tnode{border-radius:14px}.tnode.open{background:light-dark(#f7f8fd,#1a1f38)}
+.thead{display:flex;gap:10px;align-items:center;width:100%;padding:12px 10px;border:0;background:none;text-align:start;cursor:pointer;font-weight:600;font-size:16.5px;border-radius:14px}
+.thead .tx{flex:1}.thead .cnt{font-size:13px;color:var(--mut);font-weight:600}
+.kids{padding:0 0 6px 14px;margin-left:16px;border-left:2px solid color-mix(in srgb,var(--sc) 35%,transparent)}
+.pg{display:flex;gap:10px;align-items:center;padding:10px 10px;border-radius:12px;text-decoration:none;color:var(--ink);font-size:16px}
+.pg:hover{background:var(--pale)}.pg .tx{flex:1}
+.pg .dot{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--sc) 45%,transparent);flex:none}
+.pg.rd .dot{background:var(--ok)}
+.ok-t{color:var(--ok)}.rv-t{color:var(--warn)}
+.hi-b{font-size:11.5px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:0 5px}
+.srch{position:relative}.srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mut)}.srch input{padding-left:42px}
+.nbar{position:sticky;top:62px;z-index:10;background:var(--bg);padding:10px 0 6px}
+.crumb{font-size:14px;color:var(--mut);margin:2px 0 0}.crumb a{color:var(--mut)}
+.nmd{font-size:17.5px;line-height:1.75}
+.nmd h1{font-size:clamp(28px,6vw,36px);margin:6px 0 12px;font-weight:800}.nmd h2{font-size:23px;margin:28px 0 8px;color:var(--sc,var(--blue))}.nmd h3{font-size:19px;margin:20px 0 6px}
+.nmd p{margin:0 0 12px}.nmd ul,.nmd ol{margin:0 0 12px;padding-inline-start:24px}.nmd li{margin:4px 0}
+.nmd li::marker{color:var(--sc,var(--blue))}
+.nmd img{max-width:100%;height:auto;border-radius:12px;display:block;margin:12px auto 4px}
+.nmd .cap{display:block;text-align:center;font-size:14px;color:var(--mut);margin-bottom:12px}
+.imgw{overflow-x:auto;margin:12px 0 4px}.imgw img{margin:0 auto}.imgw.wide img{min-width:680px;max-width:none;width:100%}
+.nmd table{border-collapse:collapse;width:100%;font-size:15.5px;margin:8px 0 14px}
+.nmd th,.nmd td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}.nmd th{background:color-mix(in srgb,var(--sc,var(--blue)) 12%,transparent)}
+.nmd code{background:var(--pale);padding:1px 5px;border-radius:5px;font-size:.92em}
+.nmd blockquote{margin:14px 0;padding:12px 16px;border-radius:16px;background:var(--pale)}
+.nmd blockquote p:last-child{margin:0}
+.call .cl{font-weight:700;font-size:14px;margin-bottom:2px;display:flex;align-items:center;gap:6px}
+.call.trap{background:light-dark(#fdecea,#3a1712)}.call.trap .cl{color:var(--bad)}
+.call.tip{background:light-dark(#e7f7ef,#10301f)}.call.tip .cl{color:var(--ok)}
+.call.pyq{background:light-dark(#fff3e4,#3a2610)}.call.pyq .cl{color:var(--warn)}
+.call.note .cl{color:var(--mut)}
+.nextc{display:flex;gap:14px;align-items:center;padding:18px;border-radius:20px;background:var(--sc,var(--blue));color:#fff;text-decoration:none;box-shadow:var(--sh)}
+.nextc .tx{flex:1}.nextc small{opacity:.85;font-weight:600}.nextc b{display:block;font:700 20px/1.2 "Baloo 2",sans-serif}
+</style>
+
+<style>
 .tbar{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line)}
 .tbar .wrap{display:flex;align-items:center;gap:8px;min-height:58px}
-.tm{font-size:22px;font-weight:700;margin-inline:auto}.tm.low{color:var(--acc)}
+.tm{font:800 24px/1 "Baloo 2",sans-serif;margin-inline:auto}.tm.low{color:var(--acc)}
 .qtext p{margin:0 0 6px;white-space:pre-wrap}
 .qtext ol{margin:4px 0 10px;padding-inline-start:26px}
 .qtext .ar p{margin:4px 0}
@@ -71,7 +165,7 @@ table.tb th{font-size:13px;color:var(--mut);font-weight:600}
 .lsep{border:0;border-top:1.5px dashed var(--line);margin:14px 0}
 table.mt{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:16px}
 table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}table.mt th{background:var(--pale)}
-.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;cursor:pointer;min-height:52px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px;margin:8px 0;cursor:pointer;min-height:52px}
 .opt .o{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font-weight:700;color:var(--blue);font-size:15px}
 .opt.on{border-color:var(--blue);background:var(--pale)}.opt.on .o{background:var(--blue);color:#fff}
 .opt.ok{border-color:var(--ok)}.opt.ok .o{background:var(--ok);border-color:var(--ok);color:#fff}
@@ -79,56 +173,43 @@ table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:
 .pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px}
 .pal button{height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer}
 .pal .a{background:var(--blue);color:#fff;border-color:var(--blue)}.pal .f{box-shadow:inset 0 0 0 3px var(--warn)}.pal .c{outline:3px solid var(--ink)}
-.sheet{position:fixed;inset:0;background:#0008;z-index:50;display:flex;align-items:flex-end;justify-content:center}
-.sheet>div{background:var(--bg);width:min(100%,640px);max-height:86vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px}
-@media(min-width:700px){.sheet{align-items:center}.sheet>div{border-radius:20px}}
-.exp{background:var(--pale);border-radius:12px;padding:10px 12px;margin-top:8px;white-space:pre-wrap;font-size:16px}
-.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px;margin-top:12px}
-.res div{background:#ffffff1f;border-radius:12px;padding:10px}.res b{display:block;font-size:26px}
-.nmd{font-size:17px;line-height:1.7}
-.nmd h1{font-size:28px;margin:6px 0 10px}.nmd h2{font-size:21px;margin:26px 0 8px}.nmd h3{font-size:18px;margin:20px 0 6px}
-.nmd p{margin:0 0 12px}.nmd ul,.nmd ol{margin:0 0 12px;padding-inline-start:24px}.nmd li{margin:3px 0}
-.nmd img{max-width:100%;height:auto;border-radius:10px;display:block;margin:12px auto 4px}
-.nmd .cap{display:block;text-align:center;font-size:14px;color:var(--mut);margin-bottom:12px}
-.imgw{overflow-x:auto;margin:12px 0 4px}.imgw img{margin:0 auto}.imgw.wide img{min-width:680px;max-width:none;width:100%}
-.nmd table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 14px}
-.nmd th,.nmd td{border:1px solid var(--line);padding:7px 9px;text-align:start;vertical-align:top}.nmd th{background:var(--pale)}
-.nmd code{background:var(--pale);padding:1px 5px;border-radius:5px;font-size:.92em}
-.nmd blockquote{margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--pale)}
-.nmd blockquote p:last-child{margin:0}
-.call .cl{font-weight:700;font-size:14px;margin-bottom:2px}
-.call.trap{background:light-dark(#fdecea,#3a1712)}.call.trap .cl{color:var(--bad)}
-.call.tip{background:light-dark(#e8f6ee,#10301f)}.call.tip .cl{color:var(--ok)}
-.call.pyq{background:var(--pale)}.call.pyq .cl{color:var(--blue)}
-.call.note .cl{color:var(--mut)}
-.crumb{font-size:14px;color:var(--mut);margin:16px 0 0}.crumb a{color:var(--mut)}
-.nrow{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.nrow:first-of-type{border-top:0}.nrow .ic{flex:none;font-size:15px}
-.ok-t{color:var(--ok)}.rv-t{color:var(--warn)}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:99;max-width:90vw}
-@media (max-width:600px){.hide-sm{display:none}header.top .wrap{flex-wrap:wrap;padding-top:8px}header.top nav{order:3;width:100%;overflow-x:auto;white-space:nowrap;scrollbar-width:none}header.top nav a{padding:8px 10px 10px 0;margin-inline-end:6px;flex:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.sheet{position:fixed;inset:0;background:#0009;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{background:var(--bg);width:min(100%,640px);max-height:86vh;overflow:auto;border-radius:24px 24px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+@media(min-width:700px){.sheet{align-items:center}.sheet>div{border-radius:24px}}
+.exp{background:var(--pale);border-radius:14px;padding:10px 12px;margin-top:8px;white-space:pre-wrap;font-size:16px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px;margin-top:14px}
+.res div{background:#ffffff24;border-radius:14px;padding:10px}.res b{display:block;font:800 28px/1.1 "Baloo 2",sans-serif}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:20px 0}
+.person{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 16px;border-radius:22px;border:2px solid var(--line);background:var(--card);cursor:pointer;font:700 24px/1 "Baloo 2",sans-serif;box-shadow:var(--sh)}
+.person:hover,.person.on{border-color:var(--blue)}
+.person i{width:76px;height:76px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-size:36px}
+.person small{font:500 14px Hind,sans-serif;color:var(--mut)}
+.mitem{display:flex;gap:12px;align-items:center;width:100%;padding:13px 12px;border:0;background:var(--card);border-radius:14px;margin:6px 0;text-decoration:none;color:var(--ink);font-weight:600;cursor:pointer;text-align:start}
+.mitem.on{outline:2px solid var(--blue)}
+@media (max-width:600px){.hide-sm{display:none}}
 </style>
-</head>
-<body>
-<header class="top" id="hdr"><div class="wrap"><a class="brand" href="#/">UPPCS Mock</a><nav id="nav"></nav><a id="whoami" class="who" href="#/who" title="Switch person"></a></div></header>
-<main id="app"><div class="wrap"><p class="mut" style="padding:40px 0">Loading…</p></div></main>
-<div id="ov"></div><div id="toast"></div>
+
 <script>
 {
-// ===== Config: repository where tests live and attempts are saved =====
+// ===== Config: repository where tests and notes live =====
 const CFG={owner:'GreatDevD',repo:'uppcs_mock',branch:'main'};
 (()=>{const h=location.hostname;if(h.endsWith('.github.io')){CFG.owner=h.split('.')[0];const s=location.pathname.split('/').filter(Boolean)[0];if(s&&!/\.html?$/.test(s))CFG.repo=s}})();
 
+const IC={"building-bank":"<path d=\"M3 21l18 0\" /> <path d=\"M3 10l18 0\" /> <path d=\"M5 6l7 -3l7 3\" /> <path d=\"M4 10l0 11\" /> <path d=\"M20 10l0 11\" /> <path d=\"M8 14l0 3\" /> <path d=\"M12 14l0 3\" /> <path d=\"M16 14l0 3\" />","book":"<path d=\"M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0\" /> <path d=\"M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0\" /> <path d=\"M3 6l0 13\" /> <path d=\"M12 6l0 13\" /> <path d=\"M21 6l0 13\" />","building-castle":"<path d=\"M15 19v-2a3 3 0 0 0 -6 0v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-14h4v3h3v-3h4v3h3v-3h4v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z\" /> <path d=\"M3 11l18 0\" />","world":"<path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0\" /> <path d=\"M3.6 9h16.8\" /> <path d=\"M3.6 15h16.8\" /> <path d=\"M11.5 3a17 17 0 0 0 0 18\" /> <path d=\"M12.5 3a17 17 0 0 1 0 18\" />","leaf":"<path d=\"M5 21c.5 -4.5 2.5 -8 7 -10\" /> <path d=\"M9 18c6.218 0 10.5 -3.288 11 -12v-2h-4.014c-9 0 -11.986 4 -12 9c0 1 0 3 2 5h3z\" />","atom":"<path d=\"M12 12v.01\" /> <path d=\"M19.071 4.929c-1.562 -1.562 -6 .337 -9.9 4.243c-3.905 3.905 -5.804 8.337 -4.242 9.9c1.562 1.561 6 -.338 9.9 -4.244c3.905 -3.905 5.804 -8.337 4.242 -9.9\" /> <path d=\"M4.929 4.929c-1.562 1.562 .337 6 4.243 9.9c3.905 3.905 8.337 5.804 9.9 4.242c1.561 -1.562 -.338 -6 -4.244 -9.9c-3.905 -3.905 -8.337 -5.804 -9.9 -4.242\" />","currency-rupee":"<path d=\"M18 5h-11h3a4 4 0 0 1 0 8h-3l6 6\" /> <path d=\"M7 9l11 0\" />","news":"<path d=\"M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11\" /> <path d=\"M8 8l4 0\" /> <path d=\"M8 12l4 0\" /> <path d=\"M8 16l4 0\" />","heart-handshake":"<path d=\"M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572\" /> <path d=\"M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25\" /> <path d=\"M12.5 15.5l2 2\" /> <path d=\"M15 13l2 2\" />","map-pin":"<path d=\"M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0\" /> <path d=\"M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z\" />","world-share":"<path d=\"M20.94 13.045a9 9 0 1 0 -8.953 7.955\" /> <path d=\"M3.6 9h16.8\" /> <path d=\"M3.6 15h9.4\" /> <path d=\"M11.5 3a17 17 0 0 0 0 18\" /> <path d=\"M12.5 3a16.991 16.991 0 0 1 2.529 10.294\" /> <path d=\"M16 22l5 -5\" /> <path d=\"M21 21.5v-4.5h-4.5\" />","calculator":"<path d=\"M4 3m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z\" /> <path d=\"M8 7m0 1a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1z\" /> <path d=\"M8 14l0 .01\" /> <path d=\"M12 14l0 .01\" /> <path d=\"M16 14l0 .01\" /> <path d=\"M8 17l0 .01\" /> <path d=\"M12 17l0 .01\" /> <path d=\"M16 17l0 .01\" />","notebook":"<path d=\"M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-11a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1m3 0v18\" /> <path d=\"M13 8l2 0\" /> <path d=\"M13 12l2 0\" />","clipboard-check":"<path d=\"M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2\" /> <path d=\"M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z\" /> <path d=\"M9 14l2 2l4 -4\" />","history":"<path d=\"M12 8l0 4l2 2\" /> <path d=\"M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5\" />","chevron-down":"<path d=\"M6 9l6 6l6 -6\" />","chevron-right":"<path d=\"M9 6l6 6l-6 6\" />","arrow-left":"<path d=\"M5 12l14 0\" /> <path d=\"M5 12l6 6\" /> <path d=\"M5 12l6 -6\" />","arrow-right":"<path d=\"M5 12l14 0\" /> <path d=\"M13 18l6 -6\" /> <path d=\"M13 6l6 6\" />","check":"<path d=\"M5 12l5 5l10 -10\" />","star":"<path d=\"M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873z\" />","flame":"<path d=\"M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.621 -2.333 5.588c0 3.704 3.134 6.706 7 6.706s7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235\" />","clock":"<path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0\" /> <path d=\"M12 7v5l3 3\" />","target":"<path d=\"M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M12 12m-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0\" /> <path d=\"M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\" />","home":"<path d=\"M5 12l-2 0l9 -9l9 9l-2 0\" /> <path d=\"M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7\" /> <path d=\"M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6\" />","search":"<path d=\"M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0\" /> <path d=\"M21 21l-6 -6\" />","user":"<path d=\"M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0\" /> <path d=\"M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2\" />","users":"<path d=\"M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" /> <path d=\"M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2\" /> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\" /> <path d=\"M21 21v-2a4 4 0 0 0 -3 -3.85\" />","settings":"<path d=\"M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065z\" /> <path d=\"M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0\" />","chart-bar":"<path d=\"M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z\" /> <path d=\"M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z\" /> <path d=\"M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z\" /> <path d=\"M4 20h14\" />","trophy":"<path d=\"M8 21l8 0\" /> <path d=\"M12 17l0 4\" /> <path d=\"M7 4l10 0\" /> <path d=\"M17 4v8a5 5 0 0 1 -10 0v-8\" /> <path d=\"M5 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M19 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />","player-play":"<path d=\"M7 4v16l13 -8z\" />","language":"<path d=\"M4 5h7\" /> <path d=\"M9 3v2c0 4.418 -2.239 8 -5 8\" /> <path d=\"M5 9c0 2.144 2.952 3.908 6.7 4\" /> <path d=\"M12 20l4 -9l4 9\" /> <path d=\"M19.1 18h-6.2\" />","file-text":"<path d=\"M14 3v4a1 1 0 0 0 1 1h4\" /> <path d=\"M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z\" /> <path d=\"M9 9l1 0\" /> <path d=\"M9 13l6 0\" /> <path d=\"M9 17l6 0\" />","bookmark":"<path d=\"M18 7v14l-6 -4l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4z\" />","sparkles":"<path d=\"M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z\" />","writing":"<path d=\"M20 17v-12c0 -1.121 -.879 -2 -2 -2s-2 .879 -2 2v12l2 2l2 -2z\" /> <path d=\"M16 7h4\" /> <path d=\"M18 19h-13a2 2 0 1 1 0 -4h4a2 2 0 1 0 0 -4h-3\" />","scale":"<path d=\"M7 20l10 0\" /> <path d=\"M6 6l6 -1l6 1\" /> <path d=\"M12 3l0 17\" /> <path d=\"M9 12l-3 -6l-3 6a3 3 0 0 0 6 0\" /> <path d=\"M21 12l-3 -6l-3 6a3 3 0 0 0 6 0\" />","school":"<path d=\"M22 9l-10 -4l-10 4l10 4l10 -4v6\" /> <path d=\"M6 10.6v5.4a6 3 0 0 0 12 0v-5.4\" />"};
+const ic=(n,cls='i')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]||IC.notebook}</svg>`;
+
 const SUBJ={polity:'Polity & Governance',history:'History & Culture',geography:'Geography',environment:'Environment & Ecology',science:'Science & Technology',economy:'Economy',current_affairs:'Current Affairs',schemes:'Schemes & Social Development',up_special:'UP Special',international_relations:'International Relations',csat:'CSAT',general:'General'};
+// Colour and icon for each subject (matched on the folder or subject name).
+const SMETA=[[/constitution/i,'#1e3a8a','book'],[/polity/i,'#4338ca','building-bank'],[/history/i,'#b45309','building-castle'],[/geograph/i,'#0e7490','world'],[/environment|ecolog/i,'#15803d','leaf'],[/science/i,'#7c3aed','atom'],[/econom/i,'#047857','currency-rupee'],[/current/i,'#be123c','news'],[/scheme|social/i,'#c2410c','heart-handshake'],[/\bup\b|uttar/i,'#ea580c','map-pin'],[/international/i,'#0369a1','world-share'],[/csat/i,'#475569','calculator']];
+const smeta=name=>{for(const [re,c,i] of SMETA)if(re.test(name))return {c,i};return {c:'#4338ca',i:'notebook'}};
 const TYPES={mcq:'Single answer',statements:'Statements',assertion_reason:'Assertion–Reason',match:'Match the following',chronology:'Chronology'};
 const TALIAS={mcq:'mcq',single:'mcq',st:'statements',statement:'statements',statements:'statements',ar:'assertion_reason',assertion_reason:'assertion_reason','assertion-reason':'assertion_reason',mt:'match',match:'match',matching:'match',ch:'chronology',chronology:'chronology'};
 const AROPT=['Both A and R are true and R is the correct explanation of A','Both A and R are true but R is not the correct explanation of A','A is true but R is false','A is false but R is true'];
 const LET='ABCD';
-const KINDS={full:'Full Length',sectional:'Sectional',subject:'Subject-wise',practice:'Practice'};
-const kindOf=(k,file)=>{k=String(k||'').toLowerCase();if(/full/.test(k))return 'full';if(/section/.test(k))return 'sectional';if(/subject/.test(k))return 'subject';if(/practice|demo/.test(k))return 'practice';file=String(file||'').toLowerCase();return /full/.test(file)?'full':/section/.test(file)?'sectional':/practice|demo/.test(file)?'practice':'subject'};
+const KINDS={full:'Full Length',sectional:'Sectional',subject:'Subject-wise',practice:'Practice',pyq:'PYQ'};
+const kindOf=(k,file)=>{k=String(k||'').toLowerCase();if(/pyq|previous/.test(k))return 'pyq';if(/full/.test(k))return 'full';if(/section/.test(k))return 'sectional';if(/subject/.test(k))return 'subject';if(/practice|demo/.test(k))return 'practice';file=String(file||'').toLowerCase();return /pyq/.test(file)?'pyq':/full/.test(file)?'full':/section/.test(file)?'sectional':/practice|demo/.test(file)?'practice':'subject'};
 const kindLabel=k=>KINDS[k]||KINDS.subject;
-const kindChip=k=>`<span class="chip"${k==='full'?' style="background:var(--blue);color:#fff"':''}>${kindLabel(k)}</span>`;
+const kindChip=k=>`<span class="kchip k-${k}">${kindLabel(k)}</span>`;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -138,13 +219,13 @@ const dshort=t=>new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'sho
 const nice=s=>{if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})};
 const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 function toast(m){$('toast').innerHTML=`<div class="toast">${esc(m)}</div>`;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').innerHTML='',3500)}
+const loading=t=>`<div class="wrap"><p class="mut" style="padding:40px 0">${esc(t)}</p></div>`;
 
-// ===== GitHub API =====
+// ===== GitHub API (read only) =====
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 const enc=p=>p.split('/').map(encodeURIComponent).join('/');
-async function gh(path,opt={}){
- const h={'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
- const r=await fetch(`https://api.github.com/repos/${CFG.owner}/${CFG.repo}${path}`,{headers:h,cache:'no-store'});
+async function gh(path){
+ const r=await fetch(`https://api.github.com/repos/${CFG.owner}/${CFG.repo}${path}`,{headers:{'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},cache:'no-store'});
  if(r.status===404)return null;
  if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const e=new Error(r.status===403&&/rate limit/i.test(m)?'GitHub is limiting requests from this network. Try again in a few minutes.':m||('GitHub error '+r.status));e.status=r.status;throw e}
  return r.json();
@@ -152,6 +233,7 @@ async function gh(path,opt={}){
 async function getFile(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);if(!j)return null;
  if(j.content==null||j.encoding!=='base64'){const raw=await fetch(j.download_url,{cache:'no-store'});return {sha:j.sha,text:await raw.text()}}
  return {sha:j.sha,text:b64d(j.content)}}
+async function listDir(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);return Array.isArray(j)?j:[]}
 
 // ===== Google Sheets storage (URL comes from config.json) =====
 let SHEET='',USERS=['Devashish','Anamika'];
@@ -169,11 +251,10 @@ async function sheetCall(body,pinOverride){if(!SHEET)throw new Error('Google She
   throw e}
  return j}
 const sheetGet=p=>sheetCall(p),sheetPost=b=>sheetCall(b);
-async function listDir(path){const j=await gh('/contents/'+enc(path)+'?ref='+CFG.branch);return Array.isArray(j)?j:[]}
 
 // ===== Test file format =====
 function normTest(raw,file){
- const t={file,id:raw.id||file.replace(/\.json$/i,''),title:raw.title||file.replace(/\.json$/i,''),kind:kindOf(raw.kind,file),subject:raw.subject||'general',date:raw.date||(file.match(/^\d{4}-\d{2}-\d{2}/)||[''])[0],instructions:raw.instructions||''};
+ const t={file,id:raw.id||file.replace(/\.json$/i,''),title:raw.title||file.replace(/\.json$/i,''),kind:kindOf(raw.kind,file),subject:raw.subject||'general',date:raw.date||(file.match(/^\d{4}-\d{2}-\d{2}/)||[''])[0],instructions:raw.instructions||'',year:raw.year||'',exam:raw.exam||''};
  const qs=Array.isArray(raw.questions)?raw.questions:[];
  t.marks=+raw.marksPerQuestion||200/150;t.neg=raw.negativeFraction!=null?+raw.negativeFraction:1/3;
  const problems=[];
@@ -191,15 +272,12 @@ function normTest(raw,file){
  return t;
 }
 const P=s=>String(s??'').split('\n').filter(l=>l.trim()).map(l=>`<p>${esc(l)}</p>`).join('');
-// Optional Hindi: any question field may have a twin ending in _hi (question_hi, statements_hi, prompt_hi,
-// assertion_hi, reason_hi, listI_hi, listII_hi, listIHeading_hi, listIIHeading_hi, items_hi, explanation_hi).
-// Options are always shown in English.
+// Optional Hindi: any question field may have a twin ending in _hi. Options are always shown in English.
 const HI={st_q:'निम्नलिखित कथनों पर विचार कीजिए:',st_p:'उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?',ar_q:'नीचे दो कथन दिए गए हैं:',ar_a:'अभिकथन (A):',ar_r:'कारण (R):',code:'नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:',mt_q:'सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:',l1:'सूची-I',l2:'सूची-II',ch_q:'निम्नलिखित को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:'};
 const LANGS={both:'EN + हिं',en:'EN',hi:'हिंदी'};
 let LANG=LS.get('uppcs_lang','both');if(!LANGS[LANG])LANG='both';
 const hasHi=q=>!!q&&Object.keys(q).some(k=>k.endsWith('_hi')&&q[k]&&(!Array.isArray(q[k])||q[k].length));
 const testHasHi=t=>!!t&&t.qs.some(hasHi);
-const HP=s=>`<div class="hi">${P(s)}</div>`;
 // One full block of the question in one language. In Hindi, a missing _hi field falls back to the English text.
 function qBlock(q,L){
  const hn=L==='hi';
@@ -230,11 +308,11 @@ const langBtn=t=>testHasHi(t)?`<button class="btn s" data-act="lang" title="Ques
 const chips=q=>`<span class="chip">${esc(SUBJ[q.subject]||q.subject)}</span><span class="chip">${esc(TYPES[q.type])}</span>`;
 
 // ===== State =====
-let tests=null,summary=null,tf='all',cache={},me=LS.get('uppcs_user',''),live=null,pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
+let tests=null,summary=null,tf='all',me=LS.get('uppcs_user',''),live=null,pending=LS.get('uppcs_pending',[]),cur=null,tick=null,rv=null,rvf='all';
 const testsCache={};
 async function loadTests(force){if(tests&&!force)return tests;const l=await listDir('tests');
  tests=l.filter(x=>x.type==='file'&&/\.json$/i.test(x.name)).map(x=>{const n=x.name.replace(/\.json$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const rest=(m?m[2]:n).replace(/[_-]+/g,' ').trim();
-  return {file:x.name,id:n,date:m?m[1]:'',kind:kindOf('',n),name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()):n}}).sort((a,b)=>b.file.localeCompare(a.file));
+  return {file:x.name,id:n,date:m?m[1]:'',kind:kindOf('',n),name:rest?rest.replace(/\b\w/g,c=>c.toUpperCase()).replace(/\bPyq\b/,'PYQ').replace(/\bUppcs\b/,'UPPCS'):n}}).sort((a,b)=>b.file.localeCompare(a.file));
  return tests}
 async function loadTest(file){if(testsCache[file])return testsCache[file];const f=await getFile('tests/'+file);if(!f)throw new Error('Test file not found: '+file);
  let raw;try{raw=JSON.parse(f.text)}catch(e){throw new Error('The file '+file+' is not valid JSON: '+e.message)}
@@ -244,7 +322,7 @@ async function loadSummary(force){if(summary&&!force)return summary;if(!SHEET){s
 const liveKey=()=>'uppcs_live_'+me;
 const mine=a=>(a.user||'')===me;
 const allAttempts=()=>{const s=summary||[],ids=new Set(s.map(a=>a.id));return [...s,...pending.filter(p=>!ids.has(p.summary.id)).map(p=>({...p.summary,unsaved:true}))].filter(mine)};
-function setUser(u){me=u;LS.set('uppcs_user',u);live=LS.get(liveKey(),null)}
+function setUser(u){me=u;LS.set('uppcs_user',u);live=LS.get(liveKey(),null);noteStat=null}
 
 // ===== Saving attempts to the Google Sheet =====
 let syncing=false;
@@ -258,31 +336,42 @@ async function sync(){if(syncing||!pending.length||!SHEET||!pin())return;syncing
 function saveState(){if(!rv)return '';const un=pending.some(p=>p.full.id===rv.a.id);
  return un?`<div class="notice bad">This attempt has not reached the Google Sheet yet. It is kept on this device until it does. ${SHEET?'<button class="btn s" data-act="sync">Retry saving</button>':'The sheet is not connected; see <a href="#/settings">Settings</a>.'}</div>`:`<div class="notice">Saved to Google Sheet ✓</div>`}
 
-// ===== Router =====
+// ===== Navigation =====
+const SECTIONS=[['notes','Notes','notebook','#/notes','var(--notes)'],['mock','Mock','clipboard-check','#/mock','var(--mock)'],['pyq','PYQs','history','#/pyq','var(--pyq)']];
 function stop(){clearInterval(tick);tick=null}
-function nav(on){$('hdr').style.display='';$('whoami').textContent=me?me+' ▾':'';$('nav').innerHTML=[['#/','Tests','tests'],['#/notes','Notes','notes'],['#/notes/'+encodeURIComponent(COI),'Constitution','coi'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
-function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to tests</a></div></div>`}
-async function route(){stop();closeSheet();const h=decodeURIComponent(location.hash.slice(1)||'/');const p=h.split('/').filter(Boolean);
+function nav(on){$('hdr').style.display='';$('tabbar').style.display='';
+ $('avatar').textContent=me?me.charAt(0).toUpperCase():'';$('avatar').style.visibility=me?'':'hidden';
+ $('nav').innerHTML=SECTIONS.map(([k,n,i,h])=>`<a href="${h}" class="${on===k?'on':''}">${ic(i)}${n}</a>`).join('');
+ $('tabs').innerHTML=SECTIONS.map(([k,n,i,h,c])=>`<a href="${h}" class="${on===k?'on':''}" style="--tc:${c}">${ic(i)}${n}</a>`).join('')}
+function bare(){$('hdr').style.display='none';$('tabbar').style.display='none'}
+function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to home</a></div></div>`}
+async function route(){stop();closeSheet();const raw=location.hash.slice(1)||'/';const h=decodeURIComponent(raw);const p=h.split('/').filter(Boolean);
  try{
   if(p[0]==='pin'||(SHEET&&!pin()))return vPin();
   if(p[0]==='who'||!me||!USERS.includes(me))return vWho();
-  const raw=location.hash.slice(1)||'/';
   if(raw.startsWith('/note/'))return await vNote(decodeURIComponent(raw.slice(6)));
-  if(raw.startsWith('/notes/'))return await vSubject(decodeURIComponent(raw.slice(7)));
+  if(raw.startsWith('/notes/'))return await vNotes(decodeURIComponent(raw.slice(7)));
   if(p[0]==='notes')return await vNotes();
+  if(p[0]==='mock')return await vMock();
+  if(p[0]==='pyq')return await vPyq();
   if(p[0]==='test'&&p[1])return await vStart(p[1]);
   if(p[0]==='review'&&p[2])return await vReview(p[1],p[2]);
   if(p[0]==='progress')return await vProgress();
   if(p[0]==='settings')return vSettings();
-  return await vTests();
+  return await vHome();
  }catch(e){err(e)}
 }
 addEventListener('hashchange',()=>{if(live&&cur&&cur.taking)return;route()});
+function menu(){sheet(`<div class="row" style="justify-content:space-between;margin-bottom:6px"><h3>Who is studying?</h3><button class="btn s" data-act="close">Close</button></div>
+ ${USERS.map(u=>`<button class="mitem${u===me?' on':''}" data-act="pick" data-v="${esc(u)}"><span class="avatar" style="display:grid;place-items:center">${esc(u.charAt(0).toUpperCase())}</span>${esc(u)}${u===me?'<span class="mut small" style="margin-inline-start:auto">Current</span>':''}</button>`).join('')}
+ <h3 style="margin:16px 0 6px">More</h3>
+ <a class="mitem" href="#/progress">${ic('chart-bar')}My progress</a>
+ <a class="mitem" href="#/settings">${ic('settings')}Settings</a>`)}
 
 // ===== PIN =====
-function vPin(){nav('');$('whoami').textContent='';$('nav').innerHTML='';
- $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(30px,7vw,46px)">Enter PIN</h1><p style="opacity:.85;margin:8px 0 0">This device needs the PIN once. It keeps everyone's attempts and progress private.</p></div></section>
- <div class="wrap"><form class="card" id="pinf" autocomplete="off"><label class="small mut" for="pinin"><b>PIN</b></label>
+function vPin(){nav('');$('avatar').style.visibility='hidden';
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p class="kick">UPPCS Prep</p><h1>Enter PIN</h1><p style="opacity:.9;margin:8px 0 0">This device needs the PIN once. It keeps everyone's attempts and progress private.</p></div></section>
+ <div class="wrap lift"><form class="card" id="pinf" autocomplete="off"><label class="small mut" for="pinin"><b>PIN</b></label>
  <input id="pinin" type="password" autocomplete="off" style="margin:6px 0 12px;font-size:22px;letter-spacing:4px">
  <div class="row"><button class="btn p" type="submit">Unlock</button></div><div id="pinout"></div></form></div>`;
  $('pinin').focus();
@@ -295,43 +384,101 @@ document.addEventListener('submit',async e=>{if(e.target.id!=='pinf')return;e.pr
 
 // ===== Who is using the site =====
 function vWho(){nav('');
- $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(30px,7vw,46px)">Who is taking tests?</h1><p style="opacity:.85;margin:8px 0 0">Each person sees only their own attempts and progress.</p></div></section>
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p class="kick">UPPCS Prep</p><h1>Who is studying?</h1><p style="opacity:.9;margin:8px 0 0">Each person sees only their own notes progress, tests and results.</p></div></section>
  <div class="wrap"><div class="people">${USERS.map(u=>`<button class="person${u===me?' on':''}" data-act="pick" data-v="${esc(u)}"><i>${esc(u.charAt(0).toUpperCase())}</i>${esc(u)}<small>${u===me?'Current':'Tap to continue'}</small></button>`).join('')}</div>
- <p class="mut small">This device remembers the choice. Tap the name at the top right to switch.</p></div>`;
+ <p class="mut small">This device remembers the choice. Tap the round letter at the top right to switch.</p></div>`;
+}
+
+// ===== Home =====
+function greet(){const h=new Date().getHours();return h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
+async function vHome(){nav('');
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p class="kick">${greet()}</p><h1>${esc(me)}</h1><p style="opacity:.9;margin:6px 0 0">One topic, one test, every day.</p><div class="pills" id="hpills"></div></div></section>
+ <div class="wrap lift"><div id="hcont"></div>
+ <div class="sec">
+  <a class="secc" href="#/notes" style="--sc:var(--notes)"><span class="ico">${ic('notebook')}</span><span><h3>Notes</h3><p id="hn">Subject › topic › subtopic</p></span><span class="go">${ic('chevron-right')}</span></a>
+  <a class="secc" href="#/mock" style="--sc:var(--mock)"><span class="ico">${ic('clipboard-check')}</span><span><h3>Mock</h3><p id="hm">Full length, sectional, subject-wise</p></span><span class="go">${ic('chevron-right')}</span></a>
+  <a class="secc" href="#/pyq" style="--sc:var(--pyq)"><span class="ico">${ic('history')}</span><span><h3>PYQs</h3><p id="hp">Previous year papers</p></span><span class="go">${ic('chevron-right')}</span></a>
+ </div><div id="hnext"></div><div style="height:30px"></div></div>`;
+ const [tree,T]=await Promise.all([loadNotesTree().catch(()=>null),loadTests().catch(()=>null),loadNoteStat().catch(()=>null),loadSummary().catch(()=>null)]);
+ const A=allAttempts(),allN=(tree||[]).flatMap(S=>S.pages),readN=allN.filter(n=>st(n.path).read).length;
+ const nf=new Set(A.filter(a=>a.kind==='full').map(a=>a.testId)).size;
+ const days=new Set(A.map(a=>ymd(a.submittedAt)));let streak=0;{const d=new Date();if(!days.has(ymd(d)))d.setDate(d.getDate()-1);while(days.has(ymd(d))){streak++;d.setDate(d.getDate()-1)}}
+ if(!$('hpills'))return;
+ $('hpills').innerHTML=`<span>${ic('notebook')}${readN} pages read</span><span>${ic('target')}${nf}/100 full mocks</span><span>${ic('flame')}${streak} day streak</span>`;
+ if(tree)$('hn').textContent=`${tree.length} subject${tree.length===1?'':'s'} · ${allN.length} pages`;
+ if(T){const mk=T.filter(t=>t.kind!=='pyq'),py=T.filter(t=>t.kind==='pyq');$('hm').textContent=`${mk.length} test${mk.length===1?'':'s'} · ${(n=>n+' attempt'+(n===1?'':'s'))(A.filter(a=>a.kind!=='pyq').length)}`;$('hp').textContent=py.length?`${py.length} paper${py.length===1?'':'s'}`:'Previous year papers'}
+ const last=LS.get('uppcs_last_'+me,''),ln=allN.find(n=>n.path===last);
+ if(ln){const sm=smeta(ln.subject.key);$('hcont').innerHTML=`<a class="nextc" href="${nLink(ln.path)}" style="--sc:${sm.c};margin-bottom:14px"><span class="tile" style="background:#ffffff2e;color:#fff">${ic('book')}</span><span class="tx"><small>Continue reading</small><b>${esc(ln.name)}</b><small>${esc(ln.trail.join(' › '))}</small></span>${ic('arrow-right')}</a>`}
+ if(T){const done=new Set(A.map(a=>a.testId));const nx=T.filter(t=>t.kind!=='pyq'&&!done.has(t.id))[0];
+  if(nx)$('hnext').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><h3>Up next</h3>${kindChip(nx.kind)}</div><div class="tcard" style="border-top:0"><span class="tile k-${nx.kind}">${ic('clipboard-check')}</span><span class="tx"><b>${esc(nx.name)}</b><br><span class="mut small">${nx.date?nice(nx.date):''}</span></span><a class="btn p" href="#/test/${encodeURIComponent(nx.file)}">Start</a></div></div>`}
 }
 
 // ===== Notes =====
-// notes/<NN Subject>/<NN Topic>/<NN Subtopic>.md ; optional Hindi twin <same name>.hi.md ; images anywhere (relative links).
+// notes/<NN Subject>/<NN Topic>/…/<NN Page>.md, any depth; optional Hindi twin <same name>.hi.md; images anywhere (relative links).
+// "12 Constitution of India" is shown as the first group inside Polity & Governance (its files stay where they are).
 let notesTree=null,noteStat=null,libs=null;
-const COI='12 Constitution of India';const navFor=dir=>dir===COI?'coi':'notes';
+const COI='12 Constitution of India';
 let NLANG=LS.get('uppcs_nlang','en');
 const strip=n=>n.replace(/\.md$/i,'').replace(/^\d+[\s._-]*/,'').trim();
 const natural=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'});
 async function loadNotesTree(force){if(notesTree&&!force)return notesTree;
  const j=await gh('/git/trees/'+CFG.branch+'?recursive=1');const all=(j&&j.tree)||[];
  const his=new Set(all.filter(x=>/\.hi\.md$/i.test(x.path)).map(x=>x.path));
- const files=all.filter(x=>x.type==='blob'&&x.path.startsWith('notes/')&&/\.md$/i.test(x.path)&&!/\.hi\.md$/i.test(x.path)&&!/(^|\/)readme\.md$/i.test(x.path)).map(x=>x.path).sort(natural);
- const subjects=[],sMap={};
- for(const p of files){const seg=p.split('/').slice(1);if(seg.length<2)continue;
-  const sd=seg[0],td=seg.length>=3?seg[1]:'',f=seg[seg.length-1];
-  let S=sMap[sd];if(!S){S=sMap[sd]={dir:sd,name:strip(sd),topics:[],tMap:{}};subjects.push(S)}
-  let T=S.tMap[td];if(!T){T=S.tMap[td]={dir:td,name:td?strip(td):'General',notes:[]};S.topics.push(T)}
-  T.notes.push({path:p,name:strip(f),hi:his.has(p.replace(/\.md$/i,'.hi.md')),subject:S,topic:T});
- }
- subjects.forEach(S=>S.all=S.topics.flatMap(T=>T.notes));
+ const files=all.filter(x=>x.type==='blob'&&x.path.startsWith('notes/')&&/\.md$/i.test(x.path)&&!/\.hi\.md$/i.test(x.path)&&!/(^|\/)readme\.md$/i.test(x.path)).map(x=>x.path);
+ const root={kids:[],map:{}};
+ for(const p of files){const seg=p.split('/').slice(1);if(seg.length<2)continue;let node=root,acc='notes';
+  for(let i=0;i<seg.length-1;i++){acc+='/'+seg[i];let k=node.map[seg[i]];if(!k){k={folder:true,key:seg[i],path:acc,name:strip(seg[i]),kids:[],map:{}};node.map[seg[i]]=k;node.kids.push(k)}node=k}
+  const f=seg[seg.length-1];node.kids.push({key:f,path:p,name:strip(f),hi:his.has(p.replace(/\.md$/i,'.hi.md'))})}
+ const sortK=n=>{if(!n.kids)return;n.kids.sort((a,b)=>natural(a.key,b.key));n.kids.forEach(sortK)};sortK(root);
+ const coi=root.kids.find(k=>k.key===COI),pol=root.kids.find(k=>/polity/i.test(k.key));
+ if(coi&&pol){root.kids=root.kids.filter(k=>k!==coi);pol.kids.unshift(coi)}
+ const subjects=root.kids.filter(k=>k.folder);
+ for(const S of subjects){S.pages=[];const walk=(n,trail)=>{for(const k of n.kids){if(k.folder){k.parent=n;walk(k,[...trail,k.name])}else{k.subject=S;k.parent=n;k.trail=trail;S.pages.push(k)}}};walk(S,[S.name]);
+  const cnt=n=>n.folder?(n.total=n.kids.reduce((s,k)=>s+cnt(k),0)):1;cnt(S)}
  return notesTree=subjects}
 async function loadNoteStat(force){if(noteStat&&!force)return noteStat;noteStat={};if(!SHEET)return noteStat;
  try{const r=await sheetCall({action:'notes',user:me});(r.notes||[]).forEach(n=>noteStat[n.path]={read:!!n.read,revise:!!n.revise})}catch(e){toast(e.message)}
  return noteStat}
 const st=p=>(noteStat&&noteStat[p])||{};
-const nIcons=p=>`${st(p).read?'<span class="ic ok-t" title="Read">✓</span>':''}${st(p).revise?'<span class="ic rv-t" title="Revise later">★</span>':''}`;
 const nLink=p=>'#/note/'+encodeURIComponent(p);
+const readIn=n=>n.folder?n.kids.reduce((s,k)=>s+readIn(k),0):(st(n.path).read?1:0);
+let OPEN=new Set(LS.get('uppcs_open',[]));
+const saveOpen=()=>LS.set('uppcs_open',[...OPEN]);
+function pageRow(k){const s=st(k.path);return `<a class="pg${s.read?' rd':''}" href="${nLink(k.path)}" id="pg-${btoa(unescape(encodeURIComponent(k.path))).replace(/[^a-z0-9]/gi,'')}"><span class="dot"></span><span class="tx">${esc(k.name)}</span>${k.hi?'<span class="hi-b">हिं</span>':''}${s.revise?`<span class="rv-t">${ic('star')}</span>`:''}${s.read?`<span class="ok-t">${ic('check')}</span>`:''}</a>`}
+function folderHtml(n){const open=OPEN.has(n.path),r=readIn(n);
+ return `<div class="tnode${open?' open':''}"><button class="thead" data-act="tog" data-dir="${esc(n.path)}"><span class="chev">${ic('chevron-right')}</span><span class="tx">${esc(n.name)}</span><span class="cnt">${r}/${n.total}</span></button>${open?`<div class="kids">${n.kids.map(k=>k.folder?folderHtml(k):pageRow(k)).join('')}</div>`:''}</div>`}
+function subjHtml(S){const open=OPEN.has(S.path),sm=smeta(S.key),r=readIn(S),p=S.total?Math.round(r/S.total*100):0,topics=S.kids.filter(k=>k.folder).length;
+ return `<div class="subj${open?' open':''}" style="--sc:${sm.c}" id="s-${esc(S.key.replace(/[^a-z0-9]/gi,''))}"><button class="shead" data-act="tog" data-dir="${esc(S.path)}"><span class="tile">${ic(sm.i)}</span><span class="tx"><b>${esc(S.name)}</b><span class="mut small">${topics} topic${topics===1?'':'s'} · ${S.total} pages · ${r} read</span><div class="prog" style="margin-top:7px"><i style="width:${p}%"></i></div></span><span class="chev">${ic('chevron-right')}</span></button>
+ ${open?`<div class="sbody">${S.kids.map(k=>k.folder?folderHtml(k):pageRow(k)).join('')}</div>`:''}</div>`}
+const drawSubjects=()=>{const el=$('subjects');if(el)el.innerHTML=notesTree.map(subjHtml).join('')||'<div class="card empty"><p class="mut">No notes yet.</p></div>'};
+async function vNotes(focus){nav('notes');
+ $('app').innerHTML=loading('Loading notes…');
+ const [S]=await Promise.all([loadNotesTree(true),loadNoteStat(true)]);
+ // A deep link (#/notes/<folder>) or the page just read opens its folders.
+ const openTo=path=>{const parts=path.split('/');for(let i=2;i<=parts.length;i++)OPEN.add(parts.slice(0,i).join('/'))};
+ if(focus){const all=[];const walk=n=>{all.push(n);(n.kids||[]).forEach(walk)};S.forEach(walk);const f=all.find(n=>n.folder&&(n.key===focus||n.path===focus||n.path==='notes/'+focus));
+  if(f){let x=f;while(x&&x.path){OPEN.add(x.path);x=x.parent}saveOpen()}}
+ const allN=S.flatMap(x=>x.pages),rev=allN.filter(n=>st(n.path).revise),readN=allN.filter(n=>st(n.path).read).length,p=allN.length?Math.round(readN/allN.length*100):0;
+ $('app').innerHTML=`<section class="hero notes"><div class="wrap"><p class="kick">${esc(me)} · Notes</p>
+ <div class="row" style="align-items:flex-end;gap:14px"><span class="big">${readN}</span><span style="font-size:21px;opacity:.9;padding-bottom:8px">of ${allN.length} pages read · ${p}%</span></div></div></section>
+ <div class="wrap lift"><div class="card" style="margin-top:0"><div class="srch">${ic('search')}<input id="nsearch" type="search" placeholder="Search all notes" autocomplete="off"></div><div id="nres"></div></div>
+ ${rev.length?`<details class="card"><summary style="cursor:pointer"><b class="disp" style="font-size:20px">${ic('star')} Revise later (${rev.length})</b></summary><div style="margin-top:8px">${rev.map(n=>`<a class="pg" href="${nLink(n.path)}" style="--sc:${smeta(n.subject.key).c}"><span class="dot"></span><span class="tx">${esc(n.name)}<br><span class="mut small">${esc(n.trail.join(' › '))}</span></span></a>`).join('')}</div></details>`:''}
+ <div id="subjects"></div><div style="height:30px"></div></div>`;
+ drawSubjects();
+ const back=LS.get('uppcs_last_'+me,'');const id=back?'pg-'+btoa(unescape(encodeURIComponent(back))).replace(/[^a-z0-9]/gi,''):'';
+ const el=(focus?document.querySelector('.subj.open'):null)||(id&&$(id));if(el&&(focus||sessionStorage.getItem('uppcs_from_note'))){el.scrollIntoView({block:'center'});sessionStorage.removeItem('uppcs_from_note')}
+}
+document.addEventListener('input',e=>{if(e.target.id!=='nsearch')return;const q=e.target.value.trim().toLowerCase(),o=$('nres');if(!o)return;
+ if(q.length<2){o.innerHTML='';return}
+ const hits=(notesTree||[]).flatMap(x=>x.pages).filter(n=>(n.name+' '+n.trail.join(' ')).toLowerCase().includes(q)).slice(0,25);
+ o.innerHTML='<div style="margin-top:8px">'+(hits.map(n=>`<a class="pg" href="${nLink(n.path)}" style="--sc:${smeta(n.subject.key).c}"><span class="dot"></span><span class="tx">${esc(n.name)}<br><span class="mut small">${esc(n.trail.join(' › '))}</span></span></a>`).join('')||'<p class="mut small" style="margin:6px 0 0">No matching notes.</p>')+'</div>'});
+
 function loadLibs(){if(libs)return libs;const add=src=>new Promise((ok,no)=>{const x=document.createElement('script');x.src=src;x.onload=ok;x.onerror=()=>no(new Error('Could not load the notes viewer. Check the internet connection.'));document.head.appendChild(x)});
  return libs=Promise.all([add('https://cdn.jsdelivr.net/npm/marked@16.4.2/lib/marked.umd.js'),add('https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js')]).catch(e=>{libs=null;throw e})}
 function frontMatter(text){const meta={};const m=text.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
  if(m){m[1].split('\n').forEach(l=>{const k=l.match(/^\s*([\w-]+)\s*:\s*(.*)$/);if(k)meta[k[1].toLowerCase()]=k[2].trim()});text=text.slice(m[0].length)}
  return {meta,body:text}}
-const CALLS={WARNING:['trap','Exam trap'],CAUTION:['trap','Exam trap'],TRAP:['trap','Exam trap'],TIP:['tip','Memory trick'],TRICK:['tip','Memory trick'],IMPORTANT:['pyq','In the exam'],PYQ:['pyq','In the exam'],NOTE:['note','Note']};
+const CALLS={WARNING:['trap','Exam trap','flame'],CAUTION:['trap','Exam trap','flame'],TRAP:['trap','Exam trap','flame'],TIP:['tip','Memory trick','sparkles'],TRICK:['tip','Memory trick','sparkles'],IMPORTANT:['pyq','In the exam','target'],PYQ:['pyq','In the exam','target'],NOTE:['note','Note','bookmark']};
 function renderMd(md,path){
  const clean=DOMPurify.sanitize(marked.parse(md),{FORBID_TAGS:['style','form','input','button','textarea','select','iframe'],FORBID_ATTR:['style']});
  const box=document.createElement('div');box.innerHTML=clean;
@@ -343,86 +490,80 @@ function renderMd(md,path){
   if(img.alt){const c=document.createElement('span');c.className='cap';c.textContent=img.alt+(wrap.classList.contains('wide')?' · tap to enlarge':'');wrap.after(c)}});
  box.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');if(/^https?:/i.test(h)){a.target='_blank';a.rel='noopener'}else if(!h.startsWith('#'))a.href=new URL(h,base).href});
  box.querySelectorAll('blockquote').forEach(bq=>{const p=bq.querySelector('p');if(!p)return;const m=p.innerHTML.match(/^\s*\[!(\w+)\]\s*(<br>)?\s*/i);if(!m)return;
-  const [c,l]=CALLS[m[1].toUpperCase()]||['note',m[1]];p.innerHTML=p.innerHTML.slice(m[0].length);bq.classList.add('call',c);const d=document.createElement('div');d.className='cl';d.textContent=l;bq.prepend(d)});
+  const [c,l,i]=CALLS[m[1].toUpperCase()]||['note',m[1],'bookmark'];p.innerHTML=p.innerHTML.slice(m[0].length);bq.classList.add('call',c);const d=document.createElement('div');d.className='cl';d.innerHTML=ic(i)+esc(l);bq.prepend(d)});
  box.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='scroll';t.replaceWith(w);w.appendChild(t)});
  return box.innerHTML}
 
-async function vNotes(){nav('notes');
- $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading notes…</p></div>`;
- const [S]=await Promise.all([loadNotesTree(true),loadNoteStat(true)]);
- const allN=S.flatMap(x=>x.all),rev=allN.filter(n=>st(n.path).revise),readN=allN.filter(n=>st(n.path).read).length;
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(me)} · Notes</p>
- <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${readN}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of ${allN.length} ${allN.length===1?'page':'pages'} read</span></div></div></section>
- <div class="wrap"><div class="card" style="margin-top:-14px"><input id="nsearch" type="search" placeholder="Search notes by title" autocomplete="off"><div id="nres"></div></div>
- ${rev.length?`<div class="card"><h2>Revise later</h2>${rev.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}<br><span class="mut small">${esc(n.subject.name)} › ${esc(n.topic.name)}</span></span><span class="ic rv-t">★</span></a>`).join('')}</div>`:''}
- <div class="card"><h2>Subjects</h2>${S.map(x=>{const r=x.all.filter(n=>st(n.path).read).length,p=x.all.length?Math.round(r/x.all.length*100):0;
-  return `<a class="nrow" href="#/notes/${encodeURIComponent(x.dir)}" style="display:block"><b>${esc(x.name)}</b><br><span class="mut small">${x.topics.length} topic${x.topics.length>1?'s':''} · ${x.all.length} page${x.all.length>1?'s':''} · ${r} read</span><div class="bar" style="grid-template-columns:1fr;margin:6px 0 0"><span class="t"><i style="width:${p}%"></i></span></div></a>`}).join('')||'<p class="mut">No notes yet.</p>'}</div></div>`;
-}
-document.addEventListener('input',e=>{if(e.target.id!=='nsearch')return;const q=e.target.value.trim().toLowerCase(),o=$('nres');if(!o)return;
- if(q.length<2){o.innerHTML='';return}
- const hits=(notesTree||[]).flatMap(x=>x.all).filter(n=>(n.name+' '+n.topic.name+' '+n.subject.name).toLowerCase().includes(q)).slice(0,20);
- o.innerHTML=hits.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}<br><span class="mut small">${esc(n.subject.name)} › ${esc(n.topic.name)}</span></span>${nIcons(n.path)}</a>`).join('')||'<p class="mut small" style="margin:10px 0 0">No matching notes.</p>'});
-
-async function vSubject(dir){nav(navFor(dir));
- $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading…</p></div>`;
- await Promise.all([loadNotesTree(),loadNoteStat()]);const S=notesTree.find(x=>x.dir===dir);if(!S)throw new Error('This subject has no notes.');
- $('app').innerHTML=`<div class="wrap"><p class="crumb"><a href="#/notes">Notes</a> ›</p><h1 style="font-size:clamp(28px,7vw,40px);margin:4px 0 10px">${esc(S.name)}</h1>
- ${S.topics.map((T,i)=>{const r=T.notes.filter(n=>st(n.path).read).length;return `<div class="card"><div class="row" style="justify-content:space-between"><h3>${esc(T.name)}</h3><span class="mut small num">${r}/${T.notes.length}</span></div>
- <div style="margin-top:6px">${T.notes.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}${n.hi?' <span class="chip" style="font-size:12px">हिं</span>':''}</span><span>${nIcons(n.path)}</span></a>`).join('')}</div></div>`}).join('')}</div>`;
-}
-
 let curNote=null;
 async function vNote(path){nav('notes');
- $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading note…</p></div>`;
+ $('app').innerHTML=loading('Loading note…');
  await Promise.all([loadNotesTree(),loadNoteStat(),loadLibs()]);
- const all=notesTree.flatMap(x=>x.all),i=all.findIndex(n=>n.path===path);const n=all[i];if(!n)throw new Error('This note was not found.');
+ const n=notesTree.flatMap(x=>x.pages).find(x=>x.path===path);if(!n)throw new Error('This note was not found.');
  const useHi=n.hi&&NLANG==='hi';const f=await getFile(useHi?path.replace(/\.md$/i,'.hi.md'):path);if(!f)throw new Error('This note was not found.');
  let {meta,body}=frontMatter(f.text);let title=meta.title||n.name;
  const h1=body.match(/^\s*#\s+(.+)\n/);if(h1){title=h1[1].trim();body=body.slice(h1[0].length)}
  const mins=Math.max(1,Math.round(body.split(/\s+/).length/180));
- const S=n.subject,inS=S.all,k=inS.indexOf(n),prev=inS[k-1],next=inS[k+1];
- curNote=n;nav(navFor(S.dir));
- $('app').innerHTML=`<div class="wrap"><p class="crumb"><a href="#/notes">Notes</a> › <a href="#/notes/${encodeURIComponent(S.dir)}">${esc(S.name)}</a> › ${esc(n.topic.name)}</p>
- <article class="card nmd" style="margin-top:8px"><div class="row" style="justify-content:space-between;gap:8px"><span class="mut small">${mins} min read</span>${n.hi?`<button class="btn s" data-act="nlang">${NLANG==='hi'?'English':'हिंदी'}</button>`:''}</div>
+ const S=n.subject,inS=S.pages,k=inS.indexOf(n),prev=inS[k-1],next=inS[k+1],sm=smeta(S.key);
+ curNote=n;LS.set('uppcs_last_'+me,path);
+ {let x=n.parent;while(x&&x.path){OPEN.add(x.path);x=x.parent}saveOpen()}
+ $('app').innerHTML=`<div class="wrap" style="--sc:${sm.c}"><div class="nbar"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><a class="btn s" href="#/notes" data-act="nback">${ic('arrow-left')}Back</a>${n.hi?`<button class="btn s" data-act="nlang">${ic('language')}${NLANG==='hi'?'English':'हिंदी'}</button>`:''}</div>
+ <p class="crumb">${esc(n.trail.join(' › '))}</p></div>
+ <article class="card nmd" style="margin-top:6px"><div class="row mut small" style="gap:6px">${ic('clock')}${mins} min read</div>
  <h1>${esc(title)}</h1>${renderMd(body,path)}
- ${meta.test?`<a class="btn p" href="#/test/${encodeURIComponent(meta.test)}" style="margin-top:6px">Practice questions on this topic →</a>`:''}</article>
+ ${meta.test?`<a class="btn p" href="#/test/${encodeURIComponent(meta.test)}" style="margin-top:6px;background:var(--sc);border-color:var(--sc)">${ic('player-play')}Practice questions on this topic</a>`:''}</article>
  <div class="row" id="nbtn"></div>
- <div class="row" style="justify-content:space-between;margin:16px 0 40px">${prev?`<a class="btn" href="${nLink(prev.path)}">← ${esc(prev.name)}</a>`:'<span></span>'}${next?`<a class="btn" href="${nLink(next.path)}">${esc(next.name)} →</a>`:''}</div></div>`;
+ ${next?`<a class="nextc" href="${nLink(next.path)}" style="margin-top:18px"><span class="tx"><small>Next up · ${esc(next.trail.slice(1).join(' › ')||S.name)}</small><b>${esc(next.name)}</b></span>${ic('arrow-right')}</a>`:`<div class="card" style="text-align:center"><b class="disp" style="font-size:20px">End of ${esc(S.name)}</b><p class="mut small" style="margin:4px 0 0">You have reached the last page of this subject.</p></div>`}
+ <div class="row" style="justify-content:space-between;margin:14px 0 40px">${prev?`<a class="btn s" href="${nLink(prev.path)}">${ic('arrow-left')}${esc(prev.name)}</a>`:'<span></span>'}<a class="btn s" href="#/notes" data-act="nback">All notes</a></div></div>`;
  drawNoteBtns();scrollTo(0,0);
 }
 function drawNoteBtns(){const el=$('nbtn');if(!el||!curNote)return;const s=st(curNote.path);
- el.innerHTML=`<button class="btn${s.read?' p':''}" data-act="nset" data-k="read">${s.read?'✓ Read':'Mark as read'}</button><button class="btn" data-act="nset" data-k="revise" style="${s.revise?'border-color:var(--warn);color:var(--warn)':''}">${s.revise?'★ In revise list':'☆ Revise later'}</button>`}
+ el.innerHTML=`<button class="btn${s.read?' p':''}" data-act="nset" data-k="read" style="${s.read?'background:var(--ok);border-color:var(--ok)':''}">${ic('check')}${s.read?'Read':'Mark as read'}</button><button class="btn" data-act="nset" data-k="revise" style="${s.revise?'border-color:var(--warn);color:var(--warn)':''}">${ic('star')}${s.revise?'In revise list':'Revise later'}</button>`}
 async function setNote(k){if(!curNote)return;const p=curNote.path,old={...st(p)},nw={...old,[k]:!old[k]};
  noteStat[p]=nw;drawNoteBtns();
  try{await sheetCall({action:'note',user:me,path:p,read:!!nw.read,revise:!!nw.revise})}catch(e){noteStat[p]=old;drawNoteBtns();toast('Not saved: '+e.message)}}
 
-// ===== Tests list =====
-async function vTests(){nav('tests');
- $('app').innerHTML=`<div class="wrap"><div id="lv"></div><div class="row" style="margin:16px 0 0">${[['all','All'],['full','Full Length'],['sectional','Sectional'],['subject','Subject-wise']].map(([k,n])=>`<button class="btn s${tf===k?' p':''}" data-act="tf" data-v="${k}">${n}</button>`).join('')}</div><div class="card"><h2>Tests</h2><div id="tl"><p class="mut">Loading tests…</p></div></div></div>`;
- if(live)$('lv').innerHTML=`<div class="card" style="border-color:var(--acc)"><h3>Test in progress</h3><div class="tl"><span>${esc(live.title)}<br><span class="mut small">${hms(live.startedAt+live.dur*60000-Date.now()>0?(live.startedAt+live.dur*60000-Date.now())/1000:0)} remaining</span></span><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume</a></div></div>`;
- const [T0]=await Promise.all([loadTests(true),loadSummary(true).catch(e=>{toast(e.message);return []})]);const T=T0.filter(t=>tf==='all'||t.kind===tf);
- const A=allAttempts();
- $('tl').innerHTML=T.map(t=>{const at=A.filter(a=>a.testId===t.id).sort((a,b)=>b.submittedAt-a.submittedAt);const best=at.reduce((m,a)=>Math.max(m,a.score),-Infinity);
-  return `<div class="tl"><span><b>${esc(at[0]?.title||t.name)}</b><br><span class="small">${kindChip(t.kind)}</span> <span class="mut small">${t.date?nice(t.date):''}${at.length?` · ${at.length} attempt${at.length>1?'s':''} · best <span class="num">${best.toFixed(1)}</span>`:''}</span></span>
-  <span class="row" style="gap:6px;flex-wrap:nowrap">${at.length?`<a class="btn s" href="#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(at[0].id)}">Review</a>`:''}<a class="btn ${at.length?'s':'p'}" href="#/test/${encodeURIComponent(t.file)}">${at.length?'Retake':'Start'}</a></span></div>`}).join('')||(tf==='all'?'<p class="mut">No tests yet. Add a .json file to the <b>tests</b> folder of the repository.</p>':'<p class="mut">No tests of this type yet.</p>');
+// ===== Mock and PYQ lists =====
+function testRow(t,A){const at=A.filter(a=>a.testId===t.id).sort((a,b)=>b.submittedAt-a.submittedAt);const best=at.reduce((m,a)=>Math.max(m,a.score),-Infinity);
+ return `<div class="tcard k-${t.kind}"><span class="tile">${ic(t.kind==='pyq'?'history':'clipboard-check')}</span><span class="tx"><b>${esc(at[0]?.title||t.name)}</b><br>${kindChip(t.kind)} <span class="mut small">${t.date?nice(t.date):''}${at.length?` · ${at.length} attempt${at.length>1?'s':''} · best <b class="num">${best.toFixed(1)}</b>`:''}</span></span>
+ <span class="row" style="gap:6px;flex-wrap:nowrap">${at.length?`<a class="btn s" href="#/review/${encodeURIComponent(t.id)}/${encodeURIComponent(at[0].id)}">Review</a>`:''}<a class="btn ${at.length?'s':'p'}" href="#/test/${encodeURIComponent(t.file)}">${at.length?'Retake':'Start'}</a></span></div>`}
+function liveCard(){return live?`<div class="card" style="border:2px solid var(--acc)"><div class="tcard"><span class="tile" style="--sc:var(--acc)">${ic('clock')}</span><span class="tx"><b>${esc(live.title)}</b><br><span class="mut small">Test in progress · ${hms(Math.max(0,(live.startedAt+live.dur*60000-Date.now())/1000))} left</span></span><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume</a></div></div>`:''}
+const mockTabs=on=>`<div class="seg"><a href="#/mock" class="${on==='t'?'on':''}">Tests</a><a href="#/progress" class="${on==='p'?'on':''}">My progress</a></div>`;
+async function vMock(){nav('mock');
+ $('app').innerHTML=`<section class="hero mock"><div class="wrap"><p class="kick">${esc(me)} · Mock</p><h1>Mock tests</h1><p style="opacity:.9;margin:6px 0 0">Full length every week, subject-wise every day.</p></div></section>
+ <div class="wrap lift">${mockTabs('t')}${liveCard()}
+ <div class="row" style="margin:16px 0 0">${[['all','All'],['full','Full Length'],['sectional','Sectional'],['subject','Subject-wise']].map(([k,n])=>`<button class="btn s${tf===k?' p':''}" data-act="tf" data-v="${k}">${n}</button>`).join('')}</div>
+ <div class="card" id="tl"><p class="mut">Loading tests…</p></div></div>`;
+ const [T0]=await Promise.all([loadTests(true),loadSummary(true).catch(e=>{toast(e.message);return []})]);
+ const T=T0.filter(t=>t.kind!=='pyq'&&(tf==='all'||t.kind===tf)),A=allAttempts();
+ $('tl').innerHTML=T.map(t=>testRow(t,A)).join('')||`<div class="empty"><span class="tile" style="--sc:var(--mock)">${ic('clipboard-check')}</span><p class="mut">${tf==='all'?'No tests yet.':'No tests of this type yet.'}</p></div>`;
+}
+async function vPyq(){nav('pyq');
+ $('app').innerHTML=`<section class="hero pyq"><div class="wrap"><p class="kick">${esc(me)} · PYQs</p><h1>Previous year papers</h1><p style="opacity:.9;margin:6px 0 0">Attempt real UPPCS papers under exam conditions.</p></div></section>
+ <div class="wrap lift">${live&&live.kind==='pyq'?liveCard():''}<div id="pl"><div class="card"><p class="mut">Loading papers…</p></div></div></div>`;
+ const [T0]=await Promise.all([loadTests(true),loadSummary(true).catch(e=>{toast(e.message);return []})]);
+ const T=T0.filter(t=>t.kind==='pyq'),A=allAttempts();
+ if(!T.length){$('pl').innerHTML=`<div class="card empty"><span class="tile" style="--sc:var(--pyq)">${ic('history')}</span><h3>No papers yet</h3><p class="mut" style="max-width:460px;margin:8px auto 0">Previous year papers will appear here once they are added to the <b>tests</b> folder with <code>"kind": "pyq"</code>, e.g. <code>2025-10-12_pyq-uppcs-2025-gs1.json</code>.</p></div>`;return}
+ const by={};T.forEach(t=>{const y=(t.date||'').slice(0,4)||'Other';(by[y]=by[y]||[]).push(t)});
+ $('pl').innerHTML=Object.keys(by).sort().reverse().map(y=>`<div class="card"><h2 style="color:var(--pyq)">${esc(y)}</h2>${by[y].map(t=>testRow(t,A)).join('')}</div>`).join('');
 }
 
 // ===== Start / take =====
 async function vStart(file){nav('');
- if(live&&live.file!==file){$('app').innerHTML=`<div class="wrap card"><h2>Another test is in progress</h2><p>Finish <b>${esc(live.title)}</b> first.</p><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume it</a></div>`;return}
- $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading test…</p></div>`;
+ if(live&&live.file!==file){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Another test is in progress</h2><p>Finish <b>${esc(live.title)}</b> first.</p><a class="btn a" href="#/test/${encodeURIComponent(live.file)}">Resume it</a></div></div>`;return}
+ $('app').innerHTML=loading('Loading test…');
  const t=await loadTest(file);
  if(live&&live.file===file){cur={t,taking:true};if(left()<=0)return submit(true);return drawQ()}
  const A=(await loadSummary().catch(()=>[]),allAttempts()).filter(a=>a.testId===t.id);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><h1 style="font-size:clamp(28px,7vw,44px)">${esc(t.title)}</h1><p style="margin:10px 0 0">${kindChip(t.kind)}</p><p style="opacity:.85;margin:8px 0 0">${t.qs.length} questions · ${t.dur} minutes${t.date?' · '+nice(t.date):''}</p></div></section>
- <div class="wrap"><div class="card">
+ nav(t.kind==='pyq'?'pyq':'mock');
+ $('app').innerHTML=`<section class="hero ${t.kind==='pyq'?'pyq':'mock'}"><div class="wrap"><p class="kick">${kindLabel(t.kind)}</p><h1>${esc(t.title)}</h1><div class="pills"><span>${ic('file-text')}${t.qs.length} questions</span><span>${ic('clock')}${t.dur} minutes</span>${t.date?`<span>${nice(t.date)}</span>`:''}</div></div></section>
+ <div class="wrap lift"><div class="card" style="margin-top:0">
  <p style="margin-top:0">Correct: <b>+${t.marks.toFixed(2)}</b> · Wrong: <b>−${(t.marks*t.neg).toFixed(2)}</b> · Unanswered: <b>0</b></p>
  ${t.instructions?P(t.instructions):''}${testHasHi(t)?'<p class="small mut">Questions are shown in English and Hindi; options are in English. The language button at the top of the test switches between both, English only and Hindi only.</p>':''}
  <p class="mut small">The timer keeps running if you close the page; open the test again to resume. The test is submitted automatically when time runs out.</p>
  ${t.problems.length?`<div class="notice bad">${t.problems.length} problem(s) in this file. Questions with errors are left out.<br>${t.problems.slice(0,6).map(esc).join('<br>')}</div>`:''}
  ${A.length?`<p class="small">You have attempted this test ${A.length} time${A.length>1?'s':''}. Best score: <b class="num">${A.reduce((m,a)=>Math.max(m,a.score),-Infinity).toFixed(1)}</b></p>`:''}
  ${SHEET?'':'<div class="notice bad">The Google Sheet is not connected, so this attempt will stay on this device only. See <a href="#/settings">Settings</a>.</div>'}
- <div class="row"><button class="btn p" data-act="begin"${t.qs.length?'':' disabled'}>Start test</button><a class="btn" href="#/">Back</a></div></div></div>`;
+ <div class="row"><button class="btn p" data-act="begin"${t.qs.length?'':' disabled'}>${ic('player-play')}Start test</button><a class="btn" href="${t.kind==='pyq'?'#/pyq':'#/mock'}">Back</a></div></div></div>`;
  cur={t,taking:false};
 }
 function begin(){const t=cur.t;live={file:t.file,testId:t.id,title:t.title,kind:t.kind,marks:t.marks,neg:t.neg,dur:t.dur,startedAt:Date.now(),ans:{},flag:{},spent:{},visited:{},i:0,enteredAt:Date.now()};save();cur.taking=true;drawQ()}
@@ -430,10 +571,10 @@ const left=()=>(live.startedAt+live.dur*60000-Date.now())/1000;
 function save(){LS.set(liveKey(),live)}
 function account(){if(!live)return;const now=Date.now(),i=live.i;live.spent[i]=(live.spent[i]||0)+Math.max(0,(now-(live.enteredAt||now))/1000);live.enteredAt=now}
 function moveTo(i){account();live.i=i;live.visited[i]=1;save();drawQ()}
-function drawQ(keep){stop();$('hdr').style.display='none';
+function drawQ(keep){stop();bare();
  const qs=cur.t.qs,i=Math.min(live.i,qs.length-1),q=qs[i],sel=live.ans[i];live.visited[i]=1;
  if(!live.enteredAt)live.enteredAt=Date.now();
- $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm num"></span>${langBtn(cur.t)}<button class="btn s a" data-act="askSub">Submit</button></div></div>
+ $('app').innerHTML=`<div class="tbar"><div class="wrap"><button class="btn s" data-act="pal">Q <span class="num">${i+1}/${qs.length}</span> ▾</button><span id="tm" class="tm"></span>${langBtn(cur.t)}<button class="btn s a" data-act="askSub">Submit</button></div></div>
  <div class="wrap"><article class="card"><div class="row" style="gap:6px;margin-bottom:10px">${chips(q)}${live.flag[i]?'<span class="chip" style="color:var(--warn)">Marked for review</span>':''}</div>
  <div class="qtext"><p><b>Q${i+1}.</b></p>${qHtml(q)}</div>
  ${q.options.map((o,k)=>`<button class="opt${sel===k?' on':''}" data-act="opt" data-k="${k}"><span class="o">${LET[k]}</span><span>${esc(o)}</span></button>`).join('')}
@@ -465,8 +606,8 @@ function submit(auto){closeSheet();stop();if(!live)return;account();
 }
 
 // ===== Review =====
-async function vReview(testId,aid){nav('');
- $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading attempt…</p></div>`;
+async function vReview(testId,aid){nav('mock');
+ $('app').innerHTML=loading('Loading attempt…');
  let a=pending.find(p=>p.full.id===aid)?.full;
  if(!a)a=(await sheetGet({action:'attempt',id:aid})).attempt;
  let t=null;try{t=await loadTest(a.file)}catch(e){}
@@ -474,12 +615,12 @@ async function vReview(testId,aid){nav('');
 }
 function bars(o,names){const ks=Object.keys(o||{});if(!ks.length)return '<p class="mut">No data yet.</p>';
  return ks.map(k=>{const v=o[k],at=v.c+v.w;return {k,v,p:at?Math.round(v.c/at*100):0,at}}).sort((a,b)=>a.p-b.p).map(({k,v,p,at})=>`<div class="bar"><span>${esc(names[k]||k)}</span><span class="t"><i class="${!at?'':p<50?'lo':p<70?'mid':''}" style="width:${p}%"></i></span><span class="num">${at?p+'%':'–'} <span class="mut small">${v.c}/${v.c+v.w+v.s}</span></span></div>`).join('')}
-function drawReview(){nav('');stop();const {a,t}=rv;const R=a.responses||[];
+function drawReview(){const {a,t}=rv;nav(a.kind==='pyq'?'pyq':'mock');stop();const R=a.responses||[];
  const qs=t?t.qs:[];const byNo=Object.fromEntries(qs.map(q=>[q.no,q]));
  const keep=r=>rvf==='all'||(rvf==='w'&&r.status==='wrong')||(rvf==='s'&&r.status==='skipped')||(rvf==='c'&&r.status==='correct')||(rvf==='f'&&r.markedForReview);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(a.title)} · ${kindLabel(a.kind)} · ${dshort(a.submittedAt)}</p>
- <div class="row" style="align-items:flex-end;gap:10px"><span class="big num">${a.score.toFixed(1)}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">/ ${a.max.toFixed(0)}</span></div>
- <div class="res"><div><b class="num">${a.correct}</b>Correct</div><div><b class="num">${a.wrong}</b>Wrong</div><div><b class="num">${a.skipped}</b>Unanswered</div><div><b class="num">${a.accuracy}%</b>Accuracy</div><div><b class="num">${hms(a.timeSec)}</b>Time taken</div></div></div></section>
+ $('app').innerHTML=`<section class="hero ${a.kind==='pyq'?'pyq':'mock'}"><div class="wrap"><p class="kick">${esc(a.title)} · ${kindLabel(a.kind)} · ${dshort(a.submittedAt)}</p>
+ <div class="row" style="align-items:flex-end;gap:10px"><span class="big">${a.score.toFixed(1)}</span><span style="font-size:22px;opacity:.9;padding-bottom:8px">/ ${a.max.toFixed(0)}</span></div>
+ <div class="res"><div><b>${a.correct}</b>Correct</div><div><b>${a.wrong}</b>Wrong</div><div><b>${a.skipped}</b>Unanswered</div><div><b>${a.accuracy}%</b>Accuracy</div><div><b>${hms(a.timeSec)}</b>Time taken</div></div></div></section>
  <div class="wrap"><div id="savestate">${saveState()}</div>
  <div class="card"><h3>Subject-wise</h3>${bars(a.bySubject,SUBJ)}</div>
  <div class="card"><h3>Question type</h3>${bars(a.byType,TYPES)}</div>
@@ -489,14 +630,14 @@ function drawReview(){nav('');stop();const {a,t}=rv;const R=a.responses||[];
   const col=r.status==='correct'?'var(--ok)':r.status==='wrong'?'var(--bad)':'var(--mut)';
   return `<article class="card"><div class="row" style="gap:6px;margin-bottom:8px">${q?chips(q):''}<span class="chip" style="color:${col}">${r.status==='skipped'?'Unanswered':r.status==='correct'?'Correct':'Wrong'}</span><span class="chip">${hms(r.timeSpentSec)}</span></div>
   ${q?`<div class="qtext"><p><b>Q${r.no}.</b></p>${qHtml(q)}</div>${q.options.map((o,k)=>`<div class="opt${k===cor?' ok':k===sel?' no':''}" style="cursor:default"><span class="o">${LET[k]}</span><span>${esc(o)}${k===sel?' <span class="mut small">(your answer)</span>':''}${k===cor?' <span class="small" style="color:var(--ok)">(correct answer)</span>':''}</span></div>`).join('')}${expHtml(q)}`:`<p><b>Q${r.no}</b> · Your answer: ${r.selected||'—'} · Correct answer: ${r.correctAnswer}</p>`}</article>`}).join('')||'<p class="mut">No questions in this filter.</p>'}
- <div class="row" style="margin:20px 0 40px"><a class="btn p" href="#/">Back to tests</a><a class="btn" href="#/progress">Progress board</a>${t?`<a class="btn" href="#/test/${encodeURIComponent(a.file)}">Retake</a>`:''}</div></div>`;
+ <div class="row" style="margin:20px 0 40px"><a class="btn p" href="${a.kind==='pyq'?'#/pyq':'#/mock'}">Back to ${a.kind==='pyq'?'PYQs':'tests'}</a><a class="btn" href="#/progress">My progress</a>${t?`<a class="btn" href="#/test/${encodeURIComponent(a.file)}">Retake</a>`:''}</div></div>`;
  scrollTo(0,0);
 }
 
-// ===== Progress board =====
+// ===== Progress =====
 function agg(list,key){const o={};for(const a of list)for(const [k,v] of Object.entries(a[key]||{})){o[k]=o[k]||{c:0,w:0,s:0};o[k].c+=v.c||0;o[k].w+=v.w||0;o[k].s+=v.s||0}return o}
-async function vProgress(){nav('progress');
- $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading progress…</p></div>`;
+async function vProgress(){nav('mock');
+ $('app').innerHTML=loading('Loading progress…');
  await Promise.all([loadSummary(true).catch(e=>{toast(e.message);return []}),loadTests().catch(()=>[])]);
  const A=allAttempts().sort((a,b)=>a.submittedAt-b.submittedAt);
  const fulls=A.filter(a=>a.kind==='full'),nf=new Set(fulls.map(a=>a.testId)).size;
@@ -507,17 +648,17 @@ async function vProgress(){nav('progress');
  const per={};A.forEach(a=>{(per[a.testId]=per[a.testId]||[]).push(a)});
  const rows=Object.values(per).map(l=>{const last=l[l.length-1];return {title:last.title,testId:last.testId,kind:last.kind,n:l.length,best:Math.max(...l.map(x=>x.score)),last:last.score,max:last.max,avg:l.reduce((s,x)=>s+x.score,0)/l.length,lastId:last.id,lastAt:last.submittedAt}}).sort((a,b)=>b.lastAt-a.lastAt);
  const notTaken=(tests||[]).filter(t=>!per[t.id]);
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(me)} · Full-length mocks completed</p>
- <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${nf}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of 100</span></div>
+ $('app').innerHTML=`<section class="hero mock"><div class="wrap"><p class="kick">${esc(me)} · Full-length mocks completed</p>
+ <div class="row" style="align-items:flex-end;gap:14px"><span class="big">${nf}</span><span style="font-size:22px;opacity:.9;padding-bottom:8px">of 100</span></div>
  <div class="bub" aria-label="${nf} of 100 full mocks completed">${Array.from({length:100},(_,i)=>`<i class="${i<nf?'f':''}"></i>`).join('')}</div></div></section>
- <div class="wrap"><div class="stats">
-  <div class="stat"><span class="mut small">Attempts</span><b class="num">${A.length}</b></div>
-  <div class="stat"><span class="mut small">Questions solved</span><b class="num">${qsum}</b></div>
-  <div class="stat"><span class="mut small">Accuracy</span><b class="num">${att?Math.round(cor/att*100)+'%':'–'}</b></div>
-  <div class="stat"><span class="mut small">Day streak</span><b class="num">${streak}</b></div>
-  <div class="stat"><span class="mut small">Time spent</span><b class="num">${tsum<3600?Math.round(tsum/60)+'m':Math.round(tsum/360)/10+'h'}</b></div>
-  <div class="stat"><span class="mut small">Tests pending</span><b class="num">${notTaken.length}</b></div></div>
- <div class="card"><h2>By test type</h2>${['full','sectional','subject'].map(k=>{const l=A.filter(a=>a.kind===k);const c=l.reduce((s,a)=>s+a.correct,0),w=l.reduce((s,a)=>s+a.wrong,0);const tot=(tests||[]).filter(t=>t.kind===k).length,done=new Set(l.map(a=>a.testId)).size;return `<div class="tl"><span><b>${kindLabel(k)}</b><br><span class="mut small">${done} of ${tot} tests taken · ${l.length} attempts</span></span><span class="num">${c+w?Math.round(c/(c+w)*100)+'%':'–'}</span></div>`}).join('')}</div>
+ <div class="wrap lift">${mockTabs('p')}<div class="stats" style="margin-top:14px">
+  <div class="stat"><span class="mut small">Attempts</span><b>${A.length}</b></div>
+  <div class="stat"><span class="mut small">Questions solved</span><b>${qsum}</b></div>
+  <div class="stat"><span class="mut small">Accuracy</span><b>${att?Math.round(cor/att*100)+'%':'–'}</b></div>
+  <div class="stat"><span class="mut small">Day streak</span><b>${streak}</b></div>
+  <div class="stat"><span class="mut small">Time spent</span><b>${tsum<3600?Math.round(tsum/60)+'m':Math.round(tsum/360)/10+'h'}</b></div>
+  <div class="stat"><span class="mut small">Tests pending</span><b>${notTaken.length}</b></div></div>
+ <div class="card"><h2>By test type</h2>${['full','sectional','subject','pyq'].map(k=>{const l=A.filter(a=>a.kind===k);const c=l.reduce((s,a)=>s+a.correct,0),w=l.reduce((s,a)=>s+a.wrong,0);const tot=(tests||[]).filter(t=>t.kind===k).length,done=new Set(l.map(a=>a.testId)).size;return `<div class="tl"><span>${kindChip(k)}<br><span class="mut small">${done} of ${tot} tests taken · ${l.length} attempts</span></span><b class="num" style="font-size:22px">${c+w?Math.round(c/(c+w)*100)+'%':'–'}</b></div>`}).join('')}</div>
  ${!SHEET?'<div class="notice bad">The Google Sheet is not connected yet, so attempts cannot be shared. See <a href="#/settings">Settings</a>.</div>':''}${pending.length?`<div class="notice bad">${pending.length} attempt(s) on this device have not reached the Google Sheet yet. <button class="btn s" data-act="sync">Retry saving</button></div>`:''}
  <div class="card"><h2>Last 4 weeks</h2><p class="mut small">Each square is a day; darker means more tests.</p><div class="days">${last28.map(d=>`<i class="${days[d]>1?'l2':days[d]?'l1':''}" title="${d}: ${days[d]||0} test(s)"></i>`).join('')}</div></div>
  <div class="card"><h2>Full mock scores</h2>${fulls.length?`<div class="cols">${fulls.slice(-30).map(a=>`<div title="${esc(a.title)}"><span class="num">${a.score.toFixed(0)}</span><i style="height:${Math.round(Math.max(0,a.score/a.max)*100)}%"></i><span class="mut">${dshort(a.submittedAt).split(' ')[0]}</span></div>`).join('')}</div><p class="mut small">Marks after negative marking, out of ${fulls[fulls.length-1].max.toFixed(0)}.</p>`:'<p class="mut">Scores will appear after the first full mock.</p>'}</div>
@@ -530,9 +671,9 @@ async function vProgress(){nav('progress');
 }
 
 // ===== Settings =====
-function vSettings(){nav('settings');
- $('app').innerHTML=`<div class="wrap"><div class="card"><h2>Where attempts are saved</h2>
- <p>Every attempt is saved to a Google Sheet: one row per attempt in the <b>Attempts</b> tab and one row per question in the <b>Responses</b> tab. The progress board reads from the same sheet, so it shows the same data on every device.</p>
+function vSettings(){nav('');
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p class="kick">${esc(me)}</p><h1>Settings</h1></div></section><div class="wrap lift"><div class="card" style="margin-top:0"><h2>Where progress is saved</h2>
+ <p>Test attempts and notes progress are saved to a Google Sheet: the <b>Attempts</b>, <b>Responses</b> and <b>NoteStatus</b> tabs. Everything reads from the same sheet, so it shows the same data on every device.</p>
  <p class="small mut">Status: <b>${SHEET?'Connected to a Google Sheet web app.':'Not connected. Add the web app URL to config.json in the repository.'}</b></p>
  <p class="small mut">PIN: <b>${pin()?'saved on this device':'not entered'}</b></p>
  <div class="row"><button class="btn p" data-act="ping"${SHEET?'':' disabled'}>Check connection</button>${pin()?'<button class="btn" data-act="forgetPin">Forget PIN on this device</button>':''}${pending.length?`<button class="btn" data-act="sync">Send ${pending.length} unsaved attempt(s)</button>`:''}</div><div id="tout"></div></div>
@@ -559,14 +700,18 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   case 'askSub':askSub();break;
   case 'doSub':submit(false);break;
   case 'close':closeSheet();break;
+  case 'menu':if(!(cur&&cur.taking))menu();break;
   case 'rvf':rvf=b.dataset.v;drawReview();break;
   case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();else if(location.hash.startsWith('#/settings'))vSettings();break;
-  case 'tf':tf=b.dataset.v;vTests();break;
+  case 'tf':tf=b.dataset.v;vMock();break;
+  case 'tog':{const d=b.dataset.dir;OPEN.has(d)?OPEN.delete(d):OPEN.add(d);saveOpen();const y=b.getBoundingClientRect().top;drawSubjects();
+   const nb=document.querySelector(`[data-act="tog"][data-dir="${CSS.escape(d)}"]`);if(nb)scrollBy(0,nb.getBoundingClientRect().top-y);break}
+  case 'nback':sessionStorage.setItem('uppcs_from_note','1');break;
   case 'nset':setNote(b.dataset.k);break;
   case 'nlang':NLANG=NLANG==='hi'?'en':'hi';LS.set('uppcs_nlang',NLANG);route();break;
   case 'lang':{LANG={both:'en',en:'hi',hi:'both'}[LANG];LS.set('uppcs_lang',LANG);if(cur&&cur.taking&&live)drawQ(1);else if(rv)drawReview();break}
   case 'forgetPin':LS.del('uppcs_pin');summary=null;location.hash='#/pin';break;
-  case 'pick':{const u=b.dataset.v;if(live&&cur&&cur.taking)return;setUser(u);location.hash='#/';route();break}
+  case 'pick':{const u=b.dataset.v;if(live&&cur&&cur.taking)return;closeSheet();setUser(u);OPEN=new Set(LS.get('uppcs_open',[]));if(location.hash==='#/'||location.hash===''||location.hash==='#/who'){location.hash='#/';route()}else route();break}
   case 'ping':{const o=$('tout');o.innerHTML='<p class="mut">Checking…</p>';try{const r=await sheetGet({action:'ping'});o.innerHTML=`<div class="notice">Connected to the sheet “${esc(r.sheet)}”.</div>`}catch(err){o.innerHTML=`<div class="notice bad">${esc(err.message)}</div>`}break}
  }});
 addEventListener('keydown',e=>{if(!(cur&&cur.taking&&live)||$('ov').innerHTML)return;if(e.key==='ArrowRight'&&live.i<cur.t.qs.length-1)moveTo(live.i+1);else if(e.key==='ArrowLeft'&&live.i>0)moveTo(live.i-1)});

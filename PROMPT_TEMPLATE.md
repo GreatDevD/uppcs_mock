@@ -9,7 +9,7 @@ Reply with only the JSON inside a single ```json code block, then one line:
 
 TEST DETAILS
 - Title: <e.g. Polity – Subject Test 03>
-- Kind: <full | sectional | subject>
+- Kind: <full | sectional | subject | pyq>
 - Date: <YYYY-MM-DD>
 - Time in minutes: <e.g. 40, or leave blank for 0.8 min per question>
 
@@ -21,7 +21,7 @@ Examples: 2026-12-20_full-length-01.json, 2026-12-19_subject-polity-03.json,
 TOP-LEVEL FIELDS
 {
   "title": "...",
-  "kind": "full" | "sectional" | "subject",
+  "kind": "full" | "sectional" | "subject" | "pyq",
   "subject": "<main subject key, or general for full/sectional>",
   "date": "YYYY-MM-DD",
   "durationMinutes": <number>,          // omit if blank above

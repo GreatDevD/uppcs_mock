@@ -9,6 +9,7 @@ Each test is one JSON file in the `tests/` folder. The site lists every `.json` 
 | Test | File name |
 |---|---|
 | Full Length (weekly, 150 questions) | `2026-12-20_full-length-01.json` |
+| Previous year paper (use the exam date) | `2025-10-12_pyq-uppcs-2025-gs1.json` |
 | Sectional (a few subjects together) | `2026-12-19_sectional-history-geography-01.json` |
 | Subject-wise (one subject, daily) | `2026-12-19_subject-polity-01.json` |
 
@@ -20,7 +21,8 @@ Starting with the date keeps the newest test at the top. Put the type in the nam
 |---|---|---|
 | `id` | no | Defaults to the file name without `.json`. Attempts are stored under `attempts/<id>/`, so do not change it after the test has been attempted. |
 | `title` | yes | Shown on the site. |
-| `kind` | yes | `full` (Full Length), `sectional` (Sectional), `subject` (Subject-wise) or `practice`. Only `full` counts toward the 100 full-length mocks. |
+| `kind` | yes | `full` (Full Length), `sectional` (Sectional), `subject` (Subject-wise), `practice`, or `pyq` (a previous year paper, shown in the **PYQs** section instead of Mock). Only `full` counts toward the 100 full-length mocks. |
+| `year` / `exam` | no | For `pyq` papers, e.g. `2025` and `UPPCS Prelims GS-I`. |
 | `subject` | no | Default subject for questions that do not set their own. |
 | `date` | no | `YYYY-MM-DD`. |
 | `durationMinutes` | no | Defaults to 0.8 min per question (150 questions = 120 min). |

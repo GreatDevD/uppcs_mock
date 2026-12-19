@@ -1,6 +1,6 @@
-# UPPCS Mock Tests
+# UPPCS Prep
 
-A mock test site for UPPCS Prelims that runs on GitHub Pages. Tests are JSON files in `tests/`, study notes are Markdown files in `notes/`, and attempts and reading progress are saved to a Google Sheet.
+A UPPCS Prelims preparation site that runs on GitHub Pages, with three sections: **Notes**, **Mock** and **PYQs**. Tests are JSON files in `tests/`, study notes are Markdown files in `notes/`, and attempts and reading progress are saved to a Google Sheet.
 
 Site: https://greatdevd.github.io/uppcs_mock/
 

@@ -8,7 +8,7 @@ Use [NOTES_PROMPT_TEMPLATE.md](NOTES_PROMPT_TEMPLATE.md) to have any AI write a 
 
 `01 Polity & Governance`, `02 History & Culture`, `03 Geography`, `04 Environment & Ecology`, `05 Science & Technology`, `06 Economy`, `07 Current Affairs`, `08 Schemes & Social Development`, `09 UP Special`, `10 International Relations`, `11 CSAT`, `12 Constitution of India`.
 
-`12 Constitution of India` holds the official text of the Constitution (Legislative Department edition as on 1 May 2026): an index of all Articles, the Preamble, one topic per Part, the twelve Schedules and the amendments. It was generated from the official PDF, so do not hand-edit its wording; regenerate it from a newer official edition instead. The site's **Constitution** tab opens this subject. Topic numbers for Polity are listed in NOTES_PROMPT_TEMPLATE.md.
+`12 Constitution of India` holds the official text of the Constitution (Legislative Department edition as on 1 May 2026): an index of all Articles, the Preamble, one topic per Part, the twelve Schedules and the amendments. It was generated from the official PDF, so do not hand-edit its wording; regenerate it from a newer official edition instead. On the site it appears as the first group inside Polity & Governance (the files stay in this folder, so reading status is kept). Topic numbers for Polity are listed in NOTES_PROMPT_TEMPLATE.md.
 
 ## Folders and files
 
