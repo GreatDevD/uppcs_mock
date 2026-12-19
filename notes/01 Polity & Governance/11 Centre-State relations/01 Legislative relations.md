@@ -8,7 +8,7 @@ Part XI, Chapter I divides law-making power between Parliament and the state leg
 
 - **Parliament**: whole or any part of India; can also make **extra-territorial** laws.
 - **State legislature**: whole or any part of the state.
-- Limits on Parliament's laws: President can make **regulations** for some UTs (Andaman and Nicobar, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, Ladakh); Governor can modify laws for **Fifth Schedule** areas; Governor of Assam (and President for others) for **Sixth Schedule** areas.
+- Limits on Parliament's laws: President can make **regulations** for some UTs (Article 240: Andaman and Nicobar, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, and Puducherry when its legislature is suspended or dissolved); the Governor can modify or bar Central and state laws for **Fifth Schedule** areas; the Governor (or the President) can do so for **Sixth Schedule** areas.
 
 ## Subject-wise distribution – Seventh Schedule (Article 246)
 

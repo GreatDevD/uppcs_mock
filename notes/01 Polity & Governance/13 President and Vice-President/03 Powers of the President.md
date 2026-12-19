@@ -25,7 +25,7 @@ All executive action of the Union is taken in the President's name; in practice 
 - **Assent** to bills; can withhold or return non-money bills.
 - **Ordinances** (Article 123).
 - Lays reports of CAG, UPSC, Finance Commission etc. before Parliament.
-- Makes **regulations** for Andaman and Nicobar, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, and Ladakh.
+- Makes **regulations** (Article 240) for Andaman and Nicobar, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, and Puducherry (when its legislature is suspended or dissolved).
 
 ## Financial powers
 
