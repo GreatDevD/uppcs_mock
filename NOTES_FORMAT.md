@@ -2,6 +2,12 @@
 
 Notes live in the `notes/` folder. The site builds the Notes section from the folder names, so adding a file is enough.
 
+Use [NOTES_PROMPT_TEMPLATE.md](NOTES_PROMPT_TEMPLATE.md) to have any AI write a page in this format.
+
+## Subject folders
+
+`01 Polity & Governance`, `02 History & Culture`, `03 Geography`, `04 Environment & Ecology`, `05 Science & Technology`, `06 Economy`, `07 Current Affairs`, `08 Schemes & Social Development`, `09 UP Special`, `10 International Relations`, `11 CSAT`. Topic numbers for Polity are listed in NOTES_PROMPT_TEMPLATE.md.
+
 ## Folders and files
 
 ```
