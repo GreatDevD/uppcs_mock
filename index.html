@@ -106,7 +106,7 @@ table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:
 .nrow:first-of-type{border-top:0}.nrow .ic{flex:none;font-size:15px}
 .ok-t{color:var(--ok)}.rv-t{color:var(--warn)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:99;max-width:90vw}
-@media (max-width:600px){.hide-sm{display:none}header.top .wrap{flex-wrap:wrap;padding-top:8px}header.top nav{order:3;width:100%}header.top nav a{padding:8px 14px 10px 0;margin-inline-end:8px}}
+@media (max-width:600px){.hide-sm{display:none}header.top .wrap{flex-wrap:wrap;padding-top:8px}header.top nav{order:3;width:100%;overflow-x:auto;white-space:nowrap;scrollbar-width:none}header.top nav a{padding:8px 10px 10px 0;margin-inline-end:6px;flex:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -260,7 +260,7 @@ function saveState(){if(!rv)return '';const un=pending.some(p=>p.full.id===rv.a.
 
 // ===== Router =====
 function stop(){clearInterval(tick);tick=null}
-function nav(on){$('hdr').style.display='';$('whoami').textContent=me?me+' ▾':'';$('nav').innerHTML=[['#/','Tests','tests'],['#/notes','Notes','notes'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
+function nav(on){$('hdr').style.display='';$('whoami').textContent=me?me+' ▾':'';$('nav').innerHTML=[['#/','Tests','tests'],['#/notes','Notes','notes'],['#/notes/'+encodeURIComponent(COI),'Constitution','coi'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
 function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to tests</a></div></div>`}
 async function route(){stop();closeSheet();const h=decodeURIComponent(location.hash.slice(1)||'/');const p=h.split('/').filter(Boolean);
  try{
@@ -303,6 +303,7 @@ function vWho(){nav('');
 // ===== Notes =====
 // notes/<NN Subject>/<NN Topic>/<NN Subtopic>.md ; optional Hindi twin <same name>.hi.md ; images anywhere (relative links).
 let notesTree=null,noteStat=null,libs=null;
+const COI='12 Constitution of India';const navFor=dir=>dir===COI?'coi':'notes';
 let NLANG=LS.get('uppcs_nlang','en');
 const strip=n=>n.replace(/\.md$/i,'').replace(/^\d+[\s._-]*/,'').trim();
 const natural=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'});
@@ -362,7 +363,7 @@ document.addEventListener('input',e=>{if(e.target.id!=='nsearch')return;const q=
  const hits=(notesTree||[]).flatMap(x=>x.all).filter(n=>(n.name+' '+n.topic.name+' '+n.subject.name).toLowerCase().includes(q)).slice(0,20);
  o.innerHTML=hits.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}<br><span class="mut small">${esc(n.subject.name)} › ${esc(n.topic.name)}</span></span>${nIcons(n.path)}</a>`).join('')||'<p class="mut small" style="margin:10px 0 0">No matching notes.</p>'});
 
-async function vSubject(dir){nav('notes');
+async function vSubject(dir){nav(navFor(dir));
  $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading…</p></div>`;
  await Promise.all([loadNotesTree(),loadNoteStat()]);const S=notesTree.find(x=>x.dir===dir);if(!S)throw new Error('This subject has no notes.');
  $('app').innerHTML=`<div class="wrap"><p class="crumb"><a href="#/notes">Notes</a> ›</p><h1 style="font-size:clamp(28px,7vw,40px);margin:4px 0 10px">${esc(S.name)}</h1>
@@ -380,7 +381,7 @@ async function vNote(path){nav('notes');
  const h1=body.match(/^\s*#\s+(.+)\n/);if(h1){title=h1[1].trim();body=body.slice(h1[0].length)}
  const mins=Math.max(1,Math.round(body.split(/\s+/).length/180));
  const S=n.subject,inS=S.all,k=inS.indexOf(n),prev=inS[k-1],next=inS[k+1];
- curNote=n;
+ curNote=n;nav(navFor(S.dir));
  $('app').innerHTML=`<div class="wrap"><p class="crumb"><a href="#/notes">Notes</a> › <a href="#/notes/${encodeURIComponent(S.dir)}">${esc(S.name)}</a> › ${esc(n.topic.name)}</p>
  <article class="card nmd" style="margin-top:8px"><div class="row" style="justify-content:space-between;gap:8px"><span class="mut small">${mins} min read</span>${n.hi?`<button class="btn s" data-act="nlang">${NLANG==='hi'?'English':'हिंदी'}</button>`:''}</div>
  <h1>${esc(title)}</h1>${renderMd(body,path)}
