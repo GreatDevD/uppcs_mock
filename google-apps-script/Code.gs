@@ -9,16 +9,19 @@
  * Add script property, name PIN, value = your PIN (6 or more characters).
  * Every request must carry this PIN; without it nothing is read or written.
  *
- * The script creates two tabs:
- *   Attempts  – one row per attempt (score, time, breakdowns)
- *   Responses – one row per question of every attempt
+ * The script creates three tabs:
+ *   Attempts   – one row per attempt (score, time, breakdowns)
+ *   Responses  – one row per question of every attempt
+ *   NoteStatus – one row per person per notes page (read / revise later)
  */
 
 var ATTEMPTS = 'Attempts';
 var RESPONSES = 'Responses';
 var ATT_HEAD = ['submittedOn', 'user', 'id', 'testId', 'file', 'title', 'kind', 'attemptNo', 'score', 'max', 'correct', 'wrong', 'skipped', 'total', 'accuracy', 'timeSec', 'durationMin', 'autoSubmitted', 'marksPerQuestion', 'negativeFraction', 'startedAt', 'submittedAt', 'bySubject', 'byType'];
 var RES_HEAD = ['submittedOn', 'user', 'attemptId', 'testId', 'title', 'no', 'type', 'subject', 'selected', 'correctAnswer', 'status', 'markedForReview', 'visited', 'timeSpentSec'];
-var TEXT_COLS = ['user', 'id', 'testId', 'file', 'title', 'attemptId', 'selected', 'correctAnswer', 'bySubject', 'byType'];
+var NOTES = 'NoteStatus';
+var NOTE_HEAD = ['updatedOn', 'user', 'path', 'read', 'revise', 'updatedAt'];
+var TEXT_COLS = ['path', 'user', 'id', 'testId', 'file', 'title', 'attemptId', 'selected', 'correctAnswer', 'bySubject', 'byType'];
 
 function sheet_(name, head) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -101,7 +104,41 @@ function checkPin_(pin) {
   return null;
 }
 
+function bool_(v) { return v === true || v === 'TRUE' || v === 'true'; }
+
+function notes_(user) {
+  return rows_(sheet_(NOTES, NOTE_HEAD))
+    .filter(function (r) { return String(r.user) === String(user || ''); })
+    .map(function (r) { return { path: String(r.path), read: bool_(r.read), revise: bool_(r.revise), updatedAt: Number(r.updatedAt) || 0 }; });
+}
+
+function setNote_(b) {
+  if (!b.user || !b.path) return { ok: false, error: 'Missing user or page' };
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    var sh = sheet_(NOTES, NOTE_HEAD);
+    var head = header_(sh);
+    var values = sh.getDataRange().getValues();
+    var ui = head.indexOf('user'), pi = head.indexOf('path');
+    var now = Date.now();
+    var rec = { updatedOn: Utilities.formatDate(new Date(now), Session.getScriptTimeZone(), 'yyyy-MM-dd HH:mm'), user: String(b.user), path: String(b.path), read: !!b.read, revise: !!b.revise, updatedAt: now };
+    var row = head.map(function (k) { return rec[k] == null ? '' : rec[k]; });
+    for (var i = 1; i < values.length; i++) {
+      if (String(values[i][ui]) === rec.user && String(values[i][pi]) === rec.path) {
+        sh.getRange(i + 1, 1, 1, head.length).setValues([row]);
+        return { ok: true };
+      }
+    }
+    sh.appendRow(row);
+    return { ok: true };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
 function read_(p) {
+  if (p.action === 'notes') return { ok: true, notes: notes_(p.user) };
   if (p.action === 'ping') {
     return { ok: true, sheet: SpreadsheetApp.getActiveSpreadsheet().getName() };
   }
@@ -162,6 +199,7 @@ function doPost(e) {
     var bad = checkPin_(body.pin);
     if (bad) return json_(bad);
     if (body.action === 'save') return json_(save_(body.attempt));
+    if (body.action === 'note') return json_(setNote_(body));
     return json_(read_(body));
   } catch (err) {
     return json_({ ok: false, error: String(err) });

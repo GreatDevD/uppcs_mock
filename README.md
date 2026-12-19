@@ -1,6 +1,6 @@
 # UPPCS Mock Tests
 
-A mock test site for UPPCS Prelims that runs on GitHub Pages. Tests are JSON files in `tests/`, and every attempt is saved to a Google Sheet.
+A mock test site for UPPCS Prelims that runs on GitHub Pages. Tests are JSON files in `tests/`, study notes are Markdown files in `notes/`, and attempts and reading progress are saved to a Google Sheet.
 
 Site: https://greatdevd.github.io/uppcs_mock/
 
@@ -11,6 +11,10 @@ Site: https://greatdevd.github.io/uppcs_mock/
 - Saves every attempt to a Google Sheet: one row per attempt and one row per question, with the answer chosen and the time spent on it. Every test can be retaken, and each attempt is numbered.
 - Review shows the correct answer, the chosen answer and the explanation for each question of any attempt.
 - The progress board shows full-length mocks out of 100, results by test type, score trend, subject and question-type accuracy, daily activity, and attempts per test.
+
+## Notes
+
+The **Notes** tab lists every page in `notes/`, grouped as subject › topic › subtopic. Pages can have images, tables, exam-trap and memory-trick boxes, an optional Hindi version, a link to a practice test, and Mark as read / Revise later buttons (saved per person). See [NOTES_FORMAT.md](NOTES_FORMAT.md).
 
 ## One-time setup
 
@@ -33,6 +37,7 @@ Use [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) to have any AI turn a set of questi
 |---|---|
 | `index.html` | The whole site |
 | `tests/` | Test files: questions, answers and explanations |
+| `notes/` | Study notes and their images |
 | `config.json` | Google Sheet web app URL |
 | `google-apps-script/Code.gs` | Script to paste into the Google Sheet |
 

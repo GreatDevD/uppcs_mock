@@ -45,11 +45,12 @@ Commit the change. Then open the site, go to **Settings** and press **Check conn
 
 ## What appears in the sheet
 
-The script creates two tabs on the first save:
+The script creates these tabs on first use:
 
 | Tab | One row per | Columns include |
 |---|---|---|
 | **Attempts** | attempt | date, person, test, type, attempt number, score, correct, wrong, unanswered, accuracy, time taken |
+| **NoteStatus** | person per notes page | page path, read, revise later, last change |
 | **Responses** | question of every attempt | person, question number, type, subject, answer chosen, correct answer, status, marked for review, time spent |
 
 You can sort, filter and make charts in these tabs. Do not rename the tabs or the header row, because the site reads them.

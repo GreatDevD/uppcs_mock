@@ -85,6 +85,26 @@ table.mt td,table.mt th{border:1px solid var(--line);padding:6px 8px;text-align:
 .exp{background:var(--pale);border-radius:12px;padding:10px 12px;margin-top:8px;white-space:pre-wrap;font-size:16px}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px;margin-top:12px}
 .res div{background:#ffffff1f;border-radius:12px;padding:10px}.res b{display:block;font-size:26px}
+.nmd{font-size:17px;line-height:1.7}
+.nmd h1{font-size:28px;margin:6px 0 10px}.nmd h2{font-size:21px;margin:26px 0 8px}.nmd h3{font-size:18px;margin:20px 0 6px}
+.nmd p{margin:0 0 12px}.nmd ul,.nmd ol{margin:0 0 12px;padding-inline-start:24px}.nmd li{margin:3px 0}
+.nmd img{max-width:100%;height:auto;border-radius:10px;display:block;margin:12px auto 4px}
+.nmd .cap{display:block;text-align:center;font-size:14px;color:var(--mut);margin-bottom:12px}
+.imgw{overflow-x:auto;margin:12px 0 4px}.imgw img{margin:0 auto}.imgw.wide img{min-width:680px;max-width:none;width:100%}
+.nmd table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 14px}
+.nmd th,.nmd td{border:1px solid var(--line);padding:7px 9px;text-align:start;vertical-align:top}.nmd th{background:var(--pale)}
+.nmd code{background:var(--pale);padding:1px 5px;border-radius:5px;font-size:.92em}
+.nmd blockquote{margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--pale)}
+.nmd blockquote p:last-child{margin:0}
+.call .cl{font-weight:700;font-size:14px;margin-bottom:2px}
+.call.trap{background:light-dark(#fdecea,#3a1712)}.call.trap .cl{color:var(--bad)}
+.call.tip{background:light-dark(#e8f6ee,#10301f)}.call.tip .cl{color:var(--ok)}
+.call.pyq{background:var(--pale)}.call.pyq .cl{color:var(--blue)}
+.call.note .cl{color:var(--mut)}
+.crumb{font-size:14px;color:var(--mut);margin:16px 0 0}.crumb a{color:var(--mut)}
+.nrow{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nrow:first-of-type{border-top:0}.nrow .ic{flex:none;font-size:15px}
+.ok-t{color:var(--ok)}.rv-t{color:var(--warn)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:99;max-width:90vw}
 @media (max-width:600px){.hide-sm{display:none}header.top .wrap{flex-wrap:wrap;padding-top:8px}header.top nav{order:3;width:100%}header.top nav a{padding:8px 14px 10px 0;margin-inline-end:8px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -240,12 +260,16 @@ function saveState(){if(!rv)return '';const un=pending.some(p=>p.full.id===rv.a.
 
 // ===== Router =====
 function stop(){clearInterval(tick);tick=null}
-function nav(on){$('hdr').style.display='';$('whoami').textContent=me?me+' ▾':'';$('nav').innerHTML=[['#/','Tests','tests'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
+function nav(on){$('hdr').style.display='';$('whoami').textContent=me?me+' ▾':'';$('nav').innerHTML=[['#/','Tests','tests'],['#/notes','Notes','notes'],['#/progress','Progress','progress'],['#/settings','Settings','settings']].map(([h,n,k])=>`<a href="${h}" class="${on===k?'on':''}">${n}</a>`).join('')}
 function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to tests</a></div></div>`}
 async function route(){stop();closeSheet();const h=decodeURIComponent(location.hash.slice(1)||'/');const p=h.split('/').filter(Boolean);
  try{
   if(p[0]==='pin'||(SHEET&&!pin()))return vPin();
   if(p[0]==='who'||!me||!USERS.includes(me))return vWho();
+  const raw=location.hash.slice(1)||'/';
+  if(raw.startsWith('/note/'))return await vNote(decodeURIComponent(raw.slice(6)));
+  if(raw.startsWith('/notes/'))return await vSubject(decodeURIComponent(raw.slice(7)));
+  if(p[0]==='notes')return await vNotes();
   if(p[0]==='test'&&p[1])return await vStart(p[1]);
   if(p[0]==='review'&&p[2])return await vReview(p[1],p[2]);
   if(p[0]==='progress')return await vProgress();
@@ -275,6 +299,101 @@ function vWho(){nav('');
  <div class="wrap"><div class="people">${USERS.map(u=>`<button class="person${u===me?' on':''}" data-act="pick" data-v="${esc(u)}"><i>${esc(u.charAt(0).toUpperCase())}</i>${esc(u)}<small>${u===me?'Current':'Tap to continue'}</small></button>`).join('')}</div>
  <p class="mut small">This device remembers the choice. Tap the name at the top right to switch.</p></div>`;
 }
+
+// ===== Notes =====
+// notes/<NN Subject>/<NN Topic>/<NN Subtopic>.md ; optional Hindi twin <same name>.hi.md ; images anywhere (relative links).
+let notesTree=null,noteStat=null,libs=null;
+let NLANG=LS.get('uppcs_nlang','en');
+const strip=n=>n.replace(/\.md$/i,'').replace(/^\d+[\s._-]*/,'').trim();
+const natural=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'});
+async function loadNotesTree(force){if(notesTree&&!force)return notesTree;
+ const j=await gh('/git/trees/'+CFG.branch+'?recursive=1');const all=(j&&j.tree)||[];
+ const his=new Set(all.filter(x=>/\.hi\.md$/i.test(x.path)).map(x=>x.path));
+ const files=all.filter(x=>x.type==='blob'&&x.path.startsWith('notes/')&&/\.md$/i.test(x.path)&&!/\.hi\.md$/i.test(x.path)&&!/(^|\/)readme\.md$/i.test(x.path)).map(x=>x.path).sort(natural);
+ const subjects=[],sMap={};
+ for(const p of files){const seg=p.split('/').slice(1);if(seg.length<2)continue;
+  const sd=seg[0],td=seg.length>=3?seg[1]:'',f=seg[seg.length-1];
+  let S=sMap[sd];if(!S){S=sMap[sd]={dir:sd,name:strip(sd),topics:[],tMap:{}};subjects.push(S)}
+  let T=S.tMap[td];if(!T){T=S.tMap[td]={dir:td,name:td?strip(td):'General',notes:[]};S.topics.push(T)}
+  T.notes.push({path:p,name:strip(f),hi:his.has(p.replace(/\.md$/i,'.hi.md')),subject:S,topic:T});
+ }
+ subjects.forEach(S=>S.all=S.topics.flatMap(T=>T.notes));
+ return notesTree=subjects}
+async function loadNoteStat(force){if(noteStat&&!force)return noteStat;noteStat={};if(!SHEET)return noteStat;
+ try{const r=await sheetCall({action:'notes',user:me});(r.notes||[]).forEach(n=>noteStat[n.path]={read:!!n.read,revise:!!n.revise})}catch(e){toast(e.message)}
+ return noteStat}
+const st=p=>(noteStat&&noteStat[p])||{};
+const nIcons=p=>`${st(p).read?'<span class="ic ok-t" title="Read">✓</span>':''}${st(p).revise?'<span class="ic rv-t" title="Revise later">★</span>':''}`;
+const nLink=p=>'#/note/'+encodeURIComponent(p);
+function loadLibs(){if(libs)return libs;const add=src=>new Promise((ok,no)=>{const x=document.createElement('script');x.src=src;x.onload=ok;x.onerror=()=>no(new Error('Could not load the notes viewer. Check the internet connection.'));document.head.appendChild(x)});
+ return libs=Promise.all([add('https://cdn.jsdelivr.net/npm/marked@16.4.2/lib/marked.umd.js'),add('https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js')]).catch(e=>{libs=null;throw e})}
+function frontMatter(text){const meta={};const m=text.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
+ if(m){m[1].split('\n').forEach(l=>{const k=l.match(/^\s*([\w-]+)\s*:\s*(.*)$/);if(k)meta[k[1].toLowerCase()]=k[2].trim()});text=text.slice(m[0].length)}
+ return {meta,body:text}}
+const CALLS={WARNING:['trap','Exam trap'],CAUTION:['trap','Exam trap'],TRAP:['trap','Exam trap'],TIP:['tip','Memory trick'],TRICK:['tip','Memory trick'],IMPORTANT:['pyq','In the exam'],PYQ:['pyq','In the exam'],NOTE:['note','Note']};
+function renderMd(md,path){
+ const clean=DOMPurify.sanitize(marked.parse(md),{FORBID_TAGS:['style','form','input','button','textarea','select','iframe'],FORBID_ATTR:['style']});
+ const box=document.createElement('div');box.innerHTML=clean;
+ const base=new URL(path.split('/').slice(0,-1).map(encodeURIComponent).join('/')+'/',location.href.split('#')[0]);
+ box.querySelectorAll('img').forEach(img=>{const s=img.getAttribute('src')||'';if(!/^(https?:|data:|blob:)/i.test(s))img.src=new URL(s,base).href;img.loading='lazy';
+  // Wide diagrams (SVG) keep a readable size on phones: they scroll sideways, and a tap opens the full image.
+  const wrap=document.createElement('div');wrap.className='imgw'+(/\.svg(\?|$)/i.test(img.src)?' wide':'');
+  const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener';img.replaceWith(wrap);a.appendChild(img);wrap.appendChild(a);
+  if(img.alt){const c=document.createElement('span');c.className='cap';c.textContent=img.alt+(wrap.classList.contains('wide')?' · tap to enlarge':'');wrap.after(c)}});
+ box.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');if(/^https?:/i.test(h)){a.target='_blank';a.rel='noopener'}else if(!h.startsWith('#'))a.href=new URL(h,base).href});
+ box.querySelectorAll('blockquote').forEach(bq=>{const p=bq.querySelector('p');if(!p)return;const m=p.innerHTML.match(/^\s*\[!(\w+)\]\s*(<br>)?\s*/i);if(!m)return;
+  const [c,l]=CALLS[m[1].toUpperCase()]||['note',m[1]];p.innerHTML=p.innerHTML.slice(m[0].length);bq.classList.add('call',c);const d=document.createElement('div');d.className='cl';d.textContent=l;bq.prepend(d)});
+ box.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='scroll';t.replaceWith(w);w.appendChild(t)});
+ return box.innerHTML}
+
+async function vNotes(){nav('notes');
+ $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading notes…</p></div>`;
+ const [S]=await Promise.all([loadNotesTree(true),loadNoteStat(true)]);
+ const allN=S.flatMap(x=>x.all),rev=allN.filter(n=>st(n.path).revise),readN=allN.filter(n=>st(n.path).read).length;
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p style="margin:0;opacity:.85">${esc(me)} · Notes</p>
+ <div class="row" style="align-items:flex-end;gap:14px"><span class="big num">${readN}</span><span style="font-size:22px;opacity:.85;padding-bottom:8px">of ${allN.length} ${allN.length===1?'page':'pages'} read</span></div></div></section>
+ <div class="wrap"><div class="card" style="margin-top:-14px"><input id="nsearch" type="search" placeholder="Search notes by title" autocomplete="off"><div id="nres"></div></div>
+ ${rev.length?`<div class="card"><h2>Revise later</h2>${rev.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}<br><span class="mut small">${esc(n.subject.name)} › ${esc(n.topic.name)}</span></span><span class="ic rv-t">★</span></a>`).join('')}</div>`:''}
+ <div class="card"><h2>Subjects</h2>${S.map(x=>{const r=x.all.filter(n=>st(n.path).read).length,p=x.all.length?Math.round(r/x.all.length*100):0;
+  return `<a class="nrow" href="#/notes/${encodeURIComponent(x.dir)}" style="display:block"><b>${esc(x.name)}</b><br><span class="mut small">${x.topics.length} topic${x.topics.length>1?'s':''} · ${x.all.length} page${x.all.length>1?'s':''} · ${r} read</span><div class="bar" style="grid-template-columns:1fr;margin:6px 0 0"><span class="t"><i style="width:${p}%"></i></span></div></a>`}).join('')||'<p class="mut">No notes yet.</p>'}</div></div>`;
+}
+document.addEventListener('input',e=>{if(e.target.id!=='nsearch')return;const q=e.target.value.trim().toLowerCase(),o=$('nres');if(!o)return;
+ if(q.length<2){o.innerHTML='';return}
+ const hits=(notesTree||[]).flatMap(x=>x.all).filter(n=>(n.name+' '+n.topic.name+' '+n.subject.name).toLowerCase().includes(q)).slice(0,20);
+ o.innerHTML=hits.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}<br><span class="mut small">${esc(n.subject.name)} › ${esc(n.topic.name)}</span></span>${nIcons(n.path)}</a>`).join('')||'<p class="mut small" style="margin:10px 0 0">No matching notes.</p>'});
+
+async function vSubject(dir){nav('notes');
+ $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading…</p></div>`;
+ await Promise.all([loadNotesTree(),loadNoteStat()]);const S=notesTree.find(x=>x.dir===dir);if(!S)throw new Error('This subject has no notes.');
+ $('app').innerHTML=`<div class="wrap"><p class="crumb"><a href="#/notes">Notes</a> ›</p><h1 style="font-size:clamp(28px,7vw,40px);margin:4px 0 10px">${esc(S.name)}</h1>
+ ${S.topics.map((T,i)=>{const r=T.notes.filter(n=>st(n.path).read).length;return `<div class="card"><div class="row" style="justify-content:space-between"><h3>${esc(T.name)}</h3><span class="mut small num">${r}/${T.notes.length}</span></div>
+ <div style="margin-top:6px">${T.notes.map(n=>`<a class="nrow" href="${nLink(n.path)}"><span>${esc(n.name)}${n.hi?' <span class="chip" style="font-size:12px">हिं</span>':''}</span><span>${nIcons(n.path)}</span></a>`).join('')}</div></div>`}).join('')}</div>`;
+}
+
+let curNote=null;
+async function vNote(path){nav('notes');
+ $('app').innerHTML=`<div class="wrap"><p class="mut" style="padding:30px 0">Loading note…</p></div>`;
+ await Promise.all([loadNotesTree(),loadNoteStat(),loadLibs()]);
+ const all=notesTree.flatMap(x=>x.all),i=all.findIndex(n=>n.path===path);const n=all[i];if(!n)throw new Error('This note was not found.');
+ const useHi=n.hi&&NLANG==='hi';const f=await getFile(useHi?path.replace(/\.md$/i,'.hi.md'):path);if(!f)throw new Error('This note was not found.');
+ let {meta,body}=frontMatter(f.text);let title=meta.title||n.name;
+ const h1=body.match(/^\s*#\s+(.+)\n/);if(h1){title=h1[1].trim();body=body.slice(h1[0].length)}
+ const mins=Math.max(1,Math.round(body.split(/\s+/).length/180));
+ const S=n.subject,inS=S.all,k=inS.indexOf(n),prev=inS[k-1],next=inS[k+1];
+ curNote=n;
+ $('app').innerHTML=`<div class="wrap"><p class="crumb"><a href="#/notes">Notes</a> › <a href="#/notes/${encodeURIComponent(S.dir)}">${esc(S.name)}</a> › ${esc(n.topic.name)}</p>
+ <article class="card nmd" style="margin-top:8px"><div class="row" style="justify-content:space-between;gap:8px"><span class="mut small">${mins} min read</span>${n.hi?`<button class="btn s" data-act="nlang">${NLANG==='hi'?'English':'हिंदी'}</button>`:''}</div>
+ <h1>${esc(title)}</h1>${renderMd(body,path)}
+ ${meta.test?`<a class="btn p" href="#/test/${encodeURIComponent(meta.test)}" style="margin-top:6px">Practice questions on this topic →</a>`:''}</article>
+ <div class="row" id="nbtn"></div>
+ <div class="row" style="justify-content:space-between;margin:16px 0 40px">${prev?`<a class="btn" href="${nLink(prev.path)}">← ${esc(prev.name)}</a>`:'<span></span>'}${next?`<a class="btn" href="${nLink(next.path)}">${esc(next.name)} →</a>`:''}</div></div>`;
+ drawNoteBtns();scrollTo(0,0);
+}
+function drawNoteBtns(){const el=$('nbtn');if(!el||!curNote)return;const s=st(curNote.path);
+ el.innerHTML=`<button class="btn${s.read?' p':''}" data-act="nset" data-k="read">${s.read?'✓ Read':'Mark as read'}</button><button class="btn" data-act="nset" data-k="revise" style="${s.revise?'border-color:var(--warn);color:var(--warn)':''}">${s.revise?'★ In revise list':'☆ Revise later'}</button>`}
+async function setNote(k){if(!curNote)return;const p=curNote.path,old={...st(p)},nw={...old,[k]:!old[k]};
+ noteStat[p]=nw;drawNoteBtns();
+ try{await sheetCall({action:'note',user:me,path:p,read:!!nw.read,revise:!!nw.revise})}catch(e){noteStat[p]=old;drawNoteBtns();toast('Not saved: '+e.message)}}
 
 // ===== Tests list =====
 async function vTests(){nav('tests');
@@ -442,6 +561,8 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   case 'rvf':rvf=b.dataset.v;drawReview();break;
   case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();else if(location.hash.startsWith('#/settings'))vSettings();break;
   case 'tf':tf=b.dataset.v;vTests();break;
+  case 'nset':setNote(b.dataset.k);break;
+  case 'nlang':NLANG=NLANG==='hi'?'en':'hi';LS.set('uppcs_nlang',NLANG);route();break;
   case 'lang':{LANG={both:'en',en:'hi',hi:'both'}[LANG];LS.set('uppcs_lang',LANG);if(cur&&cur.taking&&live)drawQ(1);else if(rv)drawReview();break}
   case 'forgetPin':LS.del('uppcs_pin');summary=null;location.hash='#/pin';break;
   case 'pick':{const u=b.dataset.v;if(live&&cur&&cur.taking)return;setUser(u);location.hash='#/';route();break}
