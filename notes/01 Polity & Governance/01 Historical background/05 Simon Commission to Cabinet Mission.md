@@ -1,0 +1,41 @@
+---
+title: From the Simon Commission to the Cabinet Mission (1927–1946)
+test: 2026-12-18_subject-polity-01.json
+---
+
+The proposals, plans and missions that shaped India's constitutional future before independence.
+
+## Timeline
+
+| Year | Event | Key point |
+|---|---|---|
+| **Nov 1927** | **Simon Commission** appointed | 7 members, all British; boycotted by Indians; report 1930 recommended abolishing dyarchy, extending responsible government in provinces, a federation and continuing communal electorates |
+| **1928** | **Nehru Report** | Motilal Nehru; first Indian attempt to draft a constitution; dominion status, list of fundamental rights, joint electorates |
+| **1930–32** | **Round Table Conferences** (London) | Three conferences; Congress attended only the **second** (Gandhi, 1931) |
+| **Aug 1932** | **Communal Award** (Ramsay MacDonald) | Separate electorates extended to **depressed classes** |
+| **Sep 1932** | **Poona Pact** (Gandhi–Ambedkar) | Separate electorate for depressed classes replaced by **reserved seats** in joint electorates |
+| **1934** | Demand for a **Constituent Assembly** | First formally put forward by **M.N. Roy**; Congress made it an official demand in **1935** |
+| **Aug 1940** | **August Offer** (Linlithgow) | Accepted Indians' right to frame their own constitution (after the war) |
+| **Mar 1942** | **Cripps Mission** | Constituent Assembly after the war; provinces could stay out; rejected by Muslim League and Congress |
+| **Jun 1945** | **Wavell Plan / Simla Conference** | Reconstitute the Executive Council; failed over Muslim League's claim |
+| **Mar 1946** | **Cabinet Mission** (Pethick-Lawrence, Stafford Cripps, A.V. Alexander) | Rejected a separate Pakistan; scheme for the **Constituent Assembly** (389 members) |
+| **3 Jun 1947** | **Mountbatten Plan** | Partition; basis of the Indian Independence Act |
+
+## Constituent Assembly idea: key milestones
+
+- 1934: M.N. Roy proposes it.
+- 1935: Congress officially demands it.
+- 1938: Nehru says the constitution must be framed by a Constituent Assembly elected on adult franchise.
+- 1940: August Offer accepts the demand in principle.
+
+> [!WARNING]
+> Simon Commission had **no Indian member** – that is why it was boycotted ("Simon Go Back").
+
+> [!WARNING]
+> The **Communal Award** gave separate electorates to depressed classes; the **Poona Pact** replaced them with **reserved seats**. Don't swap them.
+
+> [!TIP]
+> Order of the 1940s: "**A C W C M**" – **A**ugust Offer (1940), **C**ripps (1942), **W**avell (1945), **C**abinet Mission (1946), **M**ountbatten (1947).
+
+> [!IMPORTANT]
+> Chronology questions on these events are very common in UPPCS. Subject Polity 1 (questions 20 and 22) practise this order.
