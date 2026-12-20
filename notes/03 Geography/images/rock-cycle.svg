@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="360" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">The rock cycle</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker></defs>
+<rect x="340" y="50" width="200" height="56" rx="12" fill="#fff4ef" stroke="#e2412b" stroke-width="2"/>
+<text x="440" y="75" text-anchor="middle" font-size="15" font-weight="700">Igneous rock</text><text x="440" y="94" text-anchor="middle" font-size="12" fill="#5b6275">granite, basalt</text>
+<rect x="620" y="210" width="220" height="56" rx="12" fill="#eef2fc" stroke="#1f4fd1" stroke-width="2"/>
+<text x="730" y="235" text-anchor="middle" font-size="15" font-weight="700">Sedimentary rock</text><text x="730" y="254" text-anchor="middle" font-size="12" fill="#5b6275">sandstone, limestone, shale</text>
+<rect x="40" y="210" width="220" height="56" rx="12" fill="#f4f5f8" stroke="#5b6275" stroke-width="2"/>
+<text x="150" y="235" text-anchor="middle" font-size="15" font-weight="700">Metamorphic rock</text><text x="150" y="254" text-anchor="middle" font-size="12" fill="#5b6275">gneiss, marble, slate</text>
+<rect x="360" y="290" width="160" height="44" rx="12" fill="#e2412b"/><text x="440" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Magma</text>
+<line x1="540" y1="90" x2="690" y2="205" stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)"/>
+<text x="620" y="130" font-size="12" fill="#14161c">weathering, erosion,</text><text x="620" y="146" font-size="12" fill="#14161c">deposition</text>
+<line x1="615" y1="238" x2="266" y2="238" stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)"/>
+<text x="440" y="230" text-anchor="middle" font-size="12" fill="#14161c">heat + pressure</text>
+<line x1="200" y1="270" x2="355" y2="310" stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)"/>
+<text x="210" y="306" font-size="12" fill="#14161c">melting</text>
+<line x1="440" y1="288" x2="440" y2="112" stroke="#e2412b" stroke-width="2" marker-end="url(#a)"/>
+<text x="448" y="180" font-size="12" fill="#14161c">cooling</text>
+<line x1="340" y1="90" x2="170" y2="205" stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="140" y="140" font-size="12" fill="#14161c">heat + pressure</text>
+</svg>

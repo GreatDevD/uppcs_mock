@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Interior of the Earth (cross-section, not to scale)</text>
+<circle cx="220" cy="220" r="160" fill="#8a6a4a"/>
+<circle cx="220" cy="220" r="152" fill="#f08a24"/>
+<circle cx="220" cy="220" r="85" fill="#f5b400"/>
+<circle cx="220" cy="220" r="38" fill="#e2412b"/>
+<g font-size="13" font-weight="700" fill="#14161c">
+<text x="220" y="108" text-anchor="middle">Mantle</text>
+<text x="220" y="168" text-anchor="middle">Outer core</text>
+<text x="212" y="210" text-anchor="middle" fill="#ffffff">Inner</text>
+</g>
+<g stroke="#5b6275" stroke-width="1.2">
+<line x1="345" y1="125" x2="430" y2="80"/><line x1="370" y1="190" x2="430" y2="150"/>
+<line x1="300" y1="210" x2="430" y2="220"/><line x1="258" y1="232" x2="430" y2="290"/><line x1="220" y1="220" x2="430" y2="355"/>
+</g>
+<g font-size="13" fill="#14161c">
+<text x="436" y="76"><tspan font-weight="700">Crust</tspan> 0–30 km (continents), ~5 km (oceans) · SIAL / SIMA</text>
+<text x="436" y="94" fill="#1f4fd1">Moho discontinuity (crust | mantle)</text>
+<text x="436" y="148"><tspan font-weight="700">Mantle</tspan> to 2,900 km · asthenosphere in upper part</text>
+<text x="436" y="166" fill="#1f4fd1">Repetti (upper | lower mantle)</text>
+<text x="436" y="218"><tspan font-weight="700">Outer core</tspan> 2,900–5,150 km · LIQUID</text>
+<text x="436" y="236" fill="#1f4fd1">Gutenberg discontinuity at 2,900 km</text>
+<text x="436" y="288"><tspan font-weight="700">Inner core</tspan> 5,150–6,371 km · SOLID · NIFE</text>
+<text x="436" y="306" fill="#1f4fd1">Lehmann discontinuity at 5,150 km</text>
+<text x="436" y="358">Centre of the Earth ≈ 6,371 km deep</text>
+</g>
+<text x="24" y="390" font-size="12" fill="#5b6275">Conrad discontinuity lies inside the crust (between sial and sima).</text>
+</svg>

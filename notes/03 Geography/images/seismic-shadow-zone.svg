@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Seismic shadow zones (earthquake at the top)</text>
+<circle cx="260" cy="215" r="160" fill="#eef2fc" stroke="#1f4fd1" stroke-width="2"/>
+<circle cx="260" cy="215" r="88" fill="#f5b400" opacity="0.85"/>
+<text x="260" y="220" text-anchor="middle" font-size="13" font-weight="700">Liquid outer core</text>
+<circle cx="260" cy="55" r="7" fill="#e2412b"/><text x="272" y="50" font-size="13" font-weight="700" fill="#e2412b">Epicentre (0°)</text>
+<!-- 105 deg points: angle from top: x=260+160 sin105, y=215-160cos105 -->
+<path d="M 414.5 256.4 A 160 160 0 0 1 351.8 346.1" fill="none" stroke="#e2412b" stroke-width="10"/>
+<path d="M 105.5 256.4 A 160 160 0 0 0 168.2 346.1" fill="none" stroke="#e2412b" stroke-width="10"/>
+<path d="M 414.5 256.4 A 160 160 0 0 1 105.5 256.4" fill="none" stroke="#5b6275" stroke-width="4" stroke-dasharray="6 4"/>
+<g fill="#14161c" font-size="12"><text x="420" y="256">105°</text><text x="356" y="362">145°</text><text x="70" y="256">105°</text><text x="130" y="362">145°</text></g>
+<g font-size="13" fill="#14161c">
+<rect x="500" y="80" width="18" height="10" fill="#e2412b"/><text x="526" y="90"><tspan font-weight="700">P-wave shadow zone</tspan>: 105° to 145°</text>
+<rect x="500" y="118" width="18" height="4" fill="#5b6275"/><text x="526" y="124"><tspan font-weight="700">S-wave shadow zone</tspan>: everything beyond 105°</text>
+<text x="500" y="168">0°–105°: both P and S waves recorded</text>
+<text x="500" y="192">Beyond 145°: only P waves arrive</text>
+<text x="500" y="230" font-weight="700" fill="#1f4fd1">Why?</text>
+<text x="500" y="252">S-waves cannot travel through liquid →</text>
+<text x="500" y="272">so the outer core must be liquid.</text>
+<text x="500" y="296">P-waves pass but bend (refract) at the core.</text>
+</g>
+</svg>
