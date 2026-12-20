@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="260" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Belts of the Northern Plains (north → south)</text>
+<path d="M20 70 L120 70 L150 110 L860 150 L860 200 L20 200 Z" fill="#e9dfcf"/>
+<path d="M20 60 L60 40 L100 60 L120 70 L20 70 Z" fill="#8a6a4a"/>
+<rect x="120" y="110" width="110" height="90" fill="#c9b79a"/>
+<rect x="230" y="116" width="150" height="84" fill="#a8d5a2"/>
+<rect x="380" y="124" width="230" height="76" fill="#efe2c0"/>
+<rect x="610" y="136" width="250" height="64" fill="#d8eed8"/>
+<path d="M610 150 Q680 140 735 152 T860 150" fill="none" stroke="#1f4fd1" stroke-width="4"/>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#14161c">
+<text x="60" y="94">Shiwalik</text><text x="175" y="160">Bhabar</text><text x="305" y="165">Terai</text><text x="495" y="168">Bhangar</text><text x="735" y="178">Khadar</text>
+</g>
+<g font-size="12" text-anchor="middle" fill="#5b6275">
+<text x="175" y="222">pebbles; streams</text><text x="175" y="238">vanish underground</text>
+<text x="305" y="222">streams re-emerge;</text><text x="305" y="238">marshy, forests</text>
+<text x="495" y="222">older alluvium, kankar;</text><text x="495" y="238">above flood level</text>
+<text x="735" y="222">newer alluvium of flood</text><text x="735" y="238">plains – most fertile</text>
+</g>
+</svg>

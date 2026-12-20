@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="320" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Himalayan ranges – south to north (schematic, not to scale)</text>
+<path d="M20 250 L120 250 L160 215 L190 230 L215 225 L230 250 L250 250 L300 170 L330 190 L360 150 L400 175 L430 240 L450 240 L500 110 L540 70 L580 95 L620 60 L660 110 L700 150 L740 135 L780 160 L860 170 L860 270 L20 270 Z" fill="#8a6a4a"/>
+<path d="M528 82 L540 70 L552 82 Z M608 72 L620 60 L632 72 Z" fill="#ffffff"/>
+<rect x="20" y="250" width="100" height="20" fill="#d8eed8"/>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#14161c">
+<text x="70" y="238">Plains</text>
+<text x="190" y="200">Shiwalik</text>
+<text x="240" y="222" font-size="12" font-weight="400">Dun</text>
+<text x="350" y="135">Lesser Himalaya</text>
+<text x="575" y="48">Greater Himalaya</text>
+<text x="790" y="200" fill="#ffffff">Trans-Himalaya</text>
+</g>
+<g font-size="12" fill="#5b6275" text-anchor="middle">
+<text x="175" y="292">900–1,100 m</text><text x="355" y="292">3,700–4,500 m</text><text x="575" y="292">≈ 6,000 m · Everest</text><text x="790" y="292">Karakoram, Ladakh</text>
+</g>
+<text x="24" y="312" font-size="12" fill="#5b6275">Himadri (Greater) has a granite core; Himachal (Lesser) has hill stations; Duns lie between the Lesser Himalaya and the Shiwaliks.</text>
+</svg>
