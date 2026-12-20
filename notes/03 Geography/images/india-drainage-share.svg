@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="230" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Where India's rivers drain (share of drainage area, approximate)</text>
+<rect x="24" y="56" width="640" height="48" rx="8" fill="#1f4fd1"/><text x="344" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Bay of Bengal ≈ 77%</text>
+<rect x="666" y="56" width="190" height="48" rx="8" fill="#e2412b"/><text x="761" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Arabian Sea ≈ 23%</text>
+<g font-size="13" fill="#14161c">
+<text x="24" y="134">Ganga, Brahmaputra, Mahanadi, Godavari, Krishna, Kaveri, Subarnarekha</text>
+<text x="24" y="156" fill="#5b6275">East-flowing rivers build deltas</text>
+<text x="560" y="182" text-anchor="start">Indus, Narmada, Tapi, Mahi, Sabarmati,</text><text x="560" y="200">Periyar, Sharavati – estuaries</text>
+</g>
+<text x="24" y="218" font-size="12" fill="#5b6275">Inland drainage: Luni and Rajasthan streams; lakes of Ladakh.</text>
+</svg>

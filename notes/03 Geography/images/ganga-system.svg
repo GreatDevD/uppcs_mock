@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="360" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">The Ganga system: Panch Prayag and main tributaries (schematic)</text>
+<path d="M60 70 L60 150 L90 180 L840 180" fill="none" stroke="#1f4fd1" stroke-width="7"/>
+<text x="70" y="64" font-size="13" font-weight="700">Alaknanda</text>
+<g fill="#e2412b"><circle cx="60" cy="86" r="5"/><circle cx="60" cy="104" r="5"/><circle cx="60" cy="122" r="5"/><circle cx="60" cy="140" r="5"/><circle cx="80" cy="170" r="6"/></g>
+<g font-size="12" fill="#14161c"><text x="70" y="90">Vishnuprayag – Dhauliganga</text><text x="70" y="108">Nandprayag – Nandakini</text><text x="70" y="126">Karnaprayag – Pindar</text><text x="70" y="144">Rudraprayag – Mandakini</text></g>
+<text x="24" y="200" font-size="12" font-weight="700" fill="#e2412b">Devprayag + Bhagirathi</text>
+<text x="200" y="172" font-size="13" font-weight="700" fill="#1f4fd1">Ganga →</text>
+<text x="840" y="204" text-anchor="end" font-size="12" fill="#14161c">Farakka → Hooghly + Padma</text>
+<g stroke="#1f4fd1" stroke-width="3">
+<line x1="310" y1="110" x2="310" y2="178"/><line x1="395" y1="110" x2="395" y2="178"/><line x1="480" y1="110" x2="480" y2="178"/><line x1="565" y1="110" x2="565" y2="178"/><line x1="645" y1="110" x2="645" y2="178"/><line x1="725" y1="110" x2="725" y2="178"/>
+<line x1="330" y1="182" x2="330" y2="270"/><line x1="560" y1="182" x2="560" y2="270"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#14161c">
+<text x="310" y="104">Ramganga</text><text x="395" y="104">Gomti</text><text x="480" y="104">Ghaghara</text><text x="565" y="104">Gandak</text><text x="645" y="104">Kosi</text><text x="725" y="104">Mahananda</text>
+<text x="330" y="288">Yamuna (at Prayagraj)</text><text x="560" y="288">Son (near Patna)</text>
+</g>
+<text x="330" y="306" text-anchor="middle" font-size="12" fill="#5b6275">Chambal, Sind, Betwa, Ken join Yamuna</text>
+<text x="520" y="80" text-anchor="middle" font-size="12" fill="#5b6275">Left bank (from the Himalayas)</text>
+<text x="420" y="330" text-anchor="middle" font-size="12" fill="#5b6275">Right bank (from the Peninsula)</text>
+</svg>
