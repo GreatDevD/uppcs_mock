@@ -8,7 +8,7 @@ India has the world's second largest road network; national highways carry a lar
 
 ## Road network – basics
 
-- India's road network is about **6.3 million km or more** – **second largest** in the world (after the USA).
+- India's road network is about **6.3 million km (63 lakh km) or more** – **second largest** in the world (after the USA).
 - **National Highways** (NH): about **1.46 lakh km** – only about **2%** of road length but carry about **40%** of road traffic.
 - Built and maintained by **NHAI** (1988/1995) and the **Ministry of Road Transport and Highways**; state highways by states.
 - **Border Roads Organisation (BRO)** – 1960; strategic roads in border areas (Atal Tunnel, Sela Tunnel).
