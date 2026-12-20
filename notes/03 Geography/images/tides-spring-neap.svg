@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="280" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Spring tide and neap tide (not to scale)</text>
+<text x="210" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#e2412b">Spring tide – new / full moon</text>
+<circle cx="50" cy="150" r="30" fill="#f5b400"/><text x="50" y="155" text-anchor="middle" font-size="12" font-weight="700">Sun</text>
+<ellipse cx="230" cy="150" rx="58" ry="34" fill="#b5d7f0"/><circle cx="230" cy="150" r="26" fill="#1f4fd1"/>
+<circle cx="370" cy="150" r="10" fill="#8a8f9c"/><text x="370" y="180" text-anchor="middle" font-size="12">Moon</text>
+<text x="210" y="215" text-anchor="middle" font-size="12" fill="#14161c">Sun, Earth, Moon in a straight line</text>
+<text x="210" y="233" text-anchor="middle" font-size="12" fill="#5b6275">pulls add up → largest tidal range</text>
+<text x="650" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4fd1">Neap tide – first / last quarter</text>
+<circle cx="490" cy="150" r="30" fill="#f5b400"/><text x="490" y="155" text-anchor="middle" font-size="12" font-weight="700">Sun</text>
+<ellipse cx="670" cy="150" rx="40" ry="36" fill="#b5d7f0"/><circle cx="670" cy="150" r="26" fill="#1f4fd1"/>
+<circle cx="670" cy="80" r="10" fill="#8a8f9c"/><text x="690" y="84" font-size="12">Moon</text>
+<text x="650" y="215" text-anchor="middle" font-size="12" fill="#14161c">Sun and Moon at right angles</text>
+<text x="650" y="233" text-anchor="middle" font-size="12" fill="#5b6275">pulls partly cancel → smallest tidal range</text>
+<text x="24" y="266" font-size="12" fill="#5b6275">Light blue = water bulge. Tides come about 50 minutes later each day (tidal day ≈ 24 h 50 min).</text>
+</svg>

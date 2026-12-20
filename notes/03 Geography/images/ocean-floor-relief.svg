@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="320" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Relief features of the ocean floor (profile, not to scale)</text>
+<rect x="20" y="70" width="840" height="200" fill="#dbeaf7"/>
+<line x1="20" y1="70" x2="860" y2="70" stroke="#1f4fd1" stroke-width="2"/><text x="850" y="64" text-anchor="end" font-size="12" fill="#1f4fd1">sea level</text>
+<path d="M20 60 L90 60 L100 78 L190 86 L240 190 L290 220 L420 232 L470 218 L500 160 L520 150 L540 162 L570 222 L640 232 L680 238 L700 296 L725 238 L800 220 L830 120 L860 120 L860 300 L20 300 Z" fill="#8a6a4a"/>
+<path d="M590 232 L605 180 L612 178 L625 232 Z" fill="#6b5a4a"/>
+<g font-size="12" fill="#14161c" text-anchor="middle">
+<text x="55" y="52">Land</text>
+<text x="145" y="104" fill="#ffffff">Continental shelf</text><text x="145" y="118" fill="#ffffff">~150–200 m</text>
+<text x="200" y="160" text-anchor="end" fill="#ffffff">Continental</text><text x="200" y="174" text-anchor="end" fill="#ffffff">slope</text>
+<text x="300" y="206">rise</text>
+<text x="360" y="258" fill="#ffffff">Abyssal plain</text>
+<text x="520" y="138">Mid-ocean ridge</text>
+<text x="610" y="168">Seamount</text>
+<text x="700" y="312">Trench (deepest)</text>
+<text x="835" y="110">Island arc</text>
+</g>
+<text x="24" y="292" font-size="12" fill="#ffffff">Mariana Trench (Challenger Deep) ≈ 11 km – deepest point on Earth</text>
+</svg>

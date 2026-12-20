@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="380" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Ocean gyres in an idealised ocean basin (schematic)</text>
+<defs><marker id="w" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e2412b"/></marker><marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker></defs>
+<rect x="40" y="50" width="120" height="290" fill="#e9dfcf"/><rect x="720" y="50" width="120" height="290" fill="#e9dfcf"/>
+<text x="100" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#5b6275">Continent</text><text x="100" y="216" text-anchor="middle" font-size="12" fill="#5b6275">(east coast)</text>
+<text x="780" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#5b6275">Continent</text><text x="780" y="216" text-anchor="middle" font-size="12" fill="#5b6275">(west coast)</text>
+<line x1="160" y1="195" x2="720" y2="195" stroke="#c9d3ec" stroke-dasharray="6 5"/><text x="440" y="190" text-anchor="middle" font-size="12" fill="#5b6275">Equator</text>
+<g fill="none" stroke-width="4">
+<path d="M690 165 L190 165" stroke="#e2412b" marker-end="url(#w)"/>
+<path d="M185 160 L185 80" stroke="#e2412b" marker-end="url(#w)"/>
+<path d="M190 70 L690 70" stroke="#e2412b" marker-end="url(#w)"/>
+<path d="M700 78 L700 155" stroke="#1f4fd1" marker-end="url(#c)"/>
+<path d="M690 225 L190 225" stroke="#e2412b" marker-end="url(#w)"/>
+<path d="M185 230 L185 310" stroke="#e2412b" marker-end="url(#w)"/>
+<path d="M190 320 L690 320" stroke="#1f4fd1" marker-end="url(#c)"/>
+<path d="M700 312 L700 235" stroke="#1f4fd1" marker-end="url(#c)"/>
+</g>
+<g font-size="12" fill="#14161c" text-anchor="middle">
+<text x="440" y="158">North Equatorial (warm)</text><text x="440" y="62">Westerly drift (e.g. North Atlantic Drift)</text>
+<text x="440" y="243">South Equatorial (warm)</text><text x="440" y="338">West Wind Drift (cold)</text>
+</g>
+<g font-size="12" fill="#14161c">
+<text x="196" y="120">Warm: Gulf Stream,</text><text x="196" y="136">Kuroshio</text>
+<text x="196" y="270">Warm: Brazil, Agulhas,</text><text x="196" y="286">East Australian</text>
+<text x="672" y="110" text-anchor="end">Cold: Canary,</text><text x="672" y="126" text-anchor="end">California</text>
+<text x="672" y="270" text-anchor="end">Cold: Benguela,</text><text x="672" y="286" text-anchor="end">Humboldt, W. Australian</text>
+</g>
+<text x="24" y="368" font-size="12" fill="#5b6275">Clockwise gyre in NH, anticlockwise in SH. Red = warm, blue = cold. North Indian Ocean currents reverse with the monsoon.</text>
+</svg>

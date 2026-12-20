@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="260" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Types of coral reefs (Darwin: fringing → barrier → atoll as the island sinks)</text>
+<g>
+<circle cx="150" cy="140" r="78" fill="#b5d7f0"/><circle cx="150" cy="140" r="58" fill="none" stroke="#f08a24" stroke-width="10"/><circle cx="150" cy="140" r="50" fill="#8a6a4a"/>
+<text x="150" y="146" text-anchor="middle" font-size="12" fill="#ffffff">island</text>
+<text x="150" y="240" text-anchor="middle" font-size="14" font-weight="700">Fringing reef</text>
+</g>
+<g>
+<circle cx="440" cy="140" r="78" fill="#b5d7f0"/><circle cx="440" cy="140" r="64" fill="none" stroke="#f08a24" stroke-width="9"/><circle cx="440" cy="140" r="55" fill="#7fc4e8"/><circle cx="440" cy="140" r="28" fill="#8a6a4a"/>
+<text x="440" y="146" text-anchor="middle" font-size="12" fill="#ffffff">island</text><text x="440" y="186" text-anchor="middle" font-size="12">lagoon</text>
+<text x="440" y="240" text-anchor="middle" font-size="14" font-weight="700">Barrier reef</text>
+</g>
+<g>
+<circle cx="730" cy="140" r="78" fill="#b5d7f0"/><circle cx="730" cy="140" r="64" fill="none" stroke="#f08a24" stroke-width="9"/><circle cx="730" cy="140" r="55" fill="#7fc4e8"/>
+<text x="730" y="146" text-anchor="middle" font-size="12">lagoon</text>
+<text x="730" y="240" text-anchor="middle" font-size="14" font-weight="700">Atoll</text>
+</g>
+<g font-size="12" fill="#5b6275" text-anchor="middle"><text x="150" y="256">Andamans, Gulf of Mannar</text><text x="440" y="256">Great Barrier Reef</text><text x="730" y="256">Lakshadweep, Maldives</text></g>
+</svg>
