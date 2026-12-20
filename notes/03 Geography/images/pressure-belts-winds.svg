@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="480" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Pressure belts and planetary winds (idealised)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14161c"/></marker></defs>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="40" y="48" width="440" height="24" fill="#1f4fd1" opacity="0.25"/><text x="260" y="65">Polar High (90° N)</text>
+<rect x="40" y="104" width="440" height="24" fill="#e2412b" opacity="0.2"/><text x="260" y="121">Subpolar Low (60° N)</text>
+<rect x="40" y="160" width="440" height="24" fill="#1f4fd1" opacity="0.25"/><text x="260" y="177">Subtropical High (30° N) · horse latitudes</text>
+<rect x="40" y="232" width="440" height="24" fill="#e2412b" opacity="0.35"/><text x="260" y="249">Equatorial Low (0°) · doldrums · ITCZ</text>
+<rect x="40" y="304" width="440" height="24" fill="#1f4fd1" opacity="0.25"/><text x="260" y="321">Subtropical High (30° S)</text>
+<rect x="40" y="360" width="440" height="24" fill="#e2412b" opacity="0.2"/><text x="260" y="377">Subpolar Low (60° S)</text>
+<rect x="40" y="416" width="440" height="24" fill="#1f4fd1" opacity="0.25"/><text x="260" y="433">Polar High (90° S)</text>
+</g>
+<g stroke="#14161c" stroke-width="2" marker-end="url(#a)">
+<line x1="300" y1="76" x2="260" y2="100"/><line x1="200" y1="156" x2="250" y2="132"/>
+<line x1="300" y1="190" x2="250" y2="226"/><line x1="300" y1="298" x2="250" y2="262"/>
+<line x1="200" y1="332" x2="250" y2="356"/><line x1="300" y1="412" x2="260" y2="388"/>
+</g>
+<g font-size="13" fill="#14161c">
+<text x="510" y="94"><tspan font-weight="700">Polar easterlies</tspan> (60°–90° N)</text>
+<text x="510" y="148"><tspan font-weight="700">Westerlies</tspan> from SW (30°–60° N)</text>
+<text x="510" y="212"><tspan font-weight="700">NE trade winds</tspan> (0°–30° N)</text>
+<text x="510" y="284"><tspan font-weight="700">SE trade winds</tspan> (0°–30° S)</text>
+<text x="510" y="340"><tspan font-weight="700">Westerlies</tspan> from NW – Roaring Forties,</text><text x="510" y="358">Furious Fifties, Shrieking Sixties</text>
+<text x="510" y="404"><tspan font-weight="700">Polar easterlies</tspan> (60°–90° S)</text>
+</g>
+<text x="24" y="466" font-size="12" fill="#5b6275">Thermal belts: equatorial low, polar highs. Dynamic belts: subtropical highs, subpolar lows. Winds deflect right in NH, left in SH.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Layers of the atmosphere (heights approximate, not to scale)</text>
+<rect x="40" y="50" width="300" height="60" fill="#eef0f6"/>
+<rect x="40" y="110" width="300" height="70" fill="#dfe6f8"/>
+<rect x="40" y="180" width="300" height="70" fill="#c9d3ec"/>
+<rect x="40" y="250" width="300" height="70" fill="#b5d7f0"/>
+<rect x="40" y="320" width="300" height="50" fill="#d8eed8"/>
+<g font-size="15" font-weight="700" fill="#14161c">
+<text x="56" y="86">Exosphere</text><text x="56" y="150">Thermosphere (ionosphere)</text><text x="56" y="220">Mesosphere</text><text x="56" y="290">Stratosphere</text><text x="56" y="350">Troposphere</text>
+</g>
+<g font-size="12" fill="#5b6275"><text x="350" y="114">80 km</text><text x="350" y="184">50 km</text><text x="350" y="254">8–18 km (tropopause)</text><text x="350" y="374">0 km</text></g>
+<rect x="185" y="268" width="150" height="14" rx="7" fill="#1f4fd1" opacity="0.35"/><text x="260" y="279" text-anchor="middle" font-size="12" fill="#14161c">ozone 15–35 km</text>
+<g font-size="13" fill="#14161c">
+<text x="500" y="86">Merges with space; very thin air</text>
+<text x="500" y="140">Temperature <tspan fill="#e2412b" font-weight="700">rises</tspan> · radio waves reflected</text><text x="500" y="158">auroras · satellites / ISS</text>
+<text x="500" y="210">Temperature <tspan fill="#1f4fd1" font-weight="700">falls</tspan> · coldest layer (≈ –100 °C)</text><text x="500" y="228">meteors burn up</text>
+<text x="500" y="280">Temperature <tspan fill="#e2412b" font-weight="700">rises</tspan> · ozone absorbs UV</text><text x="500" y="298">calm air – jet planes</text>
+<text x="500" y="344">Temperature <tspan fill="#1f4fd1" font-weight="700">falls</tspan> 6.5 °C per km</text><text x="500" y="362">all weather · thickest at equator</text>
+</g>
+</svg>

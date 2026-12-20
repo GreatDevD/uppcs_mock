@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Heat budget of the Earth (100 units of insolation)</text>
+<rect x="40" y="60" width="800" height="26" fill="#f5b400"/><text x="440" y="78" text-anchor="middle" font-size="13" font-weight="700">Incoming solar radiation = 100</text>
+<rect x="40" y="100" width="280" height="40" fill="#c9d3ec"/><text x="180" y="125" text-anchor="middle" font-size="13" font-weight="700">35 reflected (albedo)</text>
+<rect x="320" y="100" width="112" height="40" fill="#b5d7f0"/><text x="376" y="125" text-anchor="middle" font-size="13" font-weight="700">14 atmos.</text>
+<rect x="432" y="100" width="408" height="40" fill="#8a6a4a"/><text x="636" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">51 absorbed by Earth's surface</text>
+<rect x="432" y="160" width="136" height="40" fill="#e2412b" opacity="0.7"/><text x="500" y="185" text-anchor="middle" font-size="13" font-weight="700">17 to space</text>
+<rect x="568" y="160" width="272" height="40" fill="#b5d7f0"/><text x="704" y="185" text-anchor="middle" font-size="13" font-weight="700">34 to atmosphere</text>
+<text x="704" y="218" text-anchor="middle" font-size="12" fill="#5b6275">6 radiation + 9 convection + 19 latent heat</text>
+<text x="40" y="250" font-size="13" fill="#14161c">Atmosphere radiates 14 + 34 = <tspan font-weight="700">48</tspan> to space · Earth surface sends <tspan font-weight="700">17</tspan> directly</text>
+<text x="40" y="272" font-size="13" fill="#14161c">Outgoing 48 + 17 = <tspan font-weight="700">65</tspan> = absorbed 14 + 51 → balance (no net heating or cooling)</text>
+</svg>
