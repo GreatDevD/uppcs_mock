@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="260" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Census 2011: highest and lowest states (India value in brackets)</text>
+<g font-size="13">
+<rect x="24" y="48" width="270" height="34" rx="8" fill="#14161c"/><text x="159" y="70" text-anchor="middle" font-weight="700" fill="#ffffff">Density (382)</text>
+<rect x="305" y="48" width="270" height="34" rx="8" fill="#14161c"/><text x="440" y="70" text-anchor="middle" font-weight="700" fill="#ffffff">Sex ratio (943)</text>
+<rect x="586" y="48" width="270" height="34" rx="8" fill="#14161c"/><text x="721" y="70" text-anchor="middle" font-weight="700" fill="#ffffff">Literacy (74.04%)</text>
+<rect x="24" y="92" width="270" height="56" rx="8" fill="#eef8ee" stroke="#2f8f3a"/><text x="40" y="116" font-weight="700" fill="#2f8f3a">Highest: Bihar 1,106</text><text x="40" y="136" fill="#5b6275">UT: Delhi 11,320</text>
+<rect x="305" y="92" width="270" height="56" rx="8" fill="#eef8ee" stroke="#2f8f3a"/><text x="321" y="116" font-weight="700" fill="#2f8f3a">Highest: Kerala 1,084</text><text x="321" y="136" fill="#5b6275">UT: Puducherry 1,037</text>
+<rect x="586" y="92" width="270" height="56" rx="8" fill="#eef8ee" stroke="#2f8f3a"/><text x="602" y="116" font-weight="700" fill="#2f8f3a">Highest: Kerala ≈ 94%</text><text x="602" y="136" fill="#5b6275">UT: Lakshadweep ≈ 91.8%</text>
+<rect x="24" y="158" width="270" height="56" rx="8" fill="#fff4ef" stroke="#e2412b"/><text x="40" y="182" font-weight="700" fill="#e2412b">Lowest: Arunachal 17</text><text x="40" y="202" fill="#5b6275">UT: Andaman &amp; Nicobar 46</text>
+<rect x="305" y="158" width="270" height="56" rx="8" fill="#fff4ef" stroke="#e2412b"/><text x="321" y="182" font-weight="700" fill="#e2412b">Lowest: Haryana 879</text><text x="321" y="202" fill="#5b6275">UT: Daman &amp; Diu 618</text>
+<rect x="586" y="158" width="270" height="56" rx="8" fill="#fff4ef" stroke="#e2412b"/><text x="602" y="182" font-weight="700" fill="#e2412b">Lowest: Bihar ≈ 61.8%</text><text x="602" y="202" fill="#5b6275">gender gap ≈ 16.7 points</text>
+</g>
+<text x="24" y="242" font-size="12" fill="#5b6275">Uttar Pradesh: density ≈ 829, sex ratio 912, literacy ≈ 67.7%, population 19.98 crore (largest).</text>
+</svg>

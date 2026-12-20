@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="330" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Population of India by census (crore)</text>
+<line x1="54" y1="270" x2="860" y2="270" stroke="#14161c"/>
+<rect x="60" y="229" width="52" height="41" rx="3" fill="#8a8f9c"/>
+<text x="86" y="223" text-anchor="middle" font-size="12" fill="#14161c">23.8</text>
+<text x="86" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1901</text>
+<rect x="128" y="226" width="52" height="44" rx="3" fill="#8a8f9c"/>
+<text x="154" y="220" text-anchor="middle" font-size="12" fill="#14161c">25.2</text>
+<text x="154" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1911</text>
+<rect x="195" y="226" width="52" height="44" rx="3" fill="#8a8f9c"/>
+<text x="221" y="220" text-anchor="middle" font-size="12" fill="#14161c">25.1</text>
+<text x="221" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1921</text>
+<rect x="263" y="222" width="52" height="48" rx="3" fill="#2f8f3a"/>
+<text x="289" y="216" text-anchor="middle" font-size="12" fill="#14161c">27.9</text>
+<text x="289" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1931</text>
+<rect x="331" y="215" width="52" height="55" rx="3" fill="#2f8f3a"/>
+<text x="357" y="209" text-anchor="middle" font-size="12" fill="#14161c">31.9</text>
+<text x="357" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1941</text>
+<rect x="398" y="207" width="52" height="63" rx="3" fill="#2f8f3a"/>
+<text x="424" y="201" text-anchor="middle" font-size="12" fill="#14161c">36.1</text>
+<text x="424" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1951</text>
+<rect x="466" y="194" width="52" height="76" rx="3" fill="#e2412b"/>
+<text x="492" y="188" text-anchor="middle" font-size="12" fill="#14161c">43.9</text>
+<text x="492" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1961</text>
+<rect x="533" y="175" width="52" height="95" rx="3" fill="#e2412b"/>
+<text x="559" y="169" text-anchor="middle" font-size="12" fill="#14161c">54.8</text>
+<text x="559" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1971</text>
+<rect x="601" y="152" width="52" height="118" rx="3" fill="#e2412b"/>
+<text x="627" y="146" text-anchor="middle" font-size="12" fill="#14161c">68.3</text>
+<text x="627" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1981</text>
+<rect x="669" y="123" width="52" height="147" rx="3" fill="#1f4fd1"/>
+<text x="695" y="117" text-anchor="middle" font-size="12" fill="#14161c">84.6</text>
+<text x="695" y="286" text-anchor="middle" font-size="12" fill="#5b6275">1991</text>
+<rect x="736" y="92" width="52" height="178" rx="3" fill="#1f4fd1"/>
+<text x="762" y="86" text-anchor="middle" font-size="12" fill="#14161c">102.9</text>
+<text x="762" y="286" text-anchor="middle" font-size="12" fill="#5b6275">2001</text>
+<rect x="804" y="60" width="52" height="210" rx="3" fill="#1f4fd1"/>
+<text x="830" y="54" text-anchor="middle" font-size="12" fill="#14161c">121.1</text>
+<text x="830" y="286" text-anchor="middle" font-size="12" fill="#5b6275">2011</text>
+<rect x="24" y="300" width="14" height="14" fill="#8a8f9c"/><text x="44" y="312" font-size="12" fill="#14161c">1901–21 stagnant</text>
+<rect x="234" y="300" width="14" height="14" fill="#2f8f3a"/><text x="254" y="312" font-size="12" fill="#14161c">1921–51 steady</text>
+<rect x="444" y="300" width="14" height="14" fill="#e2412b"/><text x="464" y="312" font-size="12" fill="#14161c">1951–81 rapid</text>
+<rect x="654" y="300" width="14" height="14" fill="#1f4fd1"/><text x="674" y="312" font-size="12" fill="#14161c">1981–2011 slowing</text>
+</svg>
