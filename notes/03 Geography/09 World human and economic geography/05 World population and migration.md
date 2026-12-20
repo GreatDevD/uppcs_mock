@@ -51,7 +51,7 @@ World population has crossed 8 billion and India is now the most populous countr
 ## Urbanisation
 
 - **UN World Urbanization Prospects 2025** (November 2025, new uniform method): **cities** hold about **45%** of the world's people; the rest live in towns and rural areas.
-- Largest cities in that report: **Jakarta** (about 42 million) > **Dhaka** > **Tokyo**; **New Delhi** is **4th**. Dhaka is projected to be the largest by 2050.
+- Largest cities in that report: **Jakarta** (about 42 million) > **Dhaka** > **Tokyo**; **New Delhi** is **fourth**. Dhaka is projected to be the largest by 2050.
 
 > [!WARNING]
 > **TFR is per woman** (replacement 2.1), while **birth and death rates are per 1,000 people** – the "per thousand vs per woman" trap already seen in UPPCS.
