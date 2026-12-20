@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="330" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Major coalfields of India by state (Gondwana unless marked)</text>
+<g font-size="13">
+<rect x="24" y="48" width="410" height="78" rx="10" fill="#3a3530"/><text x="40" y="72" font-weight="700" fill="#f5b400">Jharkhand (largest reserves)</text><text x="40" y="94" fill="#ffffff">Jharia (largest, coking coal) · Bokaro · Giridih</text><text x="40" y="114" fill="#ffffff">North and South Karanpura · Ramgarh · Daltonganj</text>
+<rect x="446" y="48" width="410" height="78" rx="10" fill="#5b5048"/><text x="462" y="72" font-weight="700" fill="#f5b400">West Bengal</text><text x="462" y="94" fill="#ffffff">Raniganj – oldest (since 1774)</text><text x="462" y="114" fill="#ffffff">Damodar valley</text>
+<rect x="24" y="136" width="410" height="58" rx="10" fill="#5b5048"/><text x="40" y="160" font-weight="700" fill="#f5b400">Odisha</text><text x="140" y="160" fill="#ffffff">Talcher · Ib valley</text><text x="40" y="182" fill="#ffffff">Mahanadi valley</text>
+<rect x="446" y="136" width="410" height="58" rx="10" fill="#3a3530"/><text x="462" y="160" font-weight="700" fill="#f5b400">Chhattisgarh</text><text x="580" y="160" fill="#ffffff">Korba · Hasdeo–Arand · Mand–Raigarh</text>
+<rect x="24" y="204" width="410" height="58" rx="10" fill="#3a3530"/><text x="40" y="228" font-weight="700" fill="#f5b400">MP – UP</text><text x="140" y="228" fill="#ffffff">Singrauli · Sohagpur · Pench–Kanhan</text>
+<rect x="446" y="204" width="410" height="58" rx="10" fill="#5b5048"/><text x="462" y="228" font-weight="700" fill="#f5b400">Maharashtra · Telangana</text><text x="462" y="250" fill="#ffffff">Wardha valley, Kamptee · Singareni (Godavari)</text>
+<rect x="24" y="272" width="410" height="40" rx="10" fill="#b08a4a"/><text x="40" y="297" fill="#ffffff"><tspan font-weight="700">Assam</tspan> – Makum (Tertiary coal)</text>
+<rect x="446" y="272" width="410" height="40" rx="10" fill="#8a6a4a"/><text x="462" y="297" fill="#ffffff"><tspan font-weight="700">Tamil Nadu</tspan> – Neyveli (lignite)</text>
+</g>
+</svg>

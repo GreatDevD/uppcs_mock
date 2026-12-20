@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="290" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Classification of minerals</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker></defs>
+<rect x="360" y="44" width="160" height="38" rx="10" fill="#1f4fd1"/><text x="440" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Minerals</text>
+<g stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)"><line x1="400" y1="82" x2="190" y2="112"/><line x1="440" y1="82" x2="520" y2="112"/><line x1="480" y1="82" x2="760" y2="112"/></g>
+<g text-anchor="middle" font-size="14" font-weight="700">
+<rect x="90" y="116" width="200" height="34" rx="8" fill="#eef2fc" stroke="#1f4fd1"/><text x="190" y="138">Metallic</text>
+<rect x="430" y="116" width="180" height="34" rx="8" fill="#eef2fc" stroke="#1f4fd1"/><text x="520" y="138">Non-metallic</text>
+<rect x="670" y="116" width="180" height="34" rx="8" fill="#fff4ef" stroke="#e2412b"/><text x="760" y="138">Energy</text>
+</g>
+<g stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)"><line x1="160" y1="150" x2="100" y2="178"/><line x1="220" y1="150" x2="280" y2="178"/></g>
+<g font-size="13" text-anchor="middle">
+<rect x="24" y="182" width="160" height="34" rx="8" fill="#f4f5f8" stroke="#5b6275"/><text x="104" y="204" font-weight="700">Ferrous</text>
+<rect x="200" y="182" width="170" height="34" rx="8" fill="#f4f5f8" stroke="#5b6275"/><text x="285" y="204" font-weight="700">Non-ferrous</text>
+<text x="104" y="234" fill="#5b6275">iron ore, manganese,</text><text x="104" y="250" fill="#5b6275">chromite</text>
+<text x="285" y="234" fill="#5b6275">copper, bauxite,</text><text x="285" y="250" fill="#5b6275">lead, zinc, gold</text>
+<text x="520" y="174" fill="#5b6275">mica, limestone, gypsum,</text><text x="520" y="192" fill="#5b6275">dolomite, salt, phosphate</text>
+<text x="760" y="174" fill="#5b6275">coal, petroleum, gas,</text><text x="760" y="192" fill="#5b6275">uranium, thorium</text>
+</g>
+<text x="24" y="280" font-size="12" fill="#5b6275">Metallic minerals in old igneous/metamorphic rocks; coal, oil and gas in sedimentary rocks.</text>
+</svg>

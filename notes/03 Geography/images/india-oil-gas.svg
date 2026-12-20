@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="280" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Oil and gas regions of India and their firsts</text>
+<g font-size="13">
+<rect x="24" y="48" width="270" height="100" rx="10" fill="#fff4ef" stroke="#e2412b"/><text x="40" y="72" font-weight="700" fill="#e2412b">Assam</text><text x="40" y="94">Digboi – first well (1889)</text><text x="40" y="114">oldest refinery (1901)</text><text x="40" y="134">Naharkatiya, Moran, Lakwa</text>
+<rect x="305" y="48" width="270" height="100" rx="10" fill="#fff4ef" stroke="#e2412b"/><text x="321" y="72" font-weight="700" fill="#e2412b">Gujarat</text><text x="321" y="94">Ankleshwar, Kalol, Mehsana</text><text x="321" y="114">Jamnagar – world's largest</text><text x="321" y="134">refining complex</text>
+<rect x="586" y="48" width="270" height="100" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="602" y="72" font-weight="700" fill="#1f4fd1">Mumbai High (offshore)</text><text x="602" y="94">found 1974</text><text x="602" y="114">largest producing field</text><text x="602" y="134">Bassein – gas</text>
+<rect x="24" y="160" width="270" height="80" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="40" y="184" font-weight="700" fill="#1f4fd1">Krishna–Godavari basin</text><text x="40" y="206">offshore natural gas (D-6)</text>
+<rect x="305" y="160" width="270" height="80" rx="10" fill="#fff4ef" stroke="#e2412b"/><text x="321" y="184" font-weight="700" fill="#e2412b">Rajasthan (Barmer)</text><text x="321" y="206">Mangala, Bhagyam, Aishwariya</text>
+<rect x="586" y="160" width="270" height="80" rx="10" fill="#f4f5f8" stroke="#5b6275"/><text x="602" y="184" font-weight="700">Gas pipeline HBJ</text><text x="602" y="206">Hazira – Bijaipur – Jagdishpur (UP)</text>
+</g>
+<text x="24" y="266" font-size="12" fill="#5b6275">India imports about 85% of its crude oil. Strategic reserves: Visakhapatnam, Mangaluru, Padur.</text>
+</svg>
