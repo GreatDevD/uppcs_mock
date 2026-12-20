@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="380" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Revolution of the Earth and seasons (Northern Hemisphere)</text>
+<ellipse cx="440" cy="205" rx="320" ry="120" fill="none" stroke="#c9d3ec" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="440" cy="205" r="38" fill="#f5b400"/><text x="440" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="#14161c">Sun</text>
+<g>
+<circle cx="120" cy="205" r="22" fill="#1f4fd1"/><line x1="129" y1="179" x2="111" y2="231" stroke="#14161c" stroke-width="2"/>
+<text x="120" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#e2412b">21 June</text>
+<text x="120" y="270" text-anchor="middle" font-size="12" fill="#14161c">Summer solstice</text>
+<text x="120" y="286" text-anchor="middle" font-size="12" fill="#5b6275">Sun over Tropic of Cancer</text>
+<circle cx="760" cy="205" r="22" fill="#1f4fd1"/><line x1="769" y1="179" x2="751" y2="231" stroke="#14161c" stroke-width="2"/>
+<text x="760" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4fd1">22 December</text>
+<text x="760" y="270" text-anchor="middle" font-size="12" fill="#14161c">Winter solstice</text>
+<text x="760" y="286" text-anchor="middle" font-size="12" fill="#5b6275">Sun over Tropic of Capricorn</text>
+<circle cx="440" cy="85" r="20" fill="#1f4fd1"/><line x1="448" y1="61" x2="432" y2="109" stroke="#14161c" stroke-width="2"/>
+<text x="520" y="70" font-size="14" font-weight="700" fill="#1f4fd1">23 September</text>
+<text x="520" y="88" font-size="12" fill="#14161c">Autumnal equinox · day = night</text>
+<circle cx="440" cy="325" r="20" fill="#1f4fd1"/><line x1="448" y1="301" x2="432" y2="349" stroke="#14161c" stroke-width="2"/>
+<text x="520" y="322" font-size="14" font-weight="700" fill="#1f4fd1">21 March</text>
+<text x="520" y="340" font-size="12" fill="#14161c">Spring equinox · day = night</text>
+</g>
+<text x="24" y="362" font-size="12" fill="#5b6275">Axis tilted 23.5° and always parallel to itself. Perihelion (nearest) ≈ 3 January; aphelion (farthest) ≈ 4 July.</text>
+</svg>

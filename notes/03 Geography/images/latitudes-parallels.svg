@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="380" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Important parallels of latitude and heat zones</text>
+<circle cx="260" cy="205" r="150" fill="#eef2fc" stroke="#1f4fd1" stroke-width="2"/>
+<g stroke-width="2" fill="none">
+<line x1="110" y1="205" x2="410" y2="205" stroke="#e2412b" stroke-width="3"/>
+<line x1="123" y1="145" x2="397" y2="145" stroke="#f08a24"/>
+<line x1="123" y1="265" x2="397" y2="265" stroke="#f08a24"/>
+<line x1="194" y1="70" x2="326" y2="70" stroke="#1f4fd1"/>
+<line x1="194" y1="340" x2="326" y2="340" stroke="#1f4fd1"/>
+</g>
+<text x="260" y="48" text-anchor="middle" font-size="12" fill="#5b6275">90° N North Pole ▲</text>
+<g font-size="13">
+<text x="440" y="74" fill="#1f4fd1">Arctic Circle 66.5° N</text>
+<text x="440" y="149" fill="#f08a24">Tropic of Cancer 23.5° N</text>
+<text x="440" y="209" fill="#e2412b" font-weight="700">Equator 0°</text>
+<text x="440" y="269" fill="#f08a24">Tropic of Capricorn 23.5° S</text>
+<text x="440" y="344" fill="#1f4fd1">Antarctic Circle 66.5° S</text>
+</g>
+<g font-size="12" fill="#5b6275">
+<text x="680" y="108">Temperate zone</text>
+<text x="680" y="180">Torrid zone</text>
+<text x="680" y="240">Torrid zone</text>
+<text x="680" y="308">Temperate zone</text>
+<text x="680" y="60">Frigid zone above</text>
+<text x="680" y="364">Frigid zone below</text>
+</g>
+</svg>

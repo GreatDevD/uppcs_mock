@@ -116,3 +116,32 @@ These follow the 20-day Polity plan, so notes and tests stay in the same order:
 | 26 | Official language and Schedules |
 
 Other subjects get their own list when their notes start.
+
+## Topic numbers for Geography
+
+Physical → world → India → Uttar Pradesh, so notes and tests stay in the same order:
+
+| No. | Topic folder |
+|---|---|
+| 01 | Solar system and Earth |
+| 02 | Interior of the Earth and rocks |
+| 03 | Plate tectonics and endogenic landforms |
+| 04 | Exogenic processes and landforms |
+| 05 | Atmosphere and winds |
+| 06 | Weather systems and climate |
+| 07 | Oceanography |
+| 08 | World physical geography |
+| 09 | World human and economic geography |
+| 10 | India location and physiography |
+| 11 | Passes peaks and hill ranges of India |
+| 12 | Drainage system of India |
+| 13 | Climate of India |
+| 14 | Soils of India |
+| 15 | Natural vegetation of India |
+| 16 | Agriculture and irrigation of India |
+| 17 | Mineral resources of India |
+| 18 | Energy resources of India |
+| 19 | Industries of India |
+| 20 | Transport of India |
+| 21 | Population and settlement of India |
+| 22 | Geography of Uttar Pradesh |

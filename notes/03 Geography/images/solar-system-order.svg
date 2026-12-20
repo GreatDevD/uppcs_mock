@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="250" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Planets in order from the Sun (sizes and distances not to scale)</text>
+<circle cx="-20" cy="135" r="80" fill="#f5b400"/>
+<text x="20" y="140" font-size="14" font-weight="700" fill="#14161c">Sun</text>
+<g text-anchor="middle">
+<circle cx="110" cy="135" r="6" fill="#8a8f9c"/><text x="110" y="175" font-size="13" fill="#14161c">Mercury</text><text x="110" y="192" font-size="12" fill="#5b6275">smallest</text>
+<circle cx="175" cy="135" r="11" fill="#e0a85a"/><text x="175" y="175" font-size="13" fill="#14161c">Venus</text><text x="175" y="192" font-size="12" fill="#5b6275">hottest</text>
+<circle cx="240" cy="135" r="12" fill="#1f4fd1"/><text x="240" y="175" font-size="13" fill="#14161c">Earth</text><text x="240" y="192" font-size="12" fill="#5b6275">densest</text>
+<circle cx="300" cy="135" r="8" fill="#e2412b"/><text x="300" y="175" font-size="13" fill="#14161c">Mars</text><text x="300" y="192" font-size="12" fill="#5b6275">red planet</text>
+<text x="360" y="92" font-size="12" fill="#5b6275">asteroid</text><text x="360" y="106" font-size="12" fill="#5b6275">belt</text>
+<g fill="#8a8f9c"><circle cx="352" cy="125" r="2"/><circle cx="362" cy="140" r="2"/><circle cx="356" cy="152" r="2"/><circle cx="368" cy="128" r="2"/><circle cx="364" cy="160" r="2"/><circle cx="350" cy="140" r="2"/></g>
+<circle cx="450" cy="135" r="34" fill="#d9a066"/><text x="450" y="190" font-size="13" fill="#14161c">Jupiter</text><text x="450" y="207" font-size="12" fill="#5b6275">largest</text>
+<ellipse cx="570" cy="135" rx="48" ry="9" fill="none" stroke="#b08a4a" stroke-width="3"/><circle cx="570" cy="135" r="28" fill="#e8c98a"/><text x="570" y="190" font-size="13" fill="#14161c">Saturn</text><text x="570" y="207" font-size="12" fill="#5b6275">least dense</text>
+<circle cx="680" cy="135" r="19" fill="#7fd1d8"/><text x="680" y="175" font-size="13" fill="#14161c">Uranus</text><text x="680" y="192" font-size="12" fill="#5b6275">on its side</text>
+<circle cx="780" cy="135" r="18" fill="#3a63d8"/><text x="780" y="175" font-size="13" fill="#14161c">Neptune</text><text x="780" y="192" font-size="12" fill="#5b6275">farthest</text>
+</g>
+<line x1="95" y1="228" x2="320" y2="228" stroke="#1f4fd1" stroke-width="3"/><text x="207" y="244" text-anchor="middle" font-size="12" fill="#1f4fd1">Inner (terrestrial)</text>
+<line x1="410" y1="228" x2="815" y2="228" stroke="#e2412b" stroke-width="3"/><text x="612" y="244" text-anchor="middle" font-size="12" fill="#e2412b">Outer (Jovian / gas giants)</text>
+</svg>
