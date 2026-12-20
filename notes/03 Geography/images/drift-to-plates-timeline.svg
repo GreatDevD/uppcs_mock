@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="240" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">From Continental Drift to Plate Tectonics (in order, not to scale)</text>
+<line x1="70" y1="125" x2="810" y2="125" stroke="#1f4fd1" stroke-width="3"/>
+<g text-anchor="middle">
+<line x1="110" y1="125" x2="110" y2="99" stroke="#c9d3ec" stroke-width="1.5"/><circle cx="110" cy="125" r="8" fill="#e2412b"/>
+<text x="110" y="64" font-size="16" font-weight="700" fill="#e2412b">1912</text><text x="110" y="82" font-size="13" fill="#14161c">Wegener</text><text x="110" y="97" font-size="12" fill="#5b6275">Continental drift</text>
+<line x1="300" y1="125" x2="300" y2="151" stroke="#c9d3ec" stroke-width="1.5"/><circle cx="300" cy="125" r="6" fill="#1f4fd1"/>
+<text x="300" y="170" font-size="16" font-weight="700" fill="#1f4fd1">1930s</text><text x="300" y="188" font-size="13" fill="#14161c">Arthur Holmes</text><text x="300" y="204" font-size="12" fill="#5b6275">Convection currents</text>
+<line x1="490" y1="125" x2="490" y2="99" stroke="#c9d3ec" stroke-width="1.5"/><circle cx="490" cy="125" r="6" fill="#1f4fd1"/>
+<text x="490" y="64" font-size="16" font-weight="700" fill="#1f4fd1">1960s</text><text x="490" y="82" font-size="13" fill="#14161c">Harry Hess</text><text x="490" y="97" font-size="12" fill="#5b6275">Sea floor spreading</text>
+<line x1="680" y1="125" x2="680" y2="151" stroke="#c9d3ec" stroke-width="1.5"/><circle cx="680" cy="125" r="8" fill="#e2412b"/>
+<text x="680" y="170" font-size="16" font-weight="700" fill="#e2412b">1967</text><text x="680" y="188" font-size="13" fill="#14161c">McKenzie, Parker, Morgan</text><text x="680" y="204" font-size="12" fill="#5b6275">Plate tectonics</text>
+</g>
+<text x="24" y="230" font-size="12" fill="#5b6275">Pangaea → Laurasia (north) + Gondwanaland (south), separated by the Tethys Sea.</text>
+</svg>

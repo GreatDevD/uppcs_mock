@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="280" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Folding and faulting (cross-sections)</text>
+<g fill="none" stroke-width="10">
+<path d="M30 170 Q90 70 150 170 T270 170 T390 170" stroke="#f08a24"/>
+<path d="M30 190 Q90 90 150 190 T270 190 T390 190" stroke="#c9d3ec"/>
+</g>
+<text x="90" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#e2412b">Anticline</text>
+<text x="210" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4fd1">Syncline</text>
+<text x="330" y="72" text-anchor="middle" font-size="12" fill="#5b6275">Fold mountains: Himalayas, Alps</text>
+<rect x="460" y="140" width="110" height="60" fill="#c9d3ec" stroke="#1f4fd1"/>
+<polygon points="570,90 690,90 670,200 590,200" fill="#f4e3c8" stroke="#b08a4a"/>
+<rect x="690" y="140" width="0" height="0"/>
+<polygon points="690,140 840,140 840,200 670,200" fill="#c9d3ec" stroke="#1f4fd1"/>
+<text x="630" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#e2412b">Horst (block mountain)</text>
+<text x="630" y="225" text-anchor="middle" font-size="12" fill="#5b6275">Vosges, Black Forest</text>
+<text x="460" y="250" font-size="13" fill="#14161c"><tspan font-weight="700" fill="#1f4fd1">Graben</tspan> = sunk block → rift valley (Rhine, Narmada)</text>
+</svg>

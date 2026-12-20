@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="260" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Main types of volcanoes (shape)</text>
+<line x1="20" y1="180" x2="860" y2="180" stroke="#5b6275" stroke-width="2"/>
+<path d="M40 180 Q150 120 260 180 Z" fill="#8a6a4a"/><path d="M144 152 L150 144 L156 152 Z" fill="#e2412b"/>
+<text x="150" y="208" text-anchor="middle" font-size="14" font-weight="700">Shield</text><text x="150" y="226" text-anchor="middle" font-size="12" fill="#5b6275">gentle slopes, basalt · Hawaii</text>
+<polygon points="320,180 400,70 480,180" fill="#6b5a4a"/><g stroke="#c9b79a" stroke-width="2"><line x1="345" y1="145" x2="455" y2="145"/><line x1="365" y1="117" x2="435" y2="117"/><line x1="382" y1="94" x2="418" y2="94"/></g>
+<path d="M392 72 L400 54 L408 72 Z" fill="#e2412b"/>
+<text x="400" y="208" text-anchor="middle" font-size="14" font-weight="700">Composite (strato)</text><text x="400" y="226" text-anchor="middle" font-size="12" fill="#5b6275">layers of lava + ash, explosive · Fuji</text>
+<path d="M540 180 L590 110 L620 128 L660 128 L690 110 L740 180 Z" fill="#8a6a4a"/><ellipse cx="640" cy="128" rx="22" ry="6" fill="#1f4fd1"/>
+<text x="640" y="208" text-anchor="middle" font-size="14" font-weight="700">Caldera</text><text x="640" y="226" text-anchor="middle" font-size="12" fill="#5b6275">collapsed summit, lake · Krakatoa, Toba</text>
+<polygon points="780,180 815,135 850,180" fill="#5b5048"/>
+<text x="815" y="208" text-anchor="middle" font-size="14" font-weight="700">Cinder cone</text><text x="815" y="226" text-anchor="middle" font-size="12" fill="#5b6275">small, steep</text>
+<text x="24" y="250" font-size="12" fill="#5b6275">Flood basalt (fissure) eruptions make lava plateaus such as the Deccan Traps.</text>
+</svg>
