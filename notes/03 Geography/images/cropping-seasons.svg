@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 285" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="285" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Cropping seasons of India (sowing → harvest)</text>
+<rect x="150" y="48" width="57" height="24" fill="#eef0f6"/><text x="179" y="65" text-anchor="middle" font-size="12" fill="#14161c">Jan</text>
+<rect x="209" y="48" width="57" height="24" fill="#eef0f6"/><text x="238" y="65" text-anchor="middle" font-size="12" fill="#14161c">Feb</text>
+<rect x="268" y="48" width="57" height="24" fill="#eef0f6"/><text x="297" y="65" text-anchor="middle" font-size="12" fill="#14161c">Mar</text>
+<rect x="326" y="48" width="57" height="24" fill="#eef0f6"/><text x="356" y="65" text-anchor="middle" font-size="12" fill="#14161c">Apr</text>
+<rect x="385" y="48" width="57" height="24" fill="#eef0f6"/><text x="415" y="65" text-anchor="middle" font-size="12" fill="#14161c">May</text>
+<rect x="444" y="48" width="57" height="24" fill="#eef0f6"/><text x="474" y="65" text-anchor="middle" font-size="12" fill="#14161c">Jun</text>
+<rect x="503" y="48" width="57" height="24" fill="#eef0f6"/><text x="532" y="65" text-anchor="middle" font-size="12" fill="#14161c">Jul</text>
+<rect x="562" y="48" width="57" height="24" fill="#eef0f6"/><text x="591" y="65" text-anchor="middle" font-size="12" fill="#14161c">Aug</text>
+<rect x="621" y="48" width="57" height="24" fill="#eef0f6"/><text x="650" y="65" text-anchor="middle" font-size="12" fill="#14161c">Sep</text>
+<rect x="680" y="48" width="57" height="24" fill="#eef0f6"/><text x="709" y="65" text-anchor="middle" font-size="12" fill="#14161c">Oct</text>
+<rect x="738" y="48" width="57" height="24" fill="#eef0f6"/><text x="768" y="65" text-anchor="middle" font-size="12" fill="#14161c">Nov</text>
+<rect x="797" y="48" width="57" height="24" fill="#eef0f6"/><text x="827" y="65" text-anchor="middle" font-size="12" fill="#14161c">Dec</text>
+<rect x="444" y="88" width="292" height="36" rx="6" fill="#2f8f3a"/>
+<text x="24" y="111" font-size="14" font-weight="700" fill="#2f8f3a">Kharif</text>
+<text x="150" y="142" font-size="12" fill="#5b6275">Jun–Oct · rice, maize, jowar, bajra, cotton, jute, groundnut, soybean, arhar</text>
+<rect x="680" y="148" width="174" height="36" rx="6" fill="#1f4fd1"/>
+<rect x="150" y="148" width="233" height="36" rx="6" fill="#1f4fd1"/>
+<text x="24" y="171" font-size="14" font-weight="700" fill="#1f4fd1">Rabi</text>
+<text x="150" y="202" font-size="12" fill="#5b6275">Oct–Apr · wheat, barley, gram, mustard, peas, masoor</text>
+<rect x="268" y="208" width="233" height="36" rx="6" fill="#f08a24"/>
+<text x="24" y="231" font-size="14" font-weight="700" fill="#f08a24">Zaid</text>
+<text x="150" y="262" font-size="12" fill="#5b6275">Mar–Jun · watermelon, muskmelon, cucumber, vegetables, fodder</text>
+</svg>
