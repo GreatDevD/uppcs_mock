@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Himalayan passes from west to east (schematic order, not a map)</text>
+<path d="M30 150 Q440 60 850 150" fill="none" stroke="#8a6a4a" stroke-width="18" stroke-linecap="round" opacity="0.35"/>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="30" y="200" width="200" height="26" rx="6" fill="#1f4fd1"/><text x="130" y="218" fill="#ffffff">J&amp;K and Ladakh</text>
+<rect x="240" y="200" width="130" height="26" rx="6" fill="#2f8f3a"/><text x="305" y="218" fill="#ffffff">Himachal</text>
+<rect x="380" y="200" width="150" height="26" rx="6" fill="#f08a24"/><text x="455" y="218" fill="#ffffff">Uttarakhand</text>
+<rect x="540" y="200" width="130" height="26" rx="6" fill="#e2412b"/><text x="605" y="218" fill="#ffffff">Sikkim</text>
+<rect x="680" y="200" width="170" height="26" rx="6" fill="#5b6275"/><text x="765" y="218" fill="#ffffff">Arunachal</text>
+</g>
+<g font-size="12" fill="#14161c" text-anchor="middle">
+<text x="130" y="246">Banihal · Zoji La · Khardung La</text><text x="130" y="262">Karakoram · Photu La</text>
+<text x="305" y="246">Rohtang · Baralacha La</text><text x="305" y="262">Shipki La (Sutlej)</text>
+<text x="455" y="246">Lipulekh (Kailash)</text><text x="455" y="262">Mana · Niti</text>
+<text x="605" y="246">Nathu La</text><text x="605" y="262">Jelep La</text>
+<text x="765" y="246">Bomdi La · Diphu</text><text x="765" y="262">Pangsau (Myanmar)</text>
+</g>
+<g fill="#14161c"><circle cx="90" cy="135" r="6"/><circle cx="170" cy="118" r="6"/><circle cx="300" cy="102" r="6"/><circle cx="455" cy="96" r="6"/><circle cx="605" cy="104" r="6"/><circle cx="765" cy="128" r="6"/></g>
+<text x="24" y="290" font-size="12" fill="#5b6275">Western Ghats passes: Thal Ghat (Nashik–Mumbai), Bhor Ghat (Pune–Mumbai), Pal Ghat (Kerala–Tamil Nadu).</text>
+</svg>

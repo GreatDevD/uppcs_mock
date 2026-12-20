@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 450" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="450" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Highest peaks of selected states (metres, approximate)</text>
+<text x="240" y="67" text-anchor="end" font-size="13" fill="#14161c">Sikkim – Kangchenjunga</text>
+<rect x="250" y="53" width="550" height="18" rx="3" fill="#1f4fd1"/>
+<text x="806" y="67" font-size="12" fill="#14161c">8,586</text>
+<text x="240" y="97" text-anchor="end" font-size="13" fill="#14161c">Uttarakhand – Nanda Devi</text>
+<rect x="250" y="83" width="501" height="18" rx="3" fill="#1f4fd1"/>
+<text x="757" y="97" font-size="12" fill="#14161c">7,816</text>
+<text x="240" y="127" text-anchor="end" font-size="13" fill="#14161c">Arunachal – Kangto</text>
+<rect x="250" y="113" width="452" height="18" rx="3" fill="#1f4fd1"/>
+<text x="708" y="127" font-size="12" fill="#14161c">7,060</text>
+<text x="240" y="157" text-anchor="end" font-size="13" fill="#14161c">Himachal – Reo Purgyil</text>
+<rect x="250" y="143" width="437" height="18" rx="3" fill="#1f4fd1"/>
+<text x="693" y="157" font-size="12" fill="#14161c">6,816</text>
+<text x="240" y="187" text-anchor="end" font-size="13" fill="#14161c">Nagaland – Saramati</text>
+<rect x="250" y="173" width="246" height="18" rx="3" fill="#1f4fd1"/>
+<text x="502" y="187" font-size="12" fill="#14161c">3,841</text>
+<text x="240" y="217" text-anchor="end" font-size="13" fill="#14161c">West Bengal – Sandakphu</text>
+<rect x="250" y="203" width="233" height="18" rx="3" fill="#1f4fd1"/>
+<text x="489" y="217" font-size="12" fill="#14161c">3,636</text>
+<text x="240" y="247" text-anchor="end" font-size="13" fill="#14161c">Kerala – Anamudi</text>
+<rect x="250" y="233" width="173" height="18" rx="3" fill="#e2412b"/>
+<text x="429" y="247" font-size="12" fill="#14161c">2,695</text>
+<text x="240" y="277" text-anchor="end" font-size="13" fill="#14161c">Tamil Nadu – Doddabetta</text>
+<rect x="250" y="263" width="169" height="18" rx="3" fill="#e2412b"/>
+<text x="425" y="277" font-size="12" fill="#14161c">2,637</text>
+<text x="240" y="307" text-anchor="end" font-size="13" fill="#14161c">Rajasthan – Guru Shikhar</text>
+<rect x="250" y="293" width="110" height="18" rx="3" fill="#e2412b"/>
+<text x="366" y="307" font-size="12" fill="#14161c">1,722</text>
+<text x="240" y="337" text-anchor="end" font-size="13" fill="#14161c">Maharashtra – Kalsubai</text>
+<rect x="250" y="323" width="105" height="18" rx="3" fill="#e2412b"/>
+<text x="361" y="337" font-size="12" fill="#14161c">1,646</text>
+<text x="240" y="367" text-anchor="end" font-size="13" fill="#14161c">Jharkhand – Parasnath</text>
+<rect x="250" y="353" width="87" height="18" rx="3" fill="#e2412b"/>
+<text x="343" y="367" font-size="12" fill="#14161c">1,365</text>
+<text x="240" y="397" text-anchor="end" font-size="13" fill="#14161c">MP – Dhupgarh</text>
+<rect x="250" y="383" width="86" height="18" rx="3" fill="#e2412b"/>
+<text x="342" y="397" font-size="12" fill="#14161c">1,350</text>
+<text x="24" y="436" font-size="12" fill="#5b6275">Blue = Himalayan / north-eastern states; red = peninsular states. Asked in UPPCS 2021 and 2025.</text></svg>
