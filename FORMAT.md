@@ -13,7 +13,7 @@ Each test is one JSON file in the `tests/` folder. The site lists every `.json` 
 | Sectional (a few subjects together) | `2026-12-19_sectional-history-geography-01.json` |
 | Subject-wise (one subject, daily) | `2026-12-19_subject-polity-01.json` |
 
-Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
+The Mock section groups tests by category (Full Length, Sectional, then one group per subject) and names them from the file name: `subject-polity-03` → **Polity 3**, `full-length-02` → **Full Mock 2**, `sectional-history-geography-01` → **History & Geography 1**. So keep the subject and the number at the end of the name. Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
 
 ## Test fields
 
