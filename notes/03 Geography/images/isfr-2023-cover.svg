@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="230" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">ISFR 2023: share of India's geographical area</text>
+<rect x="24" y="56" width="832" height="44" rx="8" fill="#eef0f6"/>
+<rect x="24" y="56" width="181" height="44" rx="8" fill="#2f8f3a"/>
+<rect x="205" y="56" width="28" height="44" fill="#8fbf5a"/>
+<text x="114" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Forest 21.76%</text>
+<text x="310" y="84" font-size="14" font-weight="700" fill="#2f8f3a">+ Tree 3.41% = 25.17%</text>
+<line x1="299" y1="50" x2="299" y2="106" stroke="#e2412b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="306" y="124" font-size="12" fill="#e2412b">National Forest Policy 1988 target: 33%</text>
+<g font-size="13" fill="#14161c">
+<text x="24" y="160"><tspan font-weight="700">Largest forest cover (area):</tspan> Madhya Pradesh &gt; Arunachal Pradesh &gt; Chhattisgarh</text>
+<text x="24" y="184"><tspan font-weight="700">Highest % forest cover:</tspan> Lakshadweep (91.33%) &gt; Mizoram (85.34%) &gt; Andaman &amp; Nicobar (81.62%)</text>
+<text x="24" y="208"><tspan font-weight="700">Mangrove cover:</tspan> 4,992 km² (West Bengal largest)</text>
+</g>
+</svg>

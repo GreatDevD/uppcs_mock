@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Forest type by rainfall (left) and by altitude in the Himalayas (right)</text>
+<g font-size="13">
+<rect x="24" y="50" width="400" height="48" rx="8" fill="#1f6b2f"/><text x="40" y="79" fill="#ffffff"><tspan font-weight="700">Over 200 cm</tspan> – Tropical evergreen (ebony, mahogany)</text>
+<rect x="24" y="104" width="400" height="48" rx="8" fill="#2f8f3a"/><text x="40" y="133" fill="#ffffff"><tspan font-weight="700">100–200 cm</tspan> – Moist deciduous (sal, teak)</text>
+<rect x="24" y="158" width="400" height="48" rx="8" fill="#8fbf5a"/><text x="40" y="187"><tspan font-weight="700">70–100 cm</tspan> – Dry deciduous (teak, neem)</text>
+<rect x="24" y="212" width="400" height="48" rx="8" fill="#e8c98a"/><text x="40" y="241"><tspan font-weight="700">Below 70 cm</tspan> – Thorn (babool, khair, cactus)</text>
+</g>
+<polygon points="470,270 660,50 850,270" fill="#eef8ee" stroke="#2f8f3a"/>
+<g stroke="#2f8f3a" stroke-dasharray="4 3"><line x1="503" y1="232" x2="817" y2="232"/><line x1="535" y1="194" x2="785" y2="194"/><line x1="575" y1="148" x2="745" y2="148"/><line x1="610" y1="108" x2="710" y2="108"/></g>
+<g font-size="12" text-anchor="middle" fill="#14161c">
+<text x="660" y="256">Sal (foothills)</text><text x="660" y="218">Oak, chestnut (1,000–2,000 m)</text><text x="660" y="176">Pine, deodar, fir (1,500–3,000 m)</text><text x="660" y="134">Birch, juniper</text><text x="660" y="88">Alpine meadows</text><text x="660" y="102">(bugyal, marg)</text>
+</g>
+<text x="24" y="288" font-size="12" fill="#5b6275">Mangroves (Sundarbans, Bhitarkanika, Pichavaram) grow on tidal coasts and deltas.</text>
+</svg>
