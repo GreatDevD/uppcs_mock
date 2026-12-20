@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 362" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="362" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">India installed power capacity by source, about 552 GW (July 2026)</text>
+<text x="210" y="70" text-anchor="end" font-size="13" fill="#14161c">Coal + lignite (approx.)</text>
+<rect x="220" y="54" width="530" height="22" rx="4" fill="#3a3530"/>
+<text x="758" y="70" font-size="12" fill="#14161c">about 227 GW</text>
+<text x="210" y="108" text-anchor="end" font-size="13" fill="#14161c">Solar</text>
+<rect x="220" y="92" width="384" height="22" rx="4" fill="#f5b400"/>
+<text x="612" y="108" font-size="12" fill="#14161c">164.59 GW</text>
+<text x="210" y="146" text-anchor="end" font-size="13" fill="#14161c">Wind</text>
+<rect x="220" y="130" width="136" height="22" rx="4" fill="#1f4fd1"/>
+<text x="364" y="146" font-size="12" fill="#14161c">58.14 GW</text>
+<text x="210" y="184" text-anchor="end" font-size="13" fill="#14161c">Hydro (large + small)</text>
+<rect x="220" y="168" width="134" height="22" rx="4" fill="#5b8be8"/>
+<text x="362" y="184" font-size="12" fill="#14161c">57.24 GW</text>
+<text x="210" y="222" text-anchor="end" font-size="13" fill="#14161c">Gas (approx.)</text>
+<rect x="220" y="206" width="47" height="22" rx="4" fill="#8a8f9c"/>
+<text x="275" y="222" font-size="12" fill="#14161c">about 20 GW</text>
+<text x="210" y="260" text-anchor="end" font-size="13" fill="#14161c">Bio-power</text>
+<rect x="220" y="244" width="27" height="22" rx="4" fill="#2f8f3a"/>
+<text x="255" y="260" font-size="12" fill="#14161c">11.75 GW</text>
+<text x="210" y="298" text-anchor="end" font-size="13" fill="#14161c">Nuclear</text>
+<rect x="220" y="282" width="20" height="22" rx="4" fill="#e2412b"/>
+<text x="248" y="298" font-size="12" fill="#14161c">8.78 GW</text>
+<text x="24" y="338" font-size="12" fill="#5b6275">Non-fossil (solar, wind, hydro, bio, nuclear) = 300.5 GW, over 54% of capacity (MNRE, 31 July 2026).</text>
+<text x="24" y="354" font-size="12" fill="#5b6275">Coal and gas values are approximate (CEA, early 2026). Coal still gives about 70% of electricity generated.</text></svg>

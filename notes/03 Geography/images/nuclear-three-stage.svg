@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="230" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">India's three-stage nuclear programme (Homi J. Bhabha)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="24" y="56" width="240" height="120" rx="12" fill="#eef2fc" stroke="#1f4fd1"/>
+<text x="144" y="82" font-size="15" font-weight="700" fill="#1f4fd1">Stage 1 – PHWR</text><text x="144" y="106">Fuel: natural uranium</text><text x="144" y="128">Gives power + plutonium</text><text x="144" y="150" fill="#5b6275">Tarapur, Rawatbhata, Narora</text>
+<rect x="320" y="56" width="240" height="120" rx="12" fill="#fff4ef" stroke="#e2412b"/>
+<text x="440" y="82" font-size="15" font-weight="700" fill="#e2412b">Stage 2 – FBR</text><text x="440" y="106">Fuel: plutonium</text><text x="440" y="128">Breeds thorium → U-233</text><text x="440" y="150" fill="#5b6275">PFBR, Kalpakkam</text>
+<rect x="616" y="56" width="240" height="120" rx="12" fill="#eef8ee" stroke="#2f8f3a"/>
+<text x="736" y="82" font-size="15" font-weight="700" fill="#2f8f3a">Stage 3 – Thorium</text><text x="736" y="106">Fuel: thorium + U-233</text><text x="736" y="128">Uses India's large</text><text x="736" y="150">thorium reserves</text>
+</g>
+<g stroke="#1f4fd1" stroke-width="3" marker-end="url(#a)"><line x1="266" y1="116" x2="316" y2="116"/><line x1="562" y1="116" x2="612" y2="116"/></g>
+<text x="24" y="206" font-size="12" fill="#5b6275">Thorium sources: monazite sands of Kerala, Tamil Nadu and Odisha. First plant: Tarapur (1969). Capacity about 8.78 GW (2026).</text>
+</svg>
