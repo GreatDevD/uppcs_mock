@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="340" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Demographic transition model</text>
+<line x1="70" y1="270" x2="850" y2="270" stroke="#14161c" stroke-width="1.5"/><line x1="70" y1="60" x2="70" y2="270" stroke="#14161c" stroke-width="1.5"/>
+<text x="40" y="170" font-size="12" fill="#5b6275" transform="rotate(-90 40 170)">rate per 1,000</text>
+<g stroke="#c9d3ec" stroke-dasharray="5 4"><line x1="226" y1="60" x2="226" y2="270"/><line x1="382" y1="60" x2="382" y2="270"/><line x1="538" y1="60" x2="538" y2="270"/><line x1="694" y1="60" x2="694" y2="270"/></g>
+<path d="M70 90 L226 92 C300 95 330 110 382 160 C430 205 480 230 538 235 L694 238 L850 252" fill="none" stroke="#e2412b" stroke-width="3"/>
+<path d="M70 100 C150 96 190 120 226 160 C270 210 320 228 382 232 L538 236 L694 238 L850 236" fill="none" stroke="#1f4fd1" stroke-width="3"/>
+<path d="M70 255 C200 252 300 200 420 150 C520 110 620 100 694 98 L850 104" fill="none" stroke="#14161c" stroke-width="2" stroke-dasharray="7 5"/>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#14161c">
+<text x="148" y="290">Stage 1</text><text x="304" y="290">Stage 2</text><text x="460" y="290">Stage 3</text><text x="616" y="290">Stage 4</text><text x="772" y="290">Stage 5</text>
+</g>
+<g font-size="12" text-anchor="middle" fill="#5b6275">
+<text x="148" y="306">High stationary</text><text x="304" y="306">Early expanding</text><text x="460" y="306">Late expanding</text><text x="616" y="306">Low stationary</text><text x="772" y="306">Declining</text>
+</g>
+<g font-size="12"><text x="90" y="80" fill="#e2412b" font-weight="700">Birth rate</text><text x="236" y="150" fill="#1f4fd1" font-weight="700">Death rate</text><text x="560" y="92" fill="#14161c" font-weight="700">Total population</text></g>
+<text x="24" y="328" font-size="12" fill="#5b6275">The gap between birth and death rates (stages 2–3) causes rapid population growth. India is in late stage 3.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Major tribes of the world by natural region</text>
+<g font-size="13">
+<rect x="24" y="48" width="200" height="110" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="124" y="72" text-anchor="middle" font-weight="700" fill="#1f4fd1">Polar / Tundra</text>
+<text x="40" y="96">Inuit – Canada, Greenland</text><text x="40" y="116">Sami – Scandinavia</text><text x="40" y="136">Yakut – Siberia</text>
+<rect x="236" y="48" width="200" height="110" rx="10" fill="#fff4ef" stroke="#e2412b"/><text x="336" y="72" text-anchor="middle" font-weight="700" fill="#e2412b">Hot deserts</text>
+<text x="252" y="96">Bedouin – Arabia</text><text x="252" y="116">Tuareg – Sahara</text><text x="252" y="136">San (Bushmen) – Kalahari</text>
+<rect x="448" y="48" width="200" height="110" rx="10" fill="#eef8ee" stroke="#2f8f3a"/><text x="548" y="72" text-anchor="middle" font-weight="700" fill="#2f8f3a">Equatorial forests</text>
+<text x="464" y="96">Pygmies – Congo</text><text x="464" y="116">Semang – Malaysia</text><text x="464" y="136">Yanomami – Amazon</text>
+<rect x="660" y="48" width="196" height="110" rx="10" fill="#fdf6e3" stroke="#b08a4a"/><text x="758" y="72" text-anchor="middle" font-weight="700" fill="#b08a4a">Grasslands</text>
+<text x="676" y="96">Maasai – Kenya, Tanzania</text><text x="676" y="116">Kirghiz – Central Asia</text><text x="676" y="136">Mongols – Mongolia</text>
+<rect x="24" y="172" width="412" height="96" rx="10" fill="#f4f5f8" stroke="#5b6275"/><text x="230" y="196" text-anchor="middle" font-weight="700" fill="#14161c">Islands and Oceania</text>
+<text x="40" y="220">Maori – New Zealand · Aborigines – Australia</text><text x="40" y="240">Papuans – New Guinea · Dayak – Borneo · Ainu – Japan</text>
+<rect x="448" y="172" width="408" height="96" rx="10" fill="#f4f5f8" stroke="#5b6275"/><text x="652" y="196" text-anchor="middle" font-weight="700" fill="#14161c">Americas and Africa (others)</text>
+<text x="464" y="220">Navajo, Apache – USA · Quechua, Aymara – Andes</text><text x="464" y="240">Zulu – South Africa · Berber – Atlas · Fulani – Sahel</text>
+</g>
+<text x="24" y="290" font-size="12" fill="#5b6275">World tribes were asked in UPPCS 2021 and 2025 as tribe ↔ region pairs.</text>
+</svg>
