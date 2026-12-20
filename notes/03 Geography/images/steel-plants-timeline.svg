@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="260" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Iron and steel plants of India (in order, not to scale)</text>
+<line x1="50" y1="130" x2="830" y2="130" stroke="#1f4fd1" stroke-width="3"/>
+<circle cx="80" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="80" y1="130" x2="80" y2="104" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="80" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1830</text><text x="80" y="86" text-anchor="middle" font-size="13" fill="#14161c">Porto Novo</text><text x="80" y="102" text-anchor="middle" font-size="12" fill="#5b6275">Tamil Nadu – failed</text>
+<circle cx="183" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="183" y1="130" x2="183" y2="156" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="183" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1870</text><text x="183" y="192" text-anchor="middle" font-size="13" fill="#14161c">Kulti</text><text x="183" y="208" text-anchor="middle" font-size="12" fill="#5b6275">West Bengal</text>
+<circle cx="286" cy="130" r="8" fill="#e2412b"/>
+<line x1="286" y1="130" x2="286" y2="104" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="286" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#e2412b">1907</text><text x="286" y="86" text-anchor="middle" font-size="13" fill="#14161c">TISCO</text><text x="286" y="102" text-anchor="middle" font-size="12" fill="#5b6275">Jamshedpur – first large</text>
+<circle cx="389" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="389" y1="130" x2="389" y2="156" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="389" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1923</text><text x="389" y="192" text-anchor="middle" font-size="13" fill="#14161c">Bhadravati</text><text x="389" y="208" text-anchor="middle" font-size="12" fill="#5b6275">Karnataka</text>
+<circle cx="491" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="491" y1="130" x2="491" y2="104" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="491" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1959</text><text x="491" y="86" text-anchor="middle" font-size="13" fill="#14161c">Bhilai, Rourkela</text><text x="491" y="102" text-anchor="middle" font-size="12" fill="#5b6275">USSR, W. Germany</text>
+<circle cx="594" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="594" y1="130" x2="594" y2="156" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="594" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1962</text><text x="594" y="192" text-anchor="middle" font-size="13" fill="#14161c">Durgapur</text><text x="594" y="208" text-anchor="middle" font-size="12" fill="#5b6275">United Kingdom</text>
+<circle cx="697" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="697" y1="130" x2="697" y2="104" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="697" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1972</text><text x="697" y="86" text-anchor="middle" font-size="13" fill="#14161c">Bokaro</text><text x="697" y="102" text-anchor="middle" font-size="12" fill="#5b6275">USSR</text>
+<circle cx="800" cy="130" r="6" fill="#1f4fd1"/>
+<line x1="800" y1="130" x2="800" y2="156" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="800" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fd1">1990s</text><text x="800" y="192" text-anchor="middle" font-size="13" fill="#14161c">Visakhapatnam</text><text x="800" y="208" text-anchor="middle" font-size="12" fill="#5b6275">first shore-based</text>
+<text x="24" y="246" font-size="12" fill="#5b6275">Bhilai and Bokaro – Soviet help; Rourkela – German; Durgapur – British. SAIL formed in 1973.</text></svg>
