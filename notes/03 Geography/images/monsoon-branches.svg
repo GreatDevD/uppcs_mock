@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="380" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Two branches of the south-west monsoon (schematic)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker></defs>
+<path d="M250 60 L560 60 L640 120 L600 160 L520 170 L470 340 L430 340 L330 200 L250 180 Z" fill="#efe2c0" stroke="#b08a4a"/>
+<text x="470" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#5b6275">India (not to scale)</text>
+<path d="M270 70 Q420 40 560 70" fill="none" stroke="#8a6a4a" stroke-width="6"/><text x="610" y="70" text-anchor="start" font-size="12" fill="#8a6a4a">Himalayas</text>
+<line x1="400" y1="210" x2="455" y2="330" stroke="#2f8f3a" stroke-width="5"/><text x="380" y="300" font-size="12" fill="#2f8f3a">Western Ghats</text>
+<g stroke="#1f4fd1" stroke-width="3" fill="none" marker-end="url(#a)">
+<path d="M150 330 Q300 300 400 260"/>
+<path d="M140 250 Q250 220 360 200"/>
+<path d="M130 170 Q230 160 300 140"/>
+<path d="M760 330 Q700 220 640 150"/>
+<path d="M630 140 Q560 110 380 95"/>
+</g>
+<g font-size="13" fill="#14161c">
+<text x="30" y="350" font-weight="700" fill="#1f4fd1">Arabian Sea branch (stronger)</text>
+<text x="30" y="366" font-size="12">Western Ghats · Narmada–Tapi · Kutch–Rajasthan (parallel to Aravalli = little rain)</text>
+<text x="660" y="350" font-weight="700" fill="#1f4fd1">Bay of Bengal branch</text>
+<text x="660" y="366" font-size="12">North-East, Meghalaya, Ganga plain</text>
+<text x="660" y="200" font-size="12">Mawsynram / Cherrapunji</text>
+<text x="400" y="150" font-size="12">rain decreases east → west</text>
+</g>
+<text x="24" y="60" font-size="12" fill="#5b6275">Onset Kerala 1 June · whole India 8 July</text><text x="24" y="76" font-size="12" fill="#5b6275">Withdrawal from 17 September</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="280" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Annual rainfall zones of India</text>
+<g font-size="14" font-weight="700">
+<rect x="24" y="50" width="160" height="44" rx="8" fill="#1f4fd1"/><text x="104" y="77" text-anchor="middle" fill="#ffffff">Over 200 cm</text>
+<rect x="24" y="104" width="160" height="44" rx="8" fill="#5b8be8"/><text x="104" y="131" text-anchor="middle" fill="#ffffff">100–200 cm</text>
+<rect x="24" y="158" width="160" height="44" rx="8" fill="#f5b400"/><text x="104" y="185" text-anchor="middle" fill="#14161c">50–100 cm</text>
+<rect x="24" y="212" width="160" height="44" rx="8" fill="#e2412b"/><text x="104" y="239" text-anchor="middle" fill="#ffffff">Below 50 cm</text>
+</g>
+<g font-size="13" fill="#14161c">
+<text x="200" y="70">Western Ghats and west coast, Meghalaya and North-East, Andaman &amp; Nicobar</text><text x="200" y="88" fill="#5b6275">Mawsynram – highest average rainfall in the world</text>
+<text x="200" y="124">Eastern UP, Bihar, West Bengal, Odisha, Chhattisgarh, MP, eastern Maharashtra</text>
+<text x="200" y="178">Western UP, Punjab, Haryana, eastern Rajasthan, interior Deccan</text><text x="200" y="196" fill="#5b6275">rain-shadow side of the Western Ghats</text>
+<text x="200" y="232">Western Rajasthan (Jaisalmer, Barmer), Kutch, Ladakh</text><text x="200" y="250" fill="#5b6275">highest variability, drought-prone</text>
+</g>
+</svg>
