@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="250" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Water erosion: sheet → rill → gully (ravines)</text>
+<g>
+<path d="M30 160 L250 120 L250 190 L30 190 Z" fill="#c9a77a"/><path d="M30 160 L250 120 L250 128 L30 168 Z" fill="#8a6a4a" opacity="0.5"/>
+<text x="140" y="214" text-anchor="middle" font-size="14" font-weight="700">Sheet</text><text x="140" y="232" text-anchor="middle" font-size="12" fill="#5b6275">thin even layer removed</text>
+<path d="M320 160 L540 120 L540 190 L320 190 Z" fill="#c9a77a"/>
+<g stroke="#8a4a2a" stroke-width="3"><line x1="360" y1="153" x2="380" y2="185"/><line x1="420" y1="142" x2="440" y2="185"/><line x1="480" y1="131" x2="500" y2="185"/></g>
+<text x="430" y="214" text-anchor="middle" font-size="14" font-weight="700">Rill</text><text x="430" y="232" text-anchor="middle" font-size="12" fill="#5b6275">small finger-like channels</text>
+<path d="M610 160 L850 120 L850 190 L610 190 Z" fill="#c9a77a"/>
+<path d="M660 151 L690 190 L710 190 L690 147 Z M760 134 L780 190 L810 190 L790 129 Z" fill="#ffffff"/>
+<text x="730" y="214" text-anchor="middle" font-size="14" font-weight="700">Gully → ravines</text><text x="730" y="232" text-anchor="middle" font-size="12" fill="#5b6275">Chambal badlands (MP, Rajasthan, UP)</text>
+</g>
+<text x="24" y="70" font-size="12" fill="#5b6275">Control: contour ploughing, terraces, strip cropping, check dams, afforestation, shelter belts (wind).</text>
+</svg>
