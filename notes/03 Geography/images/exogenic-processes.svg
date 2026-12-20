@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="280" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Exogenic processes (energy from the Sun and gravity)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fd1"/></marker></defs>
+<rect x="340" y="50" width="200" height="40" rx="10" fill="#1f4fd1"/><text x="440" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Denudation</text>
+<g stroke="#1f4fd1" stroke-width="2" marker-end="url(#a)"><line x1="380" y1="90" x2="130" y2="128"/><line x1="420" y1="90" x2="340" y2="128"/><line x1="460" y1="90" x2="560" y2="128"/><line x1="500" y1="90" x2="760" y2="128"/></g>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#14161c">
+<rect x="40" y="132" width="180" height="40" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="130" y="157">Weathering</text>
+<rect x="250" y="132" width="180" height="40" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="340" y="157">Mass movement</text>
+<rect x="470" y="132" width="180" height="40" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="560" y="157">Erosion</text>
+<rect x="680" y="132" width="170" height="40" rx="10" fill="#eef2fc" stroke="#1f4fd1"/><text x="765" y="157">Transport + deposition</text>
+</g>
+<g font-size="12" fill="#5b6275" text-anchor="middle">
+<text x="130" y="194">in place, no transport</text><text x="130" y="212">physical · chemical · biological</text>
+<text x="340" y="194">gravity only, no agent</text><text x="340" y="212">creep, landslide, mudflow</text>
+<text x="560" y="194">by agents: river, glacier,</text><text x="560" y="212">wind, waves, groundwater</text>
+<text x="765" y="194">aggradation builds</text><text x="765" y="212">deltas, dunes, moraines</text>
+</g>
+<text x="24" y="258" font-size="12" fill="#5b6275">Chemical weathering is strongest in hot, humid lands; physical weathering in hot deserts and cold mountains.</text>
+</svg>
