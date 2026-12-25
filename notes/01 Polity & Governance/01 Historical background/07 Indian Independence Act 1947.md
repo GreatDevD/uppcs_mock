@@ -5,6 +5,18 @@ test: 2026-12-18_subject-polity-01.json
 
 The Act of the British Parliament that ended British rule and created the two dominions of India and Pakistan.
 
+
+## Pehle samjho (Hinglish)
+
+World War II ke baad Britain kamzor ho chuka tha. **20 Feb 1947** ko PM **Attlee** ne kaha ki hum **30 June 1948** tak chale jayenge. Ye sunte hi **Muslim League** ne Pakistan ke liye andolan tez kar diya.
+
+- **3 June 1947:** angrezon ne saaf kiya ki Constituent Assembly ka banaya Constitution un hisson par laagu nahi hoga jo use nahi maanna chahte. Yaani **bantwara tay ho gaya**.
+- Usi din **Mountbatten Plan** aaya, aur Congress aur League dono maan gaye.
+- Isi plan par British Parliament ne **Indian Independence Act** pass kiya. 18 July 1947 ko royal assent mila, aur 1948 ki jagah **15 August 1947** ko hi azaadi mil gayi.
+- Act ne India aur Pakistan do **dominion** banaye, Viceroy ka pad khatam kiya, aur dono **Constituent Assemblies** ko poori taakat di ki apna constitution banayein aur British kanoon badal sakein.
+
+**Ek line mein:** Attlee ki ghoshna → League ka andolan → 3 June plan → Independence Act → 15 August 1947.
+
 ## Background
 
 - **20 February 1947**: British PM **Clement Attlee** announced that British rule would end by **30 June 1948**, after which power would be transferred to **responsible Indian hands**.

@@ -5,6 +5,19 @@ test: 2026-12-18_subject-polity-01.json
 
 The proposals, plans and missions that shaped India's constitutional future before independence.
 
+
+## Pehle samjho (Hinglish)
+
+1927 se 1946 tak angrez baar-baar naye plan laate rahe, aur Indians har baar zyada maangte rahe. Ye section isi kheenchtaan ki kahani hai.
+
+- **Simon Commission (1927)** mein ek bhi Indian nahi tha, isliye "Simon Go Back" hua. Jawab mein Indians ne khud **Nehru Report (1928)** bana di. Ye apna constitution likhne ki pehli koshish thi.
+- **Round Table Conferences (1930–32)** London mein hui. Congress sirf **doosri** wali mein gayi, Gandhi ke saath.
+- **Communal Award (1932):** MacDonald ne dalit varg ko bhi alag electorate de diya, yaani samaj ko baantne ki chaal. Gandhi ne **Yerawada Jail** mein anshan kiya. Phir **Poona Pact** hua: vote sab saath denge (joint electorate), par dalit varg ki seatein reserve hongi.
+- Iske baad **Constituent Assembly** ki maang uthi: pehle M.N. Roy ne (1934), phir Congress ne (1935).
+- Angrez dheere-dheere jhuke: **August Offer (1940)** → **Cripps (1942)** → **Wavell (1945)** → **Cabinet Mission (1946)**, jisse Constituent Assembly bani.
+
+**Ek line mein:** har plan ke saath Indians ka "apna constitution khud banayenge" wala haq thoda aur maana gaya.
+
 ## Timeline
 
 | Year | Event | Key point |

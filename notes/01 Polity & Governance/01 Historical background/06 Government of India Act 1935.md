@@ -5,6 +5,18 @@ test: 2026-12-18_subject-polity-01.json
 
 The longest and most detailed Act of British rule – the second milestone towards responsible government and the biggest single source of the Indian Constitution.
 
+
+## Pehle samjho (Hinglish)
+
+1919 mein provinces mein **dyarchy** aayi thi: shiksha jaise halke vishay Indian mantriyon ko mile, aur police-finance jaise bhaari vishay Governor ke paas rahe. Ye fail ho gaya. Simon Commission aur Round Table ke baad angrezon ne 1935 ka bahut bada Act banaya (**321 Sections, 10 Schedules**). Ise "second milestone" kehte hain.
+
+- **Kya chala:** provinces mein dyarchy hati aur Indian mantri poori provincial sarkar chalane lage (**provincial autonomy**, 1937). Par 1939 mein angrezon ne bina pooche India ko World War II mein ghaseet liya, to Congress mantriyon ne istifa de diya.
+- **Kya nahi chala:** All-India Federation, kyunki raja-maharaja shamil hi nahi hue. Isliye Centre ki dyarchy bhi kabhi laagu nahi hui.
+- **Kaam ki cheezein jo aaj tak hain:** 3 lists (59-54-36), Federal Court (aaj ka Supreme Court), Public Service Commissions (aaj ka UPSC/PSC), RBI, aur 6 provinces mein do sadan (UP bhi).
+- **Buri baat:** separate electorate aur badha diya (dalit, mahila, mazdoor), aur residuary powers Viceroy ke paas rakhin.
+
+**Ek line mein:** Indians ko provinces ki gaadi chalane di, par brake angrezon ke haath mein rahe ("strong brakes, no engine"). Phir bhi hamara Constitution sabse zyada (lagbhag 250 provisions) isi Act se bana hai.
+
 ## Background
 
 - The **1919 Act** had introduced **dyarchy** in the provinces: some subjects (education, health) went to Indian ministers, while the important ones (police, finance) stayed with the Governor. It largely **failed**.
