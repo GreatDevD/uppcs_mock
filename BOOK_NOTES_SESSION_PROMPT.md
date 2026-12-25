@@ -32,10 +32,15 @@ STEP 0 – SET UP
 - Model to copy: notes/01 Polity & Governance/02 Constituent Assembly/ (read 2–3 pages
   and its 15 Complete summary page before writing).
 
-STEP 1 – READ THE WHOLE CHAPTER
-- Read every page of the attachment. If a page is a scan with no text, look at it as
-  an image. Do not skip tables, footnotes, maps or boxes.
-- List the chapter's subtopics in book order. Each subtopic becomes one page.
+STEP 1 – READ THE WHOLE CHAPTER (nothing may be missed)
+- Read EVERY page of EVERY attachment – the PDF and every photo/image I send. If a page
+  is a scan with no text, look at it as an image. If a photo is rotated or blurred,
+  still read it; tell me only if a part is truly unreadable.
+- Nothing in the book may be skipped: main text, numbered features, tables, footnotes /
+  "Notes and References", boxes, maps, figure captions and highlighted lines.
+- Make a checklist of every point, page by page (e.g. "p.2.3 – 3 changes by the
+  Independence Act"), and list the chapter's subtopics in book order. Each subtopic
+  becomes one page.
 
 STEP 2 – EXPLAIN IN CHAT (Hinglish)
 - Send me a Hinglish explanation of the whole chapter, as a story, in simple words,
@@ -98,6 +103,9 @@ STEP 6 – MAINS SPECIAL (9–10 questions with answers)
   example, and a one-line conclusion. Add "Keywords to use" at the end of each answer.
 
 STEP 7 – CHECK AND PUSH
+- Completeness check first: go through the STEP 1 checklist, page by page of the book,
+  and confirm each point is in a notes page AND in the Complete summary (footnotes and
+  tables too). Add anything missing before pushing.
 - Check every page: front matter, every table has the same number of columns in each
   row, English and Hindi pages have the same boxes and numbers, no / \ : * ? " < > | #
   or commas in file names, images open.
@@ -108,6 +116,8 @@ STEP 7 – CHECK AND PUSH
 REPLY TO ME AT THE END (Hinglish, short)
 - Which pages were made (list), the Prelims special name and question count, the
   Mains special page, and any page whose name changed.
+- Confirm "book ke saare points cover ho gaye" after the completeness check, and name
+  any part of a page or photo that could not be read.
 - Adding later: if I say "is topic mein ye point add karo", add it to the subtopic
   page (English + Hindi), the Complete summary, and if useful a question in the
   Prelims special.
