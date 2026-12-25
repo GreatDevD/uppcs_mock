@@ -59,6 +59,20 @@ nav.top a.on{background:var(--pale);color:var(--blue)}
 .tabbar a.on{color:var(--tc,var(--blue))}
 @media(max-width:720px){nav.top{display:none}.tabbar{display:block}}
 @media(min-width:721px){body{padding-bottom:0}.toast{bottom:24px}}
+nav.top a.on{background:color-mix(in srgb,var(--tc,var(--blue)) 14%,transparent);color:var(--tc,var(--blue))}
+/* Desktop: navigation becomes a left rail, content gets the full width. */
+@media(min-width:1024px){
+ body{padding-left:96px}
+ header.top{position:fixed;inset:0 auto 0 0;width:96px;border-bottom:0;border-right:1px solid var(--line);background:var(--card);backdrop-filter:none}
+ header.top .wrap{flex-direction:column;justify-content:flex-start;height:100%;padding:20px 0;gap:22px;max-width:none}
+ .brand{margin:0}.brand>span:last-child{display:none}.logo{width:48px;height:48px;font-size:24px;border-radius:15px}
+ nav.top{flex-direction:column;gap:8px;flex:1}
+ nav.top a{flex-direction:column;gap:5px;width:78px;padding:12px 4px;font-size:13px;border-radius:18px}
+ nav.top a svg.i{width:26px;height:26px}
+ .tabbar{display:none!important}
+ .wrap{max-width:1120px;padding:0 36px}
+ .nbar{top:0}
+}
 </style>
 <header class="top" id="hdr"><div class="wrap"><a class="brand" href="#/"><span class="logo">U</span><span><b>UPPCS Prep</b><small>Prelims · Notes · Mock · PYQs</small></span></a><nav class="top" id="nav"></nav><button class="avatar" id="avatar" data-act="menu" aria-label="Person and settings"></button></div></header>
 <nav class="tabbar" id="tabbar"><div class="in" id="tabs"></div></nav>
@@ -113,6 +127,15 @@ table.tb th{font-size:13px;color:var(--mut);font-weight:600}
 .kchip{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 9px;border-radius:99px;background:color-mix(in srgb,var(--sc) 15%,transparent);color:var(--sc)}
 .trow{display:flex;gap:10px;align-items:center;padding:9px 10px;border-radius:12px}.trow:hover{background:var(--pale)}.trow .tx{flex:1}.trow b{font-weight:600}
 .trow .dot{width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--sc) 45%,transparent);flex:none;margin:0 4px}.trow .ok-t svg{width:18px;height:18px}
+.hart{display:none}
+@media(min-width:900px){.hart{display:block;position:absolute;right:20px;bottom:-30px;width:300px}}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}
+.scard{display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);text-decoration:none;color:var(--ink);border-top:5px solid var(--sc);transition:transform .15s}
+.scard:hover{transform:translateY(-2px)}.scard b{font:700 19px/1.15 "Baloo 2",sans-serif}
+.shd{display:flex;justify-content:space-between;align-items:center;margin:26px 0 12px}
+.mgrid{display:block}.msum{display:none}
+@media(min-width:1024px){.mgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}.msum{display:block;position:sticky;top:24px}}
+.mbub{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin:10px 0}.mbub i{aspect-ratio:1;border-radius:50%;background:var(--pale)}.mbub i.f{background:var(--mock)}
 .empty{text-align:center;padding:26px 10px}.empty .tile{margin:0 auto 10px;width:64px;height:64px;border-radius:20px}.empty .tile svg{width:34px;height:34px}
 </style>
 
@@ -152,6 +175,23 @@ table.tb th{font-size:13px;color:var(--mut);font-weight:600}
 .call.tip{background:light-dark(#e7f7ef,#10301f)}.call.tip .cl{color:var(--ok)}
 .call.pyq{background:light-dark(#fff3e4,#3a2610)}.call.pyq .cl{color:var(--warn)}
 .call.note .cl{color:var(--mut)}
+/* Desktop notes: topic tree on the left, reading pane on the right. */
+.npane{display:grid;grid-template-columns:340px minmax(0,1fr);min-height:100vh}
+.naside{position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line);background:var(--card);padding:20px 14px 40px}
+.naside .subj{box-shadow:none;border:0;border-radius:14px;margin:2px 0;background:none}
+.naside .subj.open{background:light-dark(#f7f8fd,#1a1f38)}
+.naside .shead{padding:10px}.naside .shead b{font-size:17px}.naside .tile{width:36px;height:36px;border-radius:11px}.naside .tile svg{width:20px;height:20px}
+.naside .sbody{padding:0 4px 8px}.naside .thead{font-size:15px;padding:9px 8px}.naside .pg{font-size:15px;padding:8px}
+.naside .tnode.open{background:none}
+.pg.cur{background:color-mix(in srgb,var(--sc) 16%,transparent);font-weight:600}
+.nmain{padding:28px 40px 70px;min-width:0}
+.ncol{max-width:800px;margin:0 auto}
+.nwt{display:block}
+@media(min-width:1440px){.nwt{display:grid;grid-template-columns:minmax(0,800px) 220px;gap:36px;justify-content:center}.nwt .ncol{margin:0}}
+.toc{display:none}
+@media(min-width:1440px){.toc{display:block;position:sticky;top:28px;align-self:start;font-size:14px}}
+.toc b{display:block;font-size:12.5px;color:var(--mut);margin:0 0 8px 12px}
+.toc a{display:block;padding:5px 12px;border-left:2px solid var(--line);color:var(--mut);text-decoration:none}.toc a:hover{color:var(--sc,var(--blue));border-color:var(--sc,var(--blue))}
 .nextc{display:flex;gap:14px;align-items:center;padding:18px;border-radius:20px;background:var(--sc,var(--blue));color:#fff;text-decoration:none;box-shadow:var(--sh)}
 .nextc .tx{flex:1}.nextc small{opacity:.85;font-weight:600}.nextc b{display:block;font:700 20px/1.2 "Baloo 2",sans-serif}
 </style>
@@ -221,6 +261,7 @@ const dshort=t=>new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'sho
 const nice=s=>{if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'})};
 const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 function toast(m){$('toast').innerHTML=`<div class="toast">${esc(m)}</div>`;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').innerHTML='',3500)}
+const wide=()=>matchMedia('(min-width:1024px)').matches;
 const loading=t=>`<div class="wrap"><p class="mut" style="padding:40px 0">${esc(t)}</p></div>`;
 
 // ===== GitHub API (read only) =====
@@ -354,7 +395,7 @@ const SECTIONS=[['notes','Notes','notebook','#/notes','var(--notes)'],['mock','M
 function stop(){clearInterval(tick);tick=null}
 function nav(on){$('hdr').style.display='';$('tabbar').style.display='';
  $('avatar').textContent=me?me.charAt(0).toUpperCase():'';$('avatar').style.visibility=me?'':'hidden';
- $('nav').innerHTML=SECTIONS.map(([k,n,i,h])=>`<a href="${h}" class="${on===k?'on':''}">${ic(i)}${n}</a>`).join('');
+ $('nav').innerHTML=SECTIONS.map(([k,n,i,h,c])=>`<a href="${h}" class="${on===k?'on':''}" style="--tc:${c}">${ic(i)}${n}</a>`).join('');
  $('tabs').innerHTML=SECTIONS.map(([k,n,i,h,c])=>`<a href="${h}" class="${on===k?'on':''}" style="--tc:${c}">${ic(i)}${n}</a>`).join('')}
 function bare(){$('hdr').style.display='none';$('tabbar').style.display='none'}
 function err(e){$('app').innerHTML=`<div class="wrap"><div class="card"><h2>Something went wrong</h2><p class="notice bad">${esc(e.message||e)}</p><a class="btn" href="#/">Back to home</a></div></div>`}
@@ -405,13 +446,17 @@ function vWho(){nav('');
 // ===== Home =====
 function greet(){const h=new Date().getHours();return h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
 async function vHome(){nav('');
- $('app').innerHTML=`<section class="hero"><div class="wrap"><p class="kick">${greet()}</p><h1>${esc(me)}</h1><p style="opacity:.9;margin:6px 0 0">One topic, one test, every day.</p><div class="pills" id="hpills"></div></div></section>
+ $('app').innerHTML=`<section class="hero"><div class="wrap"><p class="kick">${greet()}</p><h1>${esc(me)}</h1><p style="opacity:.9;margin:6px 0 0">One topic, one test, every day.</p><div class="pills" id="hpills"></div>
+ <svg class="hart" viewBox="0 0 300 220" aria-hidden="true"><circle cx="205" cy="88" r="70" fill="#ffffff1a"/><circle cx="205" cy="88" r="48" fill="#ffffff24"/><circle cx="205" cy="88" r="26" fill="#ffffff40"/><circle cx="205" cy="88" r="9" fill="#fff"/>
+ <path d="M128 162L198 95" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M198 95l-3 17M198 95l-17 3" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+ <rect x="14" y="176" width="160" height="26" rx="6" fill="#fbbf24"/><rect x="28" y="150" width="138" height="26" rx="6" fill="#34d399"/><rect x="20" y="124" width="150" height="26" rx="6" fill="#f472b6"/>
+ <path d="M30 189h120M44 163h100M36 137h110" stroke="#ffffff99" stroke-width="3" stroke-linecap="round"/></svg></div></section>
  <div class="wrap lift"><div id="hcont"></div>
  <div class="sec">
   <a class="secc" href="#/notes" style="--sc:var(--notes)"><span class="ico">${ic('notebook')}</span><span><h3>Notes</h3><p id="hn">Subject › topic › subtopic</p></span><span class="go">${ic('chevron-right')}</span></a>
   <a class="secc" href="#/mock" style="--sc:var(--mock)"><span class="ico">${ic('clipboard-check')}</span><span><h3>Mock</h3><p id="hm">Full length, sectional, subject-wise</p></span><span class="go">${ic('chevron-right')}</span></a>
   <a class="secc" href="#/pyq" style="--sc:var(--pyq)"><span class="ico">${ic('history')}</span><span><h3>PYQs</h3><p id="hp">Previous year papers</p></span><span class="go">${ic('chevron-right')}</span></a>
- </div><div id="hnext"></div><div style="height:30px"></div></div>`;
+ </div><div id="hnext"></div><div id="hsub"></div><div style="height:30px"></div></div>`;
  const [tree,T]=await Promise.all([loadNotesTree().catch(()=>null),loadTests().catch(()=>null),loadNoteStat().catch(()=>null),loadSummary().catch(()=>null)]);
  const A=allAttempts(),allN=(tree||[]).flatMap(S=>S.pages),readN=allN.filter(n=>st(n.path).read).length;
  const nf=new Set(A.filter(a=>a.kind==='full').map(a=>a.testId)).size;
@@ -420,6 +465,7 @@ async function vHome(){nav('');
  $('hpills').innerHTML=`<span>${ic('notebook')}${readN} pages read</span><span>${ic('target')}${nf}/100 full mocks</span><span>${ic('flame')}${streak} day streak</span>`;
  if(tree)$('hn').textContent=`${tree.length} subject${tree.length===1?'':'s'} · ${allN.length} pages`;
  if(T){const mk=T.filter(t=>t.kind!=='pyq'),py=T.filter(t=>t.kind==='pyq');$('hm').textContent=`${mk.length} test${mk.length===1?'':'s'} · ${(n=>n+' attempt'+(n===1?'':'s'))(A.filter(a=>a.kind!=='pyq').length)}`;$('hp').textContent=py.length?`${py.length} paper${py.length===1?'':'s'}`:'Previous year papers'}
+ if(tree&&tree.length)$('hsub').innerHTML=`<div class="shd"><h2>Your subjects</h2><a href="#/notes" class="small">All notes</a></div><div class="sgrid">${tree.map(S=>{const sm=smeta(S.key),r=readIn(S),p=S.total?Math.round(r/S.total*100):0;return `<a class="scard" href="#/notes/${encodeURIComponent(S.key)}" style="--sc:${sm.c}"><span class="row" style="flex-wrap:nowrap;gap:12px"><span class="tile">${ic(sm.i)}</span><b>${esc(S.name)}</b></span><div class="prog"><i style="width:${p}%"></i></div><span class="mut small">${r} of ${S.total} pages read · ${p}%</span></a>`}).join('')}</div>`;
  const last=LS.get('uppcs_last_'+me,''),ln=allN.find(n=>n.path===last);
  if(ln){const sm=smeta(ln.subject.key);$('hcont').innerHTML=`<a class="nextc" href="${nLink(ln.path)}" style="--sc:${sm.c};margin-bottom:14px"><span class="tile" style="background:#ffffff2e;color:#fff">${ic('book')}</span><span class="tx"><small>Continue reading</small><b>${esc(ln.name)}</b><small>${esc(ln.trail.join(' › '))}</small></span>${ic('arrow-right')}</a>`}
  if(T){const done=new Set(A.map(a=>a.testId));const nx=T.filter(t=>t.kind!=='pyq'&&!done.has(t.id))[0];
@@ -457,7 +503,8 @@ const nLink=p=>'#/note/'+encodeURIComponent(p);
 const readIn=n=>n.folder?n.kids.reduce((s,k)=>s+readIn(k),0):(st(n.path).read?1:0);
 let OPEN=new Set(LS.get('uppcs_open',[]));
 const saveOpen=()=>LS.set('uppcs_open',[...OPEN]);
-function pageRow(k){const s=st(k.path);return `<a class="pg${s.read?' rd':''}" href="${nLink(k.path)}" id="pg-${btoa(unescape(encodeURIComponent(k.path))).replace(/[^a-z0-9]/gi,'')}"><span class="dot"></span><span class="tx">${esc(k.name)}</span>${k.hi?'<span class="hi-b">हिं</span>':''}${s.revise?`<span class="rv-t">${ic('star')}</span>`:''}${s.read?`<span class="ok-t">${ic('check')}</span>`:''}</a>`}
+let curPath='';
+function pageRow(k){const s=st(k.path);return `<a class="pg${s.read?' rd':''}${k.path===curPath?' cur':''}" href="${nLink(k.path)}" id="pg-${btoa(unescape(encodeURIComponent(k.path))).replace(/[^a-z0-9]/gi,'')}"><span class="dot"></span><span class="tx">${esc(k.name)}</span>${k.hi?'<span class="hi-b">हिं</span>':''}${s.revise?`<span class="rv-t">${ic('star')}</span>`:''}${s.read?`<span class="ok-t">${ic('check')}</span>`:''}</a>`}
 function folderHtml(n){const open=OPEN.has(n.path),r=readIn(n);
  return `<div class="tnode${open?' open':''}"><button class="thead" data-act="tog" data-dir="${esc(n.path)}"><span class="chev">${ic('chevron-right')}</span><span class="tx">${esc(n.name)}</span><span class="cnt">${r}/${n.total}</span></button>${open?`<div class="kids">${n.kids.map(k=>k.folder?folderHtml(k):pageRow(k)).join('')}</div>`:''}</div>`}
 function subjHtml(S){const open=OPEN.has(S.path),sm=smeta(S.key),r=readIn(S),p=S.total?Math.round(r/S.total*100):0,topics=S.kids.filter(k=>k.folder).length;
@@ -472,6 +519,8 @@ async function vNotes(focus){nav('notes');
  if(focus){const all=[];const walk=n=>{all.push(n);(n.kids||[]).forEach(walk)};S.forEach(walk);const f=all.find(n=>n.folder&&(n.key===focus||n.path===focus||n.path==='notes/'+focus));
   if(f){let x=f;while(x&&x.path){OPEN.add(x.path);x=x.parent}saveOpen()}}
  const allN=S.flatMap(x=>x.pages),rev=allN.filter(n=>st(n.path).revise),readN=allN.filter(n=>st(n.path).read).length,p=allN.length?Math.round(readN/allN.length*100):0;
+ if(wide()){curPath='';$('app').innerHTML=paneHtml(`<div class="ncol">${notesOverview(S,allN,rev,readN,p)}</div>`);drawSubjects();
+  const sel=focus?document.querySelector('.naside .subj.open'):null;if(sel)$('naside').scrollTop=sel.offsetTop-20;return}
  $('app').innerHTML=`<section class="hero notes"><div class="wrap"><p class="kick">${esc(me)} · Notes</p>
  <div class="row" style="align-items:flex-end;gap:14px"><span class="big">${readN}</span><span style="font-size:21px;opacity:.9;padding-bottom:8px">of ${allN.length} pages read · ${p}%</span></div></div></section>
  <div class="wrap lift"><div class="card" style="margin-top:0"><div class="srch">${ic('search')}<input id="nsearch" type="search" placeholder="Search all notes" autocomplete="off"></div><div id="nres"></div></div>
@@ -481,6 +530,15 @@ async function vNotes(focus){nav('notes');
  const back=LS.get('uppcs_last_'+me,'');const id=back?'pg-'+btoa(unescape(encodeURIComponent(back))).replace(/[^a-z0-9]/gi,''):'';
  const el=(focus?document.querySelector('.subj.open'):null)||(id&&$(id));if(el&&(focus||sessionStorage.getItem('uppcs_from_note'))){el.scrollIntoView({block:'center'});sessionStorage.removeItem('uppcs_from_note')}
 }
+// Desktop layout pieces
+function paneHtml(main){return `<div class="npane"><aside class="naside" id="naside"><div class="row" style="justify-content:space-between;margin:2px 6px 12px"><a href="#/notes" style="text-decoration:none;color:var(--ink)"><h2 style="color:var(--notes)">Notes</h2></a></div><div class="srch">${ic('search')}<input id="nsearch" type="search" placeholder="Search all notes" autocomplete="off"></div><div id="nres"></div><div id="subjects" style="margin-top:12px"></div></aside><section class="nmain">${main}</section></div>`}
+function notesOverview(S,allN,rev,readN,p){const last=LS.get('uppcs_last_'+me,''),ln=allN.find(n=>n.path===last);
+ return `<p class="kick mut" style="margin:0;font-weight:600">${esc(me)} · Notes</p><h1 style="font-size:44px;font-weight:800">${readN} <span class="mut" style="font-size:24px;font-weight:600">of ${allN.length} pages read · ${p}%</span></h1>
+ <div class="prog" style="--sc:var(--notes);height:10px;margin:14px 0 22px"><i style="width:${p}%"></i></div>
+ ${ln?`<a class="nextc" href="${nLink(ln.path)}" style="--sc:${smeta(ln.subject.key).c}"><span class="tile" style="background:#ffffff2e;color:#fff">${ic('book')}</span><span class="tx"><small>Continue reading</small><b>${esc(ln.name)}</b><small>${esc(ln.trail.join(' › '))}</small></span>${ic('arrow-right')}</a>`:''}
+ <div class="shd"><h2>Subjects</h2><span class="mut small">Open a topic from the list on the left</span></div>
+ <div class="sgrid">${S.map(x=>{const sm=smeta(x.key),r=readIn(x),q=x.total?Math.round(r/x.total*100):0,tp=x.kids.filter(k=>k.folder).length;return `<a class="scard" href="#/notes/${encodeURIComponent(x.key)}" style="--sc:${sm.c}"><span class="row" style="flex-wrap:nowrap;gap:12px"><span class="tile">${ic(sm.i)}</span><b>${esc(x.name)}</b></span><span class="mut small">${tp} topics · ${x.total} pages</span><div class="prog"><i style="width:${q}%"></i></div><span class="mut small">${r} read · ${q}%</span></a>`}).join('')}</div>
+ ${rev.length?`<div class="shd"><h2>${ic('star')} Revise later</h2></div><div class="card" style="margin-top:0">${rev.map(n=>`<a class="pg" href="${nLink(n.path)}" style="--sc:${smeta(n.subject.key).c}"><span class="dot"></span><span class="tx">${esc(n.name)}<br><span class="mut small">${esc(n.trail.join(' › '))}</span></span></a>`).join('')}</div>`:''}`}
 document.addEventListener('input',e=>{if(e.target.id!=='nsearch')return;const q=e.target.value.trim().toLowerCase(),o=$('nres');if(!o)return;
  if(q.length<2){o.innerHTML='';return}
  const hits=(notesTree||[]).flatMap(x=>x.pages).filter(n=>(n.name+' '+n.trail.join(' ')).toLowerCase().includes(q)).slice(0,25);
@@ -519,6 +577,18 @@ async function vNote(path){nav('notes');
  const S=n.subject,inS=S.pages,k=inS.indexOf(n),prev=inS[k-1],next=inS[k+1],sm=smeta(S.key);
  curNote=n;LS.set('uppcs_last_'+me,path);
  {let x=n.parent;while(x&&x.path){OPEN.add(x.path);x=x.parent}saveOpen()}
+ if(wide()){curPath=path;const html=renderMd(body,path);const toc=[...html.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map(m=>m[1].replace(/<[^>]+>/g,''));
+  let hi=0;const body2=html.replace(/<h2([^>]*)>/g,(m,a)=>`<h2${a} id="sec-${hi++}">`);
+  $('app').innerHTML=paneHtml(`<div class="nwt" style="--sc:${sm.c}"><div class="ncol">
+  <div class="row" style="justify-content:space-between"><p class="crumb" style="margin:0">${esc(n.trail.join(' › '))}</p>${n.hi?`<button class="btn s" data-act="nlang">${ic('language')}${NLANG==='hi'?'English':'हिंदी'}</button>`:''}</div>
+  <article class="card nmd" style="padding:28px 32px"><div class="row mut small" style="gap:6px">${ic('clock')}${mins} min read</div><h1>${esc(title)}</h1>${body2}
+  ${meta.test?`<a class="btn p" href="#/test/${encodeURIComponent(meta.test)}" style="margin-top:6px;background:var(--sc);border-color:var(--sc)">${ic('player-play')}Practice questions on this topic</a>`:''}</article>
+  <div class="row" id="nbtn"></div>
+  ${next?`<a class="nextc" href="${nLink(next.path)}" style="margin-top:18px"><span class="tx"><small>Next up · ${esc(next.trail.slice(1).join(' › ')||S.name)}</small><b>${esc(next.name)}</b></span>${ic('arrow-right')}</a>`:`<div class="card" style="text-align:center"><b class="disp" style="font-size:20px">End of ${esc(S.name)}</b></div>`}
+  ${prev?`<div style="margin-top:12px"><a class="btn s" href="${nLink(prev.path)}">${ic('arrow-left')}${esc(prev.name)}</a></div>`:''}</div>
+  ${toc.length>1?`<nav class="toc"><b>On this page</b>${toc.map((t,i)=>`<a href="#" data-act="toc" data-k="${i}">${t}</a>`).join('')}</nav>`:''}</div>`);
+  drawSubjects();drawNoteBtns();scrollTo(0,0);const a=$('naside'),c=a&&a.querySelector('.pg.cur');if(c)a.scrollTop=c.offsetTop-a.clientHeight/2;return}
+ curPath='';
  $('app').innerHTML=`<div class="wrap" style="--sc:${sm.c}"><div class="nbar"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><a class="btn s" href="#/notes" data-act="nback">${ic('arrow-left')}Back</a>${n.hi?`<button class="btn s" data-act="nlang">${ic('language')}${NLANG==='hi'?'English':'हिंदी'}</button>`:''}</div>
  <p class="crumb">${esc(n.trail.join(' › '))}</p></div>
  <article class="card nmd" style="margin-top:6px"><div class="row mut small" style="gap:6px">${ic('clock')}${mins} min read</div>
@@ -547,10 +617,15 @@ function liveCard(){return live?`<div class="card" style="border:2px solid var(-
 const mockTabs=on=>`<div class="seg"><a href="#/mock" class="${on==='t'?'on':''}">Tests</a><a href="#/progress" class="${on==='p'?'on':''}">My progress</a></div>`;
 async function vMock(){nav('mock');
  $('app').innerHTML=`<section class="hero mock"><div class="wrap"><p class="kick">${esc(me)} · Mock</p><h1>Mock tests</h1><p style="opacity:.9;margin:6px 0 0">Full length every week, subject-wise every day.</p></div></section>
- <div class="wrap lift">${mockTabs('t')}${liveCard()}
- <div id="tl"><div class="card"><p class="mut">Loading tests…</p></div></div><div style="height:30px"></div></div>`;
+ <div class="wrap lift"><div class="mgrid"><div>${mockTabs('t')}${liveCard()}
+ <div id="tl"><div class="card"><p class="mut">Loading tests…</p></div></div></div><aside class="msum card" id="msum" style="margin-top:0"></aside></div><div style="height:30px"></div></div>`;
  const [T0]=await Promise.all([loadTests(true),loadSummary(true).catch(e=>{toast(e.message);return []})]);
  mockData={G:testGroups(T0.filter(t=>t.kind!=='pyq')),A:allAttempts()};drawGroups();
+ {const A=mockData.A,nf=new Set(A.filter(a=>a.kind==='full').map(a=>a.testId)).size,c=A.reduce((s,a)=>s+a.correct,0),w=A.reduce((s,a)=>s+a.wrong,0);
+  $('msum').innerHTML=`<h3>Your target</h3><p class="mut small" style="margin:2px 0 0">100 full-length mocks</p><div class="num" style="font-size:44px;font-weight:800;line-height:1.1;margin-top:8px">${nf}<span class="mut" style="font-size:20px"> / 100</span></div>
+  <div class="mbub">${Array.from({length:100},(_,i)=>`<i class="${i<nf?'f':''}"></i>`).join('')}</div>
+  <div class="tl"><span class="mut">Attempts</span><b class="num">${A.length}</b></div><div class="tl"><span class="mut">Accuracy</span><b class="num">${c+w?Math.round(c/(c+w)*100)+'%':'–'}</b></div>
+  <a class="btn" href="#/progress" style="width:100%;margin-top:10px">${ic('chart-bar')}My progress</a>`}
 }
 let mockData=null;
 function drawGroups(){const el=$('tl');if(!el||!mockData)return;const {G,A}=mockData;
@@ -724,8 +799,9 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   case 'sync':await sync();if(location.hash.startsWith('#/progress'))vProgress();else if(location.hash.startsWith('#/settings'))vSettings();break;
   case 'ttog':{const k=b.dataset.k;TOPEN.has(k)?TOPEN.delete(k):TOPEN.add(k);LS.set('uppcs_topen',[...TOPEN]);drawGroups();break}
   case 'tog':{const d=b.dataset.dir;OPEN.has(d)?OPEN.delete(d):OPEN.add(d);saveOpen();const y=b.getBoundingClientRect().top;drawSubjects();
-   const nb=document.querySelector(`[data-act="tog"][data-dir="${CSS.escape(d)}"]`);if(nb)scrollBy(0,nb.getBoundingClientRect().top-y);break}
+   const nb=document.querySelector(`[data-act="tog"][data-dir="${CSS.escape(d)}"]`),as=$('naside');if(nb){const dy=nb.getBoundingClientRect().top-y;if(as)as.scrollTop+=dy;else scrollBy(0,dy)}break}
   case 'nback':sessionStorage.setItem('uppcs_from_note','1');break;
+  case 'toc':{e.preventDefault();const h=$('sec-'+b.dataset.k);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});break}
   case 'nset':setNote(b.dataset.k);break;
   case 'nlang':NLANG=NLANG==='hi'?'en':'hi';LS.set('uppcs_nlang',NLANG);route();break;
   case 'lang':{LANG={both:'en',en:'hi',hi:'both'}[LANG];LS.set('uppcs_lang',LANG);if(cur&&cur.taking&&live)drawQ(1);else if(rv)drawReview();break}
@@ -736,6 +812,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
 addEventListener('keydown',e=>{if(!(cur&&cur.taking&&live)||$('ov').innerHTML)return;if(e.key==='ArrowRight'&&live.i<cur.t.qs.length-1)moveTo(live.i+1);else if(e.key==='ArrowLeft'&&live.i>0)moveTo(live.i-1)});
 addEventListener('visibilitychange',()=>{if(document.hidden&&live){account();save()}else if(!document.hidden&&live)live.enteredAt=Date.now()});
 
+{let wasWide=wide(),rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{const w=wide();if(w!==wasWide){wasWide=w;if(!(cur&&cur.taking)&&/^#\/notes?(\/|$)/.test(location.hash))route()}},250)})}
 loadConfig().then(()=>{if(me&&USERS.includes(me))setUser(me);route();sync()});
 }
 </script>
