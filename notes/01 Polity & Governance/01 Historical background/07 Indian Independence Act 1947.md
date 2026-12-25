@@ -7,8 +7,10 @@ The Act of the British Parliament that ended British rule and created the two do
 
 ## Background
 
-- **20 February 1947**: British PM Clement Attlee announced that British rule would end by **30 June 1948**.
-- **3 June 1947**: **Mountbatten Plan** for partition, accepted by Congress and the Muslim League.
+- **20 February 1947**: British PM **Clement Attlee** announced that British rule would end by **30 June 1948**, after which power would be transferred to **responsible Indian hands**.
+- The announcement was followed by the **Muslim League's agitation** demanding **partition** of the country.
+- **3 June 1947**: the British Government made clear that a Constitution framed by the **Constituent Assembly (formed in 1946)** **could not apply** to parts of the country **unwilling to accept it** – this opened the way to partition.
+- On the **same day**, Viceroy **Lord Mountbatten** put forward the partition plan, the **Mountbatten Plan**, accepted by Congress and the Muslim League.
 - Act received royal assent on **18 July 1947**; came into force on **15 August 1947**.
 
 ## Main provisions
