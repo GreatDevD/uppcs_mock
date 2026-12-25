@@ -11,6 +11,7 @@ Each test is one JSON file in the `tests/` folder. The site lists every `.json` 
 | Full Length (weekly, 150 questions) | `2026-12-20_full-length-01.json` |
 | Previous year paper (use the exam date) | `2025-10-12_pyq-uppcs-2025-gs1.json` |
 | Sectional (a few subjects together) | `2026-12-19_sectional-history-geography-01.json` |
+| UPSSSC VDO/VPO mock (100 questions, 120 min) | `2026-12-25_upsssc-vdo-vpo-full-01.json` |
 | Subject-wise (one subject, daily) | `2026-12-19_subject-polity-01.json` |
 
 The Mock section groups tests by category (Full Length, Sectional, then one group per subject) and names them from the file name: `subject-polity-03` → **Polity 3**, `full-length-02` → **Full Mock 2**, `sectional-history-geography-01` → **History & Geography 1**. So keep the subject and the number at the end of the name. Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
@@ -21,7 +22,7 @@ The Mock section groups tests by category (Full Length, Sectional, then one grou
 |---|---|---|
 | `id` | no | Defaults to the file name without `.json`. Attempts are stored under `attempts/<id>/`, so do not change it after the test has been attempted. |
 | `title` | yes | Shown on the site. |
-| `kind` | yes | `full` (Full Length), `sectional` (Sectional), `subject` (Subject-wise), `practice`, or `pyq` (a previous year paper, shown in the **PYQs** section instead of Mock). Only `full` counts toward the 100 full-length mocks. |
+| `kind` | yes | `full` (Full Length), `sectional` (Sectional), `subject` (Subject-wise), `practice`, `upsssc` (shown in its own **UPSSSC Mock VDO/VPO** group; use `durationMinutes` 120, `marksPerQuestion` 1, `negativeFraction` 0.25), or `pyq` (a previous year paper, shown in the **PYQs** section instead of Mock). Only `full` counts toward the 100 full-length mocks. |
 | `year` / `exam` | no | For `pyq` papers, e.g. `2025` and `UPPCS Prelims GS-I`. |
 | `subject` | no | Default subject for questions that do not set their own. |
 | `date` | no | `YYYY-MM-DD`. |
@@ -37,7 +38,7 @@ The Mock section groups tests by category (Full Length, Sectional, then one grou
 |---|---|---|
 | `no` | yes | Question number. Must be unique within the test; reviews match responses by it. |
 | `type` | yes | `mcq`, `statements`, `assertion_reason`, `match` or `chronology`. |
-| `subject` | yes | One of: `polity`, `history`, `geography`, `environment`, `science`, `economy`, `current_affairs`, `schemes`, `up_special`, `international_relations`, `csat`, `general`. |
+| `subject` | yes | One of: `polity`, `history`, `geography`, `environment`, `science`, `economy`, `current_affairs`, `schemes`, `up_special`, `international_relations`, `csat`, `rural_development`, `data_interpretation`, `general_hindi`, `computer`, `general`. |
 | `options` | yes* | Exactly 4 strings, in order A, B, C, D. *Optional for `assertion_reason`, which uses the standard four options. |
 | `answer` | yes | `"A"`, `"B"`, `"C"` or `"D"`. |
 | `explanation` | no | Shown in review after the test. |
@@ -94,6 +95,10 @@ D. A is false but R is true
 ```
 
 **mcq**: just `question` and `options`.
+
+Any question may also have a `table` (list of rows, first row is the heading) with a Hindi twin `table_hi`; it is shown under the question, e.g. for data interpretation.
+
+For `general_hindi` questions, the options are in Hindi.
 
 Use `\n` inside a string for a line break.
 
