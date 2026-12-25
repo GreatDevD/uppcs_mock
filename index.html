@@ -361,7 +361,7 @@ const cap=s=>s.replace(/\b\w/g,c=>c.toUpperCase());
 function testInfo(file){const n=file.replace(/\.json$/i,'');const m=n.match(/^(\d{4}-\d{2}-\d{2})[_\- ]*(.*)$/);const date=m?m[1]:'',slug=(m?m[2]:n).toLowerCase();
  const kind=kindOf('',n),num=+((slug.match(/(\d+)\s*$/)||[])[1]||0),base=slug.replace(/[-_ ]*\d+\s*$/,'');
  let cat,name;
- if(kind==='upsssc'){cat='upsssc';name=/full/.test(base)?'VDO/VPO Full Length '+(num||''):cap(base.replace(/^upsssc[-_ ]*/,'').replace(/[-_]+/g,' ')).replace(/\bVdo Vpo\b/,'VDO/VPO')+(num?' '+num:'')}
+ if(kind==='upsssc'){cat='upsssc';name=/full/.test(base)?'UPSSSC VPO VDO '+(num||''):cap(base.replace(/^upsssc[-_ ]*/,'').replace(/[-_]+/g,' ')).replace(/\bVdo Vpo\b/,'VDO/VPO')+(num?' '+num:'')}
  else if(kind==='full'){cat='full';name='Full Mock '+(num||'')}
  else if(kind==='sectional'){cat='sectional';const subs=base.replace(/^sectional[-_ ]*/,'').split(/[-_ ]+/).filter(Boolean).map(cap).join(' & ');name=(subs||'Sectional')+(num?' '+num:'')}
  else if(kind==='pyq'){cat='pyq';name=cap(base.replace(/^pyq[-_ ]*/,'').replace(/[-_]+/g,' ')).replace(/\bUppcs\b/,'UPPCS').replace(/\bGs(\d)\b/,'GS-$1')||'Paper'}
