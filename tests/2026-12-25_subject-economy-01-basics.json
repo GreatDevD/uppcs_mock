@@ -1,0 +1,952 @@
+{
+ "id": "2026-12-25_subject-economy-01-basics",
+ "title": "Economy 01 Basics of economy – Prelims special",
+ "kind": "subject",
+ "subject": "economy",
+ "date": "2026-12-25",
+ "durationMinutes": 28,
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about economics:",
+   "question_hi": "अर्थशास्त्र के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The phrase 'dismal science' was coined by Thomas Carlyle.",
+    "Lionel Robbins linked economics with the scarcity of resources.",
+    "Giving alms is an economic activity because money changes hands."
+   ],
+   "statements_hi": [
+    "'निराशाजनक विज्ञान' (dismal science) शब्द थॉमस कार्लाइल ने गढ़ा।",
+    "लियोनेल रॉबिन्स ने अर्थशास्त्र को संसाधनों की दुर्लभता से जोड़ा।",
+    "भिक्षा देना आर्थिक गतिविधि है क्योंकि इसमें धन का लेन-देन होता है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Carlyle used 'dismal science' in 1849 and Robbins (1935) called economics the science of scarcity. Alms are non-economic because there is no motive of economic gain.",
+   "explanation_hi": "कार्लाइल ने 1849 में 'निराशाजनक विज्ञान' कहा और रॉबिन्स (1935) ने अर्थशास्त्र को दुर्लभता का विज्ञान कहा। भिक्षा गैर-आर्थिक है क्योंकि इसमें आर्थिक लाभ का उद्देश्य नहीं होता।"
+  },
+  {
+   "no": 2,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements:",
+   "question_hi": "निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Microeconomics follows a top-down approach.",
+    "John Maynard Keynes is regarded as the father of macroeconomics.",
+    "Econometrics applies statistical and mathematical methods to economic analysis."
+   ],
+   "statements_hi": [
+    "व्यष्टि अर्थशास्त्र ऊपर से नीचे (top-down) का दृष्टिकोण अपनाता है।",
+    "जॉन मेनार्ड कीन्स को समष्टि अर्थशास्त्र का जनक माना जाता है।",
+    "अर्थमिति आर्थिक विश्लेषण में सांख्यिकीय और गणितीय विधियों का प्रयोग करती है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Micro is bottom-up; macro is top-down. Statements 2 and 3 are correct.",
+   "explanation_hi": "व्यष्टि नीचे से ऊपर और समष्टि ऊपर से नीचे का दृष्टिकोण है। कथन 2 और 3 सही हैं।"
+  },
+  {
+   "no": 3,
+   "type": "statements",
+   "subject": "economy",
+   "question": "With reference to the sectors of an economy, consider the following statements:",
+   "question_hi": "अर्थव्यवस्था के क्षेत्रों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Agriculture and oil exploration both belong to the primary sector.",
+    "The quaternary sector is also known as the knowledge sector.",
+    "The quinary sector employs the largest number of people in an economy."
+   ],
+   "statements_hi": [
+    "कृषि और तेल अन्वेषण दोनों प्राथमिक क्षेत्र में आते हैं।",
+    "चतुर्थक क्षेत्र को ज्ञान क्षेत्र भी कहते हैं।",
+    "पंचम क्षेत्र अर्थव्यवस्था में सबसे अधिक लोगों को रोजगार देता है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "The quinary sector covers only top decision-makers, so very few people work in it.",
+   "explanation_hi": "पंचम क्षेत्र में केवल शीर्ष निर्णयकर्ता आते हैं, इसलिए इसमें बहुत कम लोग होते हैं।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about Adam Smith's ideas:",
+   "question_hi": "एडम स्मिथ के विचारों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The 'invisible hand' refers to the government guiding the market.",
+    "Laissez faire means non-interference by the government.",
+    "He considered division of labour necessary for higher prosperity."
+   ],
+   "statements_hi": [
+    "'अदृश्य हाथ' का अर्थ सरकार द्वारा बाजार का मार्गदर्शन है।",
+    "लेसे-फेयर का अर्थ सरकार का अहस्तक्षेप है।",
+    "उन्होंने अधिक समृद्धि के लिए श्रम विभाजन को आवश्यक माना।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "The invisible hand is self-interest working through the market, not the government.",
+   "explanation_hi": "अदृश्य हाथ बाजार के माध्यम से कार्य करने वाला स्वहित है, सरकार नहीं।"
+  },
+  {
+   "no": 5,
+   "type": "statements",
+   "subject": "economy",
+   "question": "With reference to non-market economies, consider the following statements:",
+   "question_hi": "गैर-बाजार अर्थव्यवस्थाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "In the socialist model of the former USSR, the state controlled both natural resources and labour.",
+    "Oskar Lange advised these economies to adopt 'market socialism'.",
+    "Glasnost means restructuring."
+   ],
+   "statements_hi": [
+    "पूर्व सोवियत संघ के समाजवादी मॉडल में राज्य का प्राकृतिक संसाधनों और श्रम दोनों पर नियंत्रण था।",
+    "ऑस्कर लांगे ने इन अर्थव्यवस्थाओं को 'बाजार समाजवाद' अपनाने की सलाह दी।",
+    "ग्लास्नोस्त का अर्थ पुनर्गठन है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The socialist model controlled only natural resources; control over labour too was the communist (China) model. Glasnost means openness; Perestroika means restructuring.",
+   "explanation_hi": "समाजवादी मॉडल में केवल प्राकृतिक संसाधनों पर नियंत्रण था; श्रम पर भी नियंत्रण साम्यवादी (चीन) मॉडल में था। ग्लास्नोस्त का अर्थ खुलापन और पेरेस्त्रोइका का अर्थ पुनर्गठन है।"
+  },
+  {
+   "no": 6,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about GVA and GDP:",
+   "question_hi": "GVA और GDP के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "GDP at market prices equals GVA at basic prices plus product taxes minus product subsidies.",
+    "Land revenue is an example of a product tax.",
+    "GVA measures the economy from the supply side."
+   ],
+   "statements_hi": [
+    "बाजार कीमतों पर GDP = आधार कीमतों पर GVA + उत्पाद कर – उत्पाद सब्सिडी।",
+    "भू-राजस्व उत्पाद कर का उदाहरण है।",
+    "GVA अर्थव्यवस्था को आपूर्ति पक्ष से मापता है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Land revenue is a production tax, as it does not depend on the volume of output.",
+   "explanation_hi": "भू-राजस्व उत्पादन कर है, क्योंकि यह उत्पादन की मात्रा पर निर्भर नहीं करता।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about depreciation and Net Domestic Product (NDP):",
+   "question_hi": "मूल्यह्रास और शुद्ध घरेलू उत्पाद (NDP) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "NDP of a year is always lower than GDP of the same year.",
+    "The IMF ranks the world's economies on the basis of NDP.",
+    "Depreciation of a currency is an official decision to lower its value."
+   ],
+   "statements_hi": [
+    "किसी वर्ष का NDP उसी वर्ष के GDP से सदैव कम होता है।",
+    "IMF विश्व की अर्थव्यवस्थाओं को NDP के आधार पर क्रम देता है।",
+    "मुद्रा का मूल्यह्रास (depreciation) उसका मूल्य घटाने का आधिकारिक निर्णय है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Rankings use GDP because depreciation rates differ across countries. A currency depreciates through market forces; an official cut is devaluation.",
+   "explanation_hi": "रैंकिंग GDP से होती है क्योंकि मूल्यह्रास की दरें देशों में अलग हैं। मुद्रा का मूल्यह्रास बाजार शक्तियों से होता है; आधिकारिक कमी अवमूल्यन है।"
+  },
+  {
+   "no": 8,
+   "type": "statements",
+   "subject": "economy",
+   "question": "With reference to India's new GDP series released in 2026, consider the following statements:",
+   "question_hi": "2026 में जारी भारत की नई GDP श्रृंखला के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Its base year is 2022-23.",
+    "It was released by the Reserve Bank of India.",
+    "It uses double deflation for the manufacturing sector."
+   ],
+   "statements_hi": [
+    "इसका आधार वर्ष 2022-23 है।",
+    "इसे भारतीय रिज़र्व बैंक ने जारी किया।",
+    "इसमें विनिर्माण क्षेत्र के लिए दोहरी अपस्फीति (double deflation) का प्रयोग है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "The series was released by MoSPI on 27 February 2026, replacing the base year 2011-12.",
+   "explanation_hi": "यह श्रृंखला MoSPI ने 27 फरवरी 2026 को जारी की और आधार वर्ष 2011-12 का स्थान लिया।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about economic data standards and institutions:",
+   "question_hi": "आर्थिक आँकड़ों के मानकों और संस्थाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Special Data Dissemination Standard (SDDS) was launched by the IMF in 1996.",
+    "The Standing Committee on Economic Statistics, set up in 2019, was headed by Pronab Sen.",
+    "This committee was renamed the Standing Committee on Statistics in 2023."
+   ],
+   "statements_hi": [
+    "विशेष डेटा प्रसार मानक (SDDS) IMF ने 1996 में शुरू किया।",
+    "2019 में गठित आर्थिक सांख्यिकी स्थायी समिति के अध्यक्ष प्रणब सेन थे।",
+    "2023 में इस समिति का नाम सांख्यिकी स्थायी समिति कर दिया गया।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "All three are correct. The renamed committee was dissolved in September 2024.",
+   "explanation_hi": "तीनों कथन सही हैं। नाम बदली गई समिति सितंबर 2024 में भंग कर दी गई।"
+  },
+  {
+   "no": 10,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Fiscal discipline",
+    "Privatisation",
+    "Nationalisation of banks",
+    "Liberalisation of FDI inflows"
+   ],
+   "statements_hi": [
+    "राजकोषीय अनुशासन",
+    "निजीकरण",
+    "बैंकों का राष्ट्रीयकरण",
+    "FDI प्रवाह का उदारीकरण"
+   ],
+   "prompt": "How many of the above are part of the Washington Consensus?",
+   "prompt_hi": "उपर्युक्त में से कितने वाशिंगटन सहमति का भाग हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Nationalisation is the opposite of the package, which asked for privatisation.",
+   "explanation_hi": "राष्ट्रीयकरण इस पैकेज के विपरीत है, जिसमें निजीकरण की सलाह थी।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following activities:",
+   "question_hi": "निम्नलिखित गतिविधियों पर विचार कीजिए:",
+   "statements": [
+    "Oil exploration",
+    "Banking",
+    "Agriculture",
+    "Research and development"
+   ],
+   "statements_hi": [
+    "तेल अन्वेषण",
+    "बैंकिंग",
+    "कृषि",
+    "अनुसंधान एवं विकास"
+   ],
+   "prompt": "How many of the above belong to the primary sector?",
+   "prompt_hi": "उपर्युक्त में से कितनी प्राथमिक क्षेत्र में आती हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Oil exploration and agriculture are primary. Banking is tertiary and R&D is quaternary.",
+   "explanation_hi": "तेल अन्वेषण और कृषि प्राथमिक हैं। बैंकिंग तृतीयक और अनुसंधान एवं विकास चतुर्थक क्षेत्र में है।"
+  },
+  {
+   "no": 12,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about the chain-base method of calculating GDP:",
+   "question_hi": "GDP गणना की श्रृंखला आधार (chain-base) पद्धति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Estimates are compared with those of the previous year.",
+    "Weights given to economic activities change annually.",
+    "It captures structural changes faster than the fixed-base method.",
+    "The United States shifted to this method in 1996."
+   ],
+   "statements_hi": [
+    "अनुमानों की तुलना पिछले वर्ष के अनुमानों से होती है।",
+    "आर्थिक गतिविधियों को दिए गए भार हर वर्ष बदलते हैं।",
+    "यह संरचनात्मक परिवर्तनों को स्थिर आधार पद्धति से शीघ्र दर्शाती है।",
+    "संयुक्त राज्य अमेरिका ने 1996 में यह पद्धति अपनाई।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are correct. Under a fixed base the weights stay the same until the base year is revised.",
+   "explanation_hi": "चारों कथन सही हैं। स्थिर आधार में आधार वर्ष बदलने तक भार समान रहते हैं।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following taxes:",
+   "question_hi": "निम्नलिखित करों पर विचार कीजिए:",
+   "statements": [
+    "Land revenue",
+    "Excise duty",
+    "Import duty",
+    "Sales tax"
+   ],
+   "statements_hi": [
+    "भू-राजस्व",
+    "उत्पाद शुल्क",
+    "आयात शुल्क",
+    "बिक्री कर"
+   ],
+   "prompt": "How many of the above are 'production taxes' in the calculation of GVA?",
+   "prompt_hi": "GVA की गणना में उपर्युक्त में से कितने 'उत्पादन कर' हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Only land revenue is a production tax. The other three are product taxes, charged per unit of the product.",
+   "explanation_hi": "केवल भू-राजस्व उत्पादन कर है। शेष तीन उत्पाद कर हैं, जो उत्पाद की प्रति इकाई पर लगते हैं।"
+  },
+  {
+   "no": 14,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about a mixed economy:",
+   "question_hi": "मिश्रित अर्थव्यवस्था के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Both the state and the private sector have economic roles.",
+    "Public goods are better supplied by the state.",
+    "The roles of the state and the private sector are permanently fixed.",
+    "Regulation of the economic system is a responsibility of the state."
+   ],
+   "statements_hi": [
+    "राज्य और निजी क्षेत्र दोनों की आर्थिक भूमिका होती है।",
+    "सार्वजनिक वस्तुओं की आपूर्ति राज्य द्वारा बेहतर होती है।",
+    "राज्य और निजी क्षेत्र की भूमिकाएँ स्थायी रूप से निश्चित होती हैं।",
+    "आर्थिक प्रणाली का विनियमन राज्य का दायित्व है।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Statement 3 is wrong: the roles change with the socio-economic needs of the time.",
+   "explanation_hi": "कथन 3 गलत है: भूमिकाएँ समय की सामाजिक-आर्थिक आवश्यकताओं के अनुसार बदलती हैं।"
+  },
+  {
+   "no": 15,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about national income:",
+   "question_hi": "राष्ट्रीय आय के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "NNP is obtained by deducting depreciation from GNP.",
+    "GNP is obtained by adding net income from abroad to GDP.",
+    "Per capita income shows how income is distributed among people.",
+    "Other things being equal, a higher rate of depreciation raises per capita income."
+   ],
+   "statements_hi": [
+    "GNP में से मूल्यह्रास घटाने पर NNP प्राप्त होता है।",
+    "GDP में विदेश से शुद्ध आय जोड़ने पर GNP प्राप्त होता है।",
+    "प्रति व्यक्ति आय बताती है कि लोगों में आय का वितरण कैसा है।",
+    "अन्य बातें समान रहने पर मूल्यह्रास की ऊँची दर प्रति व्यक्ति आय बढ़ाती है।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Per capita income is only an average and hides inequality. Higher depreciation lowers NNP and so lowers per capita income.",
+   "explanation_hi": "प्रति व्यक्ति आय केवल औसत है और असमानता नहीं दिखाती। अधिक मूल्यह्रास से NNP और इसलिए प्रति व्यक्ति आय घटती है।"
+  },
+  {
+   "no": 16,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Macroeconomics emerged as a separate branch of economics after the Great Depression.",
+   "assertion_hi": "महामंदी के बाद समष्टि अर्थशास्त्र एक अलग शाखा के रूप में उभरा।",
+   "reason": "Existing economic theories could not explain or cure the Depression.",
+   "reason_hi": "तत्कालीन आर्थिक सिद्धांत महामंदी की व्याख्या या समाधान नहीं कर सके।",
+   "answer": "A",
+   "explanation": "Keynes's General Theory (1936) answered this gap, so R explains A.",
+   "explanation_hi": "कीन्स की General Theory (1936) ने यह कमी पूरी की, इसलिए R, A की सही व्याख्या है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "India's GNP is lower than its GDP.",
+   "assertion_hi": "भारत का GNP उसके GDP से कम है।",
+   "reason": "India's net factor income from abroad is negative.",
+   "reason_hi": "विदेश से भारत की शुद्ध साधन आय ऋणात्मक है।",
+   "answer": "A",
+   "explanation": "GNP = GDP + net factor income from abroad; a negative figure makes GNP smaller.",
+   "explanation_hi": "GNP = GDP + विदेश से शुद्ध साधन आय; यह ऋणात्मक हो तो GNP कम हो जाता है।"
+  },
+  {
+   "no": 18,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "India became a service-dominated economy in terms of national income by the late 1990s.",
+   "assertion_hi": "राष्ट्रीय आय के संदर्भ में भारत 1990 के दशक के अंत तक सेवा-प्रधान अर्थव्यवस्था बन गया।",
+   "reason": "W.W. Rostow proposed that economies grow through five linear stages.",
+   "reason_hi": "डब्ल्यू.डब्ल्यू. रोस्टोव ने प्रस्तावित किया कि अर्थव्यवस्थाएँ पाँच रैखिक चरणों से बढ़ती हैं।",
+   "answer": "B",
+   "explanation": "Both are true, but India is an exception to Rostow's pattern, so R does not explain A.",
+   "explanation_hi": "दोनों सत्य हैं, पर भारत रोस्टोव के क्रम का अपवाद है, इसलिए R, A की व्याख्या नहीं है।"
+  },
+  {
+   "no": 19,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "The Washington Consensus is named after the city where the institutions behind it are based.",
+   "assertion_hi": "वाशिंगटन सहमति का नाम उस शहर पर है जहाँ इससे जुड़ी संस्थाएँ स्थित हैं।",
+   "reason": "Its prescriptions were first meant to address the problems of Latin America.",
+   "reason_hi": "इसके सुझाव मूलतः लैटिन अमेरिका की समस्याओं के समाधान के लिए थे।",
+   "answer": "B",
+   "explanation": "Both are true, but the original target region does not explain the name.",
+   "explanation_hi": "दोनों सत्य हैं, पर मूल लक्षित क्षेत्र नाम का कारण नहीं है।"
+  },
+  {
+   "no": 20,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Imports are deducted while calculating GDP by the expenditure method.",
+   "assertion_hi": "व्यय विधि से GDP की गणना में आयात घटाया जाता है।",
+   "reason": "Imported goods are produced within the domestic territory of the country.",
+   "reason_hi": "आयातित वस्तुएँ देश की घरेलू सीमा के भीतर उत्पादित होती हैं।",
+   "answer": "C",
+   "explanation": "Imports are deducted because they are produced outside the country, so R is false.",
+   "explanation_hi": "आयात इसलिए घटाया जाता है क्योंकि वह देश के बाहर उत्पादित होता है; अतः R गलत है।"
+  },
+  {
+   "no": 21,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Since January 2015, India has measured its headline growth rate by GDP at factor cost.",
+   "assertion_hi": "जनवरी 2015 से भारत अपनी मुख्य वृद्धि दर साधन लागत पर GDP से मापता है।",
+   "reason": "Market price includes the effect of indirect taxes and subsidies.",
+   "reason_hi": "बाजार कीमत में अप्रत्यक्ष करों और सब्सिडी का प्रभाव शामिल होता है।",
+   "answer": "D",
+   "explanation": "Since January 2015 the headline rate is GDP at constant market prices. R is true.",
+   "explanation_hi": "जनवरी 2015 से मुख्य दर स्थिर बाजार कीमतों पर GDP है। R सत्य है।"
+  },
+  {
+   "no": 22,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Nominal GDP includes the effect of inflation.",
+   "assertion_hi": "नॉमिनल GDP में मुद्रास्फीति का प्रभाव शामिल होता है।",
+   "reason": "Nominal GDP is calculated at the prices of the base year.",
+   "reason_hi": "नॉमिनल GDP की गणना आधार वर्ष की कीमतों पर होती है।",
+   "answer": "C",
+   "explanation": "Nominal GDP uses current prices; real GDP uses base-year (constant) prices.",
+   "explanation_hi": "नॉमिनल GDP चालू कीमतों पर और वास्तविक GDP आधार वर्ष की (स्थिर) कीमतों पर निकाला जाता है।"
+  },
+  {
+   "no": 23,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Economist",
+   "listIHeading_hi": "अर्थशास्त्री",
+   "listIIHeading": "Work",
+   "listIIHeading_hi": "कृति",
+   "listI": [
+    "Adam Smith",
+    "J.M. Keynes",
+    "T.R. Malthus",
+    "W.W. Rostow"
+   ],
+   "listI_hi": [
+    "एडम स्मिथ",
+    "जे.एम. कीन्स",
+    "टी.आर. माल्थस",
+    "डब्ल्यू.डब्ल्यू. रोस्टोव"
+   ],
+   "listII": [
+    "An Essay on the Principle of Population",
+    "The Wealth of Nations",
+    "The Stages of Economic Growth",
+    "The General Theory of Employment, Interest and Money"
+   ],
+   "listII_hi": [
+    "एन एसे ऑन द प्रिंसिपल ऑफ पॉपुलेशन",
+    "द वेल्थ ऑफ नेशंस",
+    "द स्टेजेज ऑफ इकोनॉमिक ग्रोथ",
+    "द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी"
+   ],
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-2, C-3, D-4"
+   ],
+   "answer": "A",
+   "explanation": "Smith 1776, Malthus 1798, Keynes 1936, Rostow 1960.",
+   "explanation_hi": "स्मिथ 1776, माल्थस 1798, कीन्स 1936, रोस्टोव 1960।"
+  },
+  {
+   "no": 24,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Idea",
+   "listIHeading_hi": "विचार",
+   "listIIHeading": "Associated person",
+   "listIIHeading_hi": "संबंधित व्यक्ति",
+   "listI": [
+    "Washington Consensus",
+    "Beijing Consensus",
+    "Santiago Consensus",
+    "Market socialism"
+   ],
+   "listI_hi": [
+    "वाशिंगटन सहमति",
+    "बीजिंग सहमति",
+    "सैंटियागो सहमति",
+    "बाजार समाजवाद"
+   ],
+   "listII": [
+    "Oskar Lange",
+    "James D. Wolfensohn",
+    "John Williamson",
+    "Joshua Cooper Ramo"
+   ],
+   "listII_hi": [
+    "ऑस्कर लांगे",
+    "जेम्स डी. वुल्फेंसन",
+    "जॉन विलियमसन",
+    "जोशुआ कूपर रामो"
+   ],
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "answer": "D",
+   "explanation": "Wolfensohn was World Bank President when he spoke at Santiago in 1998; Ramo's paper came in 2004.",
+   "explanation_hi": "1998 में सैंटियागो में भाषण के समय वुल्फेंसन विश्व बैंक के अध्यक्ष थे; रामो का लेख 2004 में आया।"
+  },
+  {
+   "no": 25,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Measure",
+   "listIHeading_hi": "माप",
+   "listIIHeading": "Formula",
+   "listIIHeading_hi": "सूत्र",
+   "listI": [
+    "GDP",
+    "NDP",
+    "GNP",
+    "NNP"
+   ],
+   "listI_hi": [
+    "GDP",
+    "NDP",
+    "GNP",
+    "NNP"
+   ],
+   "listII": [
+    "GDP – depreciation",
+    "GNP – depreciation",
+    "GVA at basic prices + product taxes – product subsidies",
+    "GDP + net income from abroad"
+   ],
+   "listII_hi": [
+    "GDP – मूल्यह्रास",
+    "GNP – मूल्यह्रास",
+    "आधार कीमतों पर GVA + उत्पाद कर – उत्पाद सब्सिडी",
+    "GDP + विदेश से शुद्ध आय"
+   ],
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "answer": "B",
+   "explanation": "'Net' always means depreciation is deducted; 'National' means net income from abroad is added.",
+   "explanation_hi": "'शुद्ध' का अर्थ मूल्यह्रास घटाना और 'राष्ट्रीय' का अर्थ विदेश से शुद्ध आय जोड़ना है।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Term",
+   "listIHeading_hi": "शब्द",
+   "listIIHeading": "Meaning",
+   "listIIHeading_hi": "अर्थ",
+   "listI": [
+    "Perestroika",
+    "Glasnost",
+    "Laissez faire",
+    "Invisible hand"
+   ],
+   "listI_hi": [
+    "पेरेस्त्रोइका",
+    "ग्लास्नोस्त",
+    "लेसे-फेयर",
+    "अदृश्य हाथ"
+   ],
+   "listII": [
+    "Openness",
+    "Self-interest working through the market",
+    "Non-interference by the state",
+    "Restructuring"
+   ],
+   "listII_hi": [
+    "खुलापन",
+    "बाजार के माध्यम से कार्य करता स्वहित",
+    "राज्य का अहस्तक्षेप",
+    "पुनर्गठन"
+   ],
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": "C",
+   "explanation": "Perestroika and Glasnost were the twin policies of the USSR in the late 1980s; the other two come from classical economics.",
+   "explanation_hi": "पेरेस्त्रोइका और ग्लास्नोस्त 1980 के दशक के अंत की सोवियत नीतियाँ थीं; अन्य दो शास्त्रीय अर्थशास्त्र से हैं।"
+  },
+  {
+   "no": 27,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Sector",
+   "listIHeading_hi": "क्षेत्र",
+   "listIIHeading": "Activity",
+   "listIIHeading_hi": "गतिविधि",
+   "listI": [
+    "Primary",
+    "Secondary",
+    "Quaternary",
+    "Quinary"
+   ],
+   "listI_hi": [
+    "प्राथमिक",
+    "द्वितीयक",
+    "चतुर्थक",
+    "पंचम"
+   ],
+   "listII": [
+    "Top-level decision making",
+    "Mining",
+    "Research and development",
+    "Manufacturing"
+   ],
+   "listII_hi": [
+    "शीर्ष स्तर के निर्णय",
+    "खनन",
+    "अनुसंधान एवं विकास",
+    "विनिर्माण"
+   ],
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "answer": "A",
+   "explanation": "Quaternary and quinary are sub-sectors of the tertiary sector.",
+   "explanation_hi": "चतुर्थक और पंचम, तृतीयक क्षेत्र के उप-क्षेत्र हैं।"
+  },
+  {
+   "no": 28,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Concept",
+   "listIHeading_hi": "अवधारणा",
+   "listIIHeading": "Description",
+   "listIIHeading_hi": "विवरण",
+   "listI": [
+    "Real GDP",
+    "Nominal GDP",
+    "Factor cost",
+    "GVA"
+   ],
+   "listI_hi": [
+    "वास्तविक GDP",
+    "नॉमिनल GDP",
+    "साधन लागत",
+    "GVA"
+   ],
+   "listII": [
+    "Input cost borne by the producer",
+    "Value of output minus value of inputs",
+    "Measured at current prices",
+    "Measured at constant prices"
+   ],
+   "listII_hi": [
+    "उत्पादक द्वारा वहन की गई आगत लागत",
+    "उत्पादन का मूल्य घटा आगतों का मूल्य",
+    "चालू कीमतों पर मापा गया",
+    "स्थिर कीमतों पर मापा गया"
+   ],
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "answer": "D",
+   "explanation": "Constant and current prices differ by inflation; factor cost is the producer's side cost.",
+   "explanation_hi": "स्थिर और चालू कीमतों में मुद्रास्फीति का अंतर है; साधन लागत उत्पादक पक्ष की लागत है।"
+  },
+  {
+   "no": 29,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following works in chronological order of publication:",
+   "question_hi": "निम्नलिखित कृतियों को प्रकाशन के कालानुक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "The General Theory of Employment, Interest and Money",
+    "The Wealth of Nations",
+    "The Stages of Economic Growth",
+    "An Essay on the Principle of Population"
+   ],
+   "items_hi": [
+    "द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी",
+    "द वेल्थ ऑफ नेशंस",
+    "द स्टेजेज ऑफ इकोनॉमिक ग्रोथ",
+    "एन एसे ऑन द प्रिंसिपल ऑफ पॉपुलेशन"
+   ],
+   "options": [
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "answer": "C",
+   "explanation": "1776 (Smith), 1798 (Malthus), 1936 (Keynes), 1960 (Rostow).",
+   "explanation_hi": "1776 (स्मिथ), 1798 (माल्थस), 1936 (कीन्स), 1960 (रोस्टोव)।"
+  },
+  {
+   "no": 30,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following stages of growth in the order given by W.W. Rostow:",
+   "question_hi": "डब्ल्यू.डब्ल्यू. रोस्टोव के अनुसार वृद्धि के निम्नलिखित चरणों को क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Take-off",
+    "Traditional society",
+    "Drive to maturity",
+    "Preconditions for take-off"
+   ],
+   "items_hi": [
+    "उत्थान (Take-off)",
+    "पारंपरिक समाज",
+    "परिपक्वता की ओर",
+    "उत्थान की पूर्व शर्तें"
+   ],
+   "options": [
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "answer": "B",
+   "explanation": "Traditional society, preconditions, take-off, drive to maturity, and finally high mass consumption.",
+   "explanation_hi": "पारंपरिक समाज, पूर्व शर्तें, उत्थान, परिपक्वता की ओर, और अंत में उच्च जन-उपभोग।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following in chronological order, from earliest to latest:",
+   "question_hi": "निम्नलिखित को आरंभ से अंत तक कालानुक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Naming of the Washington Consensus",
+    "Launch of the SDDS by the IMF",
+    "Santiago Consensus speech of James Wolfensohn",
+    "Idea of the Beijing Consensus by J.C. Ramo"
+   ],
+   "items_hi": [
+    "वाशिंगटन सहमति का नामकरण",
+    "IMF द्वारा SDDS की शुरुआत",
+    "जेम्स वुल्फेंसन का सैंटियागो सहमति भाषण",
+    "जे.सी. रामो द्वारा बीजिंग सहमति का विचार"
+   ],
+   "options": [
+    "1, 2, 3, 4",
+    "1, 3, 2, 4",
+    "2, 1, 3, 4",
+    "1, 2, 4, 3"
+   ],
+   "answer": "A",
+   "explanation": "1989-90, 1996, April 1998 and 2004 in that order.",
+   "explanation_hi": "क्रमशः 1989-90, 1996, अप्रैल 1998 और 2004।"
+  },
+  {
+   "no": 32,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following events related to India's official statistics in chronological order:",
+   "question_hi": "भारत की आधिकारिक सांख्यिकी से संबंधित निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "GDP series with base year 2022-23",
+    "Setting up of the Standing Committee on Economic Statistics",
+    "GDP series with base year 2011-12",
+    "Dissolution of the Standing Committee on Statistics"
+   ],
+   "items_hi": [
+    "2022-23 आधार वर्ष वाली GDP श्रृंखला",
+    "आर्थिक सांख्यिकी स्थायी समिति का गठन",
+    "2011-12 आधार वर्ष वाली GDP श्रृंखला",
+    "सांख्यिकी स्थायी समिति का भंग होना"
+   ],
+   "options": [
+    "3, 2, 1, 4",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 4, 1"
+   ],
+   "answer": "D",
+   "explanation": "January 2015, December 2019, September 2024 and February 2026.",
+   "explanation_hi": "जनवरी 2015, दिसंबर 2019, सितंबर 2024 और फरवरी 2026।"
+  },
+  {
+   "no": 33,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "Which country was the first to announce the adoption of a mixed economy along with national planning?",
+   "question_hi": "राष्ट्रीय नियोजन के साथ मिश्रित अर्थव्यवस्था अपनाने की घोषणा करने वाला पहला देश कौन-सा था?",
+   "options": [
+    "United Kingdom",
+    "France",
+    "India",
+    "Poland"
+   ],
+   "answer": "B",
+   "explanation": "France announced it in 1944-45.",
+   "explanation_hi": "फ्रांस ने 1944-45 में इसकी घोषणा की।"
+  },
+  {
+   "no": 34,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "In an economy GDP is 500 crore, net income from abroad is (–)10 crore and depreciation is 50 crore. What is its NNP?",
+   "question_hi": "किसी अर्थव्यवस्था में GDP 500 करोड़, विदेश से शुद्ध आय (–)10 करोड़ और मूल्यह्रास 50 करोड़ है। उसका NNP कितना है?",
+   "options": [
+    "460 crore",
+    "450 crore",
+    "440 crore",
+    "540 crore"
+   ],
+   "answer": "C",
+   "explanation": "GNP = 500 – 10 = 490; NNP = 490 – 50 = 440 crore.",
+   "explanation_hi": "GNP = 500 – 10 = 490; NNP = 490 – 50 = 440 करोड़।"
+  },
+  {
+   "no": 35,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "Who presented the concept of GDP to the US Congress in 1934?",
+   "question_hi": "1934 में अमेरिकी कांग्रेस के समक्ष GDP की अवधारणा किसने प्रस्तुत की?",
+   "options": [
+    "Simon Kuznets",
+    "John Maynard Keynes",
+    "Paul Samuelson",
+    "W.W. Rostow"
+   ],
+   "answer": "A",
+   "explanation": "Kuznets of the NBER presented it in the report National Income 1929-32. He won the Nobel Prize in Economics in 1971.",
+   "explanation_hi": "NBER के कुज़नेट्स ने National Income 1929-32 रिपोर्ट में इसे रखा। उन्हें 1971 में अर्थशास्त्र का नोबेल मिला।"
+  }
+ ]
+}

@@ -145,3 +145,11 @@ Physical → world → India → Uttar Pradesh, so notes and tests stay in the s
 | 20 | Transport of India |
 | 21 | Population and settlement of India |
 | 22 | Geography of Uttar Pradesh |
+
+## Topic numbers for Economy
+
+Topics are numbered as book chapters come in:
+
+| No. | Topic folder |
+|---|---|
+| 01 | Basics of economy |

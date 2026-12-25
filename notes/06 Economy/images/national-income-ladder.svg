@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 402" font-family="Hind, Arial, sans-serif">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6275"/></marker></defs>
+<rect width="880" height="402" rx="14" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#14161c" text-anchor="start">From GDP to national income (NNP)</text>
+<rect x="40" y="60" width="190" height="58" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="135.0" y="86" font-size="17" font-weight="700" fill="#1f4fd1" text-anchor="middle">GDP</text>
+<text x="135.0" y="106" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">made inside the country</text>
+<rect x="560" y="60" width="190" height="58" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="655.0" y="86" font-size="17" font-weight="700" fill="#1f4fd1" text-anchor="middle">GNP</text>
+<text x="655.0" y="106" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">earned by nationals</text>
+<rect x="40" y="190" width="190" height="58" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="135.0" y="216" font-size="17" font-weight="700" fill="#1f4fd1" text-anchor="middle">NDP</text>
+<text x="135.0" y="236" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">domestic, after wear and tear</text>
+<rect x="560" y="190" width="190" height="58" rx="10" fill="#f4f7ff" stroke="#e2412b" stroke-width="1.5"/>
+<text x="655.0" y="216" font-size="17" font-weight="700" fill="#e2412b" text-anchor="middle">NNP</text>
+<text x="655.0" y="236" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">national income (NI)</text>
+<line x1="234" y1="89" x2="552" y2="89" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="393" y="80" font-size="13" font-weight="400" fill="#14161c" text-anchor="middle">+ net income from abroad</text>
+<line x1="234" y1="219" x2="552" y2="219" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="393" y="210" font-size="13" font-weight="400" fill="#14161c" text-anchor="middle">+ net income from abroad</text>
+<line x1="135" y1="122" x2="135" y2="184" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="148" y="158" font-size="13" font-weight="400" fill="#14161c" text-anchor="start">&#8211; depreciation</text>
+<line x1="655" y1="122" x2="655" y2="184" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="668" y="158" font-size="13" font-weight="400" fill="#14161c" text-anchor="start">&#8211; depreciation</text>
+<text x="428" y="158" font-size="12.5" font-weight="400" fill="#e2412b" text-anchor="middle">India: net income from abroad is negative, so GNP &lt; GDP</text>
+<line x1="752" y1="219" x2="790" y2="219" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="800" y="216" font-size="13" font-weight="400" fill="#14161c" text-anchor="start">&#247; people</text>
+<text x="800" y="234" font-size="13" font-weight="700" fill="#e2412b" text-anchor="start">= PCI</text>
+<line x1="24" y1="274" x2="856" y2="274" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="24" y="302" font-size="17" font-weight="700" fill="#14161c" text-anchor="start">From GVA to GDP</text>
+<rect x="24" y="322" width="170" height="58" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="109.0" y="348" font-size="17" font-weight="700" fill="#1f4fd1" text-anchor="middle">GVA</text>
+<text x="109.0" y="368" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">at factor cost</text>
+<rect x="355" y="322" width="170" height="58" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="440.0" y="348" font-size="17" font-weight="700" fill="#1f4fd1" text-anchor="middle">GVA</text>
+<text x="440.0" y="368" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">at basic prices</text>
+<rect x="686" y="322" width="170" height="58" rx="10" fill="#f4f7ff" stroke="#e2412b" stroke-width="1.5"/>
+<text x="771.0" y="348" font-size="17" font-weight="700" fill="#e2412b" text-anchor="middle">GDP</text>
+<text x="771.0" y="368" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">at market prices</text>
+<line x1="198" y1="351" x2="347" y2="351" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="272" y="338" font-size="12.5" font-weight="400" fill="#14161c" text-anchor="middle">+ production taxes</text>
+<text x="272" y="372" font-size="12.5" font-weight="400" fill="#14161c" text-anchor="middle">&#8211; production subsidies</text>
+<line x1="529" y1="351" x2="678" y2="351" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="603" y="338" font-size="12.5" font-weight="400" fill="#14161c" text-anchor="middle">+ product taxes</text>
+<text x="603" y="372" font-size="12.5" font-weight="400" fill="#14161c" text-anchor="middle">&#8211; product subsidies</text>
+</svg>
