@@ -38,6 +38,9 @@ STEP 1 – READ THE WHOLE CHAPTER (nothing may be missed)
   still read it; tell me only if a part is truly unreadable.
 - Nothing in the book may be skipped: main text, numbered features, tables, footnotes /
   "Notes and References", boxes, maps, figure captions and highlighted lines.
+- BOOK FIGURES ARE POINTS TOO: every diagram, map, graph, chart and labelled picture in
+  the book goes on the checklist as its own item ("p.45 – Fig 3.2 pressure belts").
+  None may be skipped (see "FIGURES" in STEP 3).
 - Make a checklist of every point, page by page (e.g. "p.2.3 – 3 changes by the
   Independence Act"), and list the chapter's subtopics in book order. Each subtopic
   becomes one page.
@@ -60,13 +63,22 @@ STEP 3 – NOTES PAGES (English + Hindi)
      added if they are exam-useful.
   5. "> [!WARNING]" exam traps (2–3), "> [!TIP]" memory trick, "> [!IMPORTANT]"
      PYQ / exam link.
+- FIGURES (every diagram, map, graph or labelled picture in the book – none skipped):
+  1. Redraw it as your own SVG in notes/<NN Subject>/images/ (same information and
+     labels, your own drawing; never paste or trace the book's picture) and put it on
+     the page with a caption, e.g. ![Fig: Pressure belts of the Earth](../images/pressure-belts.svg).
+  2. Under it, write what the figure shows in words or a table: every label, value,
+     arrow and direction (for a map: each place and where it is; for a graph: the
+     numbers and the trend).
+  3. Add one exam trap or question idea from the figure if there is one.
+  If a figure is too detailed to redraw, still do step 2 fully and say so in the reply.
 - GEOGRAPHY EXTRAS:
   - Location tables wherever places appear: Place | State / Country | Feature
     (river, pass, peak, waterfall, mineral, port, tribe…).
   - "North to south" / "west to east" orders, river origin → mouth, tributaries from
     left and right bank: these are the UPPCS "arrange in order" questions.
   - Uttar Pradesh link in every topic where one exists (UP rivers, soils, minerals…).
-  - One SVG diagram or sketch map where it helps (river system, pressure belts, ocean
+  - Besides the book figures, an extra SVG diagram or sketch map where it helps (river system, pressure belts, ocean
     currents, monsoon winds, rock cycle). Save it in notes/03 Geography/images/,
     880 px wide, white background, text at least 12 px, colours #1f4fd1 / #e2412b /
     #14161c / #5b6275. Draw your own; never copy a book figure.
@@ -105,7 +117,8 @@ STEP 6 – MAINS SPECIAL (9–10 questions with answers)
 STEP 7 – CHECK AND PUSH
 - Completeness check first: go through the STEP 1 checklist, page by page of the book,
   and confirm each point is in a notes page AND in the Complete summary (footnotes and
-  tables too). Add anything missing before pushing.
+  tables too). Confirm every book figure has its SVG and its written explanation.
+  Add anything missing before pushing.
 - Check every page: front matter, every table has the same number of columns in each
   row, English and Hindi pages have the same boxes and numbers, no / \ : * ? " < > | #
   or commas in file names, images open.
@@ -116,8 +129,9 @@ STEP 7 – CHECK AND PUSH
 REPLY TO ME AT THE END (Hinglish, short)
 - Which pages were made (list), the Prelims special name and question count, the
   Mains special page, and any page whose name changed.
-- Confirm "book ke saare points cover ho gaye" after the completeness check, and name
-  any part of a page or photo that could not be read.
+- Confirm "book ke saare points cover ho gaye" after the completeness check, give the
+  count "book mein X figures the, X ke SVG/explanation bane", and name any part of a
+  page or photo that could not be read.
 - Adding later: if I say "is topic mein ye point add karo", add it to the subtopic
   page (English + Hindi), the Complete summary, and if useful a question in the
   Prelims special.
