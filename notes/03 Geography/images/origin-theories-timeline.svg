@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Theories of the origin of the solar system (in order, not to scale)</text>
+<line x1="40" y1="150" x2="840" y2="150" stroke="#1f4fd1" stroke-width="3"/>
+<g text-anchor="middle">
+<circle cx="70" cy="150" r="7" fill="#e2412b"/>
+<line x1="70" y1="143" x2="70" y2="118" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="70" y="70" font-size="15" font-weight="700" fill="#e2412b">1749</text>
+<text x="70" y="88" font-size="12" fill="#14161c">Buffon</text>
+<text x="70" y="104" font-size="12" fill="#5b6275">Collision</text>
+<circle cx="152" cy="150" r="7" fill="#1f4fd1"/>
+<line x1="152" y1="157" x2="152" y2="182" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="152" y="200" font-size="15" font-weight="700" fill="#1f4fd1">1755</text>
+<text x="152" y="218" font-size="12" fill="#14161c">Kant</text>
+<text x="152" y="234" font-size="12" fill="#5b6275">Gaseous</text>
+<circle cx="234" cy="150" r="7" fill="#1f4fd1"/>
+<line x1="234" y1="143" x2="234" y2="118" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="234" y="70" font-size="15" font-weight="700" fill="#1f4fd1">1796</text>
+<text x="234" y="88" font-size="12" fill="#14161c">Laplace</text>
+<text x="234" y="104" font-size="12" fill="#5b6275">Nebular</text>
+<circle cx="316" cy="150" r="7" fill="#e2412b"/>
+<line x1="316" y1="157" x2="316" y2="182" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="316" y="200" font-size="15" font-weight="700" fill="#e2412b">1904</text>
+<text x="316" y="218" font-size="12" fill="#14161c">Chamberlin–Moulton</text>
+<text x="316" y="234" font-size="12" fill="#5b6275">Planetesimal</text>
+<circle cx="398" cy="150" r="7" fill="#e2412b"/>
+<line x1="398" y1="143" x2="398" y2="118" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="398" y="70" font-size="15" font-weight="700" fill="#e2412b">1919</text>
+<text x="398" y="88" font-size="12" fill="#14161c">Jeans (Jeffreys 1926)</text>
+<text x="398" y="104" font-size="12" fill="#5b6275">Tidal</text>
+<circle cx="480" cy="150" r="7" fill="#e2412b"/>
+<line x1="480" y1="157" x2="480" y2="182" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="480" y="200" font-size="15" font-weight="700" fill="#e2412b">1930s</text>
+<text x="480" y="218" font-size="12" fill="#14161c">Russell</text>
+<text x="480" y="234" font-size="12" fill="#5b6275">Binary star</text>
+<circle cx="562" cy="150" r="7" fill="#1f4fd1"/>
+<line x1="562" y1="143" x2="562" y2="118" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="562" y="70" font-size="15" font-weight="700" fill="#1f4fd1">1942</text>
+<text x="562" y="88" font-size="12" fill="#14161c">Alfvén</text>
+<text x="562" y="104" font-size="12" fill="#5b6275">Electromagnetic</text>
+<circle cx="644" cy="150" r="7" fill="#1f4fd1"/>
+<line x1="644" y1="157" x2="644" y2="182" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="644" y="200" font-size="15" font-weight="700" fill="#1f4fd1">1943</text>
+<text x="644" y="218" font-size="12" fill="#14161c">Otto Schmidt</text>
+<text x="644" y="234" font-size="12" fill="#5b6275">Interstellar dust</text>
+<circle cx="726" cy="150" r="7" fill="#1f4fd1"/>
+<line x1="726" y1="143" x2="726" y2="118" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="726" y="70" font-size="15" font-weight="700" fill="#1f4fd1">1943–44</text>
+<text x="726" y="88" font-size="12" fill="#14161c">Weizsäcker</text>
+<text x="726" y="104" font-size="12" fill="#5b6275">Revised nebular</text>
+<circle cx="808" cy="150" r="7" fill="#1f4fd1"/>
+<line x1="808" y1="157" x2="808" y2="182" stroke="#c9d3ec" stroke-width="1.5"/>
+<text x="808" y="200" font-size="15" font-weight="700" fill="#1f4fd1">1951</text>
+<text x="808" y="218" font-size="12" fill="#14161c">Kuiper</text>
+<text x="808" y="234" font-size="12" fill="#5b6275">Protoplanet</text>
+</g>
+<circle cx="32" cy="276" r="6" fill="#1f4fd1"/><text x="44" y="281" font-size="13" fill="#14161c">Monistic – one parent cloud</text>
+<circle cx="282" cy="276" r="6" fill="#e2412b"/><text x="294" y="281" font-size="13" fill="#14161c">Dualistic – a second star involved</text>
+<text x="856" y="281" font-size="12" fill="#5b6275" text-anchor="end">Modern view: revised nebular (solar nebula, 4.6 bn yr ago)</text>
+</svg>

@@ -30,6 +30,9 @@ The universe began with the Big Bang about 13.8 billion years ago and is still e
 - **Milky Way** (Akashganga) is a **barred spiral** galaxy; the Sun lies in a side arm (**Orion arm**), about two-thirds of the way out from the centre.
 - **Andromeda** is the nearest large spiral galaxy; it is moving towards the Milky Way.
 - The Milky Way, Andromeda and many smaller galaxies form the **Local Group**.
+- **Milky Way size**: a flat disc about **100,000 light years** across with a central bulge and a halo of globular clusters; the Sun is about **26,000 light years** from the centre.
+- The Sun takes about **225–250 million years** to go once round the galactic centre (one "**galactic year**").
+- Our cosmic address: Earth → solar system → Milky Way → Local Group → **Virgo Supercluster** → **Laniakea Supercluster**.
 
 ## Life cycle of a star
 
@@ -39,6 +42,8 @@ The universe began with the Big Bang about 13.8 billion years ago and is still e
 - **Sun-like star**: main sequence → **red giant** → planetary nebula → **white dwarf**.
 - **Massive star**: main sequence → **red supergiant** → **supernova** → **neutron star** or **black hole**.
 - **Chandrasekhar limit**: a white dwarf heavier than about **1.4 solar masses** collapses further. S. Chandrasekhar got the **Nobel Prize in Physics, 1983**.
+- **White dwarf**: about Earth-sized but very dense ("**degenerate matter**" – a spoonful would weigh tonnes); it slowly cools towards a dark "**black dwarf**", which is only theoretical so far.
+- **Neutron star**: even denser, only about 20 km across; fast-spinning ones are **pulsars**. **Black hole**: gravity so strong that not even light escapes.
 - A star's colour shows its temperature: **blue** stars are hottest, **red** stars coolest.
 
 ## Nearest stars

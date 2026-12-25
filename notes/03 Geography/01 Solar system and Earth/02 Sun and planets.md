@@ -9,11 +9,12 @@ The solar system has the Sun, eight planets, dwarf planets, moons, asteroids and
 ## The Sun
 
 - A medium-sized, yellow **main-sequence star**; holds about **99.8%** of the solar system's mass.
+- Diameter about **1.39 million km** – roughly **109 times** Earth's.
 - Made mostly of **hydrogen** (about 71%) and **helium** (about 27%).
 - Energy comes from **nuclear fusion** of hydrogen into helium in the core.
 - Core temperature about **15 million °C**; surface (photosphere) about **5,500 °C**.
 - Layers outward: core → radiative zone → convective zone → **photosphere** (visible surface) → **chromosphere** → **corona** (seen only during a total solar eclipse).
-- **Sunspots** are cooler, darker patches; their number rises and falls in an **11-year** cycle.
+- **Sunspots** are cooler, darker patches; their number rises and falls in an **11-year** cycle. Each has a dark centre (**umbra**) and a lighter rim (**penumbra**).
 - **Solar wind** and flares cause **auroras** (Aurora Borealis in the north, Aurora Australis in the south).
 
 ## The planets

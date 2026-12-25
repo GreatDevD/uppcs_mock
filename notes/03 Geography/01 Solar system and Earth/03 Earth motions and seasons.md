@@ -31,6 +31,7 @@ Earth rotates on a tilted axis and revolves round the Sun; the tilt, not the dis
 
 - Axis is tilted **23.5°** from the perpendicular, i.e. it makes **66.5°** with the orbital plane.
 - The axis always points the same way (towards the Pole Star) – this "**parallelism of the axis**" plus revolution causes seasons and unequal day length.
+- Five factors behind the seasons: **revolution**, **rotation**, **tilt**, **parallelism of the axis** and **sphericity** (Earth's round shape spreads the Sun's parallel rays unevenly).
 
 ## Solstices and equinoxes
 
