@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 386" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="386" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Physical divisions of Uttar Pradesh (schematic, north at top)</text>
+<text x="856" y="30" font-size="13" fill="#5b6275" text-anchor="end">Nepal / Uttarakhand ↑</text>
+<rect x="24" y="48" width="832" height="96" rx="10" fill="#c9d3ec"/>
+<text x="44" y="78" font-size="16" font-weight="700" fill="#14161c">1. Bhabar–Terai belt</text>
+<text x="44" y="100" font-size="13" fill="#14161c">Saharanpur → Maharajganj along the Shiwalik foothills and Nepal border</text>
+<text x="44" y="120" font-size="12" fill="#14161c">Bhabar: pebbles, streams vanish · Terai: marshy, tall grass, Dudhwa</text>
+<rect x="24" y="154" width="832" height="96" rx="10" fill="#1f4fd1"/>
+<text x="44" y="184" font-size="16" font-weight="700" fill="#ffffff">2. Ganga–Yamuna plain (largest, about three-quarters)</text>
+<text x="44" y="206" font-size="13" fill="#ffffff">Deep alluvium; slope from north-west to south-east</text>
+<text x="44" y="226" font-size="12" fill="#ffffff">Bhangar (old) and Khadar (new) alluvium · ox-bow lakes (tal) · usar patches</text>
+<rect x="24" y="260" width="832" height="96" rx="10" fill="#e2412b"/>
+<text x="44" y="290" font-size="16" font-weight="700" fill="#ffffff">3. Southern plateau (Peninsular block)</text>
+<text x="44" y="312" font-size="13" fill="#ffffff">Bundelkhand (Jhansi, Lalitpur, Banda …) + Vindhya–Kaimur (Mirzapur, Sonbhadra)</text>
+<text x="44" y="332" font-size="12" fill="#ffffff">Granite, gneiss, Vindhyan sandstone · red and mixed soils · minerals · drought-prone</text>
+<text x="856" y="374" font-size="13" fill="#5b6275" text-anchor="end">Madhya Pradesh ↓</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="420" rx="14" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Main rivers of Uttar Pradesh (schematic, west to east)</text>
+<line x1="60" y1="210" x2="850" y2="210" stroke="#1f4fd1" stroke-width="6"/>
+<text x="60" y="236" font-size="15" font-weight="700" fill="#1f4fd1">Ganga (enters at Bijnor)</text>
+<text x="850" y="234" font-size="13" fill="#1f4fd1" text-anchor="end">→ Bihar</text>
+<text x="24" y="56" font-size="13" font-weight="700" fill="#5b6275">Left bank – Himalayan / northern</text>
+<text x="24" y="404" font-size="13" font-weight="700" fill="#5b6275">Right bank – via Yamuna and plateau rivers</text>
+<line x1="190" y1="108" x2="230" y2="207" stroke="#1f4fd1" stroke-width="3"/>
+<text x="190" y="80" font-size="14" font-weight="700" fill="#14161c" text-anchor="middle">Ramganga</text>
+<text x="190" y="99" font-size="12" fill="#5b6275" text-anchor="middle">joins near Kannauj</text>
+<line x1="360" y1="108" x2="400" y2="207" stroke="#1f4fd1" stroke-width="3"/>
+<text x="360" y="80" font-size="14" font-weight="700" fill="#14161c" text-anchor="middle">Gomti</text>
+<text x="360" y="99" font-size="12" fill="#5b6275" text-anchor="middle">from Pilibhit; Lucknow</text>
+<line x1="600" y1="108" x2="640" y2="207" stroke="#1f4fd1" stroke-width="3"/>
+<text x="600" y="80" font-size="14" font-weight="700" fill="#14161c" text-anchor="middle">Ghaghara (Saryu)</text>
+<text x="600" y="99" font-size="12" fill="#5b6275" text-anchor="middle">+ Sharda, Rapti; joins in Bihar</text>
+<line x1="780" y1="108" x2="820" y2="207" stroke="#1f4fd1" stroke-width="3"/>
+<text x="780" y="80" font-size="14" font-weight="700" fill="#14161c" text-anchor="middle">Gandak</text>
+<text x="780" y="99" font-size="12" fill="#5b6275" text-anchor="middle">joins in Bihar</text>
+<path d="M80 290 L520 290 L560 213" fill="none" stroke="#e2412b" stroke-width="5"/>
+<text x="80" y="282" font-size="14" font-weight="700" fill="#e2412b">Yamuna (Mathura, Agra, Etawah)</text>
+<circle cx="560" cy="210" r="8" fill="#e2412b"/><text x="548" y="198" text-anchor="end" font-size="13" font-weight="700" fill="#e2412b">Prayagraj (Sangam)</text>
+<line x1="220" y1="370" x2="240" y2="293" stroke="#e2412b" stroke-width="2.5"/>
+<text x="220" y="386" font-size="13" fill="#14161c" text-anchor="middle">Chambal</text>
+<line x1="330" y1="370" x2="350" y2="293" stroke="#e2412b" stroke-width="2.5"/>
+<text x="330" y="386" font-size="13" fill="#14161c" text-anchor="middle">Betwa</text>
+<line x1="430" y1="370" x2="450" y2="293" stroke="#e2412b" stroke-width="2.5"/>
+<text x="430" y="386" font-size="13" fill="#14161c" text-anchor="middle">Ken</text>
+<line x1="610" y1="370" x2="600" y2="213" stroke="#5b6275" stroke-width="2.5"/>
+<text x="610" y="386" font-size="13" fill="#14161c" text-anchor="middle">Tons</text>
+<line x1="690" y1="370" x2="680" y2="213" stroke="#5b6275" stroke-width="2.5"/>
+<text x="690" y="386" font-size="13" fill="#14161c" text-anchor="middle">Son (+ Rihand)</text>
+<line x1="780" y1="370" x2="770" y2="213" stroke="#5b6275" stroke-width="2.5"/>
+<text x="780" y="386" font-size="13" fill="#14161c" text-anchor="middle">Karmanasa</text>
+<text x="856" y="404" font-size="12" fill="#5b6275" text-anchor="end">Son and Karmanasa meet the Ganga in / at Bihar border</text>
+</svg>
