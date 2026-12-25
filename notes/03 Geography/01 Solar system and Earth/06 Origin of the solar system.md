@@ -1,10 +1,21 @@
 ---
 title: Origin of the Solar System and the Earth
+test: 2026-12-25_subject-geography-01-solar-system.json
 ---
 
 Theories on how the Sun and planets formed fall into two groups – one parent body (monistic) or two bodies (dualistic); today's view is a revised nebular theory.
 
 ![Theories of the origin of the solar system – timeline](../images/origin-theories-timeline.svg)
+
+## Pehle samjho (Hinglish)
+
+Solar system kaise bana – is par 250 saal mein bahut theories aayi. Do parivaar hain. **Monistic**: Sun aur planets ek hi ghoomte gas ke badal se bane (Kant, Laplace). **Dualistic**: koi doosra taara Sun ke paas se guzra ya takraya aur planets ka maal kheench laaya (Chamberlin–Moulton, Jeans–Jeffreys).
+
+Laplace ki nebular theory par sabse badi aapatti thi **angular momentum** – Sun ke paas 99.8% mass hai par ghoomne ki "taaqat" bahut kam. Dualistic theories isliye girin kyunki do taaron ka itna paas aana bahut hi durlabh hai.
+
+Aaj ka maanna: lagbhag **4.6 arab saal** pehle Milky Way ki ek spiral arm mein thanda gas-dhool ka badal (zyaadatar hydrogen-helium, thoda oxygen, silicon, iron) gravity se sikud kar ghoomti disc bana. Beech mein Sun, paas mein rocky planets, door gas giants.
+
+**Ek line mein:** Kant (gaseous) → Laplace (nebular) → Chamberlin–Moulton (planetesimal) → Jeans–Jeffreys (tidal) → Schmidt (dust) → Kuiper (protoplanet) → aaj revised nebular.
 
 ## Two families of theories
 
@@ -21,6 +32,7 @@ Theories on how the Sun and planets formed fall into two groups – one parent b
 | 1904 | **Chamberlin and Moulton** | **Planetesimal hypothesis** | A passing star pulled matter from the Sun; it cooled into small bodies (planetesimals) that joined |
 | 1919 / 1926 | **James Jeans** and **Harold Jeffreys** | **Tidal hypothesis** | A passing star raised a cigar-shaped tidal filament from the Sun |
 | 1930s | **H. N. Russell** | **Binary star hypothesis** | The Sun once had a companion star |
+| 1939 (book) | **Fred Hoyle** | Nova (supernova) hypothesis | A companion star exploded and its debris formed the planets |
 | 1942 | **Hannes Alfvén** | Electromagnetic theory | Magnetic forces shaped the planets |
 | 1943 | **Otto Schmidt** | **Interstellar dust hypothesis** | The Sun captured a cloud of gas and dust |
 | 1943–44 | **C. F. von Weizsäcker** | Revised nebular hypothesis | Eddies in a gas–dust disc formed the planets |
@@ -35,7 +47,7 @@ Theories on how the Sun and planets formed fall into two groups – one parent b
 
 ## The modern view
 
-- About **4.6 billion years** ago a cloud of gas and dust (**solar nebula**) collapsed under gravity into a spinning disc; the hot, dense centre became the **Sun** when nuclear fusion started.
+- About **4.6 billion years** ago a cold, diffuse cloud deep in a spiral arm of the Milky Way – mostly **hydrogen and helium** with traces of **oxygen, silicon and iron** – collapsed under gravity into a spinning disc (the **solar nebula**); the hot, dense centre became the **Sun** when it grew hot enough for nuclear fusion (book: about 1,000,000 °C; fusion actually needs about 10 million °C).
 - Near the Sun only **rock and metal** could condense → small, dense **terrestrial** planets.
 - Farther out, **ice and gas** also condensed → large **Jovian** planets.
 - Dust grains stuck together into planetesimals, which grew into planets (**accretion**).

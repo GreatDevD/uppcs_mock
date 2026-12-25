@@ -1,0 +1,948 @@
+{
+ "id": "2026-12-25_subject-geography-01-solar-system",
+ "title": "Geography 01 Solar system and Earth – Prelims special",
+ "kind": "subject",
+ "subject": "geography",
+ "date": "2026-12-25",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "36 UPPCS-pattern questions on the Universe and the Solar System (Majid Husain, Chapter 1, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the origin of the universe:",
+   "question_hi": "ब्रह्मांड की उत्पत्ति के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Big Bang theory was proposed by Georges Lemaître.",
+    "Edwin Hubble showed that galaxies are moving away from each other.",
+    "The name 'Big Bang' was coined by Fred Hoyle, a supporter of the theory."
+   ],
+   "statements_hi": [
+    "बिग बैंग सिद्धांत जॉर्ज लेमैत्रे ने प्रस्तुत किया।",
+    "एडविन हबल ने दिखाया कि आकाशगंगाएँ एक-दूसरे से दूर जा रही हैं।",
+    "'बिग बैंग' नाम इस सिद्धांत के समर्थक फ्रेड हॉयल ने दिया।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Lemaître proposed it (1927) and Hubble (1929) showed expansion. Hoyle coined the name but opposed the theory (he backed the Steady State theory).",
+   "explanation_hi": "लेमैत्रे ने इसे प्रस्तुत किया (1927) और हबल (1929) ने फैलाव दिखाया। हॉयल ने नाम दिया पर वे सिद्धांत के विरोधी थे (स्थिर अवस्था सिद्धांत के समर्थक)।"
+  },
+  {
+   "no": 2,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about galaxies:",
+   "question_hi": "आकाशगंगाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Milky Way is a barred spiral galaxy.",
+    "Elliptical galaxies are made mainly of young stars.",
+    "The Andromeda galaxy is moving towards the Milky Way."
+   ],
+   "statements_hi": [
+    "मंदाकिनी एक दंड-सर्पिल आकाशगंगा है।",
+    "दीर्घवृत्ताकार आकाशगंगाएँ मुख्यतः युवा तारों से बनी हैं।",
+    "एंड्रोमेडा आकाशगंगा मंदाकिनी की ओर बढ़ रही है।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Elliptical galaxies contain mostly old stars with little new star formation; young bright stars form in the gas-rich arms of spiral galaxies.",
+   "explanation_hi": "दीर्घवृत्ताकार आकाशगंगाओं में अधिकतर पुराने तारे होते हैं और नए तारे कम बनते हैं; युवा चमकीले तारे सर्पिल आकाशगंगाओं की गैस-समृद्ध भुजाओं में बनते हैं।"
+  },
+  {
+   "no": 3,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about white dwarfs:",
+   "question_hi": "श्वेत वामनों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "A white dwarf is about the size of Earth but has nearly the mass of the Sun.",
+    "Smaller white dwarfs are less massive than larger ones.",
+    "Black dwarfs, the cold final stage of white dwarfs, have already been observed."
+   ],
+   "statements_hi": [
+    "श्वेत वामन लगभग पृथ्वी जितना बड़ा होता है पर उसका द्रव्यमान लगभग सूर्य जितना होता है।",
+    "छोटे श्वेत वामन बड़े श्वेत वामनों से कम भारी होते हैं।",
+    "श्वेत वामनों की ठंडी अंतिम अवस्था, कृष्ण वामन, देखे जा चुके हैं।"
+   ],
+   "options": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Smaller white dwarfs are actually the more massive ones (greater gravity squeezes them more). No black dwarf has been seen – the universe is too young.",
+   "explanation_hi": "वास्तव में छोटे श्वेत वामन अधिक भारी होते हैं (अधिक गुरुत्व उन्हें अधिक दबाता है)। कोई कृष्ण वामन नहीं देखा गया – ब्रह्मांड अभी बहुत युवा है।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the Sun:",
+   "question_hi": "सूर्य के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The corona can be seen only during a total solar eclipse.",
+    "Sunspots look dark because they are hotter than the area around them.",
+    "The number of sunspots rises and falls in an 11-year cycle."
+   ],
+   "statements_hi": [
+    "कोरोना केवल पूर्ण सूर्य ग्रहण के समय दिखता है।",
+    "सौर कलंक काले दिखते हैं क्योंकि वे आसपास के क्षेत्र से अधिक गर्म होते हैं।",
+    "सौर कलंकों की संख्या 11 वर्ष के चक्र में घटती-बढ़ती है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "Sunspots are about 1,500 °C cooler than the surrounding photosphere, which is why they look dark.",
+   "explanation_hi": "सौर कलंक आसपास के प्रकाशमंडल से लगभग 1,500 °C ठंडे होते हैं, इसलिए काले दिखते हैं।"
+  },
+  {
+   "no": 5,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about Venus:",
+   "question_hi": "शुक्र के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It rotates from east to west.",
+    "Its day is longer than its year.",
+    "It has one natural satellite."
+   ],
+   "statements_hi": [
+    "यह पूर्व से पश्चिम घूमता है।",
+    "इसका दिन इसके वर्ष से लंबा है।",
+    "इसका एक प्राकृतिक उपग्रह है।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Venus rotates retrograde; one rotation takes 243 Earth days while one revolution takes 224.7 days. Venus and Mercury have no moons.",
+   "explanation_hi": "शुक्र वक्री घूमता है; एक घूर्णन में 243 पृथ्वी दिवस और एक परिक्रमण में 224.7 दिन लगते हैं। शुक्र और बुध के कोई उपग्रह नहीं हैं।"
+  },
+  {
+   "no": 6,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about Pluto:",
+   "question_hi": "प्लूटो के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was reclassified as a dwarf planet by the IAU at Prague in 2006.",
+    "It was reclassified because it has not cleared its orbit of other bodies.",
+    "It lies in the Oort Cloud, beyond the Kuiper Belt."
+   ],
+   "statements_hi": [
+    "इसे 2006 में प्राग में IAU ने बौना ग्रह घोषित किया।",
+    "इसे इसलिए पुनर्वर्गीकृत किया गया क्योंकि इसने अपनी कक्षा को अन्य पिंडों से साफ़ नहीं किया।",
+    "यह काइपर बेल्ट से आगे ऊर्ट बादल में स्थित है।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The IAU General Assembly at Prague (24 August 2006) made Pluto a dwarf planet because it fails the 'cleared its orbit' test. Pluto is a member of the Kuiper Belt, not the Oort Cloud.",
+   "explanation_hi": "प्राग में IAU महासभा (24 अगस्त 2006) ने प्लूटो को बौना ग्रह बनाया क्योंकि यह 'कक्षा साफ़ करने' की कसौटी पर विफल है। प्लूटो काइपर बेल्ट का सदस्य है, ऊर्ट बादल का नहीं।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about comets:",
+   "question_hi": "धूमकेतुओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "A comet's tail always points away from the Sun.",
+    "Comets come from outside the solar system.",
+    "Halley's Comet returns about every 76 years."
+   ],
+   "statements_hi": [
+    "धूमकेतु की पूँछ सदा सूर्य से दूर की ओर रहती है।",
+    "धूमकेतु सौरमंडल के बाहर से आते हैं।",
+    "हैली धूमकेतु लगभग हर 76 वर्ष में लौटता है।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Comets come from the Kuiper Belt and the Oort Cloud, both within the solar system. Halley was last seen in 1986 and is due about 2061.",
+   "explanation_hi": "धूमकेतु काइपर बेल्ट और ऊर्ट बादल से आते हैं, जो दोनों सौरमंडल के भीतर हैं। हैली पिछली बार 1986 में दिखा और लगभग 2061 में फिर आएगा।"
+  },
+  {
+   "no": 8,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the Earth's revolution:",
+   "question_hi": "पृथ्वी के परिक्रमण के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Earth is nearest to the Sun (perihelion) around 3 January.",
+    "The Earth is farthest from the Sun (aphelion) around 4 July.",
+    "The seasons are caused mainly by the changing distance between the Earth and the Sun."
+   ],
+   "statements_hi": [
+    "पृथ्वी लगभग 3 जनवरी को सूर्य के सबसे निकट (उपसौर) होती है।",
+    "पृथ्वी लगभग 4 जुलाई को सूर्य से सबसे दूर (अपसौर) होती है।",
+    "ऋतुएँ मुख्यतः पृथ्वी और सूर्य के बीच की बदलती दूरी के कारण होती हैं।"
+   ],
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 2 only"
+   ],
+   "answer": "D",
+   "explanation": "Seasons come from the 23.5° tilt and axial parallelism; the Earth is actually nearest the Sun during northern winter.",
+   "explanation_hi": "ऋतुएँ 23.5° के झुकाव और अक्ष की समानांतरता से होती हैं; वास्तव में उत्तरी सर्दी में पृथ्वी सूर्य के सबसे निकट होती है।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about great circles:",
+   "question_hi": "वृहत् वृत्तों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Tropic of Cancer is a great circle.",
+    "Every pair of opposite meridians forms a great circle.",
+    "A great-circle route is the shortest distance between two points on the globe."
+   ],
+   "statements_hi": [
+    "कर्क रेखा एक वृहत् वृत्त है।",
+    "आमने-सामने के याम्योत्तरों की हर जोड़ी एक वृहत् वृत्त बनाती है।",
+    "वृहत् वृत्त मार्ग ग्लोब पर दो बिंदुओं के बीच सबसे छोटी दूरी है।"
+   ],
+   "options": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Among parallels only the equator is a great circle; the Tropics are small circles because their planes do not pass through Earth's centre.",
+   "explanation_hi": "अक्षांश रेखाओं में केवल विषुवत रेखा वृहत् वृत्त है; कर्क-मकर रेखाएँ लघु वृत्त हैं क्योंकि उनके तल पृथ्वी के केंद्र से नहीं गुज़रते।"
+  },
+  {
+   "no": 10,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following planets:",
+   "question_hi": "निम्नलिखित ग्रहों पर विचार कीजिए:",
+   "statements": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "statements_hi": [
+    "बुध",
+    "शुक्र",
+    "मंगल",
+    "वरुण"
+   ],
+   "prompt": "How many of the above have no natural satellite?",
+   "prompt_hi": "उपर्युक्त में से कितने ग्रहों का कोई प्राकृतिक उपग्रह नहीं है?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Only Mercury and Venus have no natural satellite; Mars has Phobos and Deimos and Neptune has Triton and others.",
+   "explanation_hi": "केवल बुध और शुक्र का कोई प्राकृतिक उपग्रह नहीं है; मंगल के फ़ोबोस और डीमोस और वरुण के ट्राइटन आदि हैं।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following bodies of the solar system:",
+   "question_hi": "सौरमंडल के निम्नलिखित पिंडों पर विचार कीजिए:",
+   "statements": [
+    "Venus",
+    "Uranus",
+    "Pluto",
+    "Jupiter"
+   ],
+   "statements_hi": [
+    "शुक्र",
+    "अरुण",
+    "प्लूटो",
+    "बृहस्पति"
+   ],
+   "prompt": "How many of the above show retrograde rotation?",
+   "prompt_hi": "उपर्युक्त में से कितने पिंड वक्री घूर्णन करते हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Venus, Uranus and Pluto rotate in the retrograde (east to west) direction; Jupiter rotates west to east, faster than any other planet.",
+   "explanation_hi": "शुक्र, अरुण और प्लूटो वक्री (पूर्व से पश्चिम) घूमते हैं; बृहस्पति पश्चिम से पूर्व, सभी ग्रहों से तेज़ घूमता है।"
+  },
+  {
+   "no": 12,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following states of India:",
+   "question_hi": "भारत के निम्नलिखित राज्यों पर विचार कीजिए:",
+   "statements": [
+    "Gujarat",
+    "Tripura",
+    "Mizoram",
+    "Chhattisgarh"
+   ],
+   "statements_hi": [
+    "गुजरात",
+    "त्रिपुरा",
+    "मिज़ोरम",
+    "छत्तीसगढ़"
+   ],
+   "prompt": "Through how many of the above does the Tropic of Cancer pass?",
+   "prompt_hi": "उपर्युक्त में से कितने राज्यों से कर्क रेखा गुज़रती है?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "The Tropic of Cancer crosses 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram – all four listed are on it.",
+   "explanation_hi": "कर्क रेखा 8 राज्यों से गुज़रती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम – दिए गए चारों इस पर हैं।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following planets:",
+   "question_hi": "निम्नलिखित ग्रहों पर विचार कीजिए:",
+   "statements": [
+    "Mars",
+    "Jupiter",
+    "Uranus",
+    "Neptune"
+   ],
+   "statements_hi": [
+    "मंगल",
+    "बृहस्पति",
+    "अरुण",
+    "वरुण"
+   ],
+   "prompt": "How many of the above are terrestrial (rocky) planets?",
+   "prompt_hi": "उपर्युक्त में से कितने पार्थिव (चट्टानी) ग्रह हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Only Mars is a terrestrial (rocky) planet; Jupiter, Uranus and Neptune are Jovian planets made mostly of hydrogen, helium and ices.",
+   "explanation_hi": "केवल मंगल पार्थिव (चट्टानी) ग्रह है; बृहस्पति, अरुण और वरुण मुख्यतः हाइड्रोजन, हीलियम और बर्फ़ों से बने जोवियन ग्रह हैं।"
+  },
+  {
+   "no": 14,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following continents:",
+   "question_hi": "निम्नलिखित महाद्वीपों पर विचार कीजिए:",
+   "statements": [
+    "Europe",
+    "North America",
+    "Asia",
+    "Africa"
+   ],
+   "statements_hi": [
+    "यूरोप",
+    "उत्तरी अमेरिका",
+    "एशिया",
+    "अफ़्रीका"
+   ],
+   "prompt": "How many of the above lie wholly in the Northern Hemisphere?",
+   "prompt_hi": "उपर्युक्त में से कितने महाद्वीप पूरी तरह उत्तरी गोलार्ध में हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Europe and North America lie wholly in the Northern Hemisphere. Asia (Indonesia) and Africa extend south of the equator.",
+   "explanation_hi": "यूरोप और उत्तरी अमेरिका पूरी तरह उत्तरी गोलार्ध में हैं। एशिया (इंडोनेशिया) और अफ़्रीका विषुवत रेखा के दक्षिण तक फैले हैं।"
+  },
+  {
+   "no": 15,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following satellite navigation systems:",
+   "question_hi": "निम्नलिखित उपग्रह नेविगेशन प्रणालियों पर विचार कीजिए:",
+   "statements": [
+    "GPS",
+    "Galileo",
+    "NavIC",
+    "QZSS"
+   ],
+   "statements_hi": [
+    "GPS",
+    "Galileo",
+    "NavIC",
+    "QZSS"
+   ],
+   "prompt": "How many of the above provide global coverage?",
+   "prompt_hi": "उपर्युक्त में से कितनी प्रणालियाँ वैश्विक कवरेज देती हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "GPS (USA) and Galileo (EU) are global; NavIC (India) and QZSS (Japan) are regional systems.",
+   "explanation_hi": "GPS (अमेरिका) और Galileo (यूरोपीय संघ) वैश्विक हैं; NavIC (भारत) और QZSS (जापान) क्षेत्रीय प्रणालियाँ हैं।"
+  },
+  {
+   "no": 16,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "The Earth has a cycle of seasons.",
+   "assertion_hi": "पृथ्वी पर ऋतुओं का चक्र होता है।",
+   "reason": "The Earth's axis is tilted and keeps the same direction throughout its revolution.",
+   "reason_hi": "पृथ्वी का अक्ष झुका है और पूरे परिक्रमण में एक ही दिशा में रहता है।",
+   "answer": "A",
+   "explanation": "The 23.5° tilt plus axial parallelism changes the angle of the Sun's rays and day length through the year – the cause of the seasons.",
+   "explanation_hi": "23.5° का झुकाव और अक्ष की समानांतरता वर्ष भर सूर्य की किरणों का कोण और दिन की लंबाई बदलते हैं – यही ऋतुओं का कारण है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Solar and lunar eclipses do not occur every month.",
+   "assertion_hi": "सूर्य और चंद्र ग्रहण हर महीने नहीं होते।",
+   "reason": "The Moon's orbit is inclined at about 5° to the plane of the Earth's orbit.",
+   "reason_hi": "चंद्रमा की कक्षा पृथ्वी की कक्षा के तल से लगभग 5° झुकी है।",
+   "answer": "A",
+   "explanation": "Because of the 5° tilt, the Sun, Earth and Moon line up only when a new or full moon falls near the nodes.",
+   "explanation_hi": "5° के झुकाव के कारण सूर्य, पृथ्वी और चंद्रमा तभी सीध में आते हैं जब अमावस्या या पूर्णिमा पातों के पास पड़े।"
+  },
+  {
+   "no": 18,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Venus is the hottest planet of the solar system.",
+   "assertion_hi": "शुक्र सौरमंडल का सबसे गर्म ग्रह है।",
+   "reason": "Venus is the planet nearest to the Sun.",
+   "reason_hi": "शुक्र सूर्य के सबसे निकट का ग्रह है।",
+   "answer": "C",
+   "explanation": "Venus is hottest (about 464 °C) because of its thick carbon dioxide atmosphere (greenhouse effect); Mercury, not Venus, is nearest the Sun.",
+   "explanation_hi": "शुक्र अपने घने कार्बन डाइऑक्साइड वायुमंडल (ग्रीनहाउस प्रभाव) के कारण सबसे गर्म (लगभग 464 °C) है; सूर्य के सबसे निकट बुध है, शुक्र नहीं।"
+  },
+  {
+   "no": 19,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "We always see the same face of the Moon from the Earth.",
+   "assertion_hi": "पृथ्वी से हमें चंद्रमा का सदा एक ही चेहरा दिखता है।",
+   "reason": "The Moon has no atmosphere.",
+   "reason_hi": "चंद्रमा पर वायुमंडल नहीं है।",
+   "answer": "B",
+   "explanation": "Both are true, but the same face is seen because the Moon's rotation period equals its revolution period (synchronous rotation), not because it lacks air.",
+   "explanation_hi": "दोनों सत्य हैं, पर एक ही चेहरा इसलिए दिखता है क्योंकि चंद्रमा का घूर्णन काल उसके परिक्रमण काल के बराबर है (तुल्यकालिक घूर्णन), वायु न होने के कारण नहीं।"
+  },
+  {
+   "no": 20,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "The inner planets are small, rocky and dense.",
+   "assertion_hi": "भीतरी ग्रह छोटे, चट्टानी और सघन हैं।",
+   "reason": "Near the young, hot Sun only rock and metal could condense from the solar nebula.",
+   "reason_hi": "युवा, गर्म सूर्य के पास सौर नीहारिका से केवल चट्टान और धातु ही संघनित हो सके।",
+   "answer": "A",
+   "explanation": "High temperatures near the Sun kept ices and gases from condensing, so the inner planets formed from rock and metal; farther out, ice and gas also condensed into giant planets.",
+   "explanation_hi": "सूर्य के पास उच्च तापमान ने बर्फ़ और गैसों को संघनित नहीं होने दिया, इसलिए भीतरी ग्रह चट्टान और धातु से बने; दूर बर्फ़ और गैस भी संघनित होकर विशाल ग्रह बने।"
+  },
+  {
+   "no": 21,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Jupiter is the planet with the largest number of known moons.",
+   "assertion_hi": "ज्ञात उपग्रहों की सबसे अधिक संख्या वाला ग्रह बृहस्पति है।",
+   "reason": "Jupiter is the largest planet of the solar system.",
+   "reason_hi": "बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।",
+   "answer": "D",
+   "explanation": "Jupiter is the largest planet, but Saturn now has the most known moons (close to 300 as of 2026; Jupiter has more than 100).",
+   "explanation_hi": "बृहस्पति सबसे बड़ा ग्रह है, पर अब सबसे अधिक ज्ञात उपग्रह शनि के हैं (2026 तक लगभग 300 के क़रीब; बृहस्पति के 100 से अधिक)।"
+  },
+  {
+   "no": 22,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "A meteorite is popularly called a 'shooting star'.",
+   "assertion_hi": "उल्कापिंड को लोकप्रिय रूप से 'टूटता तारा' कहा जाता है।",
+   "reason": "Meteors glow and burn up because of friction with the air.",
+   "reason_hi": "उल्काएँ हवा से घर्षण के कारण चमकती और जल जाती हैं।",
+   "answer": "D",
+   "explanation": "The 'shooting star' is a meteor burning in the atmosphere; a meteorite is a piece that survives and reaches the ground. So A is false and R is true.",
+   "explanation_hi": "'टूटता तारा' वायुमंडल में जलती उल्का है; उल्कापिंड वह टुकड़ा है जो बचकर ज़मीन तक पहुँचता है। अतः A असत्य और R सत्य है।"
+  },
+  {
+   "no": 23,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Theory",
+   "listIHeading_hi": "सिद्धांत",
+   "listIIHeading": "Proponent",
+   "listIIHeading_hi": "प्रतिपादक",
+   "listI": [
+    "Gaseous hypothesis",
+    "Nebular hypothesis",
+    "Planetesimal hypothesis",
+    "Tidal hypothesis"
+   ],
+   "listI_hi": [
+    "वायव्य परिकल्पना",
+    "नीहारिका परिकल्पना",
+    "ग्रहाणु परिकल्पना",
+    "ज्वारीय परिकल्पना"
+   ],
+   "listII": [
+    "Chamberlin and Moulton",
+    "Kant",
+    "Jeans and Jeffreys",
+    "Laplace"
+   ],
+   "listII_hi": [
+    "चैम्बरलिन और मोल्टन",
+    "कांट",
+    "जीन्स और जेफ़्रीज़",
+    "लाप्लास"
+   ],
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "answer": "C",
+   "explanation": "Kant (1755) – gaseous; Laplace (1796) – nebular; Chamberlin and Moulton (1904) – planetesimal; Jeans (1919) and Jeffreys (1926) – tidal.",
+   "explanation_hi": "कांट (1755) – वायव्य; लाप्लास (1796) – नीहारिका; चैम्बरलिन और मोल्टन (1904) – ग्रहाणु; जीन्स (1919) और जेफ़्रीज़ (1926) – ज्वारीय।"
+  },
+  {
+   "no": 24,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Planet",
+   "listIHeading_hi": "ग्रह",
+   "listIIHeading": "Feature",
+   "listIIHeading_hi": "विशेषता",
+   "listI": [
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Uranus"
+   ],
+   "listI_hi": [
+    "मंगल",
+    "बृहस्पति",
+    "शनि",
+    "अरुण"
+   ],
+   "listII": [
+    "Lowest density",
+    "Olympus Mons",
+    "Rolls on its side",
+    "Great Red Spot"
+   ],
+   "listII_hi": [
+    "सबसे कम घनत्व",
+    "ओलंपस मॉन्स",
+    "करवट लेकर लुढ़कता है",
+    "ग्रेट रेड स्पॉट"
+   ],
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "D",
+   "explanation": "Mars – Olympus Mons; Jupiter – Great Red Spot; Saturn – lowest density; Uranus – axis nearly in its orbital plane, so it rolls on its side.",
+   "explanation_hi": "मंगल – ओलंपस मॉन्स; बृहस्पति – ग्रेट रेड स्पॉट; शनि – सबसे कम घनत्व; अरुण – अक्ष लगभग कक्षा तल में, इसलिए करवट लेकर लुढ़कता है।"
+  },
+  {
+   "no": 25,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Navigation system",
+   "listIHeading_hi": "नेविगेशन प्रणाली",
+   "listIIHeading": "Country / bloc",
+   "listIIHeading_hi": "देश / समूह",
+   "listI": [
+    "GLONASS",
+    "Galileo",
+    "BeiDou",
+    "NavIC"
+   ],
+   "listI_hi": [
+    "GLONASS",
+    "Galileo",
+    "BeiDou",
+    "NavIC"
+   ],
+   "listII": [
+    "China",
+    "India",
+    "Russia",
+    "European Union"
+   ],
+   "listII_hi": [
+    "चीन",
+    "भारत",
+    "रूस",
+    "यूरोपीय संघ"
+   ],
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "B",
+   "explanation": "GLONASS – Russia; Galileo – European Union; BeiDou – China; NavIC (IRNSS) – India.",
+   "explanation_hi": "GLONASS – रूस; Galileo – यूरोपीय संघ; BeiDou – चीन; NavIC (IRNSS) – भारत।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Date",
+   "listIHeading_hi": "तिथि",
+   "listIIHeading": "Event",
+   "listIIHeading_hi": "घटना",
+   "listI": [
+    "21 June",
+    "22 December",
+    "3 January",
+    "4 July"
+   ],
+   "listI_hi": [
+    "21 जून",
+    "22 दिसंबर",
+    "3 जनवरी",
+    "4 जुलाई"
+   ],
+   "listII": [
+    "Aphelion",
+    "Sun overhead at the Tropic of Capricorn",
+    "Perihelion",
+    "Sun overhead at the Tropic of Cancer"
+   ],
+   "listII_hi": [
+    "अपसौर",
+    "सूर्य मकर रेखा पर लंबवत",
+    "उपसौर",
+    "सूर्य कर्क रेखा पर लंबवत"
+   ],
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-1, D-3",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "answer": "A",
+   "explanation": "21 June – summer solstice, Sun over the Tropic of Cancer; 22 December – Tropic of Capricorn; perihelion about 3 January; aphelion about 4 July.",
+   "explanation_hi": "21 जून – ग्रीष्म अयनांत, सूर्य कर्क रेखा पर; 22 दिसंबर – मकर रेखा; उपसौर लगभग 3 जनवरी; अपसौर लगभग 4 जुलाई।"
+  },
+  {
+   "no": 27,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Term",
+   "listIHeading_hi": "शब्द",
+   "listIIHeading": "Value",
+   "listIIHeading_hi": "मान",
+   "listI": [
+    "Astronomical Unit",
+    "Light year",
+    "Parsec",
+    "Chandrasekhar limit"
+   ],
+   "listI_hi": [
+    "खगोलीय इकाई",
+    "प्रकाश वर्ष",
+    "पारसेक",
+    "चंद्रशेखर सीमा"
+   ],
+   "listII": [
+    "About 3.26 light years",
+    "About 1.4 solar masses",
+    "About 149.6 million km",
+    "About 9.46 trillion km"
+   ],
+   "listII_hi": [
+    "लगभग 3.26 प्रकाश वर्ष",
+    "लगभग 1.4 सौर द्रव्यमान",
+    "लगभग 149.6 मिलियन किमी",
+    "लगभग 9.46 ट्रिलियन किमी"
+   ],
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "answer": "C",
+   "explanation": "AU = mean Sun–Earth distance (149.6 million km); light year about 9.46 trillion km; parsec about 3.26 light years; Chandrasekhar limit about 1.4 solar masses.",
+   "explanation_hi": "AU = सूर्य–पृथ्वी की औसत दूरी (149.6 मिलियन किमी); प्रकाश वर्ष लगभग 9.46 ट्रिलियन किमी; पारसेक लगभग 3.26 प्रकाश वर्ष; चंद्रशेखर सीमा लगभग 1.4 सौर द्रव्यमान।"
+  },
+  {
+   "no": 28,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Feature",
+   "listIHeading_hi": "विशेषता",
+   "listIIHeading": "Location",
+   "listIIHeading_hi": "स्थान",
+   "listI": [
+    "Asteroid belt",
+    "Kuiper Belt",
+    "Lonar crater",
+    "Barringer crater"
+   ],
+   "listI_hi": [
+    "क्षुद्रग्रह पट्टी",
+    "काइपर बेल्ट",
+    "लोनार क्रेटर",
+    "बैरिंजर क्रेटर"
+   ],
+   "listII": [
+    "Beyond Neptune",
+    "Between Mars and Jupiter",
+    "Arizona, USA",
+    "Maharashtra, India"
+   ],
+   "listII_hi": [
+    "वरुण से आगे",
+    "मंगल और बृहस्पति के बीच",
+    "एरिज़ोना, अमेरिका",
+    "महाराष्ट्र, भारत"
+   ],
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": "D",
+   "explanation": "Asteroid belt – between Mars and Jupiter; Kuiper Belt – beyond Neptune; Lonar – Buldhana, Maharashtra; Barringer (Meteor) Crater – Arizona, USA.",
+   "explanation_hi": "क्षुद्रग्रह पट्टी – मंगल और बृहस्पति के बीच; काइपर बेल्ट – वरुण से आगे; लोनार – बुलढाणा, महाराष्ट्र; बैरिंजर (मीटियोर) क्रेटर – एरिज़ोना, अमेरिका।"
+  },
+  {
+   "no": 29,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following theories of the origin of the solar system in chronological order:",
+   "question_hi": "सौरमंडल की उत्पत्ति के निम्नलिखित सिद्धांतों को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Nebular hypothesis of Laplace",
+    "Gaseous hypothesis of Kant",
+    "Protoplanet hypothesis of Kuiper",
+    "Planetesimal hypothesis of Chamberlin and Moulton"
+   ],
+   "items_hi": [
+    "लाप्लास की नीहारिका परिकल्पना",
+    "कांट की वायव्य परिकल्पना",
+    "काइपर की आदि-ग्रह परिकल्पना",
+    "चैम्बरलिन और मोल्टन की ग्रहाणु परिकल्पना"
+   ],
+   "options": [
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "1, 2, 3, 4"
+   ],
+   "answer": "B",
+   "explanation": "Kant (1755) → Laplace (1796) → Chamberlin–Moulton (1904) → Kuiper (1951).",
+   "explanation_hi": "कांट (1755) → लाप्लास (1796) → चैम्बरलिन–मोल्टन (1904) → काइपर (1951)।"
+  },
+  {
+   "no": 30,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following stages in the life of a Sun-like star in the correct order:",
+   "question_hi": "सूर्य जैसे तारे के जीवन की निम्नलिखित अवस्थाओं को सही क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "White dwarf",
+    "Red giant",
+    "Nebula",
+    "Main-sequence star"
+   ],
+   "items_hi": [
+    "श्वेत वामन",
+    "लाल दानव",
+    "नीहारिका",
+    "मुख्य अनुक्रम तारा"
+   ],
+   "options": [
+    "4, 3, 2, 1",
+    "3, 2, 4, 1",
+    "3, 4, 2, 1",
+    "3, 4, 1, 2"
+   ],
+   "answer": "C",
+   "explanation": "Nebula → main-sequence star → red giant → (planetary nebula) → white dwarf.",
+   "explanation_hi": "नीहारिका → मुख्य अनुक्रम तारा → लाल दानव → (ग्रहीय नीहारिका) → श्वेत वामन।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following planets in order of increasing distance from the Sun:",
+   "question_hi": "निम्नलिखित ग्रहों को सूर्य से बढ़ती दूरी के क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Saturn",
+    "Mars",
+    "Uranus",
+    "Jupiter"
+   ],
+   "items_hi": [
+    "शनि",
+    "मंगल",
+    "अरुण",
+    "बृहस्पति"
+   ],
+   "options": [
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "answer": "D",
+   "explanation": "Mars (228 million km) → Jupiter (778) → Saturn (about 1,430) → Uranus (about 2,870).",
+   "explanation_hi": "मंगल (228 मिलियन किमी) → बृहस्पति (778) → शनि (लगभग 1,430) → अरुण (लगभग 2,870)।"
+  },
+  {
+   "no": 32,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following events in chronological order:",
+   "question_hi": "निम्नलिखित घटनाओं को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Discovery of Neptune",
+    "Reclassification of Pluto as a dwarf planet",
+    "Discovery of the four large moons of Jupiter by Galileo",
+    "Discovery of Uranus by William Herschel"
+   ],
+   "items_hi": [
+    "वरुण की खोज",
+    "प्लूटो का बौने ग्रह के रूप में पुनर्वर्गीकरण",
+    "गैलीलियो द्वारा बृहस्पति के चार बड़े उपग्रहों की खोज",
+    "विलियम हर्शेल द्वारा अरुण की खोज"
+   ],
+   "options": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "answer": "A",
+   "explanation": "Galilean moons (1610) → Uranus (1781) → Neptune (1846) → Pluto made a dwarf planet (2006).",
+   "explanation_hi": "गैलीलियन उपग्रह (1610) → अरुण (1781) → वरुण (1846) → प्लूटो बौना ग्रह (2006)।"
+  },
+  {
+   "no": 33,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which is the largest natural satellite in the solar system?",
+   "question_hi": "सौरमंडल का सबसे बड़ा प्राकृतिक उपग्रह कौन-सा है?",
+   "options": [
+    "Titan",
+    "Ganymede",
+    "Triton",
+    "Callisto"
+   ],
+   "answer": "B",
+   "explanation": "Ganymede (Jupiter) is the largest moon; Titan (Saturn) is second.",
+   "explanation_hi": "गैनिमीड (बृहस्पति) सबसे बड़ा उपग्रह है; टाइटन (शनि) दूसरे स्थान पर है।"
+  },
+  {
+   "no": 34,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "A GPS receiver needs signals from at least how many satellites to fix latitude, longitude, height and time?",
+   "question_hi": "अक्षांश, देशांतर, ऊँचाई और समय तय करने के लिए जीपीएस रिसीवर को कम से कम कितने उपग्रहों के संकेत चाहिए?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": "C",
+   "explanation": "Four satellites are needed – the fourth corrects the receiver's clock. Older books say three.",
+   "explanation_hi": "चार उपग्रह चाहिए – चौथा रिसीवर की घड़ी सुधारता है। पुरानी किताबें तीन बताती हैं।"
+  },
+  {
+   "no": 35,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The standard meridian of India (82°30′ E) passes near which city of Uttar Pradesh?",
+   "question_hi": "भारत की मानक याम्योत्तर (82°30′ पूर्व) उत्तर प्रदेश के किस नगर के पास से गुज़रती है?",
+   "options": [
+    "Prayagraj",
+    "Varanasi",
+    "Lucknow",
+    "Mirzapur"
+   ],
+   "answer": "D",
+   "explanation": "82°30′ E passes near Mirzapur; IST = GMT + 5 h 30 min. It also passes through MP, Chhattisgarh, Odisha and Andhra Pradesh.",
+   "explanation_hi": "82°30′ पूर्व मिर्ज़ापुर के पास से गुज़रती है; IST = GMT + 5 घंटे 30 मिनट। यह मध्य प्रदेश, छत्तीसगढ़, ओडिशा और आंध्र प्रदेश से भी गुज़रती है।"
+  },
+  {
+   "no": 36,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the International Date Line:",
+   "question_hi": "अंतरराष्ट्रीय तिथि रेखा के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It follows the 180° meridian exactly, without any bends.",
+    "A traveller crossing it westward moves the date forward by one day.",
+    "Places just west of it are about 12 hours ahead of GMT."
+   ],
+   "statements_hi": [
+    "यह बिना किसी मोड़ के ठीक 180° याम्योत्तर के साथ चलती है।",
+    "पश्चिम की ओर इसे पार करने वाला यात्री तिथि एक दिन आगे करता है।",
+    "इसके ठीक पश्चिम के स्थान GMT से लगभग 12 घंटे आगे होते हैं।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The IDL zig-zags to avoid land and island groups. Crossing westward (America → Asia) the date goes forward; places just west of 180° are 12 hours ahead of GMT.",
+   "explanation_hi": "तिथि रेखा स्थल और द्वीप समूहों से बचने के लिए टेढ़ी-मेढ़ी है। पश्चिम की ओर (अमेरिका → एशिया) पार करने पर तिथि आगे जाती है; 180° के ठीक पश्चिम के स्थान GMT से 12 घंटे आगे हैं।"
+  }
+ ]
+}

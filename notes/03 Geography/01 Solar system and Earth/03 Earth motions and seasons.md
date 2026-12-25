@@ -1,58 +1,81 @@
 ---
 title: Earth – Shape, Motions and Seasons
+test: 2026-12-25_subject-geography-01-solar-system.json
 ---
 
-Earth rotates on a tilted axis and revolves round the Sun; the tilt, not the distance, causes the seasons.
+Earth is a geoid that rotates on a tilted axis and revolves round the Sun; the 23.5° tilt and the fixed direction of the axis, not the distance from the Sun, cause the seasons.
 
 ![Revolution of the Earth and the seasons](../images/earth-revolution-seasons.svg)
 
-## Shape and size
+## Pehle samjho (Hinglish)
 
-- Shape: **geoid** / **oblate spheroid** – flattened at the poles, bulging at the equator.
-- Equatorial diameter about **12,756 km**; polar diameter about **12,714 km**.
-- Earth is the **fifth largest** planet and the **densest**.
+Earth gol hai par poori gend jaisi nahi – ghoomne ki wajah se equator par thodi **phooli** aur poles par **chapti**. Isliye ise **geoid** (oblate spheroid) kehte hain.
 
-## Rotation
+Earth do tarah se ghoomti hai. Apni dhuri par **rotation** (lagbhag 24 ghante) se din-raat bante hain. Sun ke chaaron taraf **revolution** (365¼ din) se saal banta hai.
 
-- Earth spins on its axis from **west to east** (anticlockwise seen from above the North Pole).
-- One rotation relative to the stars (**sidereal day**) = **23 h 56 min 4 s**; relative to the Sun (**solar day**) = **24 h**.
-- Speed at the equator about **1,670 km/h**; zero at the poles.
-- Effects: **day and night**, the **circle of illumination**, apparent east-to-west motion of the Sun, and the **Coriolis force** (winds and currents deflect to the **right** in the Northern Hemisphere, **left** in the Southern).
+Asli khel **jhukav** ka hai. Dhuri **23.5°** jhuki hai aur hamesha **Dhruv taare (Polaris)** ki taraf rehti hai. June mein Uttari golardh Sun ki taraf jhuka hota hai – wahan garmi, lambe din. December mein ulta – Uttar mein sardi, Dakshin mein garmi.
 
-## Revolution
+Mazedaar baat: Earth Sun ke sabse paas **January** mein hoti hai (perihelion) aur sabse door **July** mein (aphelion). Matlab seasons doori se nahi, jhukav se bante hain.
 
-- One revolution takes about **365 days 6 hours**; the extra quarter-day gives a **leap year** every four years.
-- Leap-year rule: a century year is a leap year only if divisible by **400** (2000 was, 1900 was not).
-- Orbit is **elliptical**; average orbital speed about **30 km/s**.
-- **Perihelion** (nearest, about 147 million km): around **3 January**.
-- **Aphelion** (farthest, about 152 million km): around **4 July**.
+**Ek line mein:** Jhuki hui dhuri + ek hi disha mein tiki dhuri + revolution = ritu parivartan.
 
-## Tilt of the axis
+## 1. Shape and size
 
-- Axis is tilted **23.5°** from the perpendicular, i.e. it makes **66.5°** with the orbital plane.
-- The axis always points the same way (towards the Pole Star) – this "**parallelism of the axis**" plus revolution causes seasons and unequal day length.
-- Five factors behind the seasons: **revolution**, **rotation**, **tilt**, **parallelism of the axis** and **sphericity** (Earth's round shape spreads the Sun's parallel rays unevenly).
+| No. | Point |
+|---|---|
+| 1 | Shape: **geoid** / **oblate spheroid** – rotation makes it bulge slightly at the equator and flatten at the poles |
+| 2 | Equatorial diameter about **12,756 km**; polar diameter about **12,714 km** |
+| 3 | Earth is the **fifth largest** planet and the **densest** |
 
-## Solstices and equinoxes
+## 2. Rotation
 
-| Date | Event | Sun overhead at | Effect in Northern Hemisphere |
+| No. | Point |
+|---|---|
+| 1 | Spins **west to east** (anticlockwise seen from above the North Pole) |
+| 2 | One rotation relative to the stars (**sidereal day**) = **23 h 56 min 4 s**; relative to the Sun (**solar day**) = **24 h** |
+| 3 | Speed at the equator about **1,670 km/h** (book: 1,675 km/h); zero at the poles |
+| 4 | Effects: **day and night**, the **circle of illumination**, apparent east-to-west motion of the Sun, and the **Coriolis force** (deflection to the **right** in the Northern Hemisphere, **left** in the Southern) |
+
+## 3. Revolution
+
+| No. | Point |
+|---|---|
+| 1 | One revolution takes about **365 days 6 hours** (365.25 days) at about **107,000 km/h** (about **30 km/s**) |
+| 2 | Extra quarter-day → a **leap year** every four years; a century year is a leap year only if divisible by **400** (2000 was, 1900 was not) |
+| 3 | Orbit is **elliptical** |
+| 4 | **Perihelion** (nearest, about 147 million km): around **3 January** |
+| 5 | **Aphelion** (farthest, about 152 million km): around **4 July** |
+
+## 4. Five reasons for the seasons
+
+| No. | Factor | Description |
+|---|---|---|
+| 1 | **Revolution** | Orbit round the Sun in 365.25 days |
+| 2 | **Rotation** | Turning on the axis in about 24 hours |
+| 3 | **Tilt** | Axis tilted **23.5°** from the perpendicular to the plane of the orbit (ecliptic), i.e. **66.5°** to the plane itself |
+| 4 | **Axial parallelism** | Axis keeps the same direction all year, pointing to **Polaris** |
+| 5 | **Sphericity** | Round shape (oblate spheroid) spreads the Sun's parallel rays unevenly |
+
+## 5. Annual march of the seasons
+
+| Date | Northern Hemisphere name | Sun overhead at | Effect in the north |
 |---|---|---|---|
-| **21 March** | Spring (vernal) equinox | Equator | Day = night everywhere |
-| **21 June** | Summer solstice | **Tropic of Cancer** | Longest day; 24-hour day beyond Arctic Circle |
-| **23 September** | Autumnal equinox | Equator | Day = night everywhere |
-| **22 December** | Winter solstice | **Tropic of Capricorn** | Shortest day; Southern Hemisphere has summer |
+| **21 March** (20–21) | Vernal (spring) equinox | **Equator** (0°) | Day = night everywhere |
+| **21 June** (20–21) | Summer solstice | **Tropic of Cancer** (23.5° N) | Longest day; 24-hour day beyond the Arctic Circle; mid-summer |
+| **23 September** (22–23) | Autumnal equinox | **Equator** (0°) | Day = night everywhere |
+| **22 December** (21–22) | Winter solstice | **Tropic of Capricorn** (23.5° S) | Shortest day; mid-summer in the Southern Hemisphere |
 
-- The overhead Sun moves between the two tropics – this is the "**apparent movement of the Sun**".
-- On **21 June** the North Pole has continuous daylight; the South Pole has continuous night.
-
-> [!WARNING]
-> Earth is **closest** to the Sun in **January** (Northern winter) and farthest in **July** (Northern summer). Seasons come from the **tilt**, not from distance.
+- The point where the Sun is overhead (**subsolar point**) moves between the two tropics – the "**apparent movement of the Sun**".
+- On **21 June** the North Pole has continuous daylight and the South Pole continuous night; on **22 December** the reverse.
 
 > [!WARNING]
-> **Sidereal day** (23 h 56 min) is shorter than the **solar day** (24 h). Don't swap them.
+> Earth is **closest** to the Sun in **January** (northern winter) and farthest in **July** (northern summer). Seasons come from the **tilt**, not from distance.
+
+> [!WARNING]
+> **Sidereal day** (23 h 56 min) is shorter than the **solar day** (24 h). The axis is tilted 23.5° from the **perpendicular** but makes **66.5°** with the orbital plane.
 
 > [!TIP]
-> "**PJ-AJ**": **P**erihelion in **J**anuary, **A**phelion in **J**uly – P comes first, so does January.
+> "**PJ-AJ**": **P**erihelion in **J**anuary, **A**phelion in **J**uly. Five season factors: "**R-R-T-A-S**" – Revolution, Rotation, Tilt, Axial parallelism, Sphericity.
 
 > [!IMPORTANT]
-> Assertion–reason on "seasons are caused by the tilt of the axis" and statement questions on solstice/equinox dates and perihelion/aphelion are likely.
+> Assertion–reason on "seasons are caused by the tilt of the axis" and statements on solstice/equinox dates and perihelion/aphelion are likely. Practise with Geography 1 – Prelims special.

@@ -1,66 +1,103 @@
 ---
-title: Universe, Stars and Galaxies
+title: The Universe, Galaxies and Stars
+test: 2026-12-25_subject-geography-01-solar-system.json
 ---
 
-The universe began with the Big Bang about 13.8 billion years ago and is still expanding; stars live in galaxies such as our Milky Way.
+The universe began with the Big Bang and is still expanding; it is organised into galaxies of stars, gas and dust, and stars are born in nebulae and end as white dwarfs, neutron stars or black holes.
 
-## Origin of the universe
+## Pehle samjho (Hinglish)
 
-- **Big Bang theory**: all matter began from one tiny, extremely hot, dense point about **13.8 billion years** ago.
-- Proposed by **Georges Lemaître** (1927); the name "Big Bang" was coined by **Fred Hoyle**, who opposed it.
-- **Edwin Hubble (1929)**: galaxies are moving away from each other – the universe is **expanding** (Hubble's law).
-- **Cosmic microwave background radiation** (found 1965) is the leftover heat of the Big Bang – strongest evidence.
-- **Steady State theory** (Hoyle, Bondi, Gold): universe has no beginning – now rejected.
+Universe mein sab kuch hai – chhote se chhote atom se lekar sabse badi structure, **galactic super-clusters** tak. Iska size koi nahi jaanta, par arbon galaxies hain aur har galaxy mein arbon taare.
 
-## Units of distance
+Shuruaat **Big Bang** se hui – ek bahut garam, ghana bindu phata aur tab se universe **phail raha hai** (Hubble ne dekha ki galaxies ek-doosre se door ja rahi hain). Book 15 arab saal likhti hai, par aaj ka sahi figure **13.8 arab saal** hai.
+
+Galaxy taaron ka parivaar hai jo apni gravity se bandha hai. Shape ke hisaab se **regular** (spiral, elliptical) aur **irregular**. Hamari **Milky Way** spiral hai – ek chapti disc jiske beech mein bulge hai.
+
+Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chhota taara **white dwarf** banta hai – size Earth jitna, vajan Sun jitna! Bhaari taara **supernova** ke baad **neutron star** ya **black hole** banta hai.
+
+**Ek line mein:** Big Bang → galaxies → nebula mein taare → white dwarf / neutron star / black hole.
+
+## 1. The universe
+
+| No. | Point |
+|---|---|
+| 1 | Contains everything that exists – from subatomic particles to **galactic super-clusters**, the largest known structures |
+| 2 | Its size is unknown; the book estimates about **100 billion galaxies**, each with about **100 billion stars** on average (newer estimates are higher) |
+| 3 | **Big Bang theory**: everything began from one tiny, extremely hot, dense point about **13.8 billion years** ago (older books: 15 billion) |
+| 4 | Proposed by **Georges Lemaître** (1927); the name "Big Bang" was given by **Fred Hoyle**, who opposed it |
+| 5 | **Edwin Hubble (1929)**: galaxies are moving apart – the universe is **expanding** |
+| 6 | **Cosmic microwave background radiation** (found 1965) – leftover heat of the Big Bang, the strongest evidence |
+| 7 | **Cosmological principle**: galaxies are spread evenly in all directions, so the universe looks the same from any galaxy |
+| 8 | **Steady State theory** (Hoyle, Bondi, Gold): no beginning – now rejected |
+
+## 2. Units of distance
 
 | Unit | Value |
 |---|---|
-| Astronomical Unit (AU) | mean Sun–Earth distance ≈ **149.6 million km** |
-| Light year | distance light travels in one year ≈ **9.46 trillion km** |
+| Astronomical Unit (AU) | Mean Sun–Earth distance ≈ **149.6 million km** |
+| Light year | Distance light travels in a year ≈ **9.46 trillion km** (9.4607 × 10¹² km) – a unit of **distance** |
 | Parsec | ≈ **3.26 light years** |
 
-- A light year is a unit of **distance**, not time.
 - Sunlight reaches Earth in about **8 minutes 20 seconds**.
 
-## Galaxies
+## 3. Galaxies
 
-- A galaxy is a huge system of stars, gas and dust held together by gravity.
-- Three shapes: **spiral, elliptical, irregular**.
-- **Milky Way** (Akashganga) is a **barred spiral** galaxy; the Sun lies in a side arm (**Orion arm**), about two-thirds of the way out from the centre.
-- **Andromeda** is the nearest large spiral galaxy; it is moving towards the Milky Way.
-- The Milky Way, Andromeda and many smaller galaxies form the **Local Group**.
-- **Milky Way size**: a flat disc about **100,000 light years** across with a central bulge and a halo of globular clusters; the Sun is about **26,000 light years** from the centre.
-- The Sun takes about **225–250 million years** to go once round the galactic centre (one "**galactic year**").
-- Our cosmic address: Earth → solar system → Milky Way → Local Group → **Virgo Supercluster** → **Laniakea Supercluster**.
+| No. | Point |
+|---|---|
+| 1 | A galaxy is a huge mass of **stars, nebulae and interstellar gas and dust**, held together by its **own gravity** – the building blocks of the universe |
+| 2 | Size range (book): smallest about **100,000 stars**; largest up to **3,000 billion** stars |
+| 3 | Two basic groups: **regular** (spiral and elliptical) and **irregular** |
+| 4 | **Spiral**: disc-shaped, stars crowded at the centre, curved arms rich in gas where bright **young stars** form; old stars at the centre, youngest in the arms. Examples: **Milky Way**, **Andromeda**. Book: about one-fourth of galaxies |
+| 5 | **Elliptical**: round or oval with no clear structure, mostly **old stars**, little new star formation; the biggest and brightest galaxies are elliptical (largest about 200,000 light years across). Book: about two-thirds of galaxies |
+| 6 | **Irregular**: no definite shape; about one-tenth of galaxies; many are small **dwarf** galaxies |
+| 7 | **Andromeda** is the nearest large spiral galaxy and is moving towards the Milky Way |
+| 8 | Milky Way, Andromeda and many small galaxies form the **Local Group**; it lies in the **Virgo Supercluster**, part of the **Laniakea Supercluster** |
 
-## Life cycle of a star
+## 4. Our galaxy – the Milky Way (Akashganga)
+
+| No. | Point |
+|---|---|
+| 1 | A **barred spiral**: flat disc with a central **bulge (nucleus)**, spiral arms and a **halo** of **globular clusters** |
+| 2 | Diameter about **100,000 light years**; the nucleus is about **10,000 light years** thick, the disc much thinner |
+| 3 | The Sun lies in a side arm (**Orion arm**) about **26,000 light years** from the centre (older books: 33,000) |
+| 4 | Inner stars move faster than outer ones; the Sun takes about **225–250 million years** to go round once – one "**galactic year**" (book: 220 million) |
+| 5 | Our cosmic address: Earth → solar system → Milky Way → Local Group → Virgo Supercluster → Laniakea |
+
+## 5. Stars – birth and death
 
 ![Life cycle of a star](../images/star-life-cycle.svg)
 
-- Stars are born in a **nebula** (cloud of gas and dust); gravity pulls the gas together until **nuclear fusion** (hydrogen → helium) starts.
-- **Sun-like star**: main sequence → **red giant** → planetary nebula → **white dwarf**.
-- **Massive star**: main sequence → **red supergiant** → **supernova** → **neutron star** or **black hole**.
-- **Chandrasekhar limit**: a white dwarf heavier than about **1.4 solar masses** collapses further. S. Chandrasekhar got the **Nobel Prize in Physics, 1983**.
-- **White dwarf**: about Earth-sized but very dense ("**degenerate matter**" – a spoonful would weigh tonnes); it slowly cools towards a dark "**black dwarf**", which is only theoretical so far.
-- **Neutron star**: even denser, only about 20 km across; fast-spinning ones are **pulsars**. **Black hole**: gravity so strong that not even light escapes.
-- A star's colour shows its temperature: **blue** stars are hottest, **red** stars coolest.
+| Stage | Point |
+|---|---|
+| **Nebula** | Cloud of dust and gas inside a galaxy; seen when the gas glows or reflects light, or as a dark patch blocking light behind it. Stars are born here |
+| **Main sequence** | Gravity squeezes the gas until **nuclear fusion** (hydrogen → helium) starts |
+| **Sun-like star** | Main sequence → **red giant** → planetary nebula → **white dwarf** |
+| **Massive star** | Main sequence → **red supergiant** → **supernova** → **neutron star** or **black hole** |
+| **White dwarf** | About **Earth-sized** but nearly as massive as the Sun; density up to a million times that of water – a spoonful would weigh tonnes ("**degenerate matter**", electrons pushed close to the nucleus); no fuel left, it only cools and dims. Smaller white dwarfs are the **more** massive ones |
+| **Black dwarf** | Final cold, dark stage of a white dwarf – none seen yet |
+| **Neutron star** | Even denser, only about 20 km across; fast-spinning ones are **pulsars** |
+| **Black hole** | Gravity so strong that not even light escapes |
 
-## Nearest stars
+- **Chandrasekhar limit**: a white dwarf heavier than about **1.4 solar masses** cannot stay stable and collapses further. S. Chandrasekhar won the **Nobel Prize in Physics, 1983**.
+- A star's colour shows its temperature: **blue** hottest, **red** coolest.
 
-- Nearest star to Earth: the **Sun**.
-- Next nearest: **Proxima Centauri** (about **4.24 light years**), in the Alpha Centauri system.
-- Brightest star in the night sky: **Sirius** (Dog Star).
-- **Pole Star (Dhruva tara / Polaris)** appears fixed because it lies almost on Earth's axis.
+## 6. Nearest and notable stars
+
+| Fact | Answer |
+|---|---|
+| Nearest star to Earth | **Sun** |
+| Next nearest | **Proxima Centauri** (about **4.24 light years**, Alpha Centauri system) |
+| Brightest star in the night sky | **Sirius** (Dog Star) |
+| Star that looks fixed | **Pole Star (Dhruva tara / Polaris)** – almost on Earth's axis |
 
 > [!WARNING]
-> "Light year" is a unit of **distance**, not time. Also, the nearest star is the **Sun**, not Proxima Centauri – Proxima is the nearest star **other than** the Sun.
+> "Light year" is a unit of **distance**, not time. The nearest star is the **Sun**; Proxima Centauri is the nearest star **other than** the Sun.
 
 > [!WARNING]
-> Blue stars are **hotter** than red stars – the opposite of everyday "red = hot" thinking.
+> Old books say the universe is 15 billion years old and the Sun is 33,000 light years from the galactic centre; use **13.8 billion** and about **26,000**. "Black hole" and "neutron star" are **different** objects.
 
 > [!TIP]
-> Distance ladder "**A-L-P**": AU (small) < Light year < Parsec (biggest, 3.26 ly).
+> Star's end by mass: "**Small – White, Big – Neutron, Huge – Hole**". Distance ladder: **AU < light year < parsec**.
 
 > [!IMPORTANT]
-> Expect statement questions on the Big Bang and Hubble, matching of units (AU, light year, parsec) and the order of a star's life cycle (chronology style).
+> Expect statements on the Big Bang and galaxy types, matching of units, and the order of a star's life cycle (chronology). Practise with Geography 1 – Prelims special.
