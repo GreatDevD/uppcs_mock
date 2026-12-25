@@ -58,6 +58,8 @@ Mazedaar baat: Earth Sun ke sabse paas **January** mein hoti hai (perihelion) au
 
 ## 5. Annual march of the seasons
 
+![21 June – Sun's rays and the tilted Earth](../images/solstice-sun-rays.svg)
+
 | Date | Northern Hemisphere name | Sun overhead at | Effect in the north |
 |---|---|---|---|
 | **21 March** (20–21) | Vernal (spring) equinox | **Equator** (0°) | Day = night everywhere |

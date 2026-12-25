@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 510" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="510" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Phases of the Moon (seen from the Northern Hemisphere)</text>
+<circle cx="270.0" cy="250.0" r="150.0" fill="none" stroke="#c9d3ec" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="270.0" cy="250.0" r="30.0" fill="#1f4fd1"/>
+<path d="M270,220 A30,30 0 0 0 270,280 Z" fill="#14161c" stroke="none" stroke-width="1.5" opacity="0.55"/>
+<text x="270.0" y="298.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Earth</text>
+<line x1="860.0" y1="110.0" x2="800.0" y2="110.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,110.0 808.1,106.1 808.1,113.9" fill="#f5b400"/>
+<line x1="860.0" y1="150.0" x2="800.0" y2="150.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,150.0 808.1,146.1 808.1,153.9" fill="#f5b400"/>
+<line x1="860.0" y1="190.0" x2="800.0" y2="190.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,190.0 808.1,186.1 808.1,193.9" fill="#f5b400"/>
+<line x1="860.0" y1="230.0" x2="800.0" y2="230.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,230.0 808.1,226.1 808.1,233.9" fill="#f5b400"/>
+<line x1="860.0" y1="270.0" x2="800.0" y2="270.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,270.0 808.1,266.1 808.1,273.9" fill="#f5b400"/>
+<line x1="860.0" y1="310.0" x2="800.0" y2="310.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,310.0 808.1,306.1 808.1,313.9" fill="#f5b400"/>
+<line x1="860.0" y1="350.0" x2="800.0" y2="350.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,350.0 808.1,346.1 808.1,353.9" fill="#f5b400"/>
+<line x1="860.0" y1="390.0" x2="800.0" y2="390.0" stroke="#f5b400" stroke-width="1.6"/>
+<polygon points="800.0,390.0 808.1,386.1 808.1,393.9" fill="#f5b400"/>
+<text x="856.0" y="92.0" font-size="13" fill="#b47b00" font-weight="700" text-anchor="end">Sunlight</text>
+<circle cx="420.0" cy="250.0" r="16.0" fill="#3a3f4b"/>
+<path d="M420.0,234.0 A16,16 0 0 1 420.0,266.0 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="420.0" cy="250.0" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="390.6" y="273.0" width="58.8" height="16.0" fill="#ffffff"/>
+<text x="420.0" y="284.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">New moon</text>
+<circle cx="376.1" cy="143.9" r="16.0" fill="#3a3f4b"/>
+<path d="M376.1,127.9 A16,16 0 0 1 376.1,159.9 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="376.1" cy="143.9" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="323.6" y="108.9" width="105.0" height="16.0" fill="#ffffff"/>
+<text x="376.1" y="119.9" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Waxing crescent</text>
+<circle cx="270.0" cy="100.0" r="16.0" fill="#3a3f4b"/>
+<path d="M270.0,84.0 A16,16 0 0 1 270.0,116.0 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="270.0" cy="100.0" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="224.1" y="65.0" width="91.8" height="16.0" fill="#ffffff"/>
+<text x="270.0" y="76.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">First quarter</text>
+<circle cx="163.9" cy="143.9" r="16.0" fill="#3a3f4b"/>
+<path d="M163.9,127.9 A16,16 0 0 1 163.9,159.9 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="163.9" cy="143.9" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="114.7" y="108.9" width="98.4" height="16.0" fill="#ffffff"/>
+<text x="163.9" y="119.9" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Waxing gibbous</text>
+<circle cx="120.0" cy="250.0" r="16.0" fill="#3a3f4b"/>
+<path d="M120.0,234.0 A16,16 0 0 1 120.0,266.0 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="120.0" cy="250.0" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="87.3" y="273.0" width="65.4" height="16.0" fill="#ffffff"/>
+<text x="120.0" y="284.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Full moon</text>
+<circle cx="163.9" cy="356.1" r="16.0" fill="#3a3f4b"/>
+<path d="M163.9,340.1 A16,16 0 0 1 163.9,372.1 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="163.9" cy="356.1" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="114.7" y="377.1" width="98.4" height="16.0" fill="#ffffff"/>
+<text x="163.9" y="388.1" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Waning gibbous</text>
+<circle cx="270.0" cy="400.0" r="16.0" fill="#3a3f4b"/>
+<path d="M270.0,384.0 A16,16 0 0 1 270.0,416.0 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="270.0" cy="400.0" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="224.1" y="421.0" width="91.8" height="16.0" fill="#ffffff"/>
+<text x="270.0" y="432.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Third quarter</text>
+<circle cx="376.1" cy="356.1" r="16.0" fill="#3a3f4b"/>
+<path d="M376.1,340.1 A16,16 0 0 1 376.1,372.1 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="376.1" cy="356.1" r="16.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<rect x="323.6" y="377.1" width="105.0" height="16.0" fill="#ffffff"/>
+<text x="376.1" y="388.1" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Waning crescent</text>
+<text x="24.0" y="478.0" font-size="12" fill="#5b6275">Inner ring: the Moon in its orbit – the half facing the Sun is always lit.</text>
+<text x="500.0" y="92.0" font-size="13" fill="#14161c" font-weight="700">How it looks from Earth</text>
+<circle cx="516.0" cy="125.0" r="14.0" fill="#3a3f4b"/>
+<circle cx="516.0" cy="125.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="130.0" font-size="12" fill="#14161c">New moon</text>
+<circle cx="516.0" cy="165.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,151 A14,14 0 0 1 516,179 A9.90,14 0 0 0 516,151 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="165.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="170.0" font-size="12" fill="#14161c">Waxing crescent</text>
+<circle cx="516.0" cy="205.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,191 A14,14 0 0 1 516,219 A0.00,14 0 0 0 516,191 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="205.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="210.0" font-size="12" fill="#14161c">First quarter</text>
+<circle cx="516.0" cy="245.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,231 A14,14 0 0 1 516,259 A9.90,14 0 0 1 516,231 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="245.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="250.0" font-size="12" fill="#14161c">Waxing gibbous</text>
+<circle cx="516.0" cy="285.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,271 A14,14 0 0 1 516,299 A14.00,14 0 0 1 516,271 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="285.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="290.0" font-size="12" fill="#14161c">Full moon</text>
+<circle cx="516.0" cy="325.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,311 A14,14 0 0 0 516,339 A9.90,14 0 0 0 516,311 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="325.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="330.0" font-size="12" fill="#14161c">Waning gibbous</text>
+<circle cx="516.0" cy="365.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,351 A14,14 0 0 0 516,379 A0.00,14 0 0 0 516,351 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="365.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="370.0" font-size="12" fill="#14161c">Third quarter</text>
+<circle cx="516.0" cy="405.0" r="14.0" fill="#3a3f4b"/>
+<path d="M516,391 A14,14 0 0 0 516,419 A9.90,14 0 0 1 516,391 Z" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="516.0" cy="405.0" r="14.0" fill="none" stroke="#5b6275" stroke-width="1"/>
+<text x="542.0" y="410.0" font-size="12" fill="#14161c">Waning crescent</text>
+<text x="24.0" y="498.0" font-size="12" fill="#5b6275">New → full = waxing (Shukla paksha); full → new = waning (Krishna paksha). One cycle = 29.5 days.</text>
+</svg>

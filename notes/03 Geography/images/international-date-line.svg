@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="460" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">International Date Line (schematic, around 180°)</text>
+<rect x="24.0" y="48.0" width="832.0" height="330.0" rx="10" fill="#e6eefc"/>
+<path d="M440,48 L440,95 L480,120 L480,150 L440,170 L395,185 L395,205 L440,215 L440,250 L530,270 L530,300 L440,320 L465,345 L465,378" fill="none" stroke="#e2412b" stroke-width="3.5"/>
+<line x1="440.0" y1="48.0" x2="440.0" y2="378.0" stroke="#5b6275" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="446.0" y="64.0" font-size="12" fill="#5b6275">180° meridian (dashed)</text>
+<rect x="250.0" y="70.0" width="150.0" height="55.0" rx="14" fill="#d9d2bf"/>
+<text x="325.0" y="102.5" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Russia (Siberia)</text>
+<rect x="560.0" y="190.0" width="130.0" height="45.0" rx="14" fill="#d9d2bf"/>
+<text x="625.0" y="217.5" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Alaska (USA)</text>
+<circle cx="300.0" cy="245.0" r="6.0" fill="#a89f86"/>
+<text x="310.0" y="249.0" font-size="12" fill="#14161c">Japan</text>
+<circle cx="330.0" cy="300.0" r="6.0" fill="#a89f86"/>
+<text x="340.0" y="304.0" font-size="12" fill="#14161c">Fiji</text>
+<circle cx="370.0" cy="355.0" r="6.0" fill="#a89f86"/>
+<text x="380.0" y="359.0" font-size="12" fill="#14161c">New Zealand</text>
+<circle cx="600.0" cy="320.0" r="6.0" fill="#a89f86"/>
+<text x="610.0" y="324.0" font-size="12" fill="#14161c">Hawaii</text>
+<circle cx="250.0" cy="285.0" r="6.0" fill="#a89f86"/>
+<text x="260.0" y="289.0" font-size="12" fill="#14161c">Philippines</text>
+<circle cx="530.0" cy="285.0" r="5.0" fill="#a89f86"/>
+<text x="540.0" y="289.0" font-size="12" fill="#14161c">Kiribati (line bulges east)</text>
+<rect x="485.0" y="129.0" width="164.4" height="16.0" fill="#ffffff"/>
+<text x="488.0" y="140.0" font-size="12" fill="#e2412b">Bends east round Siberia</text>
+<rect x="187.0" y="186.0" width="204.0" height="16.0" fill="#ffffff"/>
+<text x="388.0" y="197.0" font-size="12" fill="#e2412b" text-anchor="end">Bends west round the Aleutians</text>
+<rect x="40.0" y="58.0" width="190.0" height="50.0" rx="8" fill="#ffffff"/>
+<text x="52.0" y="78.0" font-size="13" fill="#14161c" font-weight="700">West of the line</text>
+<text x="52.0" y="96.0" font-size="12" fill="#1f4fd1" font-weight="700">one day AHEAD (e.g. Monday)</text>
+<rect x="650.0" y="58.0" width="195.0" height="50.0" rx="8" fill="#ffffff"/>
+<text x="662.0" y="78.0" font-size="13" fill="#14161c" font-weight="700">East of the line</text>
+<text x="662.0" y="96.0" font-size="12" fill="#e2412b" font-weight="700">one day BEHIND (e.g. Sunday)</text>
+<line x1="560.0" y1="402.0" x2="320.0" y2="402.0" stroke="#1f4fd1" stroke-width="2.5"/>
+<polygon points="320.0,402.0 328.1,398.1 328.1,405.9" fill="#1f4fd1"/>
+<text x="440.0" y="396.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">Crossing westward (America → Asia): date goes FORWARD one day</text>
+<line x1="320.0" y1="436.0" x2="560.0" y2="436.0" stroke="#e2412b" stroke-width="2.5"/>
+<polygon points="560.0,436.0 551.9,439.9 551.9,432.1" fill="#e2412b"/>
+<text x="440.0" y="430.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">Crossing eastward (Asia → America): date goes BACK one day</text>
+</svg>

@@ -41,6 +41,8 @@ Pehle duniya GMT se chalti thi, ab reference **UTC** hai jo atomic clocks se cha
 
 ## 2. Longitudes (meridians)
 
+![Longitudes and time](../images/longitudes-time.svg)
+
 | No. | Point |
 |---|---|
 | 1 | Angular distance **east or west of the Prime Meridian** (0°) through **Greenwich, London** |
@@ -78,6 +80,8 @@ Pehle duniya GMT se chalti thi, ab reference **UTC** hai jo atomic clocks se cha
 | 5 | **India does not** use DST |
 
 ## 6. International Date Line (IDL)
+
+![International Date Line](../images/international-date-line.svg)
 
 | No. | Point |
 |---|---|

@@ -47,6 +47,8 @@ Jab Moon, Sun aur Earth ke beech aaye to **surya grahan** (sirf Amavasya ko). Ja
 
 ## 3. Phases of the Moon (in order)
 
+![Phases of the Moon](../images/moon-phases.svg)
+
 | No. | Phase | Position |
 |---|---|---|
 | 1 | **New moon (Amavasya)** | Moon between Sun and Earth – dark side faces us |

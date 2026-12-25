@@ -43,6 +43,8 @@ Planets bante waqt jo maal bach gaya, wahi chhote pind hain – ye solar system 
 
 ## 3. Meteoroid → meteor → meteorite
 
+![Meteoroid, meteor and meteorite](../images/meteor-stages.svg)
+
 | Stage | Where | Point |
 |---|---|---|
 | **Meteoroid** | In space | Small rocky or metal body, often a broken piece of an asteroid or comet |

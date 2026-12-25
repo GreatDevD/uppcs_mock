@@ -32,6 +32,8 @@ Equator se Earth **Uttari** aur **Dakshini** golardh mein batti hai – zyada za
 
 ## 2. Northern and Southern Hemispheres
 
+![Hemispheres of the Earth](../images/hemispheres.svg)
+
 | No. | Point |
 |---|---|
 | 1 | The **equator** is the imaginary line round the middle, where the circumference is greatest; it splits Earth into Northern and Southern Hemispheres |

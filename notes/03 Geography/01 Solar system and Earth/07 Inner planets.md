@@ -21,6 +21,8 @@ Andar ke chaar planets chattan aur dhatu se bane hain – isliye inhe **terrestr
 
 ## 1. Mercury (god of commerce and skill)
 
+![Inner planets to scale](../images/inner-planets.svg)
+
 | No. | Item | Value / point |
 |---|---|---|
 | 1 | Diameter | **4,879 km** (book: 4,878) – smallest planet |

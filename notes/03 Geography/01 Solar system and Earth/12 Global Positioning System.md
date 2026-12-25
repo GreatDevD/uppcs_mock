@@ -28,6 +28,8 @@ India ka apna regional system **NavIC (IRNSS)** hai. Russia ka GLONASS, Europe k
 
 ## 2. Three segments
 
+![GPS orbits and segments](../images/gps-segments.svg)
+
 | Segment | What it is | Key facts |
 |---|---|---|
 | **Space segment** | The satellites | Baseline of **24** satellites in **6 orbital planes** (**4** per plane), at about **20,200 km** (book: about 20,000 km), inclined **55°**; each circles Earth about **twice a day** (once in about 12 hours); **32** were operational as of 2026 |

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Inner (terrestrial) planets – sizes to scale with each other</text>
+<circle cx="110.0" cy="150.0" r="23.7" fill="#9a9ca3"/>
+<text x="110.0" y="240.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Mercury</text>
+<text x="110.0" y="258.0" font-size="12" fill="#5b6275" text-anchor="middle">4,879 km</text>
+<text x="110.0" y="286.0" font-size="12" fill="#14161c" text-anchor="middle">Smallest; nearest the Sun</text>
+<text x="110.0" y="305.0" font-size="12" fill="#14161c" text-anchor="middle">Craters like the Moon</text>
+<text x="110.0" y="324.0" font-size="12" fill="#14161c" text-anchor="middle">−173 °C to 427 °C</text>
+<text x="110.0" y="343.0" font-size="12" fill="#14161c" text-anchor="middle">No moon</text>
+<circle cx="320.0" cy="150.0" r="58.8" fill="#e3b04b"/>
+<path d="M267.1690185010975,138 Q320,128 372.8309814989025,138" fill="none" stroke="#f7d996" stroke-width="4"/>
+<path d="M265.1690185010975,160 Q320,150 374.8309814989025,160" fill="none" stroke="#f7d996" stroke-width="4"/>
+<text x="320.0" y="240.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Venus</text>
+<text x="320.0" y="258.0" font-size="12" fill="#5b6275" text-anchor="middle">12,104 km</text>
+<text x="320.0" y="286.0" font-size="12" fill="#14161c" text-anchor="middle">Hottest, about 464 °C</text>
+<text x="320.0" y="305.0" font-size="12" fill="#14161c" text-anchor="middle">CO₂ air, sulphuric acid clouds</text>
+<text x="320.0" y="324.0" font-size="12" fill="#14161c" text-anchor="middle">Rotates east to west</text>
+<text x="320.0" y="343.0" font-size="12" fill="#14161c" text-anchor="middle">No moon</text>
+<circle cx="540.0" cy="150.0" r="62.0" fill="#1f4fd1"/>
+<ellipse cx="522.0" cy="140.0" rx="20.0" ry="12.0" fill="#3c9a5f"/>
+<ellipse cx="560.0" cy="168.0" rx="16.0" ry="10.0" fill="#3c9a5f"/>
+<text x="540.0" y="240.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Earth</text>
+<text x="540.0" y="258.0" font-size="12" fill="#5b6275" text-anchor="middle">12,756 km</text>
+<text x="540.0" y="286.0" font-size="12" fill="#14161c" text-anchor="middle">Densest planet</text>
+<text x="540.0" y="305.0" font-size="12" fill="#14161c" text-anchor="middle">Water as liquid, solid, gas</text>
+<text x="540.0" y="324.0" font-size="12" fill="#14161c" text-anchor="middle">Only known life</text>
+<text x="540.0" y="343.0" font-size="12" fill="#14161c" text-anchor="middle">1 moon</text>
+<circle cx="760.0" cy="150.0" r="33.0" fill="#e2412b"/>
+<text x="760.0" y="240.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Mars</text>
+<text x="760.0" y="258.0" font-size="12" fill="#5b6275" text-anchor="middle">6,792 km</text>
+<text x="760.0" y="286.0" font-size="12" fill="#14161c" text-anchor="middle">Red: iron oxide dust</text>
+<text x="760.0" y="305.0" font-size="12" fill="#14161c" text-anchor="middle">Olympus Mons, Valles Marineris</text>
+<text x="760.0" y="324.0" font-size="12" fill="#14161c" text-anchor="middle">Year 687 days</text>
+<text x="760.0" y="343.0" font-size="12" fill="#14161c" text-anchor="middle">2 moons: Phobos, Deimos</text>
+</svg>

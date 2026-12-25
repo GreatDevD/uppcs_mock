@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Meteoroid → meteor → meteorite</text>
+<rect x="24.0" y="48.0" width="832.0" height="90.0" rx="10" fill="#101828"/>
+<text x="40.0" y="72.0" font-size="13" fill="#ffffff" font-weight="700">Space</text>
+<rect x="24.0" y="138.0" width="832.0" height="170.0" rx="0" fill="#dce7fb"/>
+<text x="840.0" y="162.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="end">Atmosphere (meteors glow about 80–120 km up)</text>
+<rect x="24.0" y="308.0" width="832.0" height="60.0" rx="0" fill="#cdbf9e"/>
+<text x="40.0" y="332.0" font-size="13" fill="#14161c" font-weight="700">Ground</text>
+<circle cx="200.0" cy="95.0" r="9.0" fill="#8a8f9a"/>
+<text x="220.0" y="90.0" font-size="12" fill="#ffffff" font-weight="700">Meteoroid – small rock or metal body</text>
+<text x="220.0" y="106.0" font-size="12" fill="#c9d3ec">(often a piece of an asteroid or comet)</text>
+<line x1="215.0" y1="110.0" x2="470.0" y2="262.0" stroke="#ff9a3c" stroke-width="8"/>
+<line x1="330.0" y1="178.0" x2="470.0" y2="262.0" stroke="#f5b400" stroke-width="4"/>
+<circle cx="472.0" cy="264.0" r="7.0" fill="#ffffff"/>
+<text x="500.0" y="215.0" font-size="13" fill="#e2412b" font-weight="700">Meteor – "shooting star"</text>
+<text x="500.0" y="233.0" font-size="12" fill="#14161c">burns by friction; most turn to dust</text>
+<ellipse cx="640.0" cy="312.0" rx="40.0" ry="9.0" fill="#9c8d6c"/>
+<circle cx="640.0" cy="304.0" r="9.0" fill="#5a5148"/>
+<text x="690.0" y="300.0" font-size="12" fill="#14161c" font-weight="700">Meteorite – piece that</text>
+<text x="690.0" y="316.0" font-size="12" fill="#14161c" font-weight="700">reaches the ground</text>
+<text x="24.0" y="392.0" font-size="12" fill="#5b6275">Examples: Barringer Crater, Arizona (best preserved); Lonar Lake, Maharashtra (crater lake in basalt); Vredefort, South Africa (largest).</text>
+</svg>

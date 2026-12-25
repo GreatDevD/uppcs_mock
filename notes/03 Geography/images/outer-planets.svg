@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="440" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Outer (Jovian) planets – sizes to scale with each other</text>
+<circle cx="130.0" cy="170.0" r="105.0" fill="#d8a066"/>
+<path d="M43.8,110 L216.2,110" fill="none" stroke="#b87a40" stroke-width="6" opacity="0.6"/>
+<path d="M28.0,145 L232.0,145" fill="none" stroke="#b87a40" stroke-width="6" opacity="0.6"/>
+<path d="M26.1,185 L233.9,185" fill="none" stroke="#b87a40" stroke-width="6" opacity="0.6"/>
+<path d="M37.7,220 L222.3,220" fill="none" stroke="#b87a40" stroke-width="6" opacity="0.6"/>
+<ellipse cx="160.0" cy="200.0" rx="16.0" ry="10.0" fill="#b5452a"/>
+<ellipse cx="395.0" cy="170.0" rx="137.2" ry="33.6" fill="none" stroke="#b8a37a" stroke-width="7"/>
+<circle cx="395.0" cy="170.0" r="88.5" fill="#e8cc8a"/>
+<path d="M257.8,170 A137.2,33.6 0 0 0 532.2,170" fill="none" stroke="#b8a37a" stroke-width="7"/>
+<circle cx="630.0" cy="170.0" r="37.5" fill="#7fd0d6"/>
+<ellipse cx="630.0" cy="170.0" rx="11.3" ry="63.8" fill="none" stroke="#9bb8c0" stroke-width="2"/>
+<line x1="576.5" y1="175.0" x2="683.5" y2="165.0" stroke="#14161c" stroke-width="2"/>
+<text x="630.0" y="72.5" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">Axis ≈ 98°: rolls on its side</text>
+<circle cx="780.0" cy="170.0" r="36.4" fill="#3f63d8"/>
+<text x="130.0" y="300.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Jupiter</text>
+<text x="130.0" y="318.0" font-size="12" fill="#5b6275" text-anchor="middle">142,984 km</text>
+<text x="130.0" y="344.0" font-size="12" fill="#14161c" text-anchor="middle">Largest; 9.9 h day</text>
+<text x="130.0" y="363.0" font-size="12" fill="#14161c" text-anchor="middle">Great Red Spot</text>
+<text x="130.0" y="382.0" font-size="12" fill="#14161c" text-anchor="middle">Galilean moons (1610)</text>
+<text x="130.0" y="401.0" font-size="12" fill="#14161c" text-anchor="middle">Ganymede – largest moon</text>
+<text x="395.0" y="300.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Saturn</text>
+<text x="395.0" y="318.0" font-size="12" fill="#5b6275" text-anchor="middle">120,536 km</text>
+<text x="395.0" y="344.0" font-size="12" fill="#14161c" text-anchor="middle">Least dense (&lt; water)</text>
+<text x="395.0" y="363.0" font-size="12" fill="#14161c" text-anchor="middle">Brightest rings: ice + rock</text>
+<text x="395.0" y="382.0" font-size="12" fill="#14161c" text-anchor="middle">Moon Titan</text>
+<text x="395.0" y="401.0" font-size="12" fill="#14161c" text-anchor="middle">Most moons (2026)</text>
+<text x="630.0" y="300.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Uranus</text>
+<text x="630.0" y="318.0" font-size="12" fill="#5b6275" text-anchor="middle">51,118 km</text>
+<text x="630.0" y="344.0" font-size="12" fill="#14161c" text-anchor="middle">Methane: blue-green</text>
+<text x="630.0" y="363.0" font-size="12" fill="#14161c" text-anchor="middle">Retrograde rotation</text>
+<text x="630.0" y="382.0" font-size="12" fill="#14161c" text-anchor="middle">Herschel, 1781</text>
+<text x="630.0" y="401.0" font-size="12" fill="#14161c" text-anchor="middle">5 major moons</text>
+<text x="780.0" y="300.0" font-size="15" fill="#14161c" font-weight="700" text-anchor="middle">Neptune</text>
+<text x="780.0" y="318.0" font-size="12" fill="#5b6275" text-anchor="middle">49,528 km</text>
+<text x="780.0" y="344.0" font-size="12" fill="#14161c" text-anchor="middle">Farthest; 165-year orbit</text>
+<text x="780.0" y="363.0" font-size="12" fill="#14161c" text-anchor="middle">Strongest winds</text>
+<text x="780.0" y="382.0" font-size="12" fill="#14161c" text-anchor="middle">Moon Triton (backwards)</text>
+<text x="780.0" y="401.0" font-size="12" fill="#14161c" text-anchor="middle">Found 1846</text>
+</svg>

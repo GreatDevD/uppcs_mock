@@ -48,6 +48,8 @@ Planet woh pind hai jo kisi taare ke chaaron taraf **elliptical orbit** mein gho
 
 ## 3. Layers of the Sun (inside to outside)
 
+![Layers of the Sun and a sunspot](../images/sun-layers.svg)
+
 | No. | Layer | Point |
 |---|---|---|
 | 1 | Core | Fusion zone |

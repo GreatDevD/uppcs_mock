@@ -21,6 +21,8 @@ Bahar ke planets Sun se door bane, jahan itni thand thi ki halki cheezein – **
 
 ## 1. Outer planets – common features
 
+![Outer planets to scale](../images/outer-planets.svg)
+
 | No. | Point |
 |---|---|
 | 1 | Jupiter, Saturn, Uranus, Neptune (Pluto was counted earlier) |

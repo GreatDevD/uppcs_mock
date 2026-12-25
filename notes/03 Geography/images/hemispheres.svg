@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="420" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Hemispheres of the Earth</text>
+<circle cx="200.0" cy="215.0" r="130.0" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<path d="M70,215 A130,130 0 0 1 330,215 Z" fill="#d9e3fa" stroke="none" stroke-width="1.5"/>
+<line x1="60.0" y1="215.0" x2="340.0" y2="215.0" stroke="#e2412b" stroke-width="2.5"/>
+<text x="344.0" y="219.0" font-size="12" fill="#e2412b" font-weight="700">Equator</text>
+<text x="200.0" y="165.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Northern Hemisphere</text>
+<text x="200.0" y="183.0" font-size="12" fill="#14161c" text-anchor="middle">most of the land</text>
+<text x="200.0" y="259.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Southern Hemisphere</text>
+<text x="200.0" y="277.0" font-size="12" fill="#14161c" text-anchor="middle">"water hemisphere"</text>
+<text x="200.0" y="375.0" font-size="12" fill="#5b6275" text-anchor="middle">Wholly north: Europe, North America</text>
+<text x="200.0" y="393.0" font-size="12" fill="#5b6275" text-anchor="middle">Wholly south: Australia, Antarctica</text>
+<circle cx="640.0" cy="215.0" r="130.0" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<path d="M640,85 A130,130 0 0 0 640,345 Z" fill="#fde3dd" stroke="none" stroke-width="1.5"/>
+<line x1="640.0" y1="75.0" x2="640.0" y2="355.0" stroke="#e2412b" stroke-width="2.5"/>
+<text x="640.0" y="69.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">0° and 180° meridians</text>
+<text x="575.0" y="209.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Western</text>
+<text x="575.0" y="227.0" font-size="12" fill="#14161c" text-anchor="middle">Americas –</text>
+<text x="575.0" y="243.0" font-size="12" fill="#14161c" text-anchor="middle">"New World"</text>
+<text x="705.0" y="209.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Eastern</text>
+<text x="705.0" y="227.0" font-size="12" fill="#14161c" text-anchor="middle">Asia, Africa,</text>
+<text x="705.0" y="243.0" font-size="12" fill="#14161c" text-anchor="middle">Europe – "Old World"</text>
+<text x="640.0" y="375.0" font-size="12" fill="#5b6275" text-anchor="middle">Land hemisphere: centred near western France</text>
+<text x="640.0" y="393.0" font-size="12" fill="#5b6275" text-anchor="middle">Water hemisphere: centred near New Zealand</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="390" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">The Milky Way – side view and top view (not to scale)</text>
+<circle cx="300.0" cy="190.0" r="118.0" fill="none" stroke="#5b6275" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="182.0" y="72.0" font-size="13" fill="#5b6275" font-weight="700">Halo (dashed)</text>
+<circle cx="331.8" cy="109.7" r="3.0" fill="#5b6275"/>
+<circle cx="325.6" cy="124.1" r="3.0" fill="#5b6275"/>
+<circle cx="348.7" cy="239.1" r="3.0" fill="#5b6275"/>
+<circle cx="319.0" cy="126.1" r="3.0" fill="#5b6275"/>
+<circle cx="255.7" cy="250.9" r="3.0" fill="#5b6275"/>
+<circle cx="232.1" cy="225.6" r="3.0" fill="#5b6275"/>
+<circle cx="355.8" cy="161.1" r="3.0" fill="#5b6275"/>
+<circle cx="406.8" cy="193.0" r="3.0" fill="#5b6275"/>
+<circle cx="379.7" cy="118.9" r="3.0" fill="#5b6275"/>
+<circle cx="201.7" cy="230.8" r="3.0" fill="#5b6275"/>
+<circle cx="360.3" cy="161.9" r="3.0" fill="#5b6275"/>
+<circle cx="297.2" cy="94.1" r="3.0" fill="#5b6275"/>
+<circle cx="256.6" cy="122.2" r="3.0" fill="#5b6275"/>
+<circle cx="282.1" cy="258.0" r="3.0" fill="#5b6275"/>
+<ellipse cx="300.0" cy="190.0" rx="250.0" ry="14.0" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<ellipse cx="300.0" cy="190.0" rx="48.0" ry="32.0" fill="#f5b400" opacity="0.85"/>
+<circle cx="420.0" cy="190.0" r="6.0" fill="#e2412b"/>
+<line x1="420.0" y1="182.0" x2="460.0" y2="100.0" stroke="#e2412b" stroke-width="1.2"/>
+<text x="464.0" y="96.0" font-size="12" fill="#e2412b" font-weight="700">Sun – about 26,000 ly</text>
+<text x="464.0" y="112.0" font-size="12" fill="#e2412b">from the centre</text>
+<line x1="320.0" y1="220.0" x2="450.0" y2="300.0" stroke="#14161c" stroke-width="1.2"/>
+<text x="456.0" y="304.0" font-size="12" fill="#14161c">Central bulge (nucleus),</text>
+<text x="456.0" y="320.0" font-size="12" fill="#14161c">about 10,000 ly thick</text>
+<line x1="110.0" y1="200.0" x2="90.0" y2="230.0" stroke="#14161c" stroke-width="1.2"/>
+<text x="55.0" y="245.0" font-size="12" fill="#14161c">Thin disc</text>
+<text x="395.0" y="68.0" font-size="12" fill="#5b6275">Globular clusters</text>
+<line x1="50.0" y1="350.0" x2="550.0" y2="350.0" stroke="#14161c" stroke-width="1.2"/>
+<polygon points="550.0,350.0 541.9,353.9 541.9,346.1" fill="#14161c"/>
+<line x1="550.0" y1="350.0" x2="50.0" y2="350.0" stroke="#14161c" stroke-width="1.2"/>
+<polygon points="50.0,350.0 58.1,346.1 58.1,353.9" fill="#14161c"/>
+<text x="300.0" y="372.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">about 100,000 light years</text>
+<path d="M723.0,190.0 L724.5,190.9 L725.8,192.2 L726.9,193.7 L727.9,195.5 L728.6,197.4 L729.0,199.6 L729.1,201.9 L728.9,204.3 L728.4,206.8 L727.4,209.4 L726.1,211.8 L724.4,214.2 L722.4,216.5 L719.9,218.6 L717.2,220.4 L714.1,222.0 L710.7,223.2 L707.0,224.1 L703.2,224.5 L699.2,224.6 L695.1,224.1 L690.9,223.1 L686.7,221.7 L682.6,219.7 L678.5,217.2 L674.7,214.2 L671.2,210.7 L667.9,206.7 L665.0,202.3 L662.5,197.5 L660.5,192.3 L659.1,186.7 L658.2,180.9 L658.0,174.9 L658.3,168.8 L659.4,162.6 L661.1,156.4 L663.6,150.2 L666.7,144.3 L670.6,138.5 L675.0,133.1 L680.2,128.1 L685.9,123.6 L692.3,119.6 L699.1,116.2 L706.4,113.5 L714.0,111.5 L722.0,110.3 L730.2,109.9 L738.5,110.4 L746.9,111.8 L755.3,114.0 L763.5,117.2 L771.5,121.2 L779.1,126.1 L786.4,131.9 L793.0,138.5 L799.1,145.9 L804.5,153.9 L809.1,162.6 L812.8,171.9 L815.7,181.6 L817.5,191.7 L818.3,202.1" fill="none" stroke="#1f4fd1" stroke-width="7" opacity="0.35"/>
+<path d="M707.0,190.0 L705.5,189.1 L704.2,187.8 L703.1,186.3 L702.1,184.5 L701.4,182.6 L701.0,180.4 L700.9,178.1 L701.1,175.7 L701.6,173.2 L702.6,170.6 L703.9,168.2 L705.6,165.8 L707.6,163.5 L710.1,161.4 L712.8,159.6 L715.9,158.0 L719.3,156.8 L723.0,155.9 L726.8,155.5 L730.8,155.4 L734.9,155.9 L739.1,156.9 L743.3,158.3 L747.4,160.3 L751.5,162.8 L755.3,165.8 L758.8,169.3 L762.1,173.3 L765.0,177.7 L767.5,182.5 L769.5,187.7 L770.9,193.3 L771.8,199.1 L772.0,205.1 L771.7,211.2 L770.6,217.4 L768.9,223.6 L766.4,229.8 L763.3,235.7 L759.4,241.5 L755.0,246.9 L749.8,251.9 L744.1,256.4 L737.7,260.4 L730.9,263.8 L723.6,266.5 L716.0,268.5 L708.0,269.7 L699.8,270.1 L691.5,269.6 L683.1,268.2 L674.7,266.0 L666.5,262.8 L658.5,258.8 L650.9,253.9 L643.6,248.1 L637.0,241.5 L630.9,234.1 L625.5,226.1 L620.9,217.4 L617.2,208.1 L614.3,198.4 L612.5,188.3 L611.7,177.9" fill="none" stroke="#1f4fd1" stroke-width="7" opacity="0.35"/>
+<ellipse cx="715.0" cy="190.0" rx="30.0" ry="12.0" fill="#f5b400" transform="rotate(20 715.0 190.0)"/>
+<circle cx="777.0" cy="228.0" r="6.0" fill="#e2412b"/>
+<text x="757.0" y="256.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">Sun in the Orion arm</text>
+<text x="715.0" y="92.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Top view: barred spiral</text>
+<text x="715.0" y="340.0" font-size="12" fill="#5b6275" text-anchor="middle">One trip round = 225–250 million years</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="430" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">GPS – satellites in orbit and the three segments</text>
+<ellipse cx="180.0" cy="230.0" rx="150.0" ry="52.0" fill="none" stroke="#c9d3ec" stroke-width="1.4"/>
+<rect x="326.0" y="227.0" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="176.0" y="279.0" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="26.0" y="227.0" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="176.0" y="175.0" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<ellipse cx="180.0" cy="230.0" rx="150.0" ry="52.0" fill="none" stroke="#c9d3ec" stroke-width="1.4" transform="rotate(30 180.0 230.0)"/>
+<rect x="294.7" y="311.1" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="117.3" y="251.1" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="57.3" y="142.9" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="234.7" y="202.9" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<ellipse cx="180.0" cy="230.0" rx="150.0" ry="52.0" fill="none" stroke="#c9d3ec" stroke-width="1.4" transform="rotate(60 180.0 230.0)"/>
+<rect x="218.4" y="352.5" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="99.5" y="184.6" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="133.6" y="101.5" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="252.5" y="269.4" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<ellipse cx="180.0" cy="230.0" rx="150.0" ry="52.0" fill="none" stroke="#c9d3ec" stroke-width="1.4" transform="rotate(90 180.0 230.0)"/>
+<rect x="139.2" y="333.1" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="139.2" y="120.9" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="212.8" y="120.9" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="212.8" y="333.1" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<ellipse cx="180.0" cy="230.0" rx="150.0" ry="52.0" fill="none" stroke="#c9d3ec" stroke-width="1.4" transform="rotate(120 180.0 230.0)"/>
+<rect x="99.5" y="269.4" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="218.4" y="101.5" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="252.5" y="184.6" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="133.6" y="352.5" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<ellipse cx="180.0" cy="230.0" rx="150.0" ry="52.0" fill="none" stroke="#c9d3ec" stroke-width="1.4" transform="rotate(150 180.0 230.0)"/>
+<rect x="117.3" y="202.9" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="294.7" y="142.9" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="234.7" y="251.1" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<rect x="57.3" y="311.1" width="8.0" height="6.0" rx="1" fill="#1f4fd1"/>
+<circle cx="180.0" cy="230.0" r="42.0" fill="#3c9a5f"/>
+<text x="180.0" y="235.0" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">Earth</text>
+<text x="180.0" y="62.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">24 satellites (baseline) in 6 orbital planes</text>
+<text x="180.0" y="405.0" font-size="12" fill="#5b6275" text-anchor="middle">4 per plane · about 20,200 km · orbit ≈ 12 hours</text>
+<ellipse cx="640.0" cy="110.0" rx="190.0" ry="48.0" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="640.0" y="80.0" font-size="13" fill="#1f4fd1" font-weight="700" text-anchor="middle">Space segment – satellites</text>
+<rect x="540.0" y="108.0" width="22.0" height="12.0" rx="2" fill="#1f4fd1"/>
+<line x1="534.0" y1="114.0" x2="568.0" y2="114.0" stroke="#1f4fd1" stroke-width="2"/>
+<rect x="602.0" y="108.0" width="22.0" height="12.0" rx="2" fill="#1f4fd1"/>
+<line x1="596.0" y1="114.0" x2="630.0" y2="114.0" stroke="#1f4fd1" stroke-width="2"/>
+<rect x="664.0" y="108.0" width="22.0" height="12.0" rx="2" fill="#1f4fd1"/>
+<line x1="658.0" y1="114.0" x2="692.0" y2="114.0" stroke="#1f4fd1" stroke-width="2"/>
+<rect x="726.0" y="108.0" width="22.0" height="12.0" rx="2" fill="#1f4fd1"/>
+<line x1="720.0" y1="114.0" x2="754.0" y2="114.0" stroke="#1f4fd1" stroke-width="2"/>
+<circle cx="520.0" cy="320.0" r="62.0" fill="#eef6ee" stroke="#3c9a5f" stroke-width="1.5"/>
+<text x="520.0" y="300.0" font-size="13" fill="#2f7d4b" font-weight="700" text-anchor="middle">Control segment</text>
+<text x="520.0" y="320.0" font-size="12" fill="#14161c" text-anchor="middle">ground stations</text>
+<text x="520.0" y="336.0" font-size="12" fill="#14161c" text-anchor="middle">check orbit + clocks</text>
+<circle cx="760.0" cy="320.0" r="62.0" fill="#fff1ee" stroke="#e2412b" stroke-width="1.5"/>
+<text x="760.0" y="300.0" font-size="13" fill="#e2412b" font-weight="700" text-anchor="middle">User segment</text>
+<text x="760.0" y="320.0" font-size="12" fill="#14161c" text-anchor="middle">receivers: phone,</text>
+<text x="760.0" y="336.0" font-size="12" fill="#14161c" text-anchor="middle">car, ship, plane</text>
+<line x1="560.0" y1="150.0" x2="525.0" y2="255.0" stroke="#2f7d4b" stroke-width="2"/>
+<polygon points="525.0,255.0 523.8,246.1 531.3,248.5" fill="#2f7d4b"/>
+<line x1="540.0" y1="258.0" x2="575.0" y2="153.0" stroke="#2f7d4b" stroke-width="2"/>
+<polygon points="575.0,153.0 576.2,161.9 568.7,159.5" fill="#2f7d4b"/>
+<line x1="700.0" y1="152.0" x2="745.0" y2="255.0" stroke="#e2412b" stroke-width="2"/>
+<polygon points="745.0,255.0 738.2,249.1 745.3,246.0" fill="#e2412b"/>
+<text x="640.0" y="410.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">A receiver needs at least 4 satellites for a full fix</text>
+</svg>

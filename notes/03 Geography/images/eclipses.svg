@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
-<rect width="880" height="330" rx="14" fill="#ffffff"/>
-<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Solar and lunar eclipse (not to scale)</text>
-<text x="24" y="62" font-size="14" font-weight="700" fill="#e2412b">Solar eclipse – Moon in the middle – new moon</text>
-<circle cx="80" cy="115" r="38" fill="#f5b400"/><text x="80" y="120" text-anchor="middle" font-size="13" font-weight="700">Sun</text>
-<polygon points="118,95 420,108 420,122 118,135" fill="#f4f5f8"/>
-<circle cx="420" cy="115" r="9" fill="#5b6275"/><text x="420" y="96" text-anchor="middle" font-size="12">Moon</text>
-<polygon points="429,110 690,113 690,117 429,120" fill="#14161c"/>
-<circle cx="720" cy="115" r="32" fill="#1f4fd1"/><text x="720" y="166" text-anchor="middle" font-size="12">Earth (umbra = total eclipse spot)</text>
-<text x="24" y="200" font-size="14" font-weight="700" fill="#1f4fd1">Lunar eclipse – Earth in the middle – full moon</text>
-<circle cx="80" cy="260" r="38" fill="#f5b400"/><text x="80" y="265" text-anchor="middle" font-size="13" font-weight="700">Sun</text>
-<polygon points="118,240 420,232 420,288 118,280" fill="#f4f5f8"/>
-<circle cx="420" cy="260" r="28" fill="#1f4fd1"/><text x="420" y="304" text-anchor="middle" font-size="12">Earth</text>
-<polygon points="448,240 760,252 760,268 448,280" fill="#14161c"/>
-<circle cx="720" cy="260" r="9" fill="#b0412b"/><text x="720" y="240" text-anchor="middle" font-size="12">Moon turns red</text>
-<text x="500" y="318" font-size="12" fill="#5b6275">Dark cone = umbra (full shadow)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="490" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Solar and lunar eclipse (not to scale)</text>
+<text x="24.0" y="70.0" font-size="14" fill="#e2412b" font-weight="700">Solar eclipse – Moon in the middle – only on a new moon</text>
+<circle cx="90.0" cy="150.0" r="48.0" fill="#f5b400"/>
+<text x="90.0" y="155.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Sun</text>
+<polygon points="400.0,136.0 400.0,164.0 616.0,220.0 616.0,80.0" fill="#c9ccd4" opacity="0.7"/>
+<polygon points="400.0,136.0 400.0,164.0 618.0,150.0" fill="#14161c"/>
+<line x1="90.0" y1="102.0" x2="400.0" y2="136.0" stroke="#f5b400" stroke-width="1"/>
+<line x1="90.0" y1="198.0" x2="400.0" y2="164.0" stroke="#f5b400" stroke-width="1"/>
+<circle cx="400.0" cy="150.0" r="14.0" fill="#6b7080"/>
+<text x="400.0" y="126.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Moon</text>
+<circle cx="660.0" cy="150.0" r="48.0" fill="#1f4fd1"/>
+<text x="660.0" y="220.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Earth</text>
+<text x="718.0" y="120.0" font-size="12" fill="#14161c" font-weight="700">Dark tip = umbra:</text>
+<text x="718.0" y="136.0" font-size="12" fill="#14161c">total eclipse here</text>
+<text x="718.0" y="162.0" font-size="12" fill="#5b6275" font-weight="700">Grey = penumbra:</text>
+<text x="718.0" y="178.0" font-size="12" fill="#5b6275">partial eclipse</text>
+<text x="24.0" y="280.0" font-size="14" fill="#1f4fd1" font-weight="700">Lunar eclipse – Earth in the middle – only on a full moon</text>
+<circle cx="90.0" cy="360.0" r="48.0" fill="#f5b400"/>
+<text x="90.0" y="365.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Sun</text>
+<polygon points="400.0,320.0 400.0,400.0 840.0,430.0 840.0,290.0" fill="#c9ccd4" opacity="0.7"/>
+<polygon points="400.0,320.0 400.0,400.0 800.0,360.0" fill="#14161c"/>
+<line x1="90.0" y1="312.0" x2="400.0" y2="320.0" stroke="#f5b400" stroke-width="1"/>
+<line x1="90.0" y1="408.0" x2="400.0" y2="400.0" stroke="#f5b400" stroke-width="1"/>
+<circle cx="400.0" cy="360.0" r="40.0" fill="#1f4fd1"/>
+<text x="400.0" y="420.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Earth</text>
+<circle cx="610.0" cy="360.0" r="13.0" fill="#c0532f"/>
+<line x1="610.0" y1="374.0" x2="640.0" y2="452.0" stroke="#14161c" stroke-width="1"/>
+<text x="850.0" y="460.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="end">Moon in the umbra turns coppery red (blood moon)</text>
+<text x="24.0" y="478.0" font-size="12" fill="#5b6275">Eclipses are not monthly: the Moon's orbit is tilted about 5° to the ecliptic, so alignment happens only near the nodes.</text>
 </svg>

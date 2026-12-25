@@ -19,6 +19,8 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 
 ## 1. The universe
 
+![Our address in the universe](../images/universe-hierarchy.svg)
+
 | No. | Point |
 |---|---|
 | 1 | Contains everything that exists – from subatomic particles to **galactic super-clusters**, the largest known structures |
@@ -42,6 +44,8 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 
 ## 3. Galaxies
 
+![Types of galaxies](../images/galaxy-types.svg)
+
 | No. | Point |
 |---|---|
 | 1 | A galaxy is a huge mass of **stars, nebulae and interstellar gas and dust**, held together by its **own gravity** – the building blocks of the universe |
@@ -54,6 +58,8 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 | 8 | Milky Way, Andromeda and many small galaxies form the **Local Group**; it lies in the **Virgo Supercluster**, part of the **Laniakea Supercluster** |
 
 ## 4. Our galaxy – the Milky Way (Akashganga)
+
+![The Milky Way – side and top view](../images/milky-way-structure.svg)
 
 | No. | Point |
 |---|---|
