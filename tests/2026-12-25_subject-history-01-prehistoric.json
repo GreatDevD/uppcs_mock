@@ -1,0 +1,940 @@
+{
+ "id": "2026-12-25_subject-history-01-prehistoric",
+ "title": "History 01 Prehistoric India – Prelims special",
+ "kind": "subject",
+ "subject": "history",
+ "date": "2026-12-25",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "35 UPPCS-pattern questions on sources, the Stone Ages and the Chalcolithic Age (book Chapter 1, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Mehrgarh:",
+   "question_hi": "मेहरगढ़ के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It is located in Balochistan.",
+    "It gives evidence of wheat, barley and cotton.",
+    "Its houses were made of burnt bricks of ratio 1:2:4."
+   ],
+   "statements_hi": [
+    "यह बलूचिस्तान में स्थित है।",
+    "यहाँ से गेहूँ, जौ और कपास के प्रमाण मिले हैं।",
+    "इसके घर 1:2:4 अनुपात की पक्की ईंटों के थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Neolithic houses at Mehrgarh used sun-dried bricks. Standard 1:2:4 burnt bricks belong to the Harappan culture.",
+   "explanation_hi": "मेहरगढ़ के घर धूप में सूखी ईंटों के थे। 1:2:4 की पक्की ईंटें हड़प्पा संस्कृति की हैं।"
+  },
+  {
+   "no": 2,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Pollen analysis helps in the study of prehistoric farming.",
+   "assertion_hi": "पराग विश्लेषण प्रागैतिहासिक खेती के अध्ययन में सहायक है।",
+   "reason": "Plant residues preserve evidence of the crops grown in an area.",
+   "reason_hi": "वनस्पति अवशेष किसी क्षेत्र में उगाई गई फसलों के प्रमाण सुरक्षित रखते हैं।",
+   "answer": "A",
+   "explanation": "Both are true and R explains why pollen and other plant remains are useful.",
+   "explanation_hi": "दोनों सही हैं और R बताता है कि पराग और अन्य वनस्पति अवशेष क्यों उपयोगी हैं।"
+  },
+  {
+   "no": 3,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Person",
+   "listIHeading_hi": "व्यक्ति",
+   "listIIHeading": "Contribution",
+   "listIIHeading_hi": "योगदान",
+   "listI": [
+    "Robert Bruce Foote",
+    "H.D. Sankalia",
+    "V. Gordon Childe",
+    "Mortimer Wheeler"
+   ],
+   "listI_hi": [
+    "रॉबर्ट ब्रूस फुट",
+    "एच.डी. सांकलिया",
+    "वी. गॉर्डन चाइल्ड",
+    "मॉर्टिमर व्हीलर"
+   ],
+   "listII": [
+    "Nevasan industry",
+    "Pallavaram handaxe",
+    "Sequence of prehistoric cultures",
+    "Neolithic Revolution"
+   ],
+   "listII_hi": [
+    "नेवासन उद्योग",
+    "पल्लवरम हस्त-कुठार",
+    "प्रागैतिहासिक संस्कृतियों का क्रम",
+    "नवपाषाण क्रांति"
+   ],
+   "answer": "C",
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-1, C-2, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "explanation": "Foote – Pallavaram handaxe; Sankalia – Middle Palaeolithic at Nevasa; Childe – term Neolithic Revolution; Wheeler – cultural sequence.",
+   "explanation_hi": "फुट – पल्लवरम हस्त-कुठार; सांकलिया – नेवासा का मध्य पुरापाषाण; चाइल्ड – नवपाषाण क्रांति शब्द; व्हीलर – सांस्कृतिक क्रम।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Middle Palaeolithic phase:",
+   "question_hi": "मध्य पुरापाषाण चरण के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Its tools were made mainly on flakes.",
+    "It is also called the Nevasan industry.",
+    "It was established by Robert Bruce Foote in 1867."
+   ],
+   "statements_hi": [
+    "इसके औज़ार मुख्यतः शल्कों पर बने थे।",
+    "इसे नेवासन उद्योग भी कहा जाता है।",
+    "इसकी स्थापना 1867 में रॉबर्ट ब्रूस फुट ने की।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "H.D. Sankalia established it in 1960 from Nevasa (Maharashtra). Foote is linked with the Pallavaram handaxe.",
+   "explanation_hi": "एच.डी. सांकलिया ने 1960 में नेवासा (महाराष्ट्र) से इसे स्थापित किया। फुट पल्लवरम हस्त-कुठार से जुड़े हैं।"
+  },
+  {
+   "no": 5,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following visitors/authors in chronological order:",
+   "question_hi": "निम्नलिखित यात्रियों/लेखकों को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Fa-hien",
+    "Hsuan Tsang",
+    "Megasthenes",
+    "Kalhana"
+   ],
+   "items_hi": [
+    "फाह्यान",
+    "ह्वेनसांग",
+    "मेगस्थनीज",
+    "कल्हण"
+   ],
+   "answer": "B",
+   "options": [
+    "4, 1, 2, 3",
+    "3, 1, 2, 4",
+    "1, 2, 3, 4",
+    "3, 4, 2, 1"
+   ],
+   "explanation": "Megasthenes (4th–3rd century BCE) → Fa-hien (5th century CE) → Hsuan Tsang (7th century) → Kalhana (12th century).",
+   "explanation_hi": "मेगस्थनीज (चौथी–तीसरी शताब्दी ई.पू.) → फाह्यान (5वीं शताब्दी ई.) → ह्वेनसांग (7वीं) → कल्हण (12वीं)।"
+  },
+  {
+   "no": 6,
+   "type": "mcq",
+   "subject": "history",
+   "question": "The first rock paintings in India were discovered in 1867 at:",
+   "question_hi": "भारत में पहले शैलचित्र 1867 में कहाँ खोजे गए?",
+   "answer": "B",
+   "options": [
+    "Bhimbetka",
+    "Sohagighat",
+    "Adamgarh",
+    "Ezhuthu Guha"
+   ],
+   "explanation": "Sohagighat is in the Kaimur Hills of Uttar Pradesh. Bhimbetka (MP) was found much later, in the 1950s.",
+   "explanation_hi": "सोहागीघाट उत्तर प्रदेश की कैमूर पहाड़ियों में है। भीमबेटका (म.प्र.) बहुत बाद में, 1950 के दशक में, खोजा गया।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of age and characteristic tool:",
+   "question_hi": "युग और विशिष्ट औज़ार के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Lower Palaeolithic – burins",
+    "Middle Palaeolithic – hand axes in larger number than flakes",
+    "Mesolithic – polished celts",
+    "Upper Palaeolithic – parallel-sided blades"
+   ],
+   "statements_hi": [
+    "निम्न पुरापाषाण – ब्यूरिन",
+    "मध्य पुरापाषाण – शल्कों से अधिक हस्त-कुठार",
+    "मध्यपाषाण – पॉलिशदार सेल्ट",
+    "उच्च पुरापाषाण – समानांतर ब्लेड"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Only the last is correct. Lower = hand axes and cleavers; Middle = flakes; Mesolithic = microliths; celts are Neolithic.",
+   "explanation_hi": "केवल अंतिम सही है। निम्न = हस्त-कुठार, विदारणी; मध्य = शल्क; मध्यपाषाण = माइक्रोलिथ; सेल्ट नवपाषाण के हैं।"
+  },
+  {
+   "no": 8,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The Belan valley has no archaeological importance for the Stone Age.",
+   "assertion_hi": "पाषाण युग के लिए बेलन घाटी का कोई पुरातात्विक महत्व नहीं है।",
+   "reason": "The Belan valley shows the Palaeolithic, Mesolithic and Neolithic in sequence.",
+   "reason_hi": "बेलन घाटी पुरापाषाण, मध्यपाषाण और नवपाषाण को क्रम में दिखाती है।",
+   "answer": "D",
+   "explanation": "A is false because the continuous sequence in R makes the valley very important.",
+   "explanation_hi": "A गलत है, क्योंकि R में बताया सतत क्रम इस घाटी को बहुत महत्वपूर्ण बनाता है।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the divisions of the past:",
+   "question_hi": "अतीत के विभाजनों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Harappan civilisation is placed in proto-history because its script has not been deciphered.",
+    "The Vedic civilisation is placed in proto-history because it produced no literature.",
+    "The word 'history' comes from a Greek word meaning inquiry."
+   ],
+   "statements_hi": [
+    "हड़प्पा सभ्यता आद्य-इतिहास में रखी जाती है क्योंकि उसकी लिपि पढ़ी नहीं गई है।",
+    "वैदिक सभ्यता आद्य-इतिहास में रखी जाती है क्योंकि उसने कोई साहित्य नहीं रचा।",
+    "'हिस्ट्री' शब्द जाँच-पड़ताल के अर्थ वाले यूनानी शब्द से बना है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Vedic people had a rich oral literature; the period is proto-historic because it was not written down. The other two are correct.",
+   "explanation_hi": "वैदिक लोगों का समृद्ध मौखिक साहित्य था; लिखित न होने से यह आद्य-इतिहास है। अन्य दोनों सही हैं।"
+  },
+  {
+   "no": 10,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Neolithic region",
+   "listIHeading_hi": "नवपाषाण क्षेत्र",
+   "listIIHeading": "Feature",
+   "listIIHeading_hi": "विशेषता",
+   "listI": [
+    "Kashmir",
+    "Southern India",
+    "Ganga valley",
+    "North-west"
+   ],
+   "listI_hi": [
+    "कश्मीर",
+    "दक्षिण भारत",
+    "गंगा घाटी",
+    "उत्तर-पश्चिम"
+   ],
+   "listII": [
+    "Pit houses",
+    "Cord-marked pottery",
+    "Ash mounds",
+    "Earliest, about 7000 BCE"
+   ],
+   "listII_hi": [
+    "गर्त-आवास",
+    "रस्सी-छाप मृद्भांड",
+    "राख के टीले",
+    "सबसे प्राचीन, लगभग 7000 ई.पू."
+   ],
+   "answer": "D",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-3, C-1, D-4",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "explanation": "Kashmir – pits about 4 m deep; south – ash mounds; Ganga valley – cord-marked ware; north-west – Mehrgarh.",
+   "explanation_hi": "कश्मीर – लगभग 4 मी गहरे गर्त; दक्षिण – राख के टीले; गंगा घाटी – रस्सी-छाप; उत्तर-पश्चिम – मेहरगढ़।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Chalcolithic burials:",
+   "question_hi": "ताम्रपाषाण शवाधानों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "In Maharashtra the dead were laid in the north–south direction.",
+    "In southern India the dead were laid in the east–west direction.",
+    "Fractional burial was practised in eastern India."
+   ],
+   "statements_hi": [
+    "महाराष्ट्र में मृतकों को उत्तर–दक्षिण दिशा में रखा जाता था।",
+    "दक्षिण भारत में मृतकों को पूर्व–पश्चिम दिशा में रखा जाता था।",
+    "पूर्वी भारत में आंशिक शवाधान प्रचलित था।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 3 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "All three are correct; options usually reverse the first two.",
+   "explanation_hi": "तीनों सही हैं; विकल्पों में प्रायः पहले दो उलट दिए जाते हैं।"
+  },
+  {
+   "no": 12,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Palaeolithic people in India are called 'Quartzite men'.",
+   "assertion_hi": "भारत के पुरापाषाण लोगों को 'क्वार्टजाइट मानव' कहा जाता है।",
+   "reason": "Their stone tools were made of a hard rock called quartzite.",
+   "reason_hi": "उनके पत्थर के औज़ार क्वार्टजाइट नामक कठोर चट्टान के बने थे।",
+   "answer": "A",
+   "explanation": "Both are true and the reason explains the name.",
+   "explanation_hi": "दोनों सही हैं और कारण नाम की व्याख्या करता है।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Neolithic site and finding:",
+   "question_hi": "नवपाषाण स्थल और खोज के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Chirand – tools made of antler",
+    "Budihal – community feasting",
+    "Mehrgarh – evidence of dentistry",
+    "Gufkral – pit dwellings"
+   ],
+   "statements_hi": [
+    "चिरांद – हिरण के सींग के औज़ार",
+    "बुदिहाल – सामुदायिक भोज",
+    "मेहरगढ़ – दंत-चिकित्सा का प्रमाण",
+    "गुफकराल – गर्त-आवास"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are correct. Chirand is in Bihar, Budihal in Karnataka, Gufkral in Kashmir.",
+   "explanation_hi": "चारों सही हैं। चिरांद बिहार, बुदिहाल कर्नाटक और गुफकराल कश्मीर में है।"
+  },
+  {
+   "no": 14,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following tools in the order in which they became characteristic, from earliest to latest:",
+   "question_hi": "निम्नलिखित औज़ारों को उनके विशिष्ट बनने के क्रम में, सबसे पहले से बाद तक, व्यवस्थित कीजिए:",
+   "items": [
+    "Hand axes",
+    "Polished celts",
+    "Parallel-sided blades",
+    "Microliths"
+   ],
+   "items_hi": [
+    "हस्त-कुठार",
+    "पॉलिशदार सेल्ट",
+    "समानांतर ब्लेड",
+    "माइक्रोलिथ"
+   ],
+   "answer": "D",
+   "options": [
+    "3, 1, 4, 2",
+    "1, 4, 2, 3",
+    "2, 3, 4, 1",
+    "1, 3, 4, 2"
+   ],
+   "explanation": "Lower Palaeolithic (hand axes) → Upper Palaeolithic (blades) → Mesolithic (microliths) → Neolithic (celts).",
+   "explanation_hi": "निम्न पुरापाषाण (हस्त-कुठार) → उच्च पुरापाषाण (ब्लेड) → मध्यपाषाण (माइक्रोलिथ) → नवपाषाण (सेल्ट)।"
+  },
+  {
+   "no": 15,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Culture",
+   "listIHeading_hi": "संस्कृति",
+   "listIIHeading": "Key site",
+   "listIIHeading_hi": "मुख्य स्थल",
+   "listI": [
+    "Banas",
+    "Southern Neolithic",
+    "Malwa",
+    "Jorwe"
+   ],
+   "listI_hi": [
+    "बनास",
+    "दक्षिणी नवपाषाण",
+    "मालवा",
+    "जोर्वे"
+   ],
+   "listII": [
+    "Piklihal",
+    "Inamgaon",
+    "Gilund",
+    "Navdatoli"
+   ],
+   "listII_hi": [
+    "पिकलीहल",
+    "इनामगाँव",
+    "गिलुंद",
+    "नवदाटोली"
+   ],
+   "answer": "A",
+   "options": [
+    "A-3, B-1, C-4, D-2",
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "explanation": "Banas – Ahar, Gilund; southern Neolithic – Piklihal, Maski (Karnataka); Malwa – Navdatoli; Jorwe – Inamgaon, Chandoli.",
+   "explanation_hi": "बनास – आहड़, गिलुंद; दक्षिणी नवपाषाण – पिकलीहल, मास्की (कर्नाटक); मालवा – नवदाटोली; जोर्वे – इनामगाँव, चंदोली।"
+  },
+  {
+   "no": 16,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to the Palaeolithic Age in India, consider the following statements:",
+   "question_hi": "भारत के पुरापाषाण युग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It developed in the Pleistocene period.",
+    "Its remains are found mostly in the alluvial plains of the Ganga and Indus.",
+    "Most of its tools were made of quartzite."
+   ],
+   "statements_hi": [
+    "इसका विकास प्लीस्टोसीन काल में हुआ।",
+    "इसके अवशेष मुख्यतः गंगा और सिंधु के जलोढ़ मैदानों में मिलते हैं।",
+    "इसके अधिकांश औज़ार क्वार्टजाइट के थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "Palaeolithic sites are absent from the alluvial plains of the Indus and Ganga. Use of quartzite gave the name 'Quartzite men'.",
+   "explanation_hi": "सिंधु और गंगा के जलोढ़ मैदानों में पुरापाषाण स्थल नहीं हैं। क्वार्टजाइट के कारण 'क्वार्टजाइट मानव' नाम पड़ा।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Social inequality is visible in Chalcolithic settlements.",
+   "assertion_hi": "ताम्रपाषाण बस्तियों में सामाजिक असमानता दिखती है।",
+   "reason": "Chiefs lived in round huts while common people lived in rectangular houses.",
+   "reason_hi": "मुखिया गोल झोपड़ियों में और सामान्य लोग आयताकार घरों में रहते थे।",
+   "answer": "C",
+   "explanation": "It is the reverse: chiefs lived in rectangular houses and others in round huts.",
+   "explanation_hi": "यह उलटा है: मुखिया आयताकार घरों में और अन्य गोल झोपड़ियों में रहते थे।"
+  },
+  {
+   "no": 18,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Koldihwa reveals a three-fold cultural sequence. Which one of the following is the correct sequence?",
+   "question_hi": "कोल्डिहवा तीन-स्तरीय सांस्कृतिक क्रम दिखाता है। निम्नलिखित में से सही क्रम कौन-सा है?",
+   "answer": "C",
+   "options": [
+    "Palaeolithic, Mesolithic, Neolithic",
+    "Mesolithic, Neolithic, Chalcolithic",
+    "Neolithic, Chalcolithic, Iron Age",
+    "Chalcolithic, Harappan, Iron Age"
+   ],
+   "explanation": "Koldihwa (Belan valley, UP) shows Neolithic, Chalcolithic and Iron Age layers.",
+   "explanation_hi": "कोल्डिहवा (बेलन घाटी, उ.प्र.) में नवपाषाण, ताम्रपाषाण और लौह युग के स्तर हैं।"
+  },
+  {
+   "no": 19,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of site and present state:",
+   "question_hi": "स्थल और वर्तमान राज्य के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Bagor – Rajasthan",
+    "Adamgarh – Gujarat",
+    "Mahadaha – Uttar Pradesh",
+    "Langhnaj – Madhya Pradesh"
+   ],
+   "statements_hi": [
+    "बागोर – राजस्थान",
+    "आदमगढ़ – गुजरात",
+    "महदहा – उत्तर प्रदेश",
+    "लंघनाज – मध्य प्रदेश"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Adamgarh is in Madhya Pradesh and Langhnaj in Gujarat (Mehsana). The other two are correct.",
+   "explanation_hi": "आदमगढ़ मध्य प्रदेश में और लंघनाज गुजरात (मेहसाणा) में है। अन्य दो सही हैं।"
+  },
+  {
+   "no": 20,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of text and author:",
+   "question_hi": "ग्रंथ और लेखक के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Ashtadhyayi – Panini",
+    "Rajatarangini – Banabhatta",
+    "Arthashastra – Kautilya",
+    "Ritusamhara – Kalidasa"
+   ],
+   "statements_hi": [
+    "अष्टाध्यायी – पाणिनि",
+    "राजतरंगिणी – बाणभट्ट",
+    "अर्थशास्त्र – कौटिल्य",
+    "ऋतुसंहार – कालिदास"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Rajatarangini is by Kalhana; Banabhatta wrote Harshacharita.",
+   "explanation_hi": "राजतरंगिणी कल्हण की है; बाणभट्ट ने हर्षचरित लिखा।"
+  },
+  {
+   "no": 21,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Foreign source",
+   "listIHeading_hi": "विदेशी स्रोत",
+   "listIIHeading": "Subject",
+   "listIIHeading_hi": "विषय",
+   "listI": [
+    "Megasthenes",
+    "Fa-hien",
+    "Hsuan Tsang",
+    "Periplus of the Erythrean Sea"
+   ],
+   "listI_hi": [
+    "मेगस्थनीज",
+    "फाह्यान",
+    "ह्वेनसांग",
+    "पेरिप्लस ऑफ द एरिथ्रियन सी"
+   ],
+   "listII": [
+    "Reign of Harsha",
+    "Indian ports and Roman trade",
+    "Age of the Guptas",
+    "Mauryan administration"
+   ],
+   "listII_hi": [
+    "हर्ष का शासन",
+    "भारतीय बंदरगाह और रोमन व्यापार",
+    "गुप्त काल",
+    "मौर्य प्रशासन"
+   ],
+   "answer": "A",
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "explanation": "Megasthenes wrote Indica; Fa-hien and Hsuan Tsang were Chinese Buddhist pilgrims; the Periplus is a Greek trade text.",
+   "explanation_hi": "मेगस्थनीज ने इंडिका लिखी; फाह्यान और ह्वेनसांग चीनी बौद्ध यात्री थे; पेरिप्लस यूनानी व्यापार ग्रंथ है।"
+  },
+  {
+   "no": 22,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following stages of human evolution in chronological order:",
+   "question_hi": "मानव विकास के निम्नलिखित चरणों को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Homo sapiens",
+    "Homo erectus",
+    "Australopithecus",
+    "Homo habilis"
+   ],
+   "items_hi": [
+    "होमो सेपियन्स",
+    "होमो इरेक्टस",
+    "ऑस्ट्रेलोपिथेकस",
+    "होमो हैबिलिस"
+   ],
+   "answer": "A",
+   "options": [
+    "3, 4, 2, 1",
+    "1, 4, 2, 3",
+    "4, 1, 2, 3",
+    "2, 4, 3, 1"
+   ],
+   "explanation": "Australopithecus → Homo habilis → Homo erectus → Homo sapiens (with Neanderthals before sapiens in the book's list).",
+   "explanation_hi": "ऑस्ट्रेलोपिथेकस → होमो हैबिलिस → होमो इरेक्टस → होमो सेपियन्स (पुस्तक की सूची में सेपियन्स से पहले निएंडरथल)।"
+  },
+  {
+   "no": 23,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Neolithic Kashmir:",
+   "question_hi": "नवपाषाण कालीन कश्मीर के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "People lived in pit houses to escape the cold.",
+    "Dogs were buried with their masters at Burzahom.",
+    "This culture was contemporary with the Harappan civilisation."
+   ],
+   "statements_hi": [
+    "लोग ठंड से बचने के लिए गर्त-आवासों में रहते थे।",
+    "बुर्जहोम में कुत्तों को उनके मालिकों के साथ दफनाया जाता था।",
+    "यह संस्कृति हड़प्पा सभ्यता की समकालीन थी।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "All three are correct. Pit houses were about 4 m deep; Gufkral is the other famous site.",
+   "explanation_hi": "तीनों सही हैं। गर्त-आवास लगभग 4 मी गहरे थे; गुफकराल दूसरा प्रसिद्ध स्थल है।"
+  },
+  {
+   "no": 24,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Chalcolithic settlements were mainly urban.",
+   "assertion_hi": "ताम्रपाषाण बस्तियाँ मुख्यतः नगरीय थीं।",
+   "reason": "Chalcolithic people generally lived in thatched mud houses in small villages.",
+   "reason_hi": "ताम्रपाषाण लोग सामान्यतः छोटे गाँवों में मिट्टी के छप्पर वाले घरों में रहते थे।",
+   "answer": "D",
+   "explanation": "Chalcolithic culture was rural, so A is false. R is true.",
+   "explanation_hi": "ताम्रपाषाण संस्कृति ग्रामीण थी, इसलिए A गलत है। R सही है।"
+  },
+  {
+   "no": 25,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to Chalcolithic people, consider the following statements:",
+   "question_hi": "ताम्रपाषाण लोगों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "They were well acquainted with the horse.",
+    "They did not know the art of writing.",
+    "They reared cattle mainly for dairy products."
+   ],
+   "statements_hi": [
+    "वे घोड़े से भली-भाँति परिचित थे।",
+    "वे लेखन कला नहीं जानते थे।",
+    "वे पशु मुख्यतः दुग्ध उत्पादों के लिए पालते थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 2 only"
+   ],
+   "answer": "B",
+   "explanation": "Animals were reared for meat, not milk, and the horse was not known. They had no writing.",
+   "explanation_hi": "पशु दूध नहीं, माँस के लिए पाले जाते थे और घोड़ा ज्ञात नहीं था। लेखन भी नहीं था।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Site",
+   "listIHeading_hi": "स्थल",
+   "listIIHeading": "Known for",
+   "listIIHeading_hi": "प्रसिद्धि",
+   "listI": [
+    "Adamgarh",
+    "Chopani Mando",
+    "Koldihwa",
+    "Burzahom"
+   ],
+   "listI_hi": [
+    "आदमगढ़",
+    "चोपनी मांडो",
+    "कोल्डिहवा",
+    "बुर्जहोम"
+   ],
+   "listII": [
+    "Early rice",
+    "Earliest domestication of animals",
+    "Dog buried with master",
+    "Earliest use of pottery"
+   ],
+   "listII_hi": [
+    "प्रारंभिक चावल",
+    "सबसे प्राचीन पशुपालन",
+    "मालिक के साथ कुत्ता दफन",
+    "मृद्भांड का सबसे प्राचीन उपयोग"
+   ],
+   "answer": "A",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "explanation": "Adamgarh (MP), Chopani Mando and Koldihwa (UP), Burzahom (J&K).",
+   "explanation_hi": "आदमगढ़ (म.प्र.), चोपनी मांडो और कोल्डिहवा (उ.प्र.), बुर्जहोम (ज.-क.)।"
+  },
+  {
+   "no": 27,
+   "type": "statements",
+   "subject": "history",
+   "question": "Which of the following prehistoric sites are located in Uttar Pradesh?",
+   "question_hi": "निम्नलिखित में से कौन-से प्रागैतिहासिक स्थल उत्तर प्रदेश में हैं?",
+   "statements": [
+    "Chopani Mando",
+    "Sarai Nahar Rai",
+    "Piklihal",
+    "Birbhanpur"
+   ],
+   "statements_hi": [
+    "चोपनी मांडो",
+    "सराय नाहर राय",
+    "पिकलीहल",
+    "बीरभानपुर"
+   ],
+   "prompt": "How many of the above are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Piklihal is in Karnataka and Birbhanpur in West Bengal. Chopani Mando (Belan valley) and Sarai Nahar Rai (Pratapgarh) are in UP.",
+   "explanation_hi": "पिकलीहल कर्नाटक में और बीरभानपुर पश्चिम बंगाल में है। चोपनी मांडो (बेलन घाटी) और सराय नाहर राय (प्रतापगढ़) उ.प्र. में हैं।"
+  },
+  {
+   "no": 28,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Tools became smaller in the Mesolithic Age.",
+   "assertion_hi": "मध्यपाषाण युग में औज़ार छोटे हो गए।",
+   "reason": "Mesolithic people buried their dead, sometimes with grave goods.",
+   "reason_hi": "मध्यपाषाण लोग मृतकों को कभी-कभी वस्तुओं के साथ दफनाते थे।",
+   "answer": "B",
+   "explanation": "Both are true, but tools became smaller for hunting small, fast animals in a warmer climate, not because of burials.",
+   "explanation_hi": "दोनों सही हैं, पर औज़ार गर्म जलवायु में छोटे, तेज़ जानवरों के शिकार के लिए छोटे हुए, शवाधान के कारण नहीं।"
+  },
+  {
+   "no": 29,
+   "type": "mcq",
+   "subject": "history",
+   "question": "The first metal used by man in India was:",
+   "question_hi": "भारत में मानव द्वारा प्रयुक्त पहली धातु थी:",
+   "answer": "B",
+   "options": [
+    "Iron",
+    "Copper",
+    "Bronze",
+    "Gold"
+   ],
+   "explanation": "Copper was used along with stone in the Chalcolithic (copper–stone) Age; bronze only occasionally.",
+   "explanation_hi": "ताम्रपाषाण युग में पत्थर के साथ ताँबे का उपयोग हुआ; काँसे का केवल कभी-कभी।"
+  },
+  {
+   "no": 30,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to the Mesolithic Age, consider the following statements:",
+   "question_hi": "मध्यपाषाण युग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Microliths were its characteristic tools.",
+    "Snakes are the most common subject of its rock paintings.",
+    "Pottery has been found at Langhnaj."
+   ],
+   "statements_hi": [
+    "माइक्रोलिथ इसके विशिष्ट औज़ार थे।",
+    "इसके शैलचित्रों में साँप सबसे सामान्य विषय है।",
+    "लंघनाज से मृद्भांड मिले हैं।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Animals dominate the paintings but snakes are not shown. Langhnaj (Gujarat) and the Kaimur region have pottery.",
+   "explanation_hi": "चित्रों में पशु प्रमुख हैं पर साँप नहीं। लंघनाज (गुजरात) और कैमूर क्षेत्र में मृद्भांड मिले।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following Chalcolithic cultures from the earliest to the latest beginning:",
+   "question_hi": "निम्नलिखित ताम्रपाषाण संस्कृतियों को आरंभ के अनुसार सबसे प्राचीन से नवीनतम क्रम में रखिए:",
+   "items": [
+    "Banas",
+    "Jorwe",
+    "Malwa",
+    "Kayatha"
+   ],
+   "items_hi": [
+    "बनास",
+    "जोर्वे",
+    "मालवा",
+    "कायथा"
+   ],
+   "answer": "C",
+   "options": [
+    "2, 4, 3, 1",
+    "2, 1, 3, 4",
+    "1, 4, 3, 2",
+    "3, 4, 1, 2"
+   ],
+   "explanation": "Banas 2600 BCE → Kayatha 2100 BCE → Malwa 1700 BCE → Jorwe 1400 BCE.",
+   "explanation_hi": "बनास 2600 ई.पू. → कायथा 2100 ई.पू. → मालवा 1700 ई.पू. → जोर्वे 1400 ई.पू.।"
+  },
+  {
+   "no": 32,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about ancient Indian coins:",
+   "question_hi": "प्राचीन भारतीय सिक्कों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Punch-marked coins carried the names of the kings who issued them.",
+    "Punch-marked coins were made of silver and copper.",
+    "The Indo-Greeks issued coins with names and images of rulers."
+   ],
+   "statements_hi": [
+    "आहत सिक्कों पर उन्हें जारी करने वाले राजाओं के नाम होते थे।",
+    "आहत सिक्के चाँदी और ताँबे के बने होते थे।",
+    "हिंद-यूनानियों ने शासकों के नाम और चित्र वाले सिक्के जारी किए।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Punch-marked coins had only symbols. The Indo-Greeks introduced gold coins and coins with rulers' names and portraits.",
+   "explanation_hi": "आहत सिक्कों पर केवल चिह्न थे। हिंद-यूनानियों ने सोने के तथा शासकों के नाम-चित्र वाले सिक्के चलाए।"
+  },
+  {
+   "no": 33,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Chalcolithic site",
+   "listIHeading_hi": "ताम्रपाषाण स्थल",
+   "listIIHeading": "Importance",
+   "listIIHeading_hi": "महत्व",
+   "listI": [
+    "Ahar",
+    "Gilund",
+    "Daimabad",
+    "Navdatoli"
+   ],
+   "listI_hi": [
+    "आहड़",
+    "गिलुंद",
+    "दैमाबाद",
+    "नवदाटोली"
+   ],
+   "listII": [
+    "Almost all food grains",
+    "Bronze chariot and animals",
+    "Stone-built houses and smelting",
+    "Rare use of burnt bricks"
+   ],
+   "listII_hi": [
+    "लगभग सभी अनाज",
+    "काँसे का रथ और पशु",
+    "पत्थर के घर और प्रगलन",
+    "पक्की ईंटों का विरल उपयोग"
+   ],
+   "answer": "A",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "Ahar and Gilund are in the Banas valley; Daimabad is the largest Jorwe site; Navdatoli is in western MP.",
+   "explanation_hi": "आहड़ और गिलुंद बनास घाटी में; दैमाबाद सबसे बड़ा जोर्वे स्थल; नवदाटोली पश्चिमी म.प्र. में।"
+  },
+  {
+   "no": 34,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The Neolithic phase is described as a revolution.",
+   "assertion_hi": "नवपाषाण चरण को क्रांति कहा जाता है।",
+   "reason": "Human beings learnt the use of fire for the first time in the Neolithic Age.",
+   "reason_hi": "मानव ने आग का उपयोग पहली बार नवपाषाण युग में सीखा।",
+   "answer": "C",
+   "explanation": "It is called a revolution because of food production and settled life. Fire was already known in the later Palaeolithic.",
+   "explanation_hi": "इसे खाद्य-उत्पादन और स्थायी जीवन के कारण क्रांति कहते हैं। आग का ज्ञान पुरापाषाण के बाद के चरणों में ही था।"
+  },
+  {
+   "no": 35,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Neolithic Age:",
+   "question_hi": "नवपाषाण युग के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "V. Gordon Childe called it a 'Neolithic Revolution'.",
+    "Pottery was first made by hand and later on the wheel.",
+    "Ash mounds are typical of southern Neolithic sites.",
+    "It began in north-eastern India before Mehrgarh."
+   ],
+   "statements_hi": [
+    "वी. गॉर्डन चाइल्ड ने इसे 'नवपाषाण क्रांति' कहा।",
+    "मृद्भांड पहले हाथ से और बाद में चाक पर बने।",
+    "राख के टीले दक्षिणी नवपाषाण स्थलों की विशेषता हैं।",
+    "यह पूर्वोत्तर भारत में मेहरगढ़ से पहले शुरू हुआ।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "The north-east is very late (2500–1500 BCE); Mehrgarh dates to about 7000 BCE.",
+   "explanation_hi": "पूर्वोत्तर बहुत बाद का है (2500–1500 ई.पू.); मेहरगढ़ लगभग 7000 ई.पू. का है।"
+  }
+ ]
+}

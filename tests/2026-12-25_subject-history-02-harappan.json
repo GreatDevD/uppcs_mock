@@ -1,0 +1,940 @@
+{
+ "id": "2026-12-25_subject-history-02-harappan",
+ "title": "History 02 Harappan Civilisation – Prelims special",
+ "kind": "subject",
+ "subject": "history",
+ "date": "2026-12-25",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "35 UPPCS-pattern questions on the Harappan civilisation (book Chapter 2, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the phases of the Harappan civilisation:",
+   "question_hi": "हड़प्पा सभ्यता के चरणों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Mature phase is also known as the Integration Era.",
+    "The Early phase is also known as the Localisation Era.",
+    "Late Harappan settlements were more numerous but smaller."
+   ],
+   "statements_hi": [
+    "परिपक्व चरण को एकीकरण युग भी कहते हैं।",
+    "प्रारंभिक चरण को स्थानीयकरण युग भी कहते हैं।",
+    "उत्तर हड़प्पा बस्तियाँ संख्या में अधिक पर छोटी थीं।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Early = Regionalisation, Mature = Integration, Late = Localisation.",
+   "explanation_hi": "प्रारंभिक = क्षेत्रीकरण, परिपक्व = एकीकरण, उत्तर = स्थानीयकरण।"
+  },
+  {
+   "no": 2,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The end of the Harappan cities is described as de-urbanisation rather than sudden collapse.",
+   "assertion_hi": "हड़प्पा नगरों के अंत को अचानक पतन के बजाय वि-नगरीकरण कहा जाता है।",
+   "reason": "The Late Harappan phase shows a sudden and total break from the Mature phase.",
+   "reason_hi": "उत्तर हड़प्पा चरण परिपक्व चरण से अचानक और पूर्ण विच्छेद दिखाता है।",
+   "answer": "C",
+   "explanation": "The change was gradual, with continuity in rural life, so R is false.",
+   "explanation_hi": "बदलाव क्रमिक था और ग्रामीण जीवन में निरंतरता रही, इसलिए R गलत है।"
+  },
+  {
+   "no": 3,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Direction",
+   "listIHeading_hi": "दिशा",
+   "listIIHeading": "Extreme Harappan site",
+   "listIIHeading_hi": "सीमांत हड़प्पा स्थल",
+   "listI": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "listI_hi": [
+    "उत्तर",
+    "दक्षिण",
+    "पूर्व",
+    "पश्चिम"
+   ],
+   "listII": [
+    "Malvan",
+    "Sutkagen-dor",
+    "Manda",
+    "Alamgirpur"
+   ],
+   "listII_hi": [
+    "मालवण",
+    "सुत्कागेंडोर",
+    "मांडा",
+    "आलमगीरपुर"
+   ],
+   "answer": "D",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "explanation": "North – Manda (Jammu); south – Malvan (Gujarat); east – Alamgirpur (UP); west – Sutkagen-dor (Balochistan).",
+   "explanation_hi": "उत्तर – मांडा (जम्मू); दक्षिण – मालवण (गुजरात); पूर्व – आलमगीरपुर (उ.प्र.); पश्चिम – सुत्कागेंडोर (बलूचिस्तान)।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Harappan site and excavator:",
+   "question_hi": "हड़प्पा स्थल और उत्खननकर्ता के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Lothal – S.R. Rao",
+    "Banawali – R.S. Bisht",
+    "Mohenjo-Daro – Daya Ram Sahni",
+    "Surkotada – J.P. Joshi"
+   ],
+   "statements_hi": [
+    "लोथल – एस.आर. राव",
+    "बनावली – आर.एस. बिष्ट",
+    "मोहनजोदड़ो – दयाराम साहनी",
+    "सुरकोटदा – जे.पी. जोशी"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Mohenjo-Daro was excavated by R.D. Banerji (1922); Sahni excavated Harappa (1921).",
+   "explanation_hi": "मोहनजोदड़ो का उत्खनन आर.डी. बनर्जी (1922) ने किया; साहनी ने हड़प्पा (1921) का।"
+  },
+  {
+   "no": 5,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following in chronological order:",
+   "question_hi": "निम्नलिखित को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Localisation Era",
+    "Regionalisation Era",
+    "Settlement of Mehrgarh",
+    "Integration Era"
+   ],
+   "items_hi": [
+    "स्थानीयकरण युग",
+    "क्षेत्रीकरण युग",
+    "मेहरगढ़ की बसावट",
+    "एकीकरण युग"
+   ],
+   "answer": "D",
+   "options": [
+    "3, 2, 1, 4",
+    "3, 1, 2, 4",
+    "3, 1, 4, 2",
+    "3, 2, 4, 1"
+   ],
+   "explanation": "Mehrgarh c. 7000 BCE → Regionalisation 3200–2600 → Integration 2600–1900 → Localisation 1900–1300 BCE.",
+   "explanation_hi": "मेहरगढ़ लगभग 7000 ई.पू. → क्षेत्रीकरण 3200–2600 → एकीकरण 2600–1900 → स्थानीयकरण 1900–1300 ई.पू.।"
+  },
+  {
+   "no": 6,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Which one of the following is not a Harappan site?",
+   "question_hi": "निम्नलिखित में से कौन-सा हड़प्पा स्थल नहीं है?",
+   "answer": "D",
+   "options": [
+    "Desalpur",
+    "Kot Diji",
+    "Balakot",
+    "Sohagaura"
+   ],
+   "explanation": "Sohagaura (Gorakhpur, UP) is known for an early copper-plate inscription. The rest are Harappan sites.",
+   "explanation_hi": "सोहगौरा (गोरखपुर, उ.प्र.) प्राचीन ताम्रपत्र लेख के लिए प्रसिद्ध है। शेष हड़प्पा स्थल हैं।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Harappan site and river:",
+   "question_hi": "हड़प्पा स्थल और नदी के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Harappa – Ravi",
+    "Ropar – Sutlej",
+    "Kalibangan – Ghaggar",
+    "Alamgirpur – Hindon"
+   ],
+   "statements_hi": [
+    "हड़प्पा – रावी",
+    "रोपड़ – सतलुज",
+    "कालीबंगा – घग्गर",
+    "आलमगीरपुर – हिंडन"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four pairs are correct.",
+   "explanation_hi": "चारों युग्म सही हैं।"
+  },
+  {
+   "no": 8,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The Harappan civilisation was horse-centred.",
+   "assertion_hi": "हड़प्पा सभ्यता घोड़ा-केंद्रित थी।",
+   "reason": "No representation of the horse is found on Harappan seals.",
+   "reason_hi": "हड़प्पा मुहरों पर घोड़े का चित्रण नहीं मिलता।",
+   "answer": "D",
+   "explanation": "The horse was not in regular use, though bones are reported from Surkotada. A is false, R is true.",
+   "explanation_hi": "घोड़ा नियमित उपयोग में नहीं था, यद्यपि सुरकोटदा से हड्डियाँ बताई गई हैं। A गलत, R सही।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the material life of the Harappans:",
+   "question_hi": "हड़प्पावासियों के भौतिक जीवन के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "They used iron ploughs.",
+    "They used spoked wheels.",
+    "They produced cotton.",
+    "They used metal coins in trade."
+   ],
+   "statements_hi": [
+    "वे लोहे के हल का उपयोग करते थे।",
+    "वे तीलियों वाले पहिए का उपयोग करते थे।",
+    "वे कपास उगाते थे।",
+    "वे व्यापार में धातु के सिक्कों का उपयोग करते थे।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Only cotton is correct. Iron, spoked wheels and coins were unknown; trade was by barter.",
+   "explanation_hi": "केवल कपास सही है। लोहा, तीलियों वाला पहिया और सिक्के अज्ञात थे; व्यापार वस्तु-विनिमय से था।"
+  },
+  {
+   "no": 10,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Theory of decline",
+   "listIHeading_hi": "पतन का सिद्धांत",
+   "listIIHeading": "Scholar",
+   "listIIHeading_hi": "विद्वान",
+   "listI": [
+    "Aryan invasion",
+    "Flood",
+    "Change in river course",
+    "Ecological disturbance"
+   ],
+   "listI_hi": [
+    "आर्य आक्रमण",
+    "बाढ़",
+    "नदी का मार्ग बदलना",
+    "पारिस्थितिक असंतुलन"
+   ],
+   "listII": [
+    "W.A. Fairservis",
+    "H.T. Lambrick",
+    "John Marshall",
+    "Mortimer Wheeler"
+   ],
+   "listII_hi": [
+    "डब्ल्यू.ए. फेयरसर्विस",
+    "एच.टी. लैम्ब्रिक",
+    "जॉन मार्शल",
+    "मॉर्टिमर व्हीलर"
+   ],
+   "answer": "B",
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "explanation": "Wheeler – invasion; Marshall – flood; Lambrick – shift of the Indus; Fairservis – ecological imbalance.",
+   "explanation_hi": "व्हीलर – आक्रमण; मार्शल – बाढ़; लैम्ब्रिक – सिंधु का मार्ग बदलना; फेयरसर्विस – पारिस्थितिक असंतुलन।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to Harappan weights and measures, consider the following statements:",
+   "question_hi": "हड़प्पा बाट और माप के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Weights were generally cubical in shape.",
+    "An ivory scale has been found at Mohenjo-Daro and a shell scale at Lothal.",
+    "Lower weights followed a binary system."
+   ],
+   "statements_hi": [
+    "बाट सामान्यतः घनाकार थे।",
+    "मोहनजोदड़ो से हाथीदाँत का और लोथल से सीप का पैमाना मिला है।",
+    "छोटे बाट द्विआधारी पद्धति पर थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "It is the reverse: shell scale at Mohenjo-Daro and ivory scale at Lothal.",
+   "explanation_hi": "यह उलटा है: सीप का पैमाना मोहनजोदड़ो और हाथीदाँत का लोथल से।"
+  },
+  {
+   "no": 12,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Harappan craftsmen made more objects of pure copper than of bronze.",
+   "assertion_hi": "हड़प्पा शिल्पियों ने काँसे से अधिक शुद्ध ताँबे की वस्तुएँ बनाईं।",
+   "reason": "The Harappans did not know the technique of making alloys.",
+   "reason_hi": "हड़प्पावासी मिश्रधातु बनाने की तकनीक नहीं जानते थे।",
+   "answer": "C",
+   "explanation": "They knew alloying (bronze dancing girl). The larger number of copper objects reflects cultural preference.",
+   "explanation_hi": "वे मिश्रधातु जानते थे (काँसे की नर्तकी)। ताँबे की अधिकता सांस्कृतिक पसंद दिखाती है।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Harappan agriculture:",
+   "question_hi": "हड़प्पा कृषि के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "A ploughed field has been found at Kalibangan.",
+    "Terracotta models of the plough have been found at Banawali.",
+    "Ragi has been found at most Harappan sites of north India."
+   ],
+   "statements_hi": [
+    "कालीबंगा में जुता हुआ खेत मिला है।",
+    "बनावली में हल के टेराकोटा मॉडल मिले हैं।",
+    "उत्तर भारत के अधिकांश हड़प्पा स्थलों पर रागी मिली है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Ragi (finger millet) is not found at any Harappan site in north India. The other two are correct.",
+   "explanation_hi": "उत्तर भारत के किसी हड़प्पा स्थल पर रागी नहीं मिली। अन्य दोनों सही हैं।"
+  },
+  {
+   "no": 14,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following Harappan sites from north to south:",
+   "question_hi": "निम्नलिखित हड़प्पा स्थलों को उत्तर से दक्षिण क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Kalibangan",
+    "Manda",
+    "Ropar",
+    "Lothal"
+   ],
+   "items_hi": [
+    "कालीबंगा",
+    "मांडा",
+    "रोपड़",
+    "लोथल"
+   ],
+   "answer": "A",
+   "options": [
+    "2, 3, 1, 4",
+    "2, 3, 4, 1",
+    "2, 1, 4, 3",
+    "3, 2, 1, 4"
+   ],
+   "explanation": "Manda (Jammu) → Ropar (Punjab) → Kalibangan (Rajasthan) → Lothal (Gujarat).",
+   "explanation_hi": "मांडा (जम्मू) → रोपड़ (पंजाब) → कालीबंगा (राजस्थान) → लोथल (गुजरात)।"
+  },
+  {
+   "no": 15,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Site",
+   "listIHeading_hi": "स्थल",
+   "listIIHeading": "Burial or animal evidence",
+   "listIIHeading_hi": "शवाधान या पशु प्रमाण",
+   "listI": [
+    "Harappa",
+    "Lothal",
+    "Ropar",
+    "Surkotada"
+   ],
+   "listI_hi": [
+    "हड़प्पा",
+    "लोथल",
+    "रोपड़",
+    "सुरकोटदा"
+   ],
+   "listII": [
+    "Horse bones",
+    "Coffin burial",
+    "Dog buried with man",
+    "Double burial of a man and a woman"
+   ],
+   "listII_hi": [
+    "घोड़े की हड्डियाँ",
+    "ताबूत शवाधान",
+    "मनुष्य के साथ कुत्ता दफन",
+    "पुरुष-स्त्री का युग्म शवाधान"
+   ],
+   "answer": "B",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "Coffin – Harappa; pair – Lothal; dog – Ropar; horse – Surkotada.",
+   "explanation_hi": "ताबूत – हड़प्पा; युग्म – लोथल; कुत्ता – रोपड़; घोड़ा – सुरकोटदा।"
+  },
+  {
+   "no": 16,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Chanhudaro:",
+   "question_hi": "चन्हुदड़ो के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It had a strongly fortified citadel.",
+    "It was a centre of bead-making.",
+    "It was situated on the bank of the Ravi."
+   ],
+   "statements_hi": [
+    "इसमें मज़बूत किलेबंद दुर्ग था।",
+    "यह मनका निर्माण का केंद्र था।",
+    "यह रावी के तट पर स्थित था।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "A",
+   "explanation": "Chanhudaro, on the Indus in Sindh, is the Harappan city without a citadel. The Ravi is linked with Harappa.",
+   "explanation_hi": "सिंध में सिंधु पर स्थित चन्हुदड़ो बिना दुर्ग का हड़प्पा नगर है। रावी हड़प्पा से जुड़ी है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The Harappan society is believed to have been matriarchal.",
+   "assertion_hi": "हड़प्पा समाज को मातृसत्तात्मक माना जाता है।",
+   "reason": "The Harappan people buried their dead in the north–south direction.",
+   "reason_hi": "हड़प्पावासी मृतकों को उत्तर–दक्षिण दिशा में दफनाते थे।",
+   "answer": "B",
+   "explanation": "Both are true, but the belief rests on the many female figurines and the mother goddess, not on burial direction.",
+   "explanation_hi": "दोनों सही हैं, पर यह मान्यता अनेक स्त्री मूर्तियों और मातृदेवी पर आधारित है, शवाधान दिशा पर नहीं।"
+  },
+  {
+   "no": 18,
+   "type": "mcq",
+   "subject": "history",
+   "question": "The Harappan jar with a painting resembling the story of the 'cunning fox' of the Panchatantra was found at:",
+   "question_hi": "पंचतंत्र की 'चालाक लोमड़ी' की कथा जैसे चित्र वाला हड़प्पा मर्तबान कहाँ मिला?",
+   "answer": "D",
+   "options": [
+    "Dholavira",
+    "Rangpur",
+    "Banawali",
+    "Lothal"
+   ],
+   "explanation": "The painted jar is from Lothal (Gujarat), also known for its dockyard and rice husk.",
+   "explanation_hi": "यह चित्रित मर्तबान लोथल (गुजरात) से है, जो गोदीबाड़े और धान की भूसी के लिए भी प्रसिद्ध है।"
+  },
+  {
+   "no": 19,
+   "type": "statements",
+   "subject": "history",
+   "question": "Which of the following animals are shown around the seated figure on the Pashupati seal?",
+   "question_hi": "पशुपति मुहर पर बैठी आकृति के चारों ओर निम्नलिखित में से कौन-से पशु दिखाए गए हैं?",
+   "statements": [
+    "Elephant",
+    "Tiger",
+    "Rhinoceros",
+    "Horse"
+   ],
+   "statements_hi": [
+    "हाथी",
+    "बाघ",
+    "गैंडा",
+    "घोड़ा"
+   ],
+   "prompt": "How many of the above are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "The animals are elephant, tiger, rhinoceros and buffalo, with deer below. The horse does not appear on Harappan seals.",
+   "explanation_hi": "पशु हैं हाथी, बाघ, गैंडा और भैंसा, तथा नीचे हिरण। घोड़ा हड़प्पा मुहरों पर नहीं है।"
+  },
+  {
+   "no": 20,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to Harappan seals, consider the following statements:",
+   "question_hi": "हड़प्पा मुहरों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "They were mostly made of steatite.",
+    "The horse is commonly represented on them.",
+    "Harappan seals have been found in Mesopotamian cities."
+   ],
+   "statements_hi": [
+    "वे अधिकतर स्टिएटाइट की बनी थीं।",
+    "उन पर घोड़े का चित्रण सामान्य है।",
+    "हड़प्पा मुहरें मेसोपोटामिया के नगरों में मिली हैं।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "No seal shows the horse. Seals have been found at Ur, Susa and Nippur.",
+   "explanation_hi": "किसी मुहर पर घोड़ा नहीं है। उर, सूसा और निप्पुर में मुहरें मिली हैं।"
+  },
+  {
+   "no": 21,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Harappan site",
+   "listIHeading_hi": "हड़प्पा स्थल",
+   "listIIHeading": "Find",
+   "listIIHeading_hi": "खोज",
+   "listI": [
+    "Lothal",
+    "Dholavira",
+    "Kalibangan",
+    "Mohenjo-Daro"
+   ],
+   "listI_hi": [
+    "लोथल",
+    "धोलावीरा",
+    "कालीबंगा",
+    "मोहनजोदड़ो"
+   ],
+   "listII": [
+    "Ten-sign inscription and reservoirs",
+    "Dockyard",
+    "Great Bath",
+    "Ploughed field"
+   ],
+   "listII_hi": [
+    "दस चिह्नों का लेख और जलाशय",
+    "गोदीबाड़ा",
+    "विशाल स्नानागार",
+    "जुता हुआ खेत"
+   ],
+   "answer": "B",
+   "options": [
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "explanation": "Dockyard – Lothal; reservoirs and signboard – Dholavira; ploughed field – Kalibangan; Great Bath – Mohenjo-Daro.",
+   "explanation_hi": "गोदीबाड़ा – लोथल; जलाशय और सूचना-पट्ट – धोलावीरा; जुता खेत – कालीबंगा; स्नानागार – मोहनजोदड़ो।"
+  },
+  {
+   "no": 22,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following Harappan sites in the order of the excavation year given in standard tables, from earliest to latest:",
+   "question_hi": "निम्नलिखित हड़प्पा स्थलों को मानक तालिकाओं में दिए उत्खनन वर्ष के अनुसार, सबसे पहले से बाद तक, व्यवस्थित कीजिए:",
+   "items": [
+    "Mohenjo-Daro",
+    "Lothal",
+    "Harappa",
+    "Banawali"
+   ],
+   "items_hi": [
+    "मोहनजोदड़ो",
+    "लोथल",
+    "हड़प्पा",
+    "बनावली"
+   ],
+   "answer": "A",
+   "options": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "2, 1, 4, 3",
+    "3, 1, 4, 2"
+   ],
+   "explanation": "Harappa 1921 → Mohenjo-Daro 1922 → Lothal 1957 → Banawali 1973–74.",
+   "explanation_hi": "हड़प्पा 1921 → मोहनजोदड़ो 1922 → लोथल 1957 → बनावली 1973–74।"
+  },
+  {
+   "no": 23,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of ancient name and modern region:",
+   "question_hi": "प्राचीन नाम और आधुनिक क्षेत्र के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Meluhha – Indus region",
+    "Dilmun – Oman",
+    "Makan – Bahrain",
+    "Sindon – Greek name for cotton"
+   ],
+   "statements_hi": [
+    "मेलुहा – सिंधु क्षेत्र",
+    "दिलमुन – ओमान",
+    "मकन – बहरीन",
+    "सिंडन – कपास का यूनानी नाम"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Dilmun is Bahrain and Makan is the Oman/Makran coast. The other two are correct.",
+   "explanation_hi": "दिलमुन बहरीन है और मकन ओमान/मकरान तट। अन्य दोनों सही हैं।"
+  },
+  {
+   "no": 24,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The Harappan civilisation is now preferred as a name over 'Indus Valley Civilisation'.",
+   "assertion_hi": "अब 'सिंधु घाटी सभ्यता' की तुलना में 'हड़प्पा सभ्यता' नाम को प्राथमिकता दी जाती है।",
+   "reason": "Many settlements have been found far beyond the Indus region, and Harappa was the first site to be discovered.",
+   "reason_hi": "सिंधु क्षेत्र से बहुत दूर तक अनेक बस्तियाँ मिली हैं, और हड़प्पा पहला खोजा गया स्थल था।",
+   "answer": "A",
+   "explanation": "Both are true; the spread to the Ghaggar–Hakra belt and Gujarat, and the first site, explain the name.",
+   "explanation_hi": "दोनों सही हैं; घग्गर–हकरा और गुजरात तक विस्तार तथा पहला स्थल नाम की व्याख्या करते हैं।"
+  },
+  {
+   "no": 25,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Late Harappan phase:",
+   "question_hi": "उत्तर हड़प्पा चरण के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Double cropping began in this phase.",
+    "S-shaped and perforated jars became more common.",
+    "Trade with West Asia came to an end."
+   ],
+   "statements_hi": [
+    "इस चरण में दोहरी फसल शुरू हुई।",
+    "S-आकार और छिद्रित मर्तबान अधिक प्रचलित हुए।",
+    "पश्चिम एशिया से व्यापार समाप्त हुआ।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The S-shaped and perforated jars disappeared. Winter crops were wheat and barley; summer crops were rice, millets and sorghum.",
+   "explanation_hi": "S-आकार और छिद्रित मर्तबान लुप्त हुए। सर्दी में गेहूँ-जौ; गर्मी में चावल, मोटे अनाज, ज्वार।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Civilisation or feature",
+   "listIHeading_hi": "सभ्यता या विशेषता",
+   "listIIHeading": "Script or writing material",
+   "listIIHeading_hi": "लिपि या लेखन सामग्री",
+   "listI": [
+    "Mesopotamian script",
+    "Egyptian script",
+    "Harappan writing surface",
+    "Egyptian writing surface"
+   ],
+   "listI_hi": [
+    "मेसोपोटामियाई लिपि",
+    "मिस्री लिपि",
+    "हड़प्पा लेखन सतह",
+    "मिस्री लेखन सतह"
+   ],
+   "listII": [
+    "Cuneiform",
+    "Steatite seals",
+    "Papyrus",
+    "Hieroglyphics"
+   ],
+   "listII_hi": [
+    "कीलाक्षर",
+    "स्टिएटाइट मुहरें",
+    "पेपिरस",
+    "चित्रलिपि"
+   ],
+   "answer": "C",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "explanation": "Mesopotamia – cuneiform on clay; Egypt – hieroglyphics on papyrus; Harappans – mainly stone seals.",
+   "explanation_hi": "मेसोपोटामिया – मिट्टी पर कीलाक्षर; मिस्र – पेपिरस पर चित्रलिपि; हड़प्पा – मुख्यतः पत्थर की मुहरें।"
+  },
+  {
+   "no": 27,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Harappan site in Uttar Pradesh and district:",
+   "question_hi": "उत्तर प्रदेश के हड़प्पा स्थल और ज़िले के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Alamgirpur – Meerut",
+    "Hulas – Muzaffarnagar",
+    "Mandi – Saharanpur",
+    "Sinauli – Baghpat"
+   ],
+   "statements_hi": [
+    "आलमगीरपुर – मेरठ",
+    "हुलास – मुज़फ्फरनगर",
+    "मांडी – सहारनपुर",
+    "सिनौली – बागपत"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Hulas is in Saharanpur and Mandi in Muzaffarnagar. Alamgirpur and Sinauli are correctly matched.",
+   "explanation_hi": "हुलास सहारनपुर में और मांडी मुज़फ्फरनगर में है। आलमगीरपुर और सिनौली सही हैं।"
+  },
+  {
+   "no": 28,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Large cities flourished in the Early Harappan phase.",
+   "assertion_hi": "प्रारंभिक हड़प्पा चरण में बड़े नगर फले-फूले।",
+   "reason": "The Early Harappan phase was a formative, proto-urban phase.",
+   "reason_hi": "प्रारंभिक हड़प्पा चरण निर्माणकारी, आद्य-नगरीय चरण था।",
+   "answer": "D",
+   "explanation": "Large cities belong to the Mature phase, so A is false; R is true.",
+   "explanation_hi": "बड़े नगर परिपक्व चरण के हैं, इसलिए A गलत है; R सही है।"
+  },
+  {
+   "no": 29,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Which Harappan site in India was inscribed on the UNESCO World Heritage List in 2021?",
+   "question_hi": "भारत का कौन-सा हड़प्पा स्थल 2021 में यूनेस्को विश्व धरोहर सूची में शामिल हुआ?",
+   "answer": "A",
+   "options": [
+    "Dholavira",
+    "Lothal",
+    "Rakhigarhi",
+    "Kalibangan"
+   ],
+   "explanation": "Dholavira (Kutch, Gujarat) became India's 40th World Heritage Site in July 2021. Lothal is on the Tentative List.",
+   "explanation_hi": "धोलावीरा (कच्छ, गुजरात) जुलाई 2021 में भारत का 40वाँ विश्व धरोहर स्थल बना। लोथल संभावित सूची में है।"
+  },
+  {
+   "no": 30,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Harappan script:",
+   "question_hi": "हड़प्पा लिपि के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was pictographic in nature.",
+    "It was written in boustrophedon style.",
+    "It was derived from the cuneiform script and has been deciphered."
+   ],
+   "statements_hi": [
+    "यह चित्रात्मक प्रकृति की थी।",
+    "यह बूस्ट्रोफेडन शैली में लिखी जाती थी।",
+    "यह कीलाक्षर लिपि से निकली है और पढ़ी जा चुकी है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "The script is undeciphered and bears no resemblance to the Mesopotamian or Egyptian scripts.",
+   "explanation_hi": "लिपि अपठित है और मेसोपोटामियाई या मिस्री लिपि से मेल नहीं खाती।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following Harappan sites from west to east:",
+   "question_hi": "निम्नलिखित हड़प्पा स्थलों को पश्चिम से पूर्व क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Rakhigarhi",
+    "Sutkagen-dor",
+    "Mohenjo-Daro",
+    "Alamgirpur"
+   ],
+   "items_hi": [
+    "राखीगढ़ी",
+    "सुत्कागेंडोर",
+    "मोहनजोदड़ो",
+    "आलमगीरपुर"
+   ],
+   "answer": "A",
+   "options": [
+    "2, 3, 1, 4",
+    "2, 3, 4, 1",
+    "3, 4, 1, 2",
+    "1, 3, 2, 4"
+   ],
+   "explanation": "Sutkagen-dor (Balochistan) → Mohenjo-Daro (Sindh) → Rakhigarhi (Haryana) → Alamgirpur (UP).",
+   "explanation_hi": "सुत्कागेंडोर (बलूचिस्तान) → मोहनजोदड़ो (सिंध) → राखीगढ़ी (हरियाणा) → आलमगीरपुर (उ.प्र.)।"
+  },
+  {
+   "no": 32,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to Harappan town planning, consider the following statements:",
+   "question_hi": "हड़प्पा नगर नियोजन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The citadel was usually larger than the lower town.",
+    "Bricks had a uniform thickness, width and length ratio of 1:2:4.",
+    "Drains were covered so that they could be cleaned easily."
+   ],
+   "statements_hi": [
+    "दुर्ग प्रायः निचले नगर से बड़ा होता था।",
+    "ईंटों की मोटाई, चौड़ाई और लंबाई का समान अनुपात 1:2:4 था।",
+    "नालियाँ ढकी होती थीं ताकि उनकी सफाई आसानी से हो सके।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "The citadel was smaller, raised and usually on the west. Drains were covered with large slabs.",
+   "explanation_hi": "दुर्ग छोटा, ऊँचा और प्रायः पश्चिम में था। नालियाँ बड़ी पट्टियों से ढकी थीं।"
+  },
+  {
+   "no": 33,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Material",
+   "listIHeading_hi": "सामग्री",
+   "listIIHeading": "Source region",
+   "listIIHeading_hi": "स्रोत क्षेत्र",
+   "listI": [
+    "Copper",
+    "Gold",
+    "Lapis lazuli",
+    "Jade"
+   ],
+   "listI_hi": [
+    "ताँबा",
+    "सोना",
+    "लाजवर्द",
+    "जेड"
+   ],
+   "listII": [
+    "Shortughai (Afghanistan)",
+    "Kolar (south India)",
+    "Pamir",
+    "Khetri (Rajasthan)"
+   ],
+   "listII_hi": [
+    "शोर्तुगई (अफगानिस्तान)",
+    "कोलार (दक्षिण भारत)",
+    "पामीर",
+    "खेतड़ी (राजस्थान)"
+   ],
+   "answer": "C",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "explanation": "Copper – Khetri; gold – Kolar; lapis lazuli – Shortughai; jade – Pamir.",
+   "explanation_hi": "ताँबा – खेतड़ी; सोना – कोलार; लाजवर्द – शोर्तुगई; जेड – पामीर।"
+  },
+  {
+   "no": 34,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Few remains of Mesopotamian imports are found at Harappan sites.",
+   "assertion_hi": "हड़प्पा स्थलों पर मेसोपोटामियाई आयात के अवशेष कम मिलते हैं।",
+   "reason": "Most of the goods imported from Mesopotamia, such as wool, garments and perfumes, were perishable.",
+   "reason_hi": "मेसोपोटामिया से आयातित अधिकांश वस्तुएँ, जैसे ऊन, वस्त्र और इत्र, नाशवान थीं।",
+   "answer": "A",
+   "explanation": "Both are true and R explains A; silver was the only non-perishable item in the list.",
+   "explanation_hi": "दोनों सही हैं और R, A की व्याख्या करता है; सूची में केवल चाँदी नाशवान नहीं थी।"
+  },
+  {
+   "no": 35,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Harappan religion:",
+   "question_hi": "हड़प्पा धर्म के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "A large temple has been found at Harappa.",
+    "Fire altars have been found at Kalibangan and Lothal.",
+    "The pipal tree and the humped bull were objects of worship."
+   ],
+   "statements_hi": [
+    "हड़प्पा में एक विशाल मंदिर मिला है।",
+    "कालीबंगा और लोथल में अग्नि वेदिकाएँ मिली हैं।",
+    "पीपल वृक्ष और कूबड़ वाला साँड पूजनीय थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "No structure recognised as a temple has been found at any Harappan site.",
+   "explanation_hi": "किसी भी हड़प्पा स्थल पर मंदिर मानी जाने वाली संरचना नहीं मिली।"
+  }
+ ]
+}
