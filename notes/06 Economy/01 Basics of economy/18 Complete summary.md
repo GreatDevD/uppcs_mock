@@ -22,6 +22,8 @@ Poori kahani ek saath:
 | **Names** | • **Dismal science**: Thomas Carlyle, 1849; linked later to Malthus, 1798<br>• **Science of scarcity**: Lionel Robbins, 1935<br>• **Failed science**: after the 2008 sub-prime crisis | Dismal = Carlyle, not Malthus |
 | **Definitions** | • Study of economic activities of people<br>• Samuelson–Nordhaus: scarce resources, production, distribution<br>• Stiglitz–Walsh: choices decide use of resources | Scarcity + choice |
 | **Economic activity** | • Money and gain involved: job, trade, business<br>• Prayer, alms, offerings, donations = **non-economic**<br>• Inter-disciplinary approach is better | Money alone is not enough |
+| **Two challenges** | • First: produce and distribute goods (needs investment)<br>• Second: well-being – growth, development, human development, happiness | – |
+| **Book figure (page 1)** | • Uneven bars = income over time; up arrow = growth; ₹ bag = wealth; coin steps = gradual saving; two climbers = human effort<br>• No numbers or labels in the book | Growth rate falling ≠ GDP falling |
 | **Micro** | • Small; trees; **bottom-up**; consumer choices and income<br>• From theories of price determination; no competing schools | Micro = tree |
 | **Macro** | • Big; forest; **top-down**; inflation and growth<br>• After the Great Depression; father **J.M. Keynes**; *General Theory* **1936**<br>• New Keynesian, New Classical; gaps narrower since late 1980s | Macro = Maynard |
 | **Econometrics** | • Third core area; statistics and mathematics in economics | – |
@@ -83,6 +85,7 @@ Poori kahani ek saath:
 | **Chain base** | • Compare with previous year; weights change yearly; US 1996<br>• Fixed base: weights same; takes 7–8 years in practice | Chain = previous link |
 | **New series** | • **27 February 2026**; base **2022–23**; double deflation in manufacturing; Proportional Denton; Supply and Use Tables; GST data | CPI base is 2024 |
 | **SCES** | • December 2019, Pronab Sen, 28 members; replaced labour, industry, services committees<br>• SCoS July 2023; dissolved September 2024 | 19 – 23 – 24 |
+| **Data doubts** | • Since early 2015; Arvind Subramanian, Raghuram Rajan | – |
 | **SDDS** | • **IMF, 1996**; over 20 categories; India's deviations: delay, not in ARC, not released | IMF only |
 | **Latest data** | • 2025–26: real GDP ₹323.12 lakh crore, **7.7%**; nominal ₹346.36 lakh crore, **8.9%**; per capita NNI ₹2,08,090 (current) | Base 2022–23 |
 | **Book data** | • 2022–23 FAE: real ₹157.60 lakh crore, 7.0%; nominal ₹273.08 lakh crore, 15.4%; PCI ₹96,522 (constant), ₹1,70,620 (current)<br>• GVA: ₹247.26 (current), ₹145.18 lakh crore (constant); net taxes ₹25.81 lakh crore | Base 2011–12 |

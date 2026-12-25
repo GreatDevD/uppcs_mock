@@ -7,6 +7,8 @@ Adam Smith's ideas, capitalism versus free market, and why the system failed in 
 
 ![Three economic systems compared](../images/economic-systems.svg)
 
+**In the figure:** three boxes compare owner, decision-maker, motive, distribution and first trial. Market: private, demand and supply, profit. Non-market: state and its plan. Mixed: both. The **two arrows** point to the middle: market economies moved after **1929**, non-market ones in the **1980s**.
+
 ## Pehle samjho (Hinglish)
 
 Sawaal tha: samaan kaun banayega aur kyun banayega?

@@ -27,6 +27,7 @@ The committee formed to improve India's data, what became of it, and the IMF's d
 | 5 | Mandate | **PLFS**, Annual Survey of Industries, Annual Survey of Services Sector Enterprises, Annual Survey of Unorganised Sector Enterprises, **Time Use Survey**, Index of Service Production, **IIP**, **Economic Census** and others referred to it |
 | 6 | Replaced | Existing standing committees on **labour, industry and services** |
 | 7 | Background | **108** economists and social scientists had signed a statement (**March 2019**) against alleged suppression of statistics; some signatories were members. One member, C.P. Chandrasekhar, later resigned |
+| 8 | Doubts on data | Raised since **early 2015**, also by **Arvind Subramanian** (Chief Economic Adviser) and **Raghuram Rajan** (RBI Governor) while in office; Pronab Sen too had criticised the handling of data |
 
 ## After the book
 

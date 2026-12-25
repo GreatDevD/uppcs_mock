@@ -7,6 +7,8 @@ Who gave the idea of GDP, what counts in it, how it is worked out and what it is
 
 ![From GDP to NNP and from GVA to GDP](../images/national-income-ladder.svg)
 
+**In the figure:** arrows going **right** add net income from abroad (GDP → GNP, NDP → NNP). Arrows going **down** subtract depreciation (GDP → NDP, GNP → NNP). NNP divided by population gives PCI. Lower row: GVA at factor cost, plus net **production** taxes, gives GVA at basic prices; plus net **product** taxes gives GDP.
+
 ## Pehle samjho (Hinglish)
 
 Ek ghar ki kamaai naapni ho to sabki kamaai jod do. Desh ka bhi yahi hai.

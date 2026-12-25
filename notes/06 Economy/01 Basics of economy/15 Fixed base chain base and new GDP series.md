@@ -7,6 +7,8 @@ Two ways of comparing GDP over time, and the 2022–23 base year that replaced t
 
 ![Base years of India's national accounts](../images/gdp-base-years.svg)
 
+**In the figure:** nine base years from **1948–49** (left) to **2022–23** (right, red, current). Release dates are marked under the last three: 2010, January 2015 and 27 February 2026. The gaps are drawn equal, not to scale.
+
 ## Pehle samjho (Hinglish)
 
 Apni height naapni hai.

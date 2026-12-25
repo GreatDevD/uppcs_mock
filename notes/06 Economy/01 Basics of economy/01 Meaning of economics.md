@@ -18,6 +18,23 @@ Sabki ichchhayein (wants) bahut hain, par saadhan (resources) kam hain. Paisa, z
 
 **Ek line mein:** Economics = kam saadhan, zyada zarooratein, aur unke beech sahi chunav ki padhai.
 
+## Book figure (page 1)
+
+![Fig: Chapter opener – money bag, coin steps, bars and growth arrow](../images/economy-growth-picture.svg)
+
+The book's picture has **no printed labels, numbers or axes**, except the ₹ sign. The words in this drawing are added to explain it.
+
+| No. | Part (as placed in the book) | What it shows |
+|---|---|---|
+| 1 | **Bars** behind, of uneven height | Income or output over time; it does not rise equally every year |
+| 2 | **Large arrow** pointing up | **Growth** of the economy |
+| 3 | **Bag with ₹** in the centre | Income and wealth, in Indian rupees |
+| 4 | **Stacks of coins** like steps, with loose ₹ coins | Wealth built up gradually |
+| 5 | **Two people** climbing the coins, one from each side | Human effort: economics studies the **economic activities of people** |
+
+> [!WARNING]
+> From the figure: a **fall in the growth rate** (say 8% to 6%) does not mean GDP fell. GDP is still rising, only more slowly. GDP falls only when growth is **negative**.
+
 ## Names given to economics
 
 | No. | Name | Who / why |
@@ -45,6 +62,13 @@ Sabki ichchhayein (wants) bahut hain, par saadhan (resources) kam hain. Paisa, z
 | Running a business | Religious offerings and donations |
 
 - All humanities study human activity, so an **inter-disciplinary** approach helps.
+
+## The two challenges
+
+| No. | Challenge | Detail |
+|---|---|---|
+| 1 | **First** | Give people goods and services. Two parts: **produce** them and **distribute** them. Production needs **investment**; who will invest, and why, led to different economic systems |
+| 2 | **Second** | Raise **well-being**: the ideas of growth → development → human development → **happiness** |
 
 > [!WARNING]
 > "Dismal science" is **Carlyle's** phrase, not Malthus's. Malthus only gave the gloomy population theory.
