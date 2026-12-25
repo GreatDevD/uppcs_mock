@@ -11,7 +11,7 @@ Each test is one JSON file in the `tests/` folder. The site lists every `.json` 
 | Full Length (weekly, 150 questions) | `2026-12-20_full-length-01.json` |
 | Previous year paper (use the exam date) | `2025-10-12_pyq-uppcs-2025-gs1.json` |
 | Sectional (a few subjects together) | `2026-12-19_sectional-history-geography-01.json` |
-| UPSSSC VDO/VPO mock (100 questions, 120 min) | `2026-12-25_upsssc-vdo-vpo-full-01.json` |
+| UPSSSC VDO/VPO mock (100 questions, 120 min) | `2026-12-25_upsssc-vpo-vdo-full-01.json` |
 | Subject-wise (one subject, daily) | `2026-12-19_subject-polity-01.json` |
 
 The Mock section groups tests by category (Full Length, Sectional, then one group per subject) and names them from the file name: `subject-polity-03` → **Polity 3**, `full-length-02` → **Full Mock 2**, `sectional-history-geography-01` → **History & Geography 1**. So keep the subject and the number at the end of the name. Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
@@ -39,8 +39,8 @@ The Mock section groups tests by category (Full Length, Sectional, then one grou
 | `no` | yes | Question number. Must be unique within the test; reviews match responses by it. |
 | `type` | yes | `mcq`, `statements`, `assertion_reason`, `match` or `chronology`. |
 | `subject` | yes | One of: `polity`, `history`, `geography`, `environment`, `science`, `economy`, `current_affairs`, `schemes`, `up_special`, `international_relations`, `csat`, `rural_development`, `data_interpretation`, `general_hindi`, `computer`, `general`. |
-| `options` | yes* | Exactly 4 strings, in order A, B, C, D. *Optional for `assertion_reason`, which uses the standard four options. |
-| `answer` | yes | `"A"`, `"B"`, `"C"` or `"D"`. |
+| `options` | yes* | Exactly 4 strings, in order A, B, C, D (5 strings, A to E, in `upsssc` tests; the fifth is "None of the above"). *Optional for `assertion_reason`, which uses the standard four options. |
+| `answer` | yes | `"A"`, `"B"`, `"C"` or `"D"` (or `"E"` when there are 5 options). |
 | `explanation` | no | Shown in review after the test. |
 | `question` | depends | Main question text. Required for `mcq`. Optional for others (a standard line is used). |
 | `prompt` | no | Line shown after the list, e.g. "Which of the statements given above is/are correct?" |
