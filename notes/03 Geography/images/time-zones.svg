@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="430" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 1.10: Standard time zones of the world (schematic)</text>
+<rect x="40.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="56.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-11</text>
+<circle cx="56.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="73.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="90.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-10</text>
+<circle cx="90.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="106.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="123.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-9</text>
+<circle cx="123.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="140.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="156.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-8</text>
+<circle cx="156.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="173.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="190.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-7</text>
+<circle cx="190.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="206.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="223.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-6</text>
+<circle cx="223.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="240.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="256.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-5</text>
+<circle cx="256.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="273.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="290.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-4</text>
+<circle cx="290.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="306.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="323.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-3</text>
+<circle cx="323.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="340.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="356.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-2</text>
+<circle cx="356.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="373.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="390.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">-1</text>
+<circle cx="390.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="406.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="423.3" y="280.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">0</text>
+<circle cx="423.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="440.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="456.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+1</text>
+<circle cx="456.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="473.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="490.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+2</text>
+<circle cx="490.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="506.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="523.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+3</text>
+<circle cx="523.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="540.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="556.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+4</text>
+<circle cx="556.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="573.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="590.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+5</text>
+<circle cx="590.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="606.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="623.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+6</text>
+<circle cx="623.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="640.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="656.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+7</text>
+<circle cx="656.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="673.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="690.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+8</text>
+<circle cx="690.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="706.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="723.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+9</text>
+<circle cx="723.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="740.0" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="756.7" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+10</text>
+<circle cx="756.7" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="773.3" y="70.0" width="33.3" height="190.0" rx="0" fill="#e9eef9"/>
+<text x="790.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+11</text>
+<circle cx="790.0" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<rect x="806.7" y="70.0" width="33.3" height="190.0" rx="0" fill="#ffffff"/>
+<text x="823.3" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">+12</text>
+<circle cx="823.3" cy="56.0" r="8.0" fill="#ffffff" stroke="#5b6275" stroke-width="1"/>
+<line x1="423.3" y1="66.0" x2="423.3" y2="264.0" stroke="#e2412b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="423.3" y="300.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">0 = Greenwich (GMT/UTC)</text>
+<circle cx="306.7" cy="110.0" r="4.0" fill="#1f4fd1"/>
+<rect x="311.7" y="103.0" width="124.8" height="16.0" fill="#ffffff"/>
+<text x="314.7" y="114.0" font-size="12" fill="#1f4fd1" font-weight="700">Newfoundland −3:30</text>
+<circle cx="540.0" cy="100.0" r="4.0" fill="#1f4fd1"/>
+<rect x="545.0" y="93.0" width="72.0" height="16.0" fill="#ffffff"/>
+<text x="548.0" y="104.0" font-size="12" fill="#1f4fd1" font-weight="700">Iran +3:30</text>
+<circle cx="573.3" cy="125.0" r="4.0" fill="#1f4fd1"/>
+<rect x="578.3" y="118.0" width="118.2" height="16.0" fill="#ffffff"/>
+<text x="581.3" y="129.0" font-size="12" fill="#1f4fd1" font-weight="700">Afghanistan +4:30</text>
+<circle cx="606.7" cy="150.0" r="4.0" fill="#1f4fd1"/>
+<rect x="611.7" y="143.0" width="78.6" height="16.0" fill="#ffffff"/>
+<text x="614.7" y="154.0" font-size="12" fill="#1f4fd1" font-weight="700">India +5:30</text>
+<circle cx="615.0" cy="175.0" r="4.0" fill="#1f4fd1"/>
+<rect x="620.0" y="168.0" width="78.6" height="16.0" fill="#ffffff"/>
+<text x="623.0" y="179.0" font-size="12" fill="#1f4fd1" font-weight="700">Nepal +5:45</text>
+<circle cx="640.0" cy="200.0" r="4.0" fill="#1f4fd1"/>
+<rect x="543.2" y="193.0" width="91.8" height="16.0" fill="#ffffff"/>
+<text x="632.0" y="204.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="end">Myanmar +6:30</text>
+<circle cx="740.0" cy="225.0" r="4.0" fill="#1f4fd1"/>
+<rect x="577.2" y="218.0" width="157.8" height="16.0" fill="#ffffff"/>
+<text x="732.0" y="229.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="end">Central Australia +9:30</text>
+<circle cx="832.0" cy="100.0" r="4.0" fill="#1f4fd1"/>
+<rect x="702.2" y="93.0" width="124.8" height="16.0" fill="#ffffff"/>
+<text x="824.0" y="104.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="end">Chatham Is. +12:45</text>
+<circle cx="106.7" cy="150.0" r="4.0" fill="#1f4fd1"/>
+<rect x="111.7" y="143.0" width="105.0" height="16.0" fill="#ffffff"/>
+<text x="114.7" y="154.0" font-size="12" fill="#1f4fd1" font-weight="700">Marquesas −9:30</text>
+<rect x="675.3" y="236.0" width="29.3" height="20.0" rx="3" fill="#e2412b"/>
+<text x="690.0" y="251.0" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">China</text>
+<text x="24.0" y="330.0" font-size="12" fill="#14161c">• Each zone in theory = 15° of longitude (7.5° each side of a central meridian) = 1 hour.</text>
+<text x="24.0" y="352.0" font-size="12" fill="#14161c">• Boundaries bend to keep countries together – China uses one zone (+8) though it spans about 5 zones.</text>
+<text x="24.0" y="374.0" font-size="12" fill="#14161c">• Some countries use half- or quarter-hour offsets (blue dots). Zones +13 and +14 (Tonga, Kiribati) lie just west of the Date Line.</text>
+<text x="24.0" y="400.0" font-size="12" fill="#5b6275">Dots on top = clocks; going east, each zone is one hour ahead.</text>
+</svg>

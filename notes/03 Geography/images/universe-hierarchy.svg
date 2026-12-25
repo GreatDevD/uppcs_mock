@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Hind, Arial, sans-serif">
-<rect width="880" height="420" rx="14" fill="#ffffff"/>
-<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Our address in the universe (each box sits inside the one before it)</text>
-<rect x="24.0" y="48.0" width="832.0" height="352.0" rx="12" fill="#c9d3ec" stroke="#14161c" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="470" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 1.1: Our universe – each level sits inside the one before it</text>
+<rect x="24.0" y="48.0" width="832.0" height="404.0" rx="12" fill="#c9d3ec" stroke="#14161c" stroke-width="1"/>
 <text x="40.0" y="70.0" font-size="15" fill="#14161c" font-weight="700">Universe</text>
 <text x="40.0" y="88.0" font-size="12" fill="#14161c">Everything – about 13.8 billion years old; super-clusters are the largest structures</text>
-<rect x="46.0" y="96.0" width="788.0" height="292.0" rx="12" fill="#eef3fd"/>
-<text x="62.0" y="118.0" font-size="15" fill="#14161c" font-weight="700">Laniakea Supercluster</text>
-<text x="62.0" y="136.0" font-size="12" fill="#14161c">Includes the Virgo Supercluster</text>
-<rect x="68.0" y="144.0" width="744.0" height="232.0" rx="12" fill="#d9e3fa"/>
-<text x="84.0" y="166.0" font-size="15" fill="#14161c" font-weight="700">Local Group of galaxies</text>
+<rect x="46.0" y="96.0" width="788.0" height="346.0" rx="12" fill="#eef3fd"/>
+<text x="62.0" y="118.0" font-size="15" fill="#14161c" font-weight="700">Virgo Supercluster (part of Laniakea)</text>
+<text x="62.0" y="136.0" font-size="12" fill="#14161c">Fig 1.1: "Universe – Virgo Super Cluster"</text>
+<rect x="68.0" y="144.0" width="744.0" height="288.0" rx="12" fill="#d9e3fa"/>
+<text x="84.0" y="166.0" font-size="15" fill="#14161c" font-weight="700">Galaxies – our Local Group</text>
 <text x="84.0" y="184.0" font-size="12" fill="#14161c">Milky Way, Andromeda and many small galaxies</text>
-<rect x="90.0" y="192.0" width="700.0" height="172.0" rx="12" fill="#1f4fd1"/>
+<rect x="90.0" y="192.0" width="700.0" height="230.0" rx="12" fill="#1f4fd1"/>
 <text x="106.0" y="214.0" font-size="15" fill="#ffffff" font-weight="700">Milky Way galaxy</text>
 <text x="106.0" y="232.0" font-size="12" fill="#ffffff">Barred spiral, about 100,000 light years across</text>
-<rect x="112.0" y="240.0" width="656.0" height="112.0" rx="12" fill="#f5b400"/>
-<text x="128.0" y="262.0" font-size="15" fill="#14161c" font-weight="700">Solar system</text>
-<text x="128.0" y="280.0" font-size="12" fill="#14161c">Sun, 8 planets, dwarf planets, moons, small bodies</text>
-<rect x="134.0" y="288.0" width="612.0" height="52.0" rx="12" fill="#e2412b"/>
-<text x="150.0" y="310.0" font-size="15" fill="#ffffff" font-weight="700">Earth</text>
-<text x="150.0" y="328.0" font-size="12" fill="#ffffff">Our planet</text>
+<rect x="112.0" y="240.0" width="656.0" height="172.0" rx="12" fill="#9fb6f0"/>
+<text x="128.0" y="262.0" font-size="15" fill="#14161c" font-weight="700">Our stellar neighbourhood</text>
+<text x="128.0" y="280.0" font-size="12" fill="#14161c">Nearby stars round the Sun (Fig 1.1: "Stars")</text>
+<rect x="134.0" y="288.0" width="612.0" height="114.0" rx="12" fill="#f5b400"/>
+<text x="150.0" y="310.0" font-size="15" fill="#14161c" font-weight="700">Solar system (our planetary system)</text>
+<text x="150.0" y="328.0" font-size="12" fill="#14161c">Sun, 8 planets, dwarf planets, moons, small bodies</text>
+<rect x="156.0" y="336.0" width="568.0" height="56.0" rx="12" fill="#e2412b"/>
+<text x="172.0" y="358.0" font-size="15" fill="#ffffff" font-weight="700">Earth</text>
+<text x="172.0" y="376.0" font-size="12" fill="#ffffff">Our planet</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 510" font-family="Hind, Arial, sans-serif">
 <rect width="880" height="510" rx="14" fill="#ffffff"/>
-<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Phases of the Moon (seen from the Northern Hemisphere)</text>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 1.9: Phases of the Moon (seen from the Northern Hemisphere)</text>
 <circle cx="270.0" cy="250.0" r="150.0" fill="none" stroke="#c9d3ec" stroke-width="1.5" stroke-dasharray="6 5"/>
 <circle cx="270.0" cy="250.0" r="30.0" fill="#1f4fd1"/>
 <path d="M270,220 A30,30 0 0 0 270,280 Z" fill="#14161c" stroke="none" stroke-width="1.5" opacity="0.55"/>

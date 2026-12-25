@@ -28,7 +28,18 @@ India ka apna regional system **NavIC (IRNSS)** hai. Russia ka GLONASS, Europe k
 
 ## 2. Three segments
 
-![GPS orbits and segments](../images/gps-segments.svg)
+![Fig 1.14 (a) and (b): GPS satellites in orbit and the three segments](../images/gps-segments.svg)
+
+**What Fig 1.14 (a) and (b) shows**
+
+| Label / part | What it shows |
+|---|---|
+| (a) Earth with crossing orbits | Satellites on six orbital planes (four per plane) about 20,000 km up, each circling in about 12 hours |
+| (b) Space segment | The satellites sending signals |
+| (b) Control segment | Ground dish stations; arrows both ways – they monitor and correct the satellites |
+| (b) User segment | Aircraft, ship and car receivers; arrows one way – they only receive signals |
+
+**Figure trap:** Control segment talks **both ways** with satellites; user receivers only **receive** – a receiver needs at least **4** satellites for a full fix.
 
 | Segment | What it is | Key facts |
 |---|---|---|

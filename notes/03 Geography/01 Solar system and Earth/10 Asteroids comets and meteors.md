@@ -5,7 +5,21 @@ test: 2026-12-25_subject-geography-01-solar-system.json
 
 Small bodies are leftovers of planet formation – rocky asteroids between Mars and Jupiter, icy comets with tails that point away from the Sun, and meteoroids that burn as meteors or land as meteorites.
 
-![Orientation of a comet's tail as it orbits the Sun](../images/comet-tail.svg)
+![Fig 1.7: Orientation of a comet's tail as it orbits the Sun](../images/comet-tail.svg)
+
+**What Fig 1.7 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Orbit | Long elliptical path with the Sun near one end |
+| Sun | Tails point straight away from it at every position |
+| Tail length | Long near the Sun, short or absent far away |
+| Enlarged view – nucleus | Small icy core |
+| Coma | Glowing cloud round the nucleus |
+| Tail of ionized gases | Straight gas tail pushed by the solar wind |
+| Tail composed of dust | Broader, slightly curved dust tail |
+
+**Figure trap:** A comet's tail does **not** trail behind its motion – it always points **away from the Sun**, so it leads the comet on the outward journey.
 
 ## Pehle samjho (Hinglish)
 

@@ -47,7 +47,20 @@ Jab Moon, Sun aur Earth ke beech aaye to **surya grahan** (sirf Amavasya ko). Ja
 
 ## 3. Phases of the Moon (in order)
 
-![Phases of the Moon](../images/moon-phases.svg)
+![Fig 1.9: Phases of the Moon](../images/moon-phases.svg)
+
+**What Fig 1.9 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Sun (right) | Sunlight comes from one side; the Moon's half facing it is always lit |
+| New moon | Moon between Earth and Sun – dark side faces us |
+| Waxing crescent → first quarter → gibbous | Lit part grows (right side, seen from the north) |
+| Full moon | Earth between Sun and Moon – whole face lit |
+| Gibbous → third quarter → waning crescent | Lit part shrinks |
+| Earth (centre) | Half in daylight, half in night |
+
+**Figure trap:** New moon is when the Moon is **between** Earth and Sun (not behind Earth); full moon is when **Earth** is in the middle.
 
 | No. | Phase | Position |
 |---|---|---|

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 1.2 (A–D): Regular galaxies (redrawn)</text>
+<rect x="25.0" y="52.0" width="190.0" height="170.0" rx="8" fill="#101828"/>
+<path d="M126.6,137.0 L127.8,137.8 L128.8,138.8 L129.8,140.0 L130.5,141.5 L131.1,143.1 L131.4,144.8 L131.5,146.7 L131.3,148.7 L130.9,150.7 L130.1,152.7 L129.0,154.7 L127.7,156.7 L126.0,158.5 L124.0,160.2 L121.8,161.7 L119.2,162.9 L116.5,163.9 L113.6,164.6 L110.4,165.0 L107.2,165.0 L103.8,164.6 L100.4,163.9 L97.1,162.7 L93.7,161.1 L90.5,159.1 L87.4,156.6 L84.5,153.8 L81.9,150.6 L79.5,147.0 L77.5,143.1 L75.9,138.8 L74.8,134.4 L74.1,129.7 L73.8,124.8 L74.2,119.8 L75.0,114.8 L76.4,109.8 L78.4,104.8 L81.0,100.0 L84.0,95.4 L87.7,91.0 L91.8,87.0 L96.5,83.3 L101.6,80.1 L107.1,77.3 L113.0,75.1 L119.2,73.5 L125.7,72.6 L132.3,72.3 L139.0,72.7 L145.8,73.8 L152.6,75.6 L159.2,78.1 L165.7,81.4 L171.8,85.4 L177.7,90.1 L183.1,95.4 L188.0,101.3 L192.3,107.8" fill="none" stroke="#9fb6f0" stroke-width="6" opacity="0.45"/>
+<path d="M113.4,137.0 L112.2,136.2 L111.2,135.2 L110.2,134.0 L109.5,132.5 L108.9,130.9 L108.6,129.2 L108.5,127.3 L108.7,125.3 L109.1,123.3 L109.9,121.3 L111.0,119.3 L112.3,117.3 L114.0,115.5 L116.0,113.8 L118.2,112.3 L120.8,111.1 L123.5,110.1 L126.4,109.4 L129.6,109.0 L132.8,109.0 L136.2,109.4 L139.6,110.1 L142.9,111.3 L146.3,112.9 L149.5,114.9 L152.6,117.4 L155.5,120.2 L158.1,123.4 L160.5,127.0 L162.5,130.9 L164.1,135.2 L165.2,139.6 L165.9,144.3 L166.2,149.2 L165.8,154.2 L165.0,159.2 L163.6,164.2 L161.6,169.2 L159.0,174.0 L156.0,178.6 L152.3,183.0 L148.2,187.0 L143.5,190.7 L138.4,193.9 L132.9,196.7 L127.0,198.9 L120.8,200.5 L114.3,201.4 L107.7,201.7 L101.0,201.3 L94.2,200.2 L87.4,198.4 L80.8,195.9 L74.3,192.6 L68.2,188.6 L62.3,183.9 L56.9,178.6 L52.0,172.7 L47.7,166.2" fill="none" stroke="#9fb6f0" stroke-width="6" opacity="0.45"/>
+<circle cx="120.0" cy="137.0" r="14.0" fill="#ffffff" opacity="0.9"/>
+<text x="35.0" y="72.0" font-size="15" fill="#ffffff" font-weight="700">A</text>
+<text x="120.0" y="244.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Disc-shaped (spiral) galaxy</text>
+<text x="120.0" y="262.0" font-size="12" fill="#5b6275" text-anchor="middle">face-on</text>
+<rect x="235.0" y="52.0" width="190.0" height="170.0" rx="8" fill="#101828"/>
+<ellipse cx="330.0" cy="137.0" rx="80.0" ry="22.0" fill="#9fb6f0" transform="rotate(-28 330.0 137.0)" opacity="0.45"/>
+<ellipse cx="330.0" cy="137.0" rx="40.0" ry="11.0" fill="#ffffff" transform="rotate(-28 330.0 137.0)" opacity="0.7"/>
+<ellipse cx="330.0" cy="137.0" rx="14.0" ry="7.0" fill="#ffffff" transform="rotate(-28 330.0 137.0)"/>
+<text x="245.0" y="72.0" font-size="15" fill="#ffffff" font-weight="700">B</text>
+<text x="330.0" y="244.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Disc-shaped Andromeda</text>
+<text x="330.0" y="262.0" font-size="12" fill="#5b6275" text-anchor="middle">seen edge-on</text>
+<rect x="445.0" y="52.0" width="190.0" height="170.0" rx="8" fill="#101828"/>
+<ellipse cx="540.0" cy="137.0" rx="62.0" ry="44.0" fill="#f3d9a4" opacity="0.35"/>
+<ellipse cx="540.0" cy="137.0" rx="36.0" ry="26.0" fill="#f3d9a4" opacity="0.6"/>
+<ellipse cx="540.0" cy="137.0" rx="14.0" ry="10.0" fill="#ffffff"/>
+<circle cx="525.2" cy="163.1" r="1.0" fill="#ffffff"/>
+<circle cx="526.7" cy="120.6" r="1.0" fill="#ffffff"/>
+<circle cx="489.9" cy="126.9" r="1.0" fill="#ffffff"/>
+<circle cx="596.6" cy="156.0" r="1.0" fill="#ffffff"/>
+<circle cx="594.4" cy="148.5" r="1.0" fill="#ffffff"/>
+<circle cx="563.2" cy="146.6" r="1.0" fill="#ffffff"/>
+<circle cx="471.2" cy="168.1" r="1.0" fill="#ffffff"/>
+<circle cx="568.6" cy="161.9" r="1.0" fill="#ffffff"/>
+<circle cx="482.4" cy="84.6" r="1.0" fill="#ffffff"/>
+<circle cx="492.6" cy="115.0" r="1.0" fill="#ffffff"/>
+<circle cx="558.1" cy="134.6" r="1.0" fill="#ffffff"/>
+<circle cx="568.8" cy="105.7" r="1.0" fill="#ffffff"/>
+<circle cx="558.0" cy="157.3" r="1.0" fill="#ffffff"/>
+<circle cx="512.4" cy="200.2" r="1.0" fill="#ffffff"/>
+<circle cx="567.3" cy="188.9" r="1.0" fill="#ffffff"/>
+<circle cx="506.7" cy="101.9" r="1.0" fill="#ffffff"/>
+<circle cx="519.7" cy="131.4" r="1.0" fill="#ffffff"/>
+<circle cx="575.9" cy="149.5" r="1.0" fill="#ffffff"/>
+<circle cx="516.5" cy="92.6" r="1.0" fill="#ffffff"/>
+<circle cx="514.5" cy="189.8" r="1.0" fill="#ffffff"/>
+<circle cx="495.5" cy="148.9" r="1.0" fill="#ffffff"/>
+<circle cx="559.6" cy="76.7" r="1.0" fill="#ffffff"/>
+<circle cx="542.4" cy="193.8" r="1.0" fill="#ffffff"/>
+<circle cx="461.5" cy="125.9" r="1.0" fill="#ffffff"/>
+<circle cx="534.1" cy="97.1" r="1.0" fill="#ffffff"/>
+<text x="455.0" y="72.0" font-size="15" fill="#ffffff" font-weight="700">C</text>
+<text x="540.0" y="244.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Elliptical galaxy</text>
+<rect x="655.0" y="52.0" width="190.0" height="170.0" rx="8" fill="#101828"/>
+<ellipse cx="750.0" cy="137.0" rx="70.0" ry="58.0" fill="#f3d9a4" transform="rotate(20 750.0 137.0)" opacity="0.3"/>
+<ellipse cx="750.0" cy="137.0" rx="40.0" ry="32.0" fill="#f3d9a4" transform="rotate(20 750.0 137.0)" opacity="0.6"/>
+<ellipse cx="750.0" cy="137.0" rx="16.0" ry="13.0" fill="#ffffff" transform="rotate(20 750.0 137.0)"/>
+<circle cx="779.0" cy="133.8" r="1.0" fill="#ffffff"/>
+<circle cx="685.6" cy="169.1" r="1.0" fill="#ffffff"/>
+<circle cx="784.3" cy="179.8" r="1.0" fill="#ffffff"/>
+<circle cx="817.4" cy="152.0" r="1.0" fill="#ffffff"/>
+<circle cx="755.9" cy="80.5" r="1.0" fill="#ffffff"/>
+<circle cx="783.8" cy="107.4" r="1.0" fill="#ffffff"/>
+<circle cx="727.9" cy="82.6" r="1.0" fill="#ffffff"/>
+<circle cx="699.7" cy="112.6" r="1.0" fill="#ffffff"/>
+<circle cx="794.3" cy="75.4" r="1.0" fill="#ffffff"/>
+<circle cx="681.6" cy="146.9" r="1.0" fill="#ffffff"/>
+<circle cx="816.1" cy="160.4" r="1.0" fill="#ffffff"/>
+<circle cx="699.0" cy="77.3" r="1.0" fill="#ffffff"/>
+<circle cx="769.8" cy="101.0" r="1.0" fill="#ffffff"/>
+<circle cx="697.6" cy="177.3" r="1.0" fill="#ffffff"/>
+<circle cx="807.2" cy="144.2" r="1.0" fill="#ffffff"/>
+<circle cx="764.3" cy="159.3" r="1.0" fill="#ffffff"/>
+<circle cx="819.4" cy="160.8" r="1.0" fill="#ffffff"/>
+<circle cx="779.1" cy="164.1" r="1.0" fill="#ffffff"/>
+<circle cx="688.6" cy="181.3" r="1.0" fill="#ffffff"/>
+<circle cx="799.8" cy="161.4" r="1.0" fill="#ffffff"/>
+<text x="665.0" y="72.0" font-size="15" fill="#ffffff" font-weight="700">D</text>
+<text x="750.0" y="244.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Elliptical galaxy</text>
+<text x="24.0" y="288.0" font-size="12" fill="#5b6275">Regular galaxies are disc-shaped (spiral) or elliptical. Spirals: young stars in the arms; ellipticals: mostly old stars.</text>
+</svg>

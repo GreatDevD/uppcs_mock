@@ -61,6 +61,21 @@ Pehle duniya GMT se chalti thi, ab reference **UTC** hai jo atomic clocks se cha
 
 ## 4. Time zones, GMT and UTC
 
+![Fig 1.10: Standard time zones of the world (schematic)](../images/time-zones.svg)
+
+**What Fig 1.10 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Strips −11 to +12 | 24 zones, each in theory 15° wide = 1 hour; clocks on top show the hour changing |
+| 0 | Greenwich (GMT/UTC) |
+| Half-hour zones | Newfoundland −3:30, Iran +3:30, Afghanistan +4:30, India +5:30, Myanmar +6:30, central Australia +9:30, Marquesas −9:30 |
+| Quarter-hour zones | Nepal +5:45, Chatham Islands +12:45 |
+| +13 | Tonga – just west of the Date Line |
+| Bent boundaries | China keeps one zone (+8) for the whole country |
+
+**Figure trap:** India is **+5:30** but Nepal is **+5:45**; China uses **one** zone although it spans several.
+
 | No. | Point |
 |---|---|
 | 1 | Each time zone in theory covers **7.5°** on either side of a central meridian (15° = 1 hour) |

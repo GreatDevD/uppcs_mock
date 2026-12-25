@@ -23,6 +23,21 @@ Planet woh pind hai jo kisi taare ke chaaron taraf **elliptical orbit** mein gho
 
 ## 1. Members of the solar system
 
+![Fig 1.6 (a): Our solar system](../images/solar-system-orbits.svg)
+
+**What Fig 1.6 (a) shows**
+
+| Label / part | What it shows |
+|---|---|
+| Sun | At the centre of all orbits |
+| Mercury, Venus, Earth, Mars | Inner orbits, closest to the Sun |
+| Asteroid belt | Ring of small rocky bodies between Mars and Jupiter |
+| Jupiter, Saturn, Uranus, Neptune | Outer orbits; Saturn shown with rings |
+| Comet | Small body on an elongated path, tail away from the Sun |
+| Orbits | Elliptical paths, all round the Sun in the same direction |
+
+**Figure trap:** The asteroid belt lies between **Mars and Jupiter**, not between Jupiter and Saturn.
+
 | No. | Member | Point |
 |---|---|---|
 | 1 | **Sun** | Central star; holds about **99.8%** of the total mass |
@@ -35,6 +50,19 @@ Planet woh pind hai jo kisi taare ke chaaron taraf **elliptical orbit** mein gho
 - The solar system formed about **4.6 billion years** ago (see page 06).
 
 ## 2. The Sun – key data
+
+![Fig 1.6 (b): How big is the Sun?](../images/sun-size-compare.svg)
+
+**What Fig 1.6 (b) shows**
+
+| Label / part | What it shows |
+|---|---|
+| Sun | Diameter about 1.39 million km (book: 1,392,000 km) |
+| Basketball comparison | If the Sun were an official basketball (circumference 29.5 inches), Earth would be a dot of at most 2.2 mm |
+| Planet row | All eight planets drawn to the same scale – Jupiter and Saturn largest, Mercury smallest |
+| Note | Orbital distances are not shown to scale |
+
+**Figure trap:** Sun's diameter ≈ **109** Earths, Jupiter ≈ **11** Earths; even Jupiter is tiny next to the Sun.
 
 | No. | Point |
 |---|---|

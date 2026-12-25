@@ -1,26 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="Hind, Arial, sans-serif">
-<rect width="880" height="340" rx="14" fill="#ffffff"/>
-<text x="24" y="30" font-size="16" font-weight="700" fill="#14161c">Great circle vs small circle</text>
-<text x="220" y="58" font-size="15" font-weight="700" fill="#1f4fd1" text-anchor="middle">Great circle</text>
-<circle cx="220" cy="175" r="110" fill="#ffffff" stroke="#14161c" stroke-width="2"/>
-<ellipse cx="220" cy="115" rx="92.2" ry="12" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="220" cy="175" rx="110.0" ry="12" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="220" cy="235" rx="92.2" ry="12" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="220" cy="175" rx="40" ry="110" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="220" cy="175" rx="110.0" ry="14" fill="none" stroke="#1f4fd1" stroke-width="4"/>
-<circle cx="220" cy="175" r="5" fill="#14161c"/><text x="228" y="209" font-size="12" fill="#14161c">centre</text>
-<text x="220" y="309" font-size="13" fill="#14161c" text-anchor="middle">Plane passes through Earth's centre</text>
-<text x="220" y="327" font-size="12" fill="#5b6275" text-anchor="middle">Two equal halves; shortest route</text>
-<text x="340" y="180" font-size="13" font-weight="700" fill="#1f4fd1">Equator</text>
-<text x="620" y="58" font-size="15" font-weight="700" fill="#e2412b" text-anchor="middle">Small circle</text>
-<circle cx="620" cy="175" r="110" fill="#ffffff" stroke="#14161c" stroke-width="2"/>
-<ellipse cx="620" cy="115" rx="92.2" ry="12" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="620" cy="175" rx="110.0" ry="12" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="620" cy="235" rx="92.2" ry="12" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="620" cy="175" rx="40" ry="110" fill="none" stroke="#c9d3ec" stroke-width="1.2"/>
-<ellipse cx="620" cy="105" rx="84.9" ry="14" fill="none" stroke="#e2412b" stroke-width="4"/>
-<circle cx="620" cy="175" r="5" fill="#14161c"/><text x="628" y="193" font-size="12" fill="#14161c">centre</text>
-<text x="620" y="309" font-size="13" fill="#14161c" text-anchor="middle">Plane does not pass through the centre</text>
-<text x="620" y="327" font-size="12" fill="#5b6275" text-anchor="middle">Unequal parts; all parallels except equator</text>
-<text x="740" y="110" font-size="13" font-weight="700" fill="#e2412b">Arctic Circle</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 1.11: Great circles and small circles on the Earth</text>
+<circle cx="150.0" cy="200.0" r="95.0" fill="#eef3fd" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="150.0" cy="150.0" rx="80.8" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="150.0" cy="200.0" rx="95.0" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="150.0" cy="250.0" rx="80.8" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="150.0" cy="200.0" rx="42.8" ry="95.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="150.0" cy="200.0" rx="42.8" ry="95.0" fill="none" stroke="#1f4fd1" stroke-width="3.5"/>
+<ellipse cx="150.0" cy="200.0" rx="95.0" ry="10.0" fill="none" stroke="#e2412b" stroke-width="3.5"/>
+<ellipse cx="150.0" cy="150.0" rx="80.8" ry="9.0" fill="none" stroke="#5b6275" stroke-width="2"/>
+<ellipse cx="150.0" cy="250.0" rx="80.8" ry="9.0" fill="none" stroke="#5b6275" stroke-width="2"/>
+<text x="150.0" y="62.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">(a)</text>
+<text x="150.0" y="319.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">Blue: a pair of meridians = great circle</text>
+<text x="150.0" y="337.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">Red: equator = great circle</text>
+<text x="150.0" y="355.0" font-size="12" fill="#5b6275" font-weight="700" text-anchor="middle">Grey: other parallels = small circles</text>
+<circle cx="440.0" cy="200.0" r="95.0" fill="#eef3fd" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="440.0" cy="150.0" rx="80.8" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="440.0" cy="200.0" rx="95.0" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="440.0" cy="250.0" rx="80.8" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="440.0" cy="200.0" rx="42.8" ry="95.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<line x1="305.0" y1="240.0" x2="575.0" y2="160.0" stroke="#1f4fd1" stroke-width="4"/>
+<circle cx="440.0" cy="200.0" r="4.0" fill="#14161c"/>
+<text x="440.0" y="62.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">(b)</text>
+<text x="440.0" y="319.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">Plane through the centre:</text>
+<text x="440.0" y="337.0" font-size="12" fill="#14161c" text-anchor="middle">two EQUAL halves – great circle</text>
+<text x="440.0" y="355.0" font-size="12" fill="#5b6275" text-anchor="middle">(shortest route between two points)</text>
+<circle cx="730.0" cy="200.0" r="95.0" fill="#eef3fd" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="730.0" cy="150.0" rx="80.8" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="730.0" cy="200.0" rx="95.0" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="730.0" cy="250.0" rx="80.8" ry="9.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<ellipse cx="730.0" cy="200.0" rx="42.8" ry="95.0" fill="none" stroke="#c9d3ec" stroke-width="1"/>
+<line x1="595.0" y1="190.0" x2="865.0" y2="120.0" stroke="#e2412b" stroke-width="4"/>
+<circle cx="730.0" cy="200.0" r="4.0" fill="#14161c"/>
+<text x="730.0" y="62.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">(c)</text>
+<text x="730.0" y="319.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">Plane misses the centre:</text>
+<text x="730.0" y="337.0" font-size="12" fill="#14161c" text-anchor="middle">UNEQUAL parts – small circle</text>
 </svg>

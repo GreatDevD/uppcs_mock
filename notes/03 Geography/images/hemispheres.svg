@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Hind, Arial, sans-serif">
-<rect width="880" height="420" rx="14" fill="#ffffff"/>
-<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Hemispheres of the Earth</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="460" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 1.12 and Fig 1.13: Northern–Southern and Eastern–Western hemispheres</text>
 <circle cx="200.0" cy="215.0" r="130.0" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
 <path d="M70,215 A130,130 0 0 1 330,215 Z" fill="#d9e3fa" stroke="none" stroke-width="1.5"/>
 <line x1="60.0" y1="215.0" x2="340.0" y2="215.0" stroke="#e2412b" stroke-width="2.5"/>
@@ -11,6 +11,7 @@
 <text x="200.0" y="277.0" font-size="12" fill="#14161c" text-anchor="middle">"water hemisphere"</text>
 <text x="200.0" y="375.0" font-size="12" fill="#5b6275" text-anchor="middle">Wholly north: Europe, North America</text>
 <text x="200.0" y="393.0" font-size="12" fill="#5b6275" text-anchor="middle">Wholly south: Australia, Antarctica</text>
+<text x="200.0" y="411.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">South holds 3 of 4 great oceans: Pacific, Atlantic, Indian</text>
 <circle cx="640.0" cy="215.0" r="130.0" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
 <path d="M640,85 A130,130 0 0 0 640,345 Z" fill="#fde3dd" stroke="none" stroke-width="1.5"/>
 <line x1="640.0" y1="75.0" x2="640.0" y2="355.0" stroke="#e2412b" stroke-width="2.5"/>
@@ -23,4 +24,5 @@
 <text x="705.0" y="243.0" font-size="12" fill="#14161c" text-anchor="middle">Europe – "Old World"</text>
 <text x="640.0" y="375.0" font-size="12" fill="#5b6275" text-anchor="middle">Land hemisphere: centred near western France</text>
 <text x="640.0" y="393.0" font-size="12" fill="#5b6275" text-anchor="middle">Water hemisphere: centred near New Zealand</text>
+<text x="640.0" y="411.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">Old World / New World named in the 15th century</text>
 </svg>

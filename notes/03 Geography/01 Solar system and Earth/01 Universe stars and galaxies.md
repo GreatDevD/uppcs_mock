@@ -19,7 +19,19 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 
 ## 1. The universe
 
-![Our address in the universe](../images/universe-hierarchy.svg)
+![Fig 1.1: Our universe – levels inside one another](../images/universe-hierarchy.svg)
+
+**What Fig 1.1 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Universe – Virgo Super Cluster | Largest level; our galaxy group lies in the Virgo Supercluster |
+| Galaxies – our Local Group | Milky Way, Andromeda and many small galaxies |
+| Stars – our stellar neighbourhood | Milky Way galaxy with the Sun among nearby stars |
+| Planets – our planetary system | Sun with its planets; Earth marked inside |
+| Cone shape | Each step zooms in from the larger level to the smaller one |
+
+**Figure trap:** Order from largest to smallest: Universe → Supercluster → Local Group → Milky Way → solar system → Earth (a chronology-style "arrange in order" question).
 
 | No. | Point |
 |---|---|
@@ -46,6 +58,35 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 
 ![Types of galaxies](../images/galaxy-types.svg)
 
+
+![Fig 1.2 (A–D): Regular galaxies](../images/galaxies-regular.svg)
+
+**What Fig 1.2 shows**
+
+| Label / part | What it shows |
+|---|---|
+| A – Disc-shaped galaxy | Face-on spiral: bright centre with curved arms |
+| B – Disc-shaped Andromeda | Large spiral seen nearly edge-on |
+| C – Elliptical galaxy | Oval glow, no arms |
+| D – Elliptical galaxy | Rounder oval glow, no arms |
+| Common point | Regular galaxies are either spiral (disc) or elliptical |
+
+**Figure trap:** Andromeda is a **spiral (disc-shaped)** galaxy, not elliptical; elliptical galaxies hold mostly old stars.
+
+![Fig 1.3 (A–D): Irregular galaxies](../images/galaxies-irregular.svg)
+
+**What Fig 1.3 shows**
+
+| Label / part | What it shows |
+|---|---|
+| A to D | Four irregular galaxies – patchy clouds of stars with no fixed shape |
+| No arms, no oval | Unlike spirals and ellipticals, no regular outline |
+| Share | About one-tenth of all galaxies; many are dwarfs |
+| Stars (book) | Generally very old; some have a mix of old and new stars |
+
+**Figure trap:** "Irregular galaxies have a definite spiral shape" – false; they have **no** definite shape.
+
+
 | No. | Point |
 |---|---|
 | 1 | A galaxy is a huge mass of **stars, nebulae and interstellar gas and dust**, held together by its **own gravity** – the building blocks of the universe |
@@ -59,7 +100,20 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 
 ## 4. Our galaxy – the Milky Way (Akashganga)
 
-![The Milky Way – side and top view](../images/milky-way-structure.svg)
+![Fig 1.4: Our galaxy – the Milky Way](../images/milky-way-structure.svg)
+
+**What Fig 1.4 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Globular clusters | Old star clusters scattered in the halo |
+| Halo | Thin spherical cloud of stars round the disc |
+| Nucleus (bulge) | Thick centre, about 10,000 light years thick |
+| Arms (disc) | Flat disc with spiral arms; much thinner than the nucleus |
+| Sun | In an arm, far from the centre (about 26,000 ly; book 33,000) |
+| 100,000 light years | Diameter of the disc |
+
+**Figure trap:** Diameter **100,000 ly** vs nucleus thickness **10,000 ly** – don't swap them. The Sun is in an **arm**, not in the nucleus.
 
 | No. | Point |
 |---|---|
@@ -70,6 +124,19 @@ Taare **nebula** (gas-dhool ka badal) mein bante hain. Fuel khatam hone par chho
 | 5 | Our cosmic address: Earth → solar system → Milky Way → Local Group → Virgo Supercluster → Laniakea |
 
 ## 5. Stars – birth and death
+
+![Fig 1.5: Nebula](../images/nebula.svg)
+
+**What Fig 1.5 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Swirling cloud | Dust and gas inside a galaxy, spinning as gravity pulls it in |
+| Bright centre | Where the cloud is densest and a star forms |
+| Visible when | The gas glows, or the cloud reflects light – or it shows as a dark patch blocking light behind it |
+| Message | Stars and star systems evolve from a nebula |
+
+**Figure trap:** A nebula is a **birthplace** of stars (and a planetary nebula is shed by a dying Sun-like star) – both words contain "nebula".
 
 ![Life cycle of a star](../images/star-life-cycle.svg)
 

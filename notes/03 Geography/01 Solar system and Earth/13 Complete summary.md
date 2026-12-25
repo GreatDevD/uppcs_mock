@@ -80,6 +80,27 @@ Poori kahani ek saath:
 | **Hemispheres** | • Most land in **NH**; wholly NH: **Europe, North America**; wholly SH: **Australia, Antarctica**<br>• **Africa** – equator and both tropics<br>• East = **Old World**, West (Americas) = **New World** (15th century)<br>• Land hemisphere centred near **western France** (Asia, Africa, Europe); water hemisphere near **New Zealand**<br>• **Pacific** larger than all land, about half of ocean water | South = water hemisphere |
 | **GPS** | • **US Department of Defense**, **1970s**; free worldwide<br>• Space: **24** satellites, **6** planes × 4, about **20,200 km**, 55°, twice a day; **32** operational (2026)<br>• Control (ground stations) and user (receivers) segments<br>• At least **4** satellites for a full fix<br>• Uses: navigation, surveying, fishing, farming, mining, tolls, airlines (**1994**)<br>• **GLONASS** Russia, **Galileo** EU, **BeiDou** China, **NavIC** India (regional, about 1,500 km), QZSS Japan | 24-6-4-20-12 |
 
+## Book figures (Fig 1.1 – Fig 1.14)
+
+| Figure | What it shows | Trap / trick |
+|---|---|---|
+| **Fig 1.1** Our universe | Universe (Virgo Supercluster) → Local Group of galaxies → stellar neighbourhood (Milky Way, Sun) → planetary system (Earth) | Largest → smallest order |
+| **Fig 1.2 (A–D)** Regular galaxies | A disc-shaped galaxy, B disc-shaped Andromeda, C and D elliptical galaxies | Andromeda = spiral |
+| **Fig 1.3 (A–D)** Irregular galaxies | Four shapeless star clouds; about one-tenth of galaxies | No definite shape |
+| **Fig 1.4** Milky Way | Globular clusters, halo, nucleus (10,000 ly thick), arms, Sun in an arm, diameter 100,000 ly | 100,000 vs 10,000 |
+| **Fig 1.5** Nebula | Swirling cloud of dust and gas; stars form at its dense centre | Birthplace of stars |
+| **Fig 1.6 (a)** Solar system | Sun, 8 planets on orbits, asteroid belt between Mars and Jupiter, a comet | Belt: Mars–Jupiter |
+| **Fig 1.6 (b)** How big is the Sun | Sun as a basketball (29.5 in round) → Earth a 2.2 mm dot; planets to scale | Sun ≈ 109 Earths |
+| **Fig 1.7** Comet's tail | Tail always points away from the Sun; long near the Sun; nucleus, coma, ion-gas tail, dust tail | Tail leads on the way out |
+| **Fig 1.8** Earth–Sun relationship | Equinoxes (21 Mar, 21 Sep), solstices (21 Jun, 21 Dec), 23½° N and S, axis to Polaris, perihelion January, aphelion July | Tilt, not distance |
+| **Fig 1.9** Moon phases | New → waxing crescent → first quarter → gibbous → full → gibbous → third quarter → waning crescent | New moon = Moon in middle |
+| **Fig 1.10** Time zones | Strips −11 to +12; 0 at Greenwich; half-hour zones (India +5:30, Iran +3:30); Nepal +5:45; China one zone | India 5:30, Nepal 5:45 |
+| **Fig 1.11** Great and small circles | (a) meridian pairs and equator = great circles, other parallels small; (b) plane through centre = equal halves; (c) off-centre = unequal | Tropics = small circles |
+| **Fig 1.12** Southern Hemisphere | Equator divides N and S; South holds Pacific, Indian, Atlantic | Book caption's "Arctic" is wrong |
+| **Fig 1.13** Eastern and Western Hemispheres | 0° and 180° divide; Americas = New World, Europe and Africa = Old World | Old World = East |
+| **Fig 1.14 (a)** GPS orbits | Satellites on six crossing orbits round Earth | 6 planes × 4 |
+| **Fig 1.14 (b)** GPS segments | Space, control (two-way arrows) and user (receive only) segments | Needs 4 satellites |
+
 ## Key dates and numbers
 
 | Fact | Value |

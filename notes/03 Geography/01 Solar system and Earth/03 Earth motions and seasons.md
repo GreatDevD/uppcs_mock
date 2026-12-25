@@ -5,7 +5,21 @@ test: 2026-12-25_subject-geography-01-solar-system.json
 
 Earth is a geoid that rotates on a tilted axis and revolves round the Sun; the 23.5° tilt and the fixed direction of the axis, not the distance from the Sun, cause the seasons.
 
-![Revolution of the Earth and the seasons](../images/earth-revolution-seasons.svg)
+![Fig 1.8: Earth–Sun relationship](../images/earth-revolution-seasons.svg)
+
+**What Fig 1.8 shows**
+
+| Label / part | What it shows |
+|---|---|
+| Vernal equinox, March 21 | Sun over the equator; day = night |
+| Summer solstice, June 21 | North Pole tilted to the Sun; Sun over 23½° N (Tropic of Cancer) |
+| Autumnal equinox, September 21 (often 23) | Sun over the equator again |
+| Winter solstice, December 21 (often 22) | North Pole tilted away; Sun over 23½° S (Tropic of Capricorn) |
+| N to Polaris | The axis always points to the Pole Star (parallelism) |
+| Rotation counterclockwise; revolution | Earth spins and orbits anticlockwise seen from above the North Pole |
+| Perihelion (January), aphelion (July) | Nearest and farthest points of the orbit |
+
+**Figure trap:** At the June solstice Earth is near **aphelion** (farthest) yet the north has summer – proof that tilt, not distance, makes seasons.
 
 ## Pehle samjho (Hinglish)
 
