@@ -7,6 +7,21 @@ The first step taken by the British Parliament to control and regulate the affai
 
 ![Acts of Company rule, 1773–1858](../images/company-acts-timeline.svg)
 
+
+## Pehle samjho (Hinglish)
+
+Angrez **1600** mein Queen Elizabeth I ke charter se, East India Company ke roop mein vyapaar karne aaye (India pahunche 1608 mein). **1765** mein Company ko Bengal, Bihar aur Orissa ki **Diwani** mili, yaani lagaan vasoolne aur civil nyay ka haq. Ab woh sirf dukaandar nahi, ek tarah se raja ban gayi. Par uske afsar ghoos aur private business mein doobe the, aur Company khud ghaate mein thi.
+
+Tab British Parliament ne pehli baar dakhal diya. Yahi **Regulating Act 1773** hai, yaani "Company ko regulate karo":
+
+- Bengal ka Governor ab **Governor-General of Bengal** bana (pehle **Warren Hastings**), aur uski madad ke liye 4 logon ki council bani.
+- Bombay aur Madras, jo pehle alag-alag chalte the, ab Bengal ke neeche aa gaye. Yahin se **central administration** ki neenv padi.
+- Calcutta mein **Supreme Court (1774)** bana: 1 Chief Justice aur 3 judges.
+- Company ke afsar na private trade karenge, na tohfe ya ghoos lenge.
+- Court of Directors ko revenue, civil aur military ki report British sarkar ko deni hogi.
+
+**Ek line mein:** Company ab raja ban gayi thi, isliye Parliament ne pehli baar uski lagaam kheenchi.
+
 ## Why it was passed
 
 - After the Battle of Buxar (1764) and the grant of the Diwani of Bengal (1765), the Company had become a political power, but it was still run as a trading company.
