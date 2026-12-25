@@ -12,7 +12,7 @@ Use [NOTES_PROMPT_TEMPLATE.md](NOTES_PROMPT_TEMPLATE.md) to have any AI write a 
 
 ## Polity topics: book-based format
 
-Polity notes follow the standard book (Laxmikanth) chapter by chapter. `01 Historical background` and `02 Constituent Assembly` are the model; every other Polity topic is rebuilt the same way.
+Polity notes follow the standard book (Laxmikanth) chapter by chapter. `01 Historical background` and `02 Constituent Assembly` are the model; every other Polity topic is rebuilt the same way. **Geography and every other subject use the same format** when a book chapter is given; the session prompt is `BOOK_NOTES_SESSION_PROMPT.md`.
 
 - **One page per subtopic** (one Act, one committee list, one stage), numbered in book order.
 - Each page: summary line → `## Pehle samjho (Hinglish)` (Hindi page: `## पहले समझें`), a short story-style explanation ending with "Ek line mein" → the notes as numbered tables, every book point included → `[!WARNING]` traps, `[!TIP]` memory trick, `[!IMPORTANT]` exam link.
