@@ -10,6 +10,18 @@ Use [NOTES_PROMPT_TEMPLATE.md](NOTES_PROMPT_TEMPLATE.md) to have any AI write a 
 
 `12 Constitution of India` holds the official text of the Constitution (Legislative Department edition as on 1 May 2026): an index of all Articles, the Preamble, one topic per Part, the twelve Schedules and the amendments. It was generated from the official PDF, so do not hand-edit its wording; regenerate it from a newer official edition instead. On the site it appears as the first group inside Polity & Governance (the files stay in this folder, so reading status is kept). Topic numbers for Polity are listed in NOTES_PROMPT_TEMPLATE.md.
 
+## Polity topics: book-based format
+
+Polity notes follow the standard book (Laxmikanth) chapter by chapter. `01 Historical background` and `02 Constituent Assembly` are the model; every other Polity topic is rebuilt the same way.
+
+- **One page per subtopic** (one Act, one committee list, one stage), numbered in book order.
+- Each page: summary line → `## Pehle samjho (Hinglish)` (Hindi page: `## पहले समझें`), a short story-style explanation ending with "Ek line mein" → the notes as numbered tables, every book point included → `[!WARNING]` traps, `[!TIP]` memory trick, `[!IMPORTANT]` exam link.
+- Facts not in the book can be added if they are correct and exam-useful.
+- The **last page of each topic is `NN Complete summary`**: tables with every point of the topic plus a key-dates list.
+- **Adding a point later**: add it to the subtopic page (English and Hindi) **and** to the Complete summary. Do not rename existing files.
+- **Prelims special** (planned): at least 35 prelims-pattern questions per topic, as a test in `tests/`, linked from the topic's pages.
+- **Mains special** (planned): one page per topic, `NN Mains special.md`, with 9–10 likely Mains questions and model answers.
+
 ## Folders and files
 
 ```
@@ -18,11 +30,11 @@ notes/
     images/                            ← images for this subject
       company-acts-timeline.svg
     01 Historical background/          ← topic
-      01 Regulating Act 1773.md        ← one page (subtopic)
-      01 Regulating Act 1773.hi.md     ← optional Hindi version of the same page
-      02 Pitts India Act 1784.md
+      02 Regulating Act 1773.md        ← one page (subtopic)
+      02 Regulating Act 1773.hi.md     ← optional Hindi version of the same page
+      21 Complete summary.md
     02 Constituent Assembly/
-      01 Formation and composition.md
+      01 Demand for a Constituent Assembly.md
 ```
 
 - The leading number sets the order and is hidden on the site. Use two digits (`01`, `02` … `10`).
