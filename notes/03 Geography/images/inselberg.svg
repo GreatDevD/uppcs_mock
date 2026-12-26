@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.62: An inselberg ('island mountain') rising from a plain</text>
+<rect x="40.0" y="220.0" width="800.0" height="50.0" rx="0" fill="#efe1b0"/>
+<path d="M300,220 Q320,120 420,100 Q530,100 560,220 Z" fill="#c06a3a" stroke="#14161c" stroke-width="1.5"/>
+<text x="430.0" y="90.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Inselberg (bornhardt)</text>
+<rect x="601.3" y="199.0" width="197.4" height="16.0" fill="#ffffff"/>
+<text x="700.0" y="210.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Surrounding plain (pediplain)</text>
+<text x="440.0" y="292.0" font-size="11.5" fill="#5b6275" text-anchor="middle">Uluru (Ayers Rock), Northern Territory, Australia, is a famous example; common in arid savanna and desert lands.</text>
+</svg>

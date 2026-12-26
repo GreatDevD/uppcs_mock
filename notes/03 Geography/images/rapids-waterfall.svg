@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="330" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.41: Rapids and waterfalls – formed where resistant rock overlies weaker rock</text>
+<polygon points="40.0,110.0 380.0,110.0 380.0,140.0 40.0,140.0" fill="#8a6a5a" stroke="#14161c"/>
+<polygon points="40.0,140.0 380.0,140.0 380.0,290.0 40.0,290.0" fill="#d9c7a6" stroke="#14161c"/>
+<polygon points="380.0,250.0 840.0,250.0 840.0,290.0 380.0,290.0" fill="#d9c7a6" stroke="#14161c"/>
+<path d="M40,105 L380,105" fill="none" stroke="#1f4fd1" stroke-width="5"/>
+<path d="M380,105 Q395,180 400,248" fill="none" stroke="#1f4fd1" stroke-width="6"/>
+<ellipse cx="405.0" cy="250.0" rx="30.0" ry="8.0" fill="#4a7fc0"/>
+<path d="M500,240 l20,-6 l20,6 l20,-6 l20,6 l20,-6" fill="none" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="430.0" y1="248.0" x2="840.0" y2="248.0" stroke="#1f4fd1" stroke-width="4"/>
+<path d="M350,140 Q365,160 380,140" fill="#fff" stroke="#e2412b" stroke-width="1.5"/>
+<rect x="117.0" y="119.0" width="131.4" height="16.0" fill="#ffffff"/>
+<text x="120.0" y="130.0" font-size="12" fill="#14161c" font-weight="700">More resistant rock</text>
+<rect x="117.0" y="199.0" width="131.4" height="16.0" fill="#ffffff"/>
+<text x="120.0" y="210.0" font-size="12" fill="#14161c" font-weight="700">Weaker rock (shale)</text>
+<rect x="437.0" y="169.0" width="65.4" height="16.0" fill="#ffffff"/>
+<text x="440.0" y="180.0" font-size="12" fill="#14161c" font-weight="700">Waterfall</text>
+<rect x="537.2" y="214.0" width="45.6" height="16.0" fill="#ffffff"/>
+<text x="560.0" y="225.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Rapids</text>
+<rect x="344.0" y="84.0" width="72.0" height="16.0" fill="#ffffff"/>
+<text x="380.0" y="95.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Nick point</text>
+<rect x="119.4" y="154.0" width="243.6" height="16.0" fill="#ffffff"/>
+<text x="360.0" y="165.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="end">Erosion undercuts the resistant rock</text>
+<rect x="365.7" y="264.0" width="78.6" height="16.0" fill="#ffffff"/>
+<text x="405.0" y="275.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Plunge pool</text>
+<line x1="300.0" y1="70.0" x2="200.0" y2="70.0" stroke="#e2412b" stroke-width="2"/>
+<polygon points="200.0,70.0 208.1,66.1 208.1,73.9" fill="#e2412b"/>
+<text x="320.0" y="74.0" font-size="11.5" fill="#e2412b" font-weight="700">Nick point slowly migrates upstream</text>
+</svg>

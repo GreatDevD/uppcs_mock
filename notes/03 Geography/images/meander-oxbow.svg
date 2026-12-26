@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.47: Transformation of a meander into an oxbow lake</text>
+<rect x="30.0" y="50.0" width="190.0" height="200.0" rx="8" fill="#eef6e6" stroke="#5b6275" stroke-width="1.5"/>
+<path d="M40,210 L77,210 C47,130 55,70 125,70 C195,70 203,130 173,210 L210,210" fill="none" stroke="#1f4fd1" stroke-width="9"/>
+<text x="125.0" y="272.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">1 Meander</text>
+<text x="125.0" y="288.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">forms</text>
+<rect x="240.0" y="50.0" width="190.0" height="200.0" rx="8" fill="#eef6e6" stroke="#5b6275" stroke-width="1.5"/>
+<path d="M250,210 L305,210 C275,130 265,70 335,70 C405,70 395,130 365,210 L420,210" fill="none" stroke="#1f4fd1" stroke-width="9"/>
+<text x="397.0" y="95.0" font-size="10.5" fill="#e2412b" font-weight="700" text-anchor="middle">erosion</text>
+<text x="335.0" y="150.0" font-size="10.5" fill="#8a5a12" font-weight="700" text-anchor="middle">deposition</text>
+<text x="335.0" y="272.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">2 Outer bank erodes,</text>
+<text x="335.0" y="288.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">inner bank builds</text>
+<rect x="450.0" y="50.0" width="190.0" height="200.0" rx="8" fill="#eef6e6" stroke="#5b6275" stroke-width="1.5"/>
+<path d="M460,210 L533,210 C503,130 475,70 545,70 C615,70 587,130 557,210 L630,210" fill="none" stroke="#1f4fd1" stroke-width="9"/>
+<text x="545.0" y="272.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">3 Neck narrows</text>
+<text x="545.0" y="288.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle"></text>
+<rect x="660.0" y="50.0" width="190.0" height="200.0" rx="8" fill="#eef6e6" stroke="#5b6275" stroke-width="1.5"/>
+<line x1="670.0" y1="210.0" x2="840.0" y2="210.0" stroke="#1f4fd1" stroke-width="9"/>
+<path d="M743,195 C705,130 685,70 755,70 C825,70 805,130 767,195" fill="none" stroke="#7fb2e5" stroke-width="9"/>
+<text x="755.0" y="120.0" font-size="11" fill="#1f4fd1" font-weight="700" text-anchor="middle">oxbow lake</text>
+<text x="755.0" y="272.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">4 River cuts through;</text>
+<text x="755.0" y="288.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">oxbow lake left</text>
+</svg>

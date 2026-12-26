@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="260" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.48: A braided stream – channels divide and rejoin around bars</text>
+<rect x="40.0" y="70.0" width="800.0" height="140.0" rx="0" fill="#7fb2e5"/>
+<ellipse cx="234.7" cy="96.3" rx="38.9" ry="5.1" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-6.9357584691265615 234.7 96.3)"/>
+<ellipse cx="357.2" cy="186.0" rx="53.0" ry="9.4" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-4.449149188954918 357.2 186.0)"/>
+<ellipse cx="457.1" cy="115.4" rx="31.0" ry="4.7" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-4.569593078737336 457.1 115.4)"/>
+<ellipse cx="746.3" cy="176.2" rx="53.2" ry="9.6" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-4.9050301116921595 746.3 176.2)"/>
+<ellipse cx="289.3" cy="154.0" rx="50.6" ry="10.0" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(6.08081202177919 289.3 154.0)"/>
+<ellipse cx="124.2" cy="151.6" rx="48.5" ry="7.5" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-5.1553572121474485 124.2 151.6)"/>
+<ellipse cx="410.5" cy="94.8" rx="57.7" ry="10.1" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(0.762221913392862 410.5 94.8)"/>
+<ellipse cx="282.2" cy="185.0" rx="45.0" ry="10.2" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(5.568705411578154 282.2 185.0)"/>
+<ellipse cx="436.2" cy="130.5" rx="46.0" ry="7.0" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-5.418870302054264 436.2 130.5)"/>
+<ellipse cx="285.8" cy="174.4" rx="26.5" ry="4.3" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(2.021611928638455 285.8 174.4)"/>
+<ellipse cx="267.5" cy="143.8" rx="41.5" ry="6.4" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(7.956461986753798 267.5 143.8)"/>
+<ellipse cx="204.7" cy="130.4" rx="32.1" ry="8.4" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-3.5791226406450694 204.7 130.4)"/>
+<ellipse cx="323.3" cy="167.2" rx="36.2" ry="7.9" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(6.469041624490524 323.3 167.2)"/>
+<ellipse cx="134.7" cy="91.8" rx="33.0" ry="9.4" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(1.846913202059154 134.7 91.8)"/>
+<ellipse cx="235.7" cy="121.4" rx="31.2" ry="7.2" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(-7.315020995487686 235.7 121.4)"/>
+<ellipse cx="576.0" cy="183.6" rx="58.4" ry="9.1" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5" transform="rotate(7.357881465807218 576.0 183.6)"/>
+<rect x="40.0" y="58.0" width="800.0" height="12.0" rx="0" fill="#a8c890"/>
+<rect x="40.0" y="210.0" width="800.0" height="12.0" rx="0" fill="#a8c890"/>
+<text x="440.0" y="50.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Examples: Brahmaputra in Assam, Kosi</text>
+<rect x="640.1" y="139.5" width="119.9" height="15.5" fill="#ffffff"/>
+<text x="700.0" y="150.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">sand / gravel bars</text>
+<text x="440.0" y="245.0" font-size="11" fill="#5b6275" text-anchor="middle">Heavy load + gentle slope + varying discharge → bars (islands) split the flow; channels keep shifting.</text>
+</svg>

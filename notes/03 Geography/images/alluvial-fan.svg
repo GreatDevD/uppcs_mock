@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="320" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.44: Alluvial fan</text>
+<polygon points="40.0,60.0 840.0,60.0 840.0,140.0 520.0,150.0 360.0,150.0 40.0,140.0" fill="#a08a78" stroke="#14161c"/>
+<path d="M440,60 L445,150" fill="none" stroke="#1f4fd1" stroke-width="3"/>
+<path d="M445,150 Q300,200 170,280 L720,280 Q590,200 445,150 Z" fill="#e9d9a8" stroke="#14161c" stroke-width="1.5"/>
+<line x1="445.0" y1="150.0" x2="241.3" y2="230.8" stroke="#1f4fd1" stroke-width="1.4"/>
+<line x1="445.0" y1="150.0" x2="320.3" y2="264.1" stroke="#1f4fd1" stroke-width="1.4"/>
+<line x1="445.0" y1="150.0" x2="406.1" y2="278.5" stroke="#1f4fd1" stroke-width="1.4"/>
+<line x1="445.0" y1="150.0" x2="496.7" y2="277.4" stroke="#1f4fd1" stroke-width="1.4"/>
+<line x1="445.0" y1="150.0" x2="580.9" y2="260.8" stroke="#1f4fd1" stroke-width="1.4"/>
+<line x1="445.0" y1="150.0" x2="648.7" y2="230.8" stroke="#1f4fd1" stroke-width="1.4"/>
+<ellipse cx="445.0" cy="300.0" rx="180.0" ry="14.0" fill="#f4eccc" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="550.8" y="94.0" width="98.4" height="16.0" fill="#ffffff"/>
+<text x="600.0" y="105.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Mountain front</text>
+<rect x="424.1" y="89.0" width="91.8" height="16.0" fill="#ffffff"/>
+<text x="470.0" y="100.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Canyon stream</text>
+<rect x="402.4" y="229.0" width="85.2" height="16.0" fill="#ffffff"/>
+<text x="445.0" y="240.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Alluvial fan</text>
+<rect x="389.2" y="294.0" width="111.6" height="16.0" fill="#ffffff"/>
+<text x="445.0" y="305.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Playa (dry lake)</text>
+</svg>

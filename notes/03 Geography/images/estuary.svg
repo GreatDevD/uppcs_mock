@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="360" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.50: An estuary – a river mouth drowned and scoured by tides</text>
+<rect x="40.0" y="60.0" width="800.0" height="260.0" rx="0" fill="#e6f0d8"/>
+<polygon points="560.0,60.0 840.0,60.0 840.0,320.0 520.0,320.0" fill="#7fb2e5"/>
+<path d="M40,190 Q200,185 330,190 Q450,180 560,140 L620,90 L700,330 L560,250 Q450,210 330,205 Q200,205 40,200 Z" fill="#7fb2e5" stroke="#14161c" stroke-width="1.5"/>
+<path d="M520,150 Q560,210 600,260" fill="none" stroke="#8db38a" stroke-width="6"/>
+<path d="M470,225 Q520,240 560,260" fill="none" stroke="#8db38a" stroke-width="6"/>
+<rect x="300.0" y="180.0" width="16.0" height="30.0" rx="0" fill="#7a7a7a"/>
+<circle cx="300.0" cy="170.0" r="6.0" fill="#e2412b"/>
+<rect x="120.5" y="169.0" width="39.0" height="16.0" fill="#ffffff"/>
+<text x="140.0" y="180.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">River</text>
+<rect x="231.0" y="149.0" width="138.0" height="16.0" fill="#ffffff"/>
+<text x="300.0" y="160.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Town at bridge point</text>
+<rect x="484.0" y="269.0" width="72.0" height="16.0" fill="#ffffff"/>
+<text x="520.0" y="280.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Salt marsh</text>
+<rect x="667.3" y="69.0" width="65.4" height="16.0" fill="#ffffff"/>
+<text x="700.0" y="80.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Coastline</text>
+<rect x="554.3" y="189.0" width="131.4" height="16.0" fill="#ffffff"/>
+<text x="620.0" y="200.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Funnel-shaped mouth</text>
+<rect x="747.1" y="289.0" width="25.8" height="16.0" fill="#ffffff"/>
+<text x="760.0" y="300.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Sea</text>
+<text x="440.0" y="345.0" font-size="11" fill="#5b6275" text-anchor="middle">Strong tides carry sediment away, so no delta forms – e.g. Narmada and Tapi in the Gulf of Khambhat; Thames, St Lawrence.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="330" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.54: Longitudinal section of a cirque (corrie)</text>
+<path d="M40,60 L160,70 L180,230 Q290,290 420,240 L470,215 L840,240 L840,310 L40,310 Z" fill="#c8bfb4" stroke="#14161c" stroke-width="1.5"/>
+<path d="M180,232 Q290,290 420,242 L440,232 Z" fill="#7fb2e5" stroke="#14161c" stroke-width="1.5"/>
+<text x="320.0" y="262.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">Tarn (lake)</text>
+<rect x="197.0" y="129.0" width="276.6" height="16.0" fill="#ffffff"/>
+<text x="200.0" y="140.0" font-size="12" fill="#14161c" font-weight="700">Steep back wall (plucking, frost wedging)</text>
+<rect x="391.0" y="194.0" width="138.0" height="16.0" fill="#ffffff"/>
+<text x="460.0" y="205.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Rock lip (threshold)</text>
+<rect x="577.4" y="221.0" width="85.2" height="16.0" fill="#ffffff"/>
+<text x="620.0" y="232.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Valley below</text>
+<text x="440.0" y="325.0" font-size="11" fill="#5b6275" text-anchor="middle">Armchair-shaped hollow at a valley head; when the ice melts a tarn often fills it. Welsh: cwm; Scottish: corrie.</text>
+</svg>

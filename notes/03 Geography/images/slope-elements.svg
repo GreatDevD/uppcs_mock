@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="320" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Elements of a hill slope (book text; own diagram)</text>
+<path d="M40,80 L200,80 Q260,82 290,120 L320,200 L470,250 Q620,275 840,280 L840,290 L40,290 Z" fill="#d9c7a6" stroke="#14161c" stroke-width="1.5"/>
+<path d="M290,120 L320,200" fill="none" stroke="#e2412b" stroke-width="4"/>
+<rect x="157.7" y="59.0" width="144.6" height="16.0" fill="#ffffff"/>
+<text x="230.0" y="70.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Waxing (convex) slope</text>
+<rect x="282.7" y="139.0" width="144.6" height="16.0" fill="#ffffff"/>
+<text x="355.0" y="150.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Free face (bare rock)</text>
+<rect x="341.1" y="201.0" width="157.8" height="16.0" fill="#ffffff"/>
+<text x="420.0" y="212.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Debris (constant) slope</text>
+<rect x="528.1" y="244.0" width="223.8" height="16.0" fill="#ffffff"/>
+<text x="640.0" y="255.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Waning (concave) slope / pediment</text>
+<text x="440.0" y="312.0" font-size="11" fill="#5b6275" text-anchor="middle">Humid climates remove debris quickly; in arid climates debris slopes persist and pediments widen.</text>
+</svg>

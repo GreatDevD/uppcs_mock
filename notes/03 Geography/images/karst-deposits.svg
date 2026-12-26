@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.72: Depositional features in a limestone cave</text>
+<rect x="40.0" y="50.0" width="800.0" height="320.0" rx="0" fill="#e3dcc8"/>
+<path d="M80,330 Q100,140 300,120 Q520,100 700,140 Q820,190 800,330 Z" fill="#3d3732" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="193.0,128.0 207.0,128.0 200.0,188.0" fill="#efe6cf"/>
+<polygon points="253.0,128.0 267.0,128.0 260.0,218.0" fill="#efe6cf"/>
+<polygon points="323.0,128.0 337.0,128.0 330.0,178.0" fill="#efe6cf"/>
+<polygon points="413.0,128.0 427.0,128.0 420.0,238.0" fill="#efe6cf"/>
+<polygon points="553.0,118.0 567.0,118.0 560.0,198.0" fill="#efe6cf"/>
+<polygon points="633.0,118.0 647.0,118.0 640.0,228.0" fill="#efe6cf"/>
+<polygon points="713.0,118.0 727.0,118.0 720.0,188.0" fill="#efe6cf"/>
+<polygon points="220.0,330.0 240.0,330.0 230.0,280.0" fill="#efe6cf"/>
+<polygon points="290.0,330.0 310.0,330.0 300.0,260.0" fill="#efe6cf"/>
+<polygon points="460.0,330.0 480.0,330.0 470.0,240.0" fill="#efe6cf"/>
+<polygon points="590.0,330.0 610.0,330.0 600.0,290.0" fill="#efe6cf"/>
+<polygon points="680.0,330.0 700.0,330.0 690.0,270.0" fill="#efe6cf"/>
+<rect x="415.0" y="200.0" width="14.0" height="130.0" rx="3" fill="#efe6cf"/>
+<ellipse cx="560.0" cy="325.0" rx="60.0" ry="8.0" fill="#7fb2e5"/>
+<path d="M140,200 q20,20 0,40 q20,20 0,40" fill="none" stroke="#efe6cf" stroke-width="6"/>
+<polygon points="150.0,90.0 175.0,50.0 200.0,90.0" fill="#3d3732"/>
+<text x="175.0" y="42.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sinkhole</text>
+<text x="330.0" y="175.0" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle">Stalactites (hang from roof)</text>
+<text x="300.0" y="290.0" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle">Stalagmites (rise from floor)</text>
+<text x="520.0" y="210.0" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle">Column / pillar (both meet)</text>
+<text x="560.0" y="355.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Cave pool</text>
+<text x="215.0" y="220.0" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle">Drip curtain (drapery)</text>
+<text x="700.0" y="170.0" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle">Shield</text>
+<text x="690.0" y="290.0" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle">Collapse block</text>
+<polygon points="700.0,190.0 740.0,200.0 700.0,205.0" fill="#efe6cf"/>
+<polygon points="720.0,300.0 770.0,300.0 760.0,320.0 715.0,322.0" fill="#8a7f72"/>
+<text x="440.0" y="390.0" font-size="11" fill="#5b6275" text-anchor="middle">Dripping water loses CO₂ and leaves calcite: stalactites grow down, stalagmites up; when they join they form a pillar.</text>
+</svg>

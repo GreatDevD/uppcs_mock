@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="380" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.73: Coastal erosional landforms</text>
+<rect x="40.0" y="250.0" width="800.0" height="110.0" rx="0" fill="#7fb2e5"/>
+<polygon points="40.0,250.0 40.0,90.0 520.0,90.0 560.0,250.0" fill="#c9b89a" stroke="#14161c"/>
+<path d="M300,250 L330,160 L360,160 L380,250 Z" fill="#7fb2e5" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="600.0,250.0 610.0,150.0 650.0,150.0 660.0,250.0" fill="#c9b89a" stroke="#14161c"/>
+<polygon points="700.0,250.0 706.0,190.0 730.0,190.0 736.0,250.0" fill="#c9b89a" stroke="#14161c"/>
+<path d="M470,250 Q480,215 500,250 Z" fill="#5a514a" stroke="#14161c" stroke-width="1.5"/>
+<path d="M510,230 Q520,215 535,230" fill="#7a6a5a" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="520.0,250.0 840.0,262.0 840.0,275.0 500.0,262.0" fill="#e0d2a8"/>
+<polygon points="150.0,90.0 170.0,70.0 200.0,90.0" fill="#a08a78"/>
+<rect x="88.5" y="109.5" width="62.9" height="15.5" fill="#ffffff"/>
+<text x="120.0" y="120.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sea cliff</text>
+<rect x="316.7" y="134.5" width="56.6" height="15.5" fill="#ffffff"/>
+<text x="345.0" y="145.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sea arch</text>
+<rect x="598.5" y="129.5" width="62.9" height="15.5" fill="#ffffff"/>
+<text x="630.0" y="140.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sea stack</text>
+<rect x="699.2" y="169.5" width="37.6" height="15.5" fill="#ffffff"/>
+<text x="718.0" y="180.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Stump</text>
+<rect x="451.7" y="194.5" width="56.6" height="15.5" fill="#ffffff"/>
+<text x="480.0" y="205.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sea cave</text>
+<rect x="495.9" y="184.5" width="88.2" height="15.5" fill="#ffffff"/>
+<text x="540.0" y="195.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Notched cliff</text>
+<rect x="140.4" y="51.5" width="69.2" height="15.5" fill="#ffffff"/>
+<text x="175.0" y="62.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Landslides</text>
+<rect x="561.6" y="279.5" width="176.8" height="15.5" fill="#ffffff"/>
+<text x="650.0" y="290.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Wave-cut platform (terrace)</text>
+<rect x="700.1" y="309.5" width="119.9" height="15.5" fill="#ffffff"/>
+<text x="760.0" y="320.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Wave-built terrace</text>
+<rect x="107.5" y="309.5" width="25.0" height="15.5" fill="#ffffff"/>
+<text x="120.0" y="320.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sea</text>
+<text x="440.0" y="375.0" font-size="11" fill="#5b6275" text-anchor="middle">Cave → arch → stack → stump as waves attack a headland; the cliff retreats, leaving a wave-cut platform.</text>
+</svg>

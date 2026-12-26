@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.57: Ice movement in (a) a valley glacier and (b) a continental ice sheet</text>
+<polygon points="40.0,330.0 40.0,120.0 120.0,70.0 180.0,140.0 240.0,90.0 300.0,160.0 400.0,200.0 400.0,330.0" fill="#c8bfb4" stroke="#14161c"/>
+<path d="M120,80 Q170,160 260,210 L400,250 L400,280 L260,240 Q160,190 110,100 Z" fill="#e8f2fb" stroke="#9cc3e6" stroke-width="1.5"/>
+<line x1="150.0" y1="150.0" x2="180.0" y2="165.0" stroke="#1f4fd1" stroke-width="2"/>
+<polygon points="180.0,165.0 171.0,164.9 174.5,157.9" fill="#1f4fd1"/>
+<line x1="205.0" y1="175.0" x2="235.0" y2="190.0" stroke="#1f4fd1" stroke-width="2"/>
+<polygon points="235.0,190.0 226.0,189.9 229.5,182.9" fill="#1f4fd1"/>
+<line x1="260.0" y1="200.0" x2="290.0" y2="215.0" stroke="#1f4fd1" stroke-width="2"/>
+<polygon points="290.0,215.0 281.0,214.9 284.5,207.9" fill="#1f4fd1"/>
+<line x1="315.0" y1="225.0" x2="345.0" y2="240.0" stroke="#1f4fd1" stroke-width="2"/>
+<polygon points="345.0,240.0 336.0,239.9 339.5,232.9" fill="#1f4fd1"/>
+<text x="220.0" y="355.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">(a) Valley glacier – ice flows down the valley</text>
+<rect x="450.0" y="260.0" width="400.0" height="70.0" rx="0" fill="#b5a394"/>
+<rect x="780.0" y="250.0" width="70.0" height="80.0" rx="0" fill="#7fb2e5"/>
+<path d="M450,260 Q520,120 640,110 Q740,120 790,255 Z" fill="#e8f2fb" stroke="#9cc3e6" stroke-width="1.5"/>
+<polygon points="560.0,150.0 575.0,105.0 590.0,150.0" fill="#6b5a4a"/>
+<polygon points="680.0,150.0 698.0,100.0 716.0,150.0" fill="#6b5a4a"/>
+<polygon points="800.0,248.0 820.0,232.0 835.0,248.0" fill="#e8f2fb" stroke="#9cc3e6"/>
+<line x1="640.0" y1="150.0" x2="520.0" y2="230.0" stroke="#1f4fd1" stroke-width="2"/>
+<polygon points="520.0,230.0 524.6,222.2 528.9,228.8" fill="#1f4fd1"/>
+<line x1="640.0" y1="150.0" x2="760.0" y2="230.0" stroke="#1f4fd1" stroke-width="2"/>
+<polygon points="760.0,230.0 751.1,228.8 755.4,222.2" fill="#1f4fd1"/>
+<rect x="624.4" y="89.5" width="31.3" height="15.5" fill="#ffffff"/>
+<text x="640.0" y="100.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Snow</text>
+<rect x="611.7" y="129.5" width="56.6" height="15.5" fill="#ffffff"/>
+<text x="640.0" y="140.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Nunataks</text>
+<rect x="794.9" y="214.5" width="50.3" height="15.5" fill="#ffffff"/>
+<text x="820.0" y="225.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Iceberg</text>
+<rect x="802.5" y="289.5" width="25.0" height="15.5" fill="#ffffff"/>
+<text x="815.0" y="300.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sea</text>
+<rect x="534.9" y="289.5" width="50.3" height="15.5" fill="#ffffff"/>
+<text x="560.0" y="300.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Bedrock</text>
+<rect x="570.6" y="189.5" width="138.8" height="15.5" fill="#ffffff"/>
+<text x="640.0" y="200.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Direction of ice flow</text>
+<line x1="460.0" y1="345.0" x2="840.0" y2="345.0" stroke="#5b6275" stroke-width="1"/>
+<text x="650.0" y="362.0" font-size="11" fill="#5b6275" text-anchor="middle">hundreds of km</text>
+<text x="650.0" y="385.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">(b) Ice sheet – ice spreads outward in all directions</text>
+</svg>

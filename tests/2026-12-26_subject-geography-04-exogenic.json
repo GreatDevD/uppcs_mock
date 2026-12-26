@@ -1,0 +1,1035 @@
+{
+ "id": "2026-12-26_subject-geography-04-exogenic",
+ "title": "Geography 04 Exogenic processes and landforms – Prelims special",
+ "title_hi": "भूगोल 04 बहिर्जात प्रक्रियाएँ और स्थलाकृतियाँ – प्रारंभिक परीक्षा विशेष",
+ "kind": "subject",
+ "subject": "geography",
+ "date": "2026-12-26",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "40 UPPCS-pattern questions on weathering and the work of rivers, glaciers, wind, groundwater and the sea (Majid Husain, Chapter 2 part 3, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about weathering:",
+   "question_hi": "अपक्षय के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Weathering takes place in situ with little or no transport.",
+    "Chemical weathering is most active in hot and humid regions.",
+    "Mass movement requires running water as an agent."
+   ],
+   "statements_hi": [
+    "अपक्षय बहुत कम या बिना परिवहन के स्वस्थाने होता है।",
+    "रासायनिक अपक्षय गर्म और आर्द्र क्षेत्रों में सबसे सक्रिय है।",
+    "बृहत् संचलन के लिए बहते जल को कारक के रूप में चाहिए।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Mass movement is driven by gravity alone, without an agent.",
+   "explanation_hi": "बृहत् संचलन केवल गुरुत्व से होता है, किसी कारक के बिना।"
+  },
+  {
+   "no": 2,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about physical weathering:",
+   "question_hi": "भौतिक अपक्षय के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Water expands by about 9% when it freezes.",
+    "Exfoliation produces onion-like peeling of rock.",
+    "Salt crystallisation is most common in humid tropical forests."
+   ],
+   "statements_hi": [
+    "जमने पर पानी लगभग 9% फैलता है।",
+    "अपशल्कन से चट्टान प्याज़ की तरह छिलती है।",
+    "लवण क्रिस्टलन आर्द्र उष्णकटिबंधीय वनों में सबसे सामान्य है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "answer": "D",
+   "explanation": "Salt crystallisation is typical of arid and semi-arid areas.",
+   "explanation_hi": "लवण क्रिस्टलन शुष्क और अर्ध-शुष्क क्षेत्रों की विशेषता है।"
+  },
+  {
+   "no": 3,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about river transport:",
+   "question_hi": "नदी परिवहन के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The largest share of a river's load is usually carried in suspension.",
+    "Boulders are moved mainly by traction.",
+    "Deposition is greatest in the upper course of a river."
+   ],
+   "statements_hi": [
+    "नदी के भार का सबसे बड़ा हिस्सा प्रायः निलंबन में ढोया जाता है।",
+    "शिलाखंड मुख्यतः कर्षण से खिसकते हैं।",
+    "नदी के ऊपरी मार्ग में निक्षेपण सबसे अधिक होता है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "answer": "D",
+   "explanation": "Deposition is greatest at the mouth (delta); the upper course is dominated by erosion.",
+   "explanation_hi": "निक्षेपण मुहाने (डेल्टा) पर सबसे अधिक है; ऊपरी मार्ग में अपरदन प्रमुख है।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about base level:",
+   "question_hi": "आधार तल के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The term was introduced by J.W. Powell.",
+    "Sea level is the ultimate base level.",
+    "A lake cannot act as a local base level."
+   ],
+   "statements_hi": [
+    "यह शब्द जे.डब्ल्यू. पॉवेल ने प्रस्तुत किया।",
+    "समुद्र तल अंतिम आधार तल है।",
+    "झील स्थानीय आधार तल का काम नहीं कर सकती।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Lakes, reservoirs and waterfalls act as local (temporary) base levels.",
+   "explanation_hi": "झीलें, जलाशय और जलप्रपात स्थानीय (अस्थायी) आधार तल का काम करते हैं।"
+  },
+  {
+   "no": 5,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about meanders and oxbow lakes:",
+   "question_hi": "विसर्प और गोखुर झीलों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Erosion takes place on the outer bank of a meander.",
+    "The word 'meander' comes from a river in Turkey.",
+    "Oxbow lakes are typical of the upper course of a river."
+   ],
+   "statements_hi": [
+    "विसर्प के बाहरी किनारे पर अपरदन होता है।",
+    "'मिएंडर' शब्द तुर्की की एक नदी से आया है।",
+    "गोखुर झीलें नदी के ऊपरी मार्ग की विशेषता हैं।"
+   ],
+   "options": [
+    "1 and 3 only",
+    "1 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Oxbow lakes form in the middle and lower course on floodplains.",
+   "explanation_hi": "गोखुर झीलें बाढ़ मैदानों पर मध्य और निचले मार्ग में बनती हैं।"
+  },
+  {
+   "no": 6,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about glaciers:",
+   "question_hi": "हिमनदों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Glaciers cover about 10% of the land surface.",
+    "More than 96% of glacial ice is in Antarctica and Greenland.",
+    "Gangotri is the largest glacier in India."
+   ],
+   "statements_hi": [
+    "हिमनद स्थल सतह के लगभग 10% भाग पर हैं।",
+    "96% से अधिक हिमनदीय बर्फ़ अंटार्कटिका और ग्रीनलैंड में है।",
+    "गंगोत्री भारत का सबसे बड़ा हिमनद है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Siachen is India's largest glacier; Gangotri is the largest in Garhwal.",
+   "explanation_hi": "सियाचिन भारत का सबसे बड़ा हिमनद है; गंगोत्री गढ़वाल में सबसे बड़ा।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about glacial deposits:",
+   "question_hi": "हिमनदीय निक्षेपों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Till is sorted and layered.",
+    "An esker is a long winding ridge of gravel laid by meltwater.",
+    "Drumlins are aligned with the direction of ice flow."
+   ],
+   "statements_hi": [
+    "टिल संवर्गित और परतदार होता है।",
+    "एस्कर पिघले पानी से बनी बजरी की लंबी घुमावदार कटक है।",
+    "ड्रमलिन बर्फ़ प्रवाह की दिशा में संरेखित होते हैं।"
+   ],
+   "options": [
+    "2 and 3 only",
+    "1 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Till is unsorted, laid directly by ice; outwash is sorted.",
+   "explanation_hi": "टिल असंवर्गित है, सीधे बर्फ़ से जमा; धौत संवर्गित है।"
+  },
+  {
+   "no": 8,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about sand dunes:",
+   "question_hi": "बालू टिब्बों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The horns of a barchan point downwind.",
+    "Seif dunes lie parallel to the prevailing wind.",
+    "Parabolic dunes have their horns pointing downwind."
+   ],
+   "statements_hi": [
+    "बरखान के सींग पवन की दिशा में होते हैं।",
+    "सीफ़ टिब्बे प्रचलित पवन के समानांतर होते हैं।",
+    "परवलयिक टिब्बों के सींग पवन की दिशा में होते हैं।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Parabolic dunes have horns pointing upwind.",
+   "explanation_hi": "परवलयिक टिब्बों के सींग पवन के विरुद्ध होते हैं।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about karst:",
+   "question_hi": "कार्स्ट के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The term comes from a limestone plateau in Slovenia.",
+    "Karst develops best in deserts.",
+    "A polje is a large flat-floored depression."
+   ],
+   "statements_hi": [
+    "यह शब्द स्लोवेनिया के एक चूना पत्थर पठार से आया है।",
+    "कार्स्ट मरुस्थलों में सबसे अच्छा विकसित होता है।",
+    "पोल्जे एक विशाल समतल तल वाला गर्त है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Karst needs moderate rainfall in a humid climate, not deserts.",
+   "explanation_hi": "कार्स्ट को आर्द्र जलवायु में मध्यम वर्षा चाहिए, मरुस्थल नहीं।"
+  },
+  {
+   "no": 10,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about coasts:",
+   "question_hi": "तटों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "A Dalmatian coast has ridges parallel to the coastline.",
+    "A ria is a drowned glacial valley.",
+    "A tombolo joins an island to the mainland."
+   ],
+   "statements_hi": [
+    "डाल्मेशियन तट में कटकें तटरेखा के समानांतर होती हैं।",
+    "रिया एक डूबी हिमनदीय घाटी है।",
+    "टोम्बोलो द्वीप को मुख्य भूमि से जोड़ता है।"
+   ],
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "A ria is a drowned river valley; a fiord is a drowned glacial valley.",
+   "explanation_hi": "रिया डूबी नदी घाटी है; फ़ियोर्ड डूबी हिमनदीय घाटी है।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Oxidation",
+    "Carbonation",
+    "Solution",
+    "Hydrolysis"
+   ],
+   "statements_hi": [
+    "ऑक्सीकरण",
+    "कार्बनीकरण",
+    "विलयन",
+    "जल-अपघटन"
+   ],
+   "prompt": "How many of the above are processes of chemical weathering?",
+   "prompt_hi": "उपर्युक्त में से कितनी रासायनिक अपक्षय की प्रक्रियाएँ हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are chemical processes; exfoliation and frost action would be physical.",
+   "explanation_hi": "चारों रासायनिक प्रक्रियाएँ हैं; अपशल्कन और तुषार क्रिया भौतिक होतीं।"
+  },
+  {
+   "no": 12,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following landforms:",
+   "question_hi": "निम्नलिखित स्थलाकृतियों पर विचार कीजिए:",
+   "statements": [
+    "Cirque",
+    "Arête",
+    "Col",
+    "Horn"
+   ],
+   "statements_hi": [
+    "सर्क",
+    "अरेत",
+    "कॉल",
+    "हॉर्न"
+   ],
+   "prompt": "How many of the above are erosional landforms of glaciers?",
+   "prompt_hi": "उपर्युक्त में से कितनी हिमनद की अपरदनात्मक स्थलाकृतियाँ हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are erosional; drumlins, eskers and moraines would be depositional.",
+   "explanation_hi": "चारों अपरदनात्मक हैं; ड्रमलिन, एस्कर और हिमोढ़ निक्षेपणात्मक होते।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following landforms:",
+   "question_hi": "निम्नलिखित स्थलाकृतियों पर विचार कीजिए:",
+   "statements": [
+    "Yardang",
+    "Loess",
+    "Barchan",
+    "Inselberg"
+   ],
+   "statements_hi": [
+    "यारडैंग",
+    "लोएस",
+    "बरखान",
+    "इंसेलबर्ग"
+   ],
+   "prompt": "How many of the above are erosional landforms of wind?",
+   "prompt_hi": "उपर्युक्त में से कितनी पवन की अपरदनात्मक स्थलाकृतियाँ हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Yardang and inselberg are erosional; loess and barchans are wind deposits.",
+   "explanation_hi": "यारडैंग और इंसेलबर्ग अपरदनात्मक हैं; लोएस और बरखान पवन निक्षेप हैं।"
+  },
+  {
+   "no": 14,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following rivers:",
+   "question_hi": "निम्नलिखित नदियों पर विचार कीजिए:",
+   "statements": [
+    "Narmada",
+    "Tapi",
+    "Godavari",
+    "Mahanadi"
+   ],
+   "statements_hi": [
+    "नर्मदा",
+    "तापी",
+    "गोदावरी",
+    "महानदी"
+   ],
+   "prompt": "How many of the above form estuaries rather than deltas?",
+   "prompt_hi": "उपर्युक्त में से कितनी डेल्टा के स्थान पर ज्वारनदमुख बनाती हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Narmada and Tapi form estuaries; Godavari and Mahanadi form deltas.",
+   "explanation_hi": "नर्मदा और तापी ज्वारनदमुख बनाती हैं; गोदावरी और महानदी डेल्टा।"
+  },
+  {
+   "no": 15,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Incised meanders",
+    "Paired terraces",
+    "Knick points",
+    "Oxbow lakes"
+   ],
+   "statements_hi": [
+    "गहरे विसर्प",
+    "युग्मित वेदिकाएँ",
+    "निक पॉइंट",
+    "गोखुर झीलें"
+   ],
+   "prompt": "How many of the above are landforms of rejuvenation?",
+   "prompt_hi": "उपर्युक्त में से कितनी पुनर्युवन की स्थलाकृतियाँ हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Incised meanders, paired terraces and knick points come from rejuvenation; oxbow lakes form in normal floodplain development.",
+   "explanation_hi": "गहरे विसर्प, युग्मित वेदिकाएँ और निक पॉइंट पुनर्युवन से बनते हैं; गोखुर झीलें सामान्य बाढ़ मैदान विकास में।"
+  },
+  {
+   "no": 16,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Beach",
+    "Spit",
+    "Sea stack",
+    "Tombolo"
+   ],
+   "statements_hi": [
+    "पुलिन",
+    "स्पिट",
+    "समुद्री स्टैक",
+    "टोम्बोलो"
+   ],
+   "prompt": "How many of the above are depositional coastal landforms?",
+   "prompt_hi": "उपर्युक्त में से कितनी निक्षेपणात्मक तटीय स्थलाकृतियाँ हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Beach, spit and tombolo are depositional; a stack is erosional.",
+   "explanation_hi": "पुलिन, स्पिट और टोम्बोलो निक्षेपणात्मक हैं; स्टैक अपरदनात्मक है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Mushroom rocks are undercut near their base.",
+   "assertion_hi": "अभिकथन (A): छत्रक चट्टानें आधार के पास से कटी होती हैं।",
+   "reason": "Reason (R): Sand-laden wind is most effective close to the ground.",
+   "reason_hi": "कारण (R): रेत-भरी पवन ज़मीन के पास सबसे प्रभावी होती है।",
+   "answer": "A",
+   "explanation": "Abrasion is strongest within a metre or two of the ground.",
+   "explanation_hi": "अपघर्षण ज़मीन से एक-दो मीटर के भीतर सबसे प्रबल है।"
+  },
+  {
+   "no": 18,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Loess has no stratification.",
+   "assertion_hi": "अभिकथन (A): लोएस में स्तरीकरण नहीं होता।",
+   "reason": "Reason (R): Loess is deposited by glaciers.",
+   "reason_hi": "कारण (R): लोएस हिमनदों द्वारा जमा होता है।",
+   "answer": "C",
+   "explanation": "Loess is wind-blown silt; that is why it is unstratified.",
+   "explanation_hi": "लोएस पवन-उड़ाई गाद है; इसीलिए यह अस्तरित है।"
+  },
+  {
+   "no": 19,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Waterfalls retreat upstream over time.",
+   "assertion_hi": "अभिकथन (A): समय के साथ जलप्रपात ऊपर की ओर पीछे हटते हैं।",
+   "reason": "Reason (R): Soft rock beneath a resistant cap is undercut, and the overhang collapses.",
+   "reason_hi": "कारण (R): प्रतिरोधी टोपी के नीचे की नरम चट्टान कटती है और लटका भाग गिर जाता है।",
+   "answer": "A",
+   "explanation": "That is how Niagara has retreated.",
+   "explanation_hi": "इसी तरह नियाग्रा पीछे हटा है।"
+  },
+  {
+   "no": 20,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Fiords are found mostly on the western coasts of high-latitude lands.",
+   "assertion_hi": "अभिकथन (A): फ़ियोर्ड अधिकतर उच्च अक्षांशीय भूमि के पश्चिमी तटों पर मिलते हैं।",
+   "reason": "Reason (R): Westerly winds brought heavy snowfall that fed large glaciers there.",
+   "reason_hi": "कारण (R): पछुआ पवनों ने भारी हिमपात किया जिससे वहाँ बड़े हिमनद बने।",
+   "answer": "A",
+   "explanation": "Heavy snow → big glaciers → deep troughs later drowned.",
+   "explanation_hi": "भारी हिम → बड़े हिमनद → गहरी द्रोणियाँ जो बाद में डूबीं।"
+  },
+  {
+   "no": 21,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Karst regions have very little surface drainage.",
+   "assertion_hi": "अभिकथन (A): कार्स्ट क्षेत्रों में सतही अपवाह बहुत कम होता है।",
+   "reason": "Reason (R): Water sinks through joints and sinkholes in soluble limestone.",
+   "reason_hi": "कारण (R): पानी घुलनशील चूना पत्थर की संधियों और घोलरंध्रों से नीचे चला जाता है।",
+   "answer": "A",
+   "explanation": "Surface streams disappear underground.",
+   "explanation_hi": "सतही धाराएँ भूमिगत हो जाती हैं।"
+  },
+  {
+   "no": 22,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Braided channels form in rivers with heavy load.",
+   "assertion_hi": "अभिकथन (A): भारी भार वाली नदियों में गुंफित चैनल बनते हैं।",
+   "reason": "Reason (R): Rivers braid only in their upper courses.",
+   "reason_hi": "कारण (R): नदियाँ केवल अपने ऊपरी मार्ग में गुंफित होती हैं।",
+   "answer": "C",
+   "explanation": "Braiding is common in lower courses and outwash plains (e.g. Brahmaputra in Assam).",
+   "explanation_hi": "गुंफन निचले मार्ग और धौत मैदानों में सामान्य है (जैसे असम में ब्रह्मपुत्र)।"
+  },
+  {
+   "no": 23,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): A hanging valley is a hallmark of glacial erosion.",
+   "assertion_hi": "अभिकथन (A): लटकती घाटी हिमनदीय अपरदन की पहचान है।",
+   "reason": "Reason (R): The main glacier deepens its valley much more than the smaller tributary glaciers.",
+   "reason_hi": "कारण (R): मुख्य हिमनद अपनी घाटी को छोटे सहायक हिमनदों से बहुत अधिक गहरा करता है।",
+   "answer": "A",
+   "explanation": "The tributary floor is left high above the main trough.",
+   "explanation_hi": "सहायक घाटी का तल मुख्य द्रोणी से बहुत ऊँचा छूट जाता है।"
+  },
+  {
+   "no": 24,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Delta",
+   "listIHeading_hi": "डेल्टा",
+   "listIIHeading": "Shape (book)",
+   "listIIHeading_hi": "आकार (पुस्तक)",
+   "listI": [
+    "Mississippi",
+    "Nile",
+    "Ganga–Brahmaputra",
+    "Tigris–Euphrates"
+   ],
+   "listI_hi": [
+    "मिसिसिपी",
+    "नील",
+    "गंगा–ब्रह्मपुत्र",
+    "दजला–फ़रात"
+   ],
+   "listII": [
+    "Joint mouth (Shatt al-Arab)",
+    "Bird's-foot",
+    "Arcuate",
+    "Tide-shaped, many distributaries"
+   ],
+   "listII_hi": [
+    "संयुक्त मुहाना (शत्त-अल-अरब)",
+    "पंजाकार",
+    "चापाकार",
+    "ज्वार-आकारित, अनेक वितरिकाएँ"
+   ],
+   "options": [
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "answer": "D",
+   "explanation": "Mississippi bird's-foot; Nile arcuate; Ganga tide-shaped; Tigris–Euphrates joint mouth.",
+   "explanation_hi": "मिसिसिपी पंजाकार; नील चापाकार; गंगा ज्वार-आकारित; दजला–फ़रात संयुक्त मुहाना।"
+  },
+  {
+   "no": 25,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Karst term",
+   "listIHeading_hi": "कार्स्ट शब्द",
+   "listIIHeading": "Meaning",
+   "listIIHeading_hi": "अर्थ",
+   "listI": [
+    "Uvala",
+    "Ponor",
+    "Lapies",
+    "Aven"
+   ],
+   "listI_hi": [
+    "युवाला",
+    "पोनोर",
+    "लैपीज़",
+    "एवेन"
+   ],
+   "listII": [
+    "Grooved, rough limestone surface",
+    "Joined sinkholes",
+    "Shaft-like hole to caves",
+    "Vertical pipe linking surface and caves"
+   ],
+   "listII_hi": [
+    "खाँचेदार, खुरदरी चूना पत्थर सतह",
+    "मिले हुए घोलरंध्र",
+    "गुफाओं तक कूप जैसा छिद्र",
+    "सतह और गुफाओं को जोड़ने वाली ऊर्ध्वाधर नली"
+   ],
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "answer": "A",
+   "explanation": "Uvala – joined sinkholes; ponor – vertical pipe; lapies – grooved surface; aven – shaft to caves.",
+   "explanation_hi": "युवाला – मिले घोलरंध्र; पोनोर – ऊर्ध्वाधर नली; लैपीज़ – खाँचेदार सतह; एवेन – गुफाओं तक कूप।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Glacier",
+   "listIHeading_hi": "हिमनद",
+   "listIIHeading": "Region",
+   "listIIHeading_hi": "क्षेत्र",
+   "listI": [
+    "Siachen",
+    "Gangotri",
+    "Pindari",
+    "Lambert"
+   ],
+   "listI_hi": [
+    "सियाचिन",
+    "गंगोत्री",
+    "पिंडारी",
+    "लैम्बर्ट"
+   ],
+   "listII": [
+    "Antarctica",
+    "Karakoram (Ladakh)",
+    "Kumaon",
+    "Uttarkashi (Garhwal)"
+   ],
+   "listII_hi": [
+    "अंटार्कटिका",
+    "काराकोरम (लद्दाख)",
+    "कुमाऊँ",
+    "उत्तरकाशी (गढ़वाल)"
+   ],
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "B",
+   "explanation": "Siachen – Karakoram; Gangotri – Uttarkashi; Pindari – Kumaon; Lambert – Antarctica.",
+   "explanation_hi": "सियाचिन – काराकोरम; गंगोत्री – उत्तरकाशी; पिंडारी – कुमाऊँ; लैम्बर्ट – अंटार्कटिका।"
+  },
+  {
+   "no": 27,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Coast type",
+   "listIHeading_hi": "तट प्रकार",
+   "listIIHeading": "Example",
+   "listIIHeading_hi": "उदाहरण",
+   "listI": [
+    "Dalmatian",
+    "Ria",
+    "Fiord",
+    "Emergent coast with lagoons"
+   ],
+   "listI_hi": [
+    "डाल्मेशियन",
+    "रिया",
+    "फ़ियोर्ड",
+    "लैगून वाला उन्मग्न तट"
+   ],
+   "listII": [
+    "Norway",
+    "East coast of India",
+    "Adriatic coast of Croatia",
+    "South-west Ireland"
+   ],
+   "listII_hi": [
+    "नॉर्वे",
+    "भारत का पूर्वी तट",
+    "क्रोएशिया का एड्रियाटिक तट",
+    "दक्षिण-पश्चिम आयरलैंड"
+   ],
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "answer": "C",
+   "explanation": "Dalmatian – Croatia; ria – SW Ireland; fiord – Norway; emergent – India's east coast.",
+   "explanation_hi": "डाल्मेशियन – क्रोएशिया; रिया – दक्षिण-पश्चिम आयरलैंड; फ़ियोर्ड – नॉर्वे; उन्मग्न – भारत का पूर्वी तट।"
+  },
+  {
+   "no": 28,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Landform",
+   "listIHeading_hi": "स्थलाकृति",
+   "listIIHeading": "Agent",
+   "listIIHeading_hi": "कारक",
+   "listI": [
+    "Esker",
+    "Yardang",
+    "Stalactite",
+    "Natural levee"
+   ],
+   "listI_hi": [
+    "एस्कर",
+    "यारडैंग",
+    "आश्चुताश्म",
+    "प्राकृतिक तटबंध"
+   ],
+   "listII": [
+    "River",
+    "Groundwater",
+    "Wind",
+    "Glacial meltwater"
+   ],
+   "listII_hi": [
+    "नदी",
+    "भूजल",
+    "पवन",
+    "हिमनदीय पिघला जल"
+   ],
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "D",
+   "explanation": "Esker – meltwater; yardang – wind; stalactite – groundwater; levee – river.",
+   "explanation_hi": "एस्कर – पिघला जल; यारडैंग – पवन; आश्चुताश्म – भूजल; तटबंध – नदी।"
+  },
+  {
+   "no": 29,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Term",
+   "listIHeading_hi": "शब्द",
+   "listIIHeading": "Linked with",
+   "listIIHeading_hi": "संबंधित",
+   "listI": [
+    "Base level",
+    "Pediment",
+    "Geomorphology (term)",
+    "Classification of eruptions"
+   ],
+   "listI_hi": [
+    "आधार तल",
+    "पेडीमेंट",
+    "भू-आकृति विज्ञान (शब्द)",
+    "उद्गारों का वर्गीकरण"
+   ],
+   "listII": [
+    "Lacroix",
+    "G.K. Gilbert",
+    "J.W. Powell",
+    "USGS, 1880s"
+   ],
+   "listII_hi": [
+    "लैक्रोआ",
+    "जी.के. गिल्बर्ट",
+    "जे.डब्ल्यू. पॉवेल",
+    "USGS, 1880 का दशक"
+   ],
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "A",
+   "explanation": "Base level – Powell (1875); pediment – Gilbert (1880); geomorphology – USGS 1880s; eruptions – Lacroix (1908).",
+   "explanation_hi": "आधार तल – पॉवेल (1875); पेडीमेंट – गिल्बर्ट (1880); भू-आकृति विज्ञान – USGS 1880 का दशक; उद्गार – लैक्रोआ (1908)।"
+  },
+  {
+   "no": 30,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Feature",
+   "listIHeading_hi": "लक्षण",
+   "listIIHeading": "Place",
+   "listIIHeading_hi": "स्थान",
+   "listI": [
+    "Dhuandhar falls",
+    "Niagara Falls",
+    "Uluru",
+    "Krem Liat Prah"
+   ],
+   "listI_hi": [
+    "धुआँधार प्रपात",
+    "नियाग्रा प्रपात",
+    "उलुरु",
+    "क्रेम लियात प्राह"
+   ],
+   "listII": [
+    "Meghalaya",
+    "Australia",
+    "Narmada near Jabalpur",
+    "USA–Canada border"
+   ],
+   "listII_hi": [
+    "मेघालय",
+    "ऑस्ट्रेलिया",
+    "जबलपुर के पास नर्मदा",
+    "USA–कनाडा सीमा"
+   ],
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "answer": "B",
+   "explanation": "Dhuandhar – Narmada; Niagara – USA–Canada; Uluru – Australia (inselberg); Krem Liat Prah – Meghalaya cave.",
+   "explanation_hi": "धुआँधार – नर्मदा; नियाग्रा – USA–कनाडा; उलुरु – ऑस्ट्रेलिया (इंसेलबर्ग); क्रेम लियात प्राह – मेघालय गुफा।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the stages of coastal erosion of a headland in order:",
+   "question_hi": "अग्रभूमि के तटीय अपरदन के चरणों को क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Stack",
+    "Sea cave",
+    "Stump",
+    "Sea arch"
+   ],
+   "items_hi": [
+    "स्टैक",
+    "समुद्री गुफा",
+    "स्टंप",
+    "समुद्री मेहराब"
+   ],
+   "options": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "answer": "A",
+   "explanation": "Cave → arch → stack → stump.",
+   "explanation_hi": "गुफा → मेहराब → स्टैक → स्टंप।"
+  },
+  {
+   "no": 32,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the stages in the formation of an oxbow lake:",
+   "question_hi": "गोखुर झील बनने के चरणों को व्यवस्थित कीजिए:",
+   "items": [
+    "Neck of the meander narrows",
+    "River cuts through the neck",
+    "Meander develops",
+    "Loop is sealed off as a lake"
+   ],
+   "items_hi": [
+    "विसर्प की गर्दन सँकरी होती है",
+    "नदी गर्दन काट देती है",
+    "विसर्प बनता है",
+    "लूप झील के रूप में बंद हो जाता है"
+   ],
+   "options": [
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2",
+    "3, 1, 2, 4"
+   ],
+   "answer": "D",
+   "explanation": "Meander → neck narrows → cut-through → sealed lake.",
+   "explanation_hi": "विसर्प → गर्दन सँकरी → कटाव → बंद झील।"
+  },
+  {
+   "no": 33,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the karst depressions in order of increasing size:",
+   "question_hi": "कार्स्ट गर्तों को बढ़ते आकार के क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Polje",
+    "Sinkhole",
+    "Uvala"
+   ],
+   "items_hi": [
+    "पोल्जे",
+    "घोलरंध्र",
+    "युवाला"
+   ],
+   "options": [
+    "1, 3, 2",
+    "2, 1, 3",
+    "2, 3, 1",
+    "3, 2, 1"
+   ],
+   "answer": "C",
+   "explanation": "Sinkhole < uvala < polje.",
+   "explanation_hi": "घोलरंध्र < युवाला < पोल्जे।"
+  },
+  {
+   "no": 34,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following in the order in which snow becomes glacier ice:",
+   "question_hi": "हिम के हिमनद बर्फ़ बनने के क्रम में निम्नलिखित को व्यवस्थित कीजिए:",
+   "items": [
+    "Glacier ice",
+    "Fresh snow",
+    "Firn (névé)"
+   ],
+   "items_hi": [
+    "हिमनद बर्फ़",
+    "ताज़ा हिम",
+    "फ़र्न (नेवे)"
+   ],
+   "options": [
+    "2, 3, 1",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "answer": "A",
+   "explanation": "Fresh snow → firn → glacier ice.",
+   "explanation_hi": "ताज़ा हिम → फ़र्न → हिमनद बर्फ़।"
+  },
+  {
+   "no": 35,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which delta is known as a bird's-foot delta?",
+   "question_hi": "किस डेल्टा को पंजाकार (पक्षी-पाद) डेल्टा कहते हैं?",
+   "options": [
+    "Nile",
+    "Ganga",
+    "Mississippi",
+    "Niger"
+   ],
+   "answer": "C",
+   "explanation": "The Mississippi has long distributaries with levees like a bird's foot.",
+   "explanation_hi": "मिसिसिपी की तटबंधों वाली लंबी वितरिकाएँ पक्षी के पंजे जैसी हैं।"
+  },
+  {
+   "no": 36,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Terra rossa soil is associated with",
+   "question_hi": "टेरा रोसा मिट्टी किससे संबंधित है?",
+   "options": [
+    "Limestone (karst) regions",
+    "Glacial outwash",
+    "Volcanic ash",
+    "Loess plains"
+   ],
+   "answer": "A",
+   "explanation": "Red soil left after limestone dissolves; coloured by iron oxide.",
+   "explanation_hi": "चूना पत्थर घुलने के बाद बची लाल मिट्टी; लौह ऑक्साइड से रंगी।"
+  },
+  {
+   "no": 37,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The largest sand sea (erg) of the world is",
+   "question_hi": "विश्व का सबसे बड़ा रेत सागर (अर्ग) कौन-सा है?",
+   "options": [
+    "Thar",
+    "Kalahari",
+    "Gobi",
+    "Rub al-Khali"
+   ],
+   "answer": "D",
+   "explanation": "Rub al-Khali, Arabian Peninsula (mostly Saudi Arabia).",
+   "explanation_hi": "रुब-अल-ख़ाली, अरब प्रायद्वीप (अधिकतर सऊदी अरब)।"
+  },
+  {
+   "no": 38,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Gaumukh is the snout of which glacier?",
+   "question_hi": "गौमुख किस हिमनद का थूथन है?",
+   "options": [
+    "Siachen",
+    "Gangotri",
+    "Pindari",
+    "Milam"
+   ],
+   "answer": "B",
+   "explanation": "Gaumukh (Gangotri) is the source of the Bhagirathi.",
+   "explanation_hi": "गौमुख (गंगोत्री) भागीरथी का स्रोत है।"
+  },
+  {
+   "no": 39,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "India's largest brackish-water lagoon is",
+   "question_hi": "भारत का सबसे बड़ा खारे पानी का लैगून कौन-सा है?",
+   "options": [
+    "Pulicat",
+    "Vembanad",
+    "Chilika",
+    "Ashtamudi"
+   ],
+   "answer": "C",
+   "explanation": "Chilika, Odisha – also India's first Ramsar site (1981).",
+   "explanation_hi": "चिल्का, ओडिशा – भारत का पहला रामसर स्थल भी (1981)।"
+  },
+  {
+   "no": 40,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which landform is formed where a mountain stream suddenly reaches a plain?",
+   "question_hi": "पहाड़ी धारा के अचानक मैदान में पहुँचने पर कौन-सी स्थलाकृति बनती है?",
+   "options": [
+    "Alluvial fan",
+    "Oxbow lake",
+    "Delta",
+    "Levee"
+   ],
+   "answer": "A",
+   "explanation": "Sudden drop in slope and speed → coarse load spread in a fan (Bhabar belt in India).",
+   "explanation_hi": "ढाल और वेग में अचानक कमी → मोटा भार पंखे की तरह फैलता है (भारत में भाबर पट्टी)।"
+  }
+ ]
+}

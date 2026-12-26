@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="360" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.35: The three parts of a river system</text>
+<polygon points="40.0,60.0 320.0,60.0 320.0,300.0 40.0,300.0" fill="#e6f0e0"/>
+<polygon points="320.0,60.0 580.0,60.0 580.0,300.0 320.0,300.0" fill="#f6f1e4"/>
+<polygon points="580.0,60.0 850.0,60.0 850.0,300.0 580.0,300.0" fill="#e3eefb"/>
+<text x="180.0" y="85.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Collecting system</text>
+<text x="180.0" y="103.0" font-size="11" fill="#5b6275" text-anchor="middle">tributaries gather water and sediment</text>
+<text x="450.0" y="85.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Transporting system</text>
+<text x="450.0" y="103.0" font-size="11" fill="#5b6275" text-anchor="middle">main trunk stream carries the load</text>
+<text x="715.0" y="85.0" font-size="14" fill="#14161c" font-weight="700" text-anchor="middle">Dispersing system</text>
+<text x="715.0" y="103.0" font-size="11" fill="#5b6275" text-anchor="middle">delta / fan spreads the load at the mouth</text>
+<line x1="320.0" y1="180.0" x2="195.7" y2="93.8" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="154.9" y2="117.9" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="128.9" y2="147.5" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="120.0" y2="180.0" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="128.9" y2="212.5" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="154.9" y2="242.1" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="195.7" y2="266.2" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="320.0" y1="180.0" x2="600.0" y2="180.0" stroke="#1f4fd1" stroke-width="5"/>
+<polygon points="600.0,180.0 820.0,90.0 840.0,180.0 820.0,270.0" fill="#e9d9a8" opacity="0.8"/>
+<line x1="600.0" y1="180.0" x2="793.1" y2="106.2" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="600.0" y1="180.0" x2="813.2" y2="141.9" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="600.0" y1="180.0" x2="820.0" y2="180.0" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="600.0" y1="180.0" x2="813.2" y2="218.1" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="600.0" y1="180.0" x2="793.1" y2="253.8" stroke="#1f4fd1" stroke-width="2"/>
+<text x="440.0" y="330.0" font-size="11.5" fill="#5b6275" text-anchor="middle">Erosion dominates upstream, transport in the middle, deposition at the mouth.</text>
+</svg>

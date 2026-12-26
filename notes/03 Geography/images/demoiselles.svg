@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.61: Demoiselles (earth pillars) – columns protected by capping boulders</text>
+<rect x="40.0" y="240.0" width="800.0" height="30.0" rx="0" fill="#c9a47a"/>
+<polygon points="102.0,240.0 111.0,90.0 129.0,90.0 138.0,240.0" fill="#d9b48a" stroke="#14161c"/>
+<ellipse cx="120.0" cy="82.0" rx="22.0" ry="12.0" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="202.0,240.0 211.0,130.0 229.0,130.0 238.0,240.0" fill="#d9b48a" stroke="#14161c"/>
+<ellipse cx="220.0" cy="122.0" rx="22.0" ry="12.0" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="312.0,240.0 321.0,70.0 339.0,70.0 348.0,240.0" fill="#d9b48a" stroke="#14161c"/>
+<ellipse cx="330.0" cy="62.0" rx="22.0" ry="12.0" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="452.0,240.0 461.0,110.0 479.0,110.0 488.0,240.0" fill="#d9b48a" stroke="#14161c"/>
+<ellipse cx="470.0" cy="102.0" rx="22.0" ry="12.0" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="582.0,240.0 591.0,80.0 609.0,80.0 618.0,240.0" fill="#d9b48a" stroke="#14161c"/>
+<ellipse cx="600.0" cy="72.0" rx="22.0" ry="12.0" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="702.0,240.0 711.0,140.0 729.0,140.0 738.0,240.0" fill="#d9b48a" stroke="#14161c"/>
+<ellipse cx="720.0" cy="132.0" rx="22.0" ry="12.0" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<text x="440.0" y="290.0" font-size="11.5" fill="#5b6275" text-anchor="middle">Rain washes away soft clay or gravel except where a hard boulder shields it, leaving tall pillars.</text>
+</svg>

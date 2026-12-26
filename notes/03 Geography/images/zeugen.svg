@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.64: Zeugen (rock mushroom) – hard rock capping softer rock</text>
+<rect x="40.0" y="230.0" width="800.0" height="30.0" rx="0" fill="#efe1b0"/>
+<rect x="90.0" y="100.0" width="220.0" height="30.0" rx="0" fill="#6b5a4a"/>
+<path d="M130,130 L160,230 L240,230 L270,130 Z" fill="#e0c99a" stroke="#14161c" stroke-width="1.5"/>
+<rect x="450.0" y="100.0" width="220.0" height="30.0" rx="0" fill="#6b5a4a"/>
+<path d="M490,130 L520,230 L600,230 L630,130 Z" fill="#e0c99a" stroke="#14161c" stroke-width="1.5"/>
+<text x="200.0" y="92.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Hard cap rock</text>
+<text x="200.0" y="185.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Soft rock</text>
+<line x1="40.0" y1="190.0" x2="120.0" y2="190.0" stroke="#1f4fd1" stroke-width="2.5"/>
+<polygon points="120.0,190.0 111.9,193.9 111.9,186.1" fill="#1f4fd1"/>
+<text x="70.0" y="180.0" font-size="11" fill="#1f4fd1" font-weight="700" text-anchor="middle">wind</text>
+<text x="440.0" y="285.0" font-size="11" fill="#5b6275" text-anchor="middle">Wind abrasion cuts the soft layer below the hard cap. (Standard texts: zeugen = ridges; 'mushroom' = pedestal rock.)</text>
+</svg>

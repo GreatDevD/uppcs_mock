@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="470" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.75: Dalmatian coast – drowned ridges parallel to the coast (Adriatic Sea)</text>
+<rect x="40.0" y="45.0" width="560.0" height="400.0" rx="0" fill="#dbe8fb"/>
+<path d="M46.2,237.7 L111.9,278.0 L147.1,344.1 L225.0,408.6 L279.8,408.1 L296.9,425.8 L277.3,441.7 L284.4,445.0 L40.0,445.0 L40.0,226.6 L46.2,237.7Z M580.4,74.8 L600.0,91.0 L600.0,435.9 L597.8,445.0 L526.0,445.0 L532.8,427.4 L521.0,414.8 L506.4,408.6 L486.7,382.5 L456.5,366.6 L390.7,337.0 L350.1,308.2 L286.1,284.4 L227.2,225.5 L241.3,219.6 L209.4,185.9 L208.1,158.9 L163.1,146.3 L141.7,180.8 L121.0,154.0 L122.6,126.3 L140.6,117.7 L84.9,106.1 L40.0,128.5 L40.0,45.0 L600.0,45.0 L600.0,69.5 L580.4,74.8Z " fill="#f1ecdf" stroke="#14161c" stroke-width="1"/>
+<ellipse cx="159.0" cy="189.0" rx="24.5" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 159.0 189.0)"/>
+<ellipse cx="180.0" cy="213.0" rx="29.4" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 180.0 213.0)"/>
+<ellipse cx="194.0" cy="237.0" rx="34.3" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 194.0 237.0)"/>
+<ellipse cx="229.0" cy="261.0" rx="34.3" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 229.0 261.0)"/>
+<ellipse cx="264.0" cy="285.0" rx="29.4" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 264.0 285.0)"/>
+<ellipse cx="299.0" cy="321.0" rx="34.3" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 299.0 321.0)"/>
+<ellipse cx="320.0" cy="337.0" rx="39.2" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 320.0 337.0)"/>
+<ellipse cx="348.0" cy="349.0" rx="34.3" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 348.0 349.0)"/>
+<ellipse cx="376.0" cy="369.0" rx="29.4" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 376.0 369.0)"/>
+<ellipse cx="397.0" cy="377.0" rx="24.5" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 397.0 377.0)"/>
+<ellipse cx="208.0" cy="269.0" rx="24.5" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 208.0 269.0)"/>
+<ellipse cx="278.0" cy="325.0" rx="24.5" ry="5.0" fill="#f1ecdf" stroke="#14161c" stroke-width="0.8" transform="rotate(36 278.0 325.0)"/>
+<rect x="157.6" y="66.0" width="58.8" height="16.0" fill="#ffffff"/>
+<text x="187.0" y="77.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">SLOVENIA</text>
+<rect x="272.9" y="114.0" width="52.2" height="16.0" fill="#ffffff"/>
+<text x="299.0" y="125.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">CROATIA</text>
+<rect x="412.9" y="58.0" width="52.2" height="16.0" fill="#ffffff"/>
+<text x="439.0" y="69.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">HUNGARY</text>
+<rect x="388.6" y="210.0" width="58.8" height="16.0" fill="#ffffff"/>
+<text x="418.0" y="221.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">BOSNIA &amp;</text>
+<rect x="378.7" y="230.0" width="78.6" height="16.0" fill="#ffffff"/>
+<text x="418.0" y="241.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">HERZEGOVINA</text>
+<text x="180.0" y="325.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">ADRIATIC SEA</text>
+<rect x="69.5" y="370.0" width="39.0" height="16.0" fill="#ffffff"/>
+<text x="89.0" y="381.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">ITALY</text>
+<text x="615.0" y="90.0" font-size="12" fill="#14161c">Dalmatian (Pacific / concordant) coast:</text>
+<text x="615.0" y="110.0" font-size="12" fill="#14161c">the coast runs parallel to the fold</text>
+<text x="615.0" y="130.0" font-size="12" fill="#14161c">ridges; when the land sank (or sea</text>
+<text x="615.0" y="150.0" font-size="12" fill="#14161c">rose) the valleys were drowned and</text>
+<text x="615.0" y="170.0" font-size="12" fill="#14161c">the ridges became long islands</text>
+<text x="615.0" y="190.0" font-size="12" fill="#14161c">parallel to the shore.</text>
+<text x="615.0" y="210.0" font-size="12" fill="#14161c"></text>
+<text x="615.0" y="230.0" font-size="12" fill="#14161c">Contrast: ria coast – ridges at right</text>
+<text x="615.0" y="250.0" font-size="12" fill="#14161c">angles to the coast (Atlantic type).</text>
+</svg>

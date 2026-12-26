@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="400" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.46: Features of a floodplain</text>
+<polygon points="40.0,80.0 840.0,80.0 840.0,320.0 40.0,320.0" fill="#e6f0d8"/>
+<line x1="40.0" y1="80.0" x2="840.0" y2="80.0" stroke="#8a6a5a" stroke-width="3"/>
+<line x1="40.0" y1="320.0" x2="840.0" y2="320.0" stroke="#8a6a5a" stroke-width="3"/>
+<text x="60.0" y="72.0" font-size="11.5" fill="#14161c" font-weight="700">Bluff (valley side)</text>
+<text x="60.0" y="340.0" font-size="11.5" fill="#14161c" font-weight="700">Bluff</text>
+<path d="M40,200 C120,120 200,120 240,200 C280,280 360,280 400,200 C430,140 470,130 520,170 C560,210 600,270 660,240 C720,210 760,150 840,170" fill="none" stroke="#a8c8a0" stroke-width="26"/>
+<path d="M40,200 C120,120 200,120 240,200 C280,280 360,280 400,200 C430,140 470,130 520,170 C560,210 600,270 660,240 C720,210 760,150 840,170" fill="none" stroke="#1f4fd1" stroke-width="10"/>
+<path d="M450,250 C480,310 560,320 560,270 C560,240 520,240 480,250" fill="none" stroke="#7fb2e5" stroke-width="8"/>
+<path d="M60,300 C200,295 300,300 420,305" fill="none" stroke="#1f4fd1" stroke-width="2"/>
+<rect x="113.9" y="99.0" width="52.2" height="16.0" fill="#ffffff"/>
+<text x="140.0" y="110.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Meander</text>
+<rect x="200.8" y="124.0" width="98.4" height="16.0" fill="#ffffff"/>
+<text x="250.0" y="135.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Natural levees</text>
+<rect x="287.3" y="264.0" width="65.4" height="16.0" fill="#ffffff"/>
+<text x="320.0" y="275.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Point bar</text>
+<rect x="504.0" y="319.0" width="72.0" height="16.0" fill="#ffffff"/>
+<text x="540.0" y="330.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Oxbow lake</text>
+<rect x="443.9" y="289.0" width="52.2" height="16.0" fill="#ffffff"/>
+<text x="470.0" y="300.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Cut-off</text>
+<rect x="197.4" y="301.0" width="85.2" height="16.0" fill="#ffffff"/>
+<text x="240.0" y="312.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Yazoo stream</text>
+<rect x="617.4" y="204.0" width="85.2" height="16.0" fill="#ffffff"/>
+<text x="660.0" y="215.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Meander neck</text>
+<rect x="684.0" y="99.0" width="72.0" height="16.0" fill="#ffffff"/>
+<text x="720.0" y="110.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Floodplain</text>
+<rect x="687.3" y="289.0" width="65.4" height="16.0" fill="#ffffff"/>
+<text x="720.0" y="300.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Backswamp</text>
+<path d="M230,360 L650,360" fill="none" stroke="#7b5a3a" stroke-width="10"/>
+<text x="440.0" y="390.0" font-size="11.5" fill="#5b6275" text-anchor="middle">Bedrock below the alluvium</text>
+</svg>

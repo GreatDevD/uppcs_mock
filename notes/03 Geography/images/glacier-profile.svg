@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="360" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.53: Longitudinal profile of a valley glacier</text>
+<path d="M40,70 L80,90 L100,200 Q170,250 240,215 L270,200 L300,240 L520,270 L840,290 L840,330 L40,330 Z" fill="#c8bfb4" stroke="#14161c" stroke-width="1.5"/>
+<path d="M80,95 Q110,120 170,140 Q260,170 300,200 Q400,240 520,262 L600,270 L520,272 L300,242 L270,203 L240,218 Q170,252 100,205 Z" fill="#e8f2fb" stroke="#9cc3e6" stroke-width="1.5"/>
+<path d="M95,92 Q100,130 120,150" fill="none" stroke="#14161c" stroke-width="1.5" stroke-dasharray="3 2"/>
+<path d="M140,190 a40,30 0 1 1 60,10" fill="none" stroke="#e2412b" stroke-width="1.5"/>
+<polygon points="200.0,203.0 191.2,201.3 195.9,195.0" fill="#e2412b"/>
+<path d="M280,205 l10,-12" fill="none" stroke="#14161c" stroke-width="1.5"/>
+<path d="M290,212 l10,-12" fill="none" stroke="#14161c" stroke-width="1.5"/>
+<path d="M300,222 l10,-12" fill="none" stroke="#14161c" stroke-width="1.5"/>
+<rect x="16.4" y="51.5" width="107.2" height="15.5" fill="#ffffff"/>
+<text x="70.0" y="62.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Frost shattering</text>
+<rect x="112.2" y="104.5" width="75.6" height="15.5" fill="#ffffff"/>
+<text x="150.0" y="115.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Bergschrund</text>
+<rect x="149.0" y="129.5" width="202.1" height="15.5" fill="#ffffff"/>
+<text x="250.0" y="140.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Zone of accumulation (snowfall)</text>
+<rect x="106.9" y="269.5" width="126.2" height="15.5" fill="#ffffff"/>
+<text x="170.0" y="280.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Rotational movement</text>
+<rect x="103.8" y="289.5" width="132.5" height="15.5" fill="#ffffff"/>
+<text x="170.0" y="300.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Over-deepened hollow</text>
+<rect x="215.4" y="179.5" width="69.2" height="15.5" fill="#ffffff"/>
+<text x="250.0" y="190.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Cirque lip</text>
+<rect x="260.6" y="179.5" width="138.8" height="15.5" fill="#ffffff"/>
+<text x="330.0" y="190.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Crevasses at ice fall</text>
+<rect x="258.5" y="251.5" width="62.9" height="15.5" fill="#ffffff"/>
+<text x="290.0" y="262.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Rock step</text>
+<rect x="472.7" y="284.5" width="94.6" height="15.5" fill="#ffffff"/>
+<text x="520.0" y="295.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Ground moraine</text>
+<rect x="98.0" y="229.5" width="44.0" height="15.5" fill="#ffffff"/>
+<text x="120.0" y="240.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Cirque</text>
+<text x="440.0" y="350.0" font-size="11" fill="#5b6275" text-anchor="middle">Ice rotates in the cirque, deepening a hollow behind a rock lip; it cracks (crevasses) where it flows over a steep step.</text>
+</svg>

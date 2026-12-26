@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="560" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.49: Some great deltas of the world (schematic shapes)</text>
+<rect x="30.0" y="45.0" width="260.0" height="200.0" rx="8" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="30.0" y="165.0" width="260.0" height="80.0" rx="0" fill="#7fb2e5"/>
+<path d="M30,165 Q90,195 160,180 Q230,195 290,165 L290,145 L30,145 Z" fill="#efe1b0" stroke="#14161c" stroke-width="1.5"/>
+<line x1="90.0" y1="65.0" x2="60.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="108.0" y1="65.0" x2="85.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="126.0" y1="65.0" x2="110.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="144.0" y1="65.0" x2="135.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="162.0" y1="65.0" x2="160.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="180.0" y1="65.0" x2="185.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="198.0" y1="65.0" x2="210.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="216.0" y1="65.0" x2="235.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="234.0" y1="65.0" x2="260.0" y2="185.0" stroke="#1f4fd1" stroke-width="1.6"/>
+<line x1="160.0" y1="55.0" x2="160.0" y2="85.0" stroke="#1f4fd1" stroke-width="3"/>
+<text x="42.0" y="65.0" font-size="14" fill="#e2412b" font-weight="700">A</text>
+<text x="160.0" y="263.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Ganga–Brahmaputra</text>
+<text x="160.0" y="279.0" font-size="10.5" fill="#5b6275" text-anchor="middle">tide-shaped, many distributaries; Bay of Bengal</text>
+<rect x="310.0" y="45.0" width="260.0" height="200.0" rx="8" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="310.0" y="105.0" width="260.0" height="140.0" rx="0" fill="#7fb2e5"/>
+<line x1="440.0" y1="45.0" x2="440.0" y2="135.0" stroke="#1f4fd1" stroke-width="3"/>
+<path d="M440,135 L370,179" fill="none" stroke="#efe1b0" stroke-width="22"/>
+<line x1="440.0" y1="135.0" x2="369.5" y2="178.5" stroke="#1f4fd1" stroke-width="2.5"/>
+<path d="M440,135 L440,205" fill="none" stroke="#efe1b0" stroke-width="22"/>
+<line x1="440.0" y1="135.0" x2="440.0" y2="205.0" stroke="#1f4fd1" stroke-width="2.5"/>
+<path d="M440,135 L510,179" fill="none" stroke="#efe1b0" stroke-width="22"/>
+<line x1="440.0" y1="135.0" x2="510.5" y2="178.5" stroke="#1f4fd1" stroke-width="2.5"/>
+<rect x="310.0" y="45.0" width="260.0" height="60.0" rx="0" fill="#efe1b0"/>
+<line x1="440.0" y1="45.0" x2="440.0" y2="137.0" stroke="#1f4fd1" stroke-width="3"/>
+<text x="322.0" y="65.0" font-size="14" fill="#e2412b" font-weight="700">B</text>
+<text x="440.0" y="263.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Mississippi</text>
+<text x="440.0" y="279.0" font-size="10.5" fill="#5b6275" text-anchor="middle">bird's-foot delta; Gulf of Mexico</text>
+<rect x="590.0" y="45.0" width="260.0" height="200.0" rx="8" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="590.0" y="85.0" width="260.0" height="160.0" rx="0" fill="#7fb2e5"/>
+<path d="M720,85 L630,195 Q720,235 810,195 Z" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5"/>
+<rect x="590.0" y="45.0" width="260.0" height="40.0" rx="0" fill="#efe1b0"/>
+<line x1="720.0" y1="45.0" x2="720.0" y2="105.0" stroke="#1f4fd1" stroke-width="3"/>
+<line x1="720.0" y1="105.0" x2="670.0" y2="205.0" stroke="#1f4fd1" stroke-width="2"/>
+<line x1="720.0" y1="105.0" x2="770.0" y2="205.0" stroke="#1f4fd1" stroke-width="2"/>
+<text x="602.0" y="65.0" font-size="14" fill="#e2412b" font-weight="700">C</text>
+<text x="720.0" y="263.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Nile</text>
+<text x="720.0" y="279.0" font-size="10.5" fill="#5b6275" text-anchor="middle">arcuate (fan) delta; Mediterranean</text>
+<rect x="30.0" y="295.0" width="260.0" height="200.0" rx="8" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="30.0" y="425.0" width="260.0" height="70.0" rx="0" fill="#7fb2e5"/>
+<rect x="30.0" y="295.0" width="260.0" height="130.0" rx="0" fill="#cfe3c0"/>
+<path d="M50,335 Q150,345 230,350 L290,435" fill="none" stroke="#1f4fd1" stroke-width="4"/>
+<path d="M50,375 Q150,385 230,390 L290,435" fill="none" stroke="#1f4fd1" stroke-width="3"/>
+<path d="M50,405 Q150,415 230,420 L290,435" fill="none" stroke="#1f4fd1" stroke-width="2"/>
+<text x="42.0" y="315.0" font-size="14" fill="#e2412b" font-weight="700">D</text>
+<text x="160.0" y="513.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Rhine–Meuse</text>
+<text x="160.0" y="529.0" font-size="10.5" fill="#5b6275" text-anchor="middle">drowned / estuarine-type; North Sea</text>
+<rect x="310.0" y="295.0" width="260.0" height="200.0" rx="8" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="310.0" y="395.0" width="260.0" height="100.0" rx="0" fill="#7fb2e5"/>
+<path d="M330,395 Q440,470 550,395 Z" fill="#efe1b0" stroke="#c9b07a" stroke-width="1.5"/>
+<rect x="310.0" y="295.0" width="260.0" height="100.0" rx="0" fill="#efe1b0"/>
+<line x1="440.0" y1="295.0" x2="440.0" y2="375.0" stroke="#1f4fd1" stroke-width="3"/>
+<line x1="440.0" y1="375.0" x2="370.0" y2="417.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<line x1="440.0" y1="375.0" x2="393.0" y2="423.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<line x1="440.0" y1="375.0" x2="416.0" y2="429.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<line x1="440.0" y1="375.0" x2="439.0" y2="435.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<line x1="440.0" y1="375.0" x2="462.0" y2="429.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<line x1="440.0" y1="375.0" x2="485.0" y2="423.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<line x1="440.0" y1="375.0" x2="508.0" y2="417.0" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="322.0" y="315.0" font-size="14" fill="#e2412b" font-weight="700">E</text>
+<text x="440.0" y="513.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Niger</text>
+<text x="440.0" y="529.0" font-size="10.5" fill="#5b6275" text-anchor="middle">arcuate–lobate; Gulf of Guinea</text>
+<rect x="590.0" y="295.0" width="260.0" height="200.0" rx="8" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="590.0" y="445.0" width="260.0" height="50.0" rx="0" fill="#7fb2e5"/>
+<rect x="590.0" y="295.0" width="260.0" height="150.0" rx="0" fill="#efe1b0"/>
+<path d="M630,295 Q680,365 740,405" fill="none" stroke="#1f4fd1" stroke-width="3"/>
+<path d="M820,295 Q780,365 740,405" fill="none" stroke="#1f4fd1" stroke-width="3"/>
+<line x1="740.0" y1="405.0" x2="760.0" y2="455.0" stroke="#1f4fd1" stroke-width="4"/>
+<text x="650.0" y="325.0" font-size="10.5" fill="#1f4fd1" font-weight="700">Euphrates</text>
+<text x="790.0" y="325.0" font-size="10.5" fill="#1f4fd1" font-weight="700" text-anchor="end">Tigris</text>
+<text x="602.0" y="315.0" font-size="14" fill="#e2412b" font-weight="700">F</text>
+<text x="720.0" y="513.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Tigris–Euphrates</text>
+<text x="720.0" y="529.0" font-size="10.5" fill="#5b6275" text-anchor="middle">joint mouth (Shatt al-Arab); Persian Gulf</text>
+</svg>

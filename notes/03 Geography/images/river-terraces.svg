@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="320" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.42: River terraces (after Christopherson)</text>
+<path d="M40,80 L150,80 L170,130 L260,130 L280,180 L360,180 L380,230 L500,230 L520,180 L600,180 L620,130 L710,130 L730,80 L840,80 L840,290 L40,290 Z" fill="#e9d9a8" stroke="#14161c" stroke-width="1.5"/>
+<rect x="400.0" y="222.0" width="80.0" height="10.0" rx="2" fill="#7fb2e5"/>
+<rect x="19.3" y="61.5" width="151.5" height="15.5" fill="#ffffff"/>
+<text x="95.0" y="72.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Oldest, highest terrace</text>
+<rect x="170.9" y="111.5" width="88.2" height="15.5" fill="#ffffff"/>
+<text x="215.0" y="122.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Older terrace</text>
+<rect x="269.6" y="161.5" width="100.9" height="15.5" fill="#ffffff"/>
+<text x="320.0" y="172.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Younger terrace</text>
+<rect x="380.1" y="241.5" width="119.9" height="15.5" fill="#ffffff"/>
+<text x="440.0" y="252.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Present floodplain</text>
+<rect x="612.7" y="111.5" width="94.6" height="15.5" fill="#ffffff"/>
+<text x="660.0" y="122.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Paired terrace</text>
+<text x="440.0" y="312.0" font-size="11" fill="#5b6275" text-anchor="middle">Each terrace is an old floodplain left high when the river cut down (rejuvenation). Terraces at equal height on both sides are 'paired'.</text>
+</svg>

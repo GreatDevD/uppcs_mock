@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="330" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.31: Denudation – processes and their driving forces</text>
+<rect x="330.0" y="45.0" width="220.0" height="36.0" rx="8" fill="#14161c" stroke="#14161c" stroke-width="1.5"/>
+<text x="440.0" y="68.0" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">DENUDATION</text>
+<text x="140.0" y="110.0" font-size="13" fill="#5b6275" font-weight="700" text-anchor="middle">Process</text>
+<text x="700.0" y="110.0" font-size="13" fill="#5b6275" font-weight="700" text-anchor="middle">Driving force</text>
+<rect x="40.0" y="125.0" width="200.0" height="46.0" rx="8" fill="#fff1ee" stroke="#e2412b" stroke-width="1.5"/>
+<text x="140.0" y="153.0" font-size="12.5" fill="#14161c" font-weight="700" text-anchor="middle">Weathering</text>
+<rect x="560.0" y="125.0" width="280.0" height="46.0" rx="8" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="700.0" y="145.5" font-size="11.5" fill="#14161c" text-anchor="middle">Gravitational / molecular stresses</text>
+<text x="700.0" y="160.5" font-size="11.5" fill="#14161c" text-anchor="middle">and chemical action</text>
+<line x1="240.0" y1="148.0" x2="560.0" y2="148.0" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="560.0,148.0 551.9,151.9 551.9,144.1" fill="#5b6275"/>
+<line x1="560.0" y1="148.0" x2="240.0" y2="148.0" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="240.0,148.0 248.1,144.1 248.1,151.9" fill="#5b6275"/>
+<line x1="440.0" y1="81.0" x2="140.0" y2="125.0" stroke="#5b6275" stroke-width="1"/>
+<rect x="40.0" y="190.0" width="200.0" height="46.0" rx="8" fill="#fff1ee" stroke="#e2412b" stroke-width="1.5"/>
+<text x="140.0" y="218.0" font-size="12.5" fill="#14161c" font-weight="700" text-anchor="middle">Mass movement</text>
+<rect x="560.0" y="190.0" width="280.0" height="46.0" rx="8" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="700.0" y="218.0" font-size="11.5" fill="#14161c" text-anchor="middle">Gravitational force</text>
+<line x1="240.0" y1="213.0" x2="560.0" y2="213.0" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="560.0,213.0 551.9,216.9 551.9,209.1" fill="#5b6275"/>
+<line x1="560.0" y1="213.0" x2="240.0" y2="213.0" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="240.0,213.0 248.1,209.1 248.1,216.9" fill="#5b6275"/>
+<line x1="440.0" y1="81.0" x2="140.0" y2="190.0" stroke="#5b6275" stroke-width="1"/>
+<rect x="40.0" y="255.0" width="200.0" height="46.0" rx="8" fill="#fff1ee" stroke="#e2412b" stroke-width="1.5"/>
+<text x="140.0" y="283.0" font-size="12.5" fill="#14161c" font-weight="700" text-anchor="middle">Erosion and transportation</text>
+<rect x="560.0" y="255.0" width="280.0" height="46.0" rx="8" fill="#eef3fd" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="700.0" y="275.5" font-size="11.5" fill="#14161c" text-anchor="middle">Kinetic energy of running water,</text>
+<text x="700.0" y="290.5" font-size="11.5" fill="#14161c" text-anchor="middle">wind, glaciers, waves, groundwater</text>
+<line x1="240.0" y1="278.0" x2="560.0" y2="278.0" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="560.0,278.0 551.9,281.9 551.9,274.1" fill="#5b6275"/>
+<line x1="560.0" y1="278.0" x2="240.0" y2="278.0" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="240.0,278.0 248.1,274.1 248.1,281.9" fill="#5b6275"/>
+<line x1="440.0" y1="81.0" x2="140.0" y2="255.0" stroke="#5b6275" stroke-width="1"/>
+<text x="440.0" y="318.0" font-size="11.5" fill="#5b6275" text-anchor="middle">Denudation = weathering + mass wasting + erosion, which together wear down and lower the land.</text>
+</svg>

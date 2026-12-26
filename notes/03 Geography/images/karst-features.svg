@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="380" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.70: Salient features of karst topography</text>
+<rect x="40.0" y="110.0" width="800.0" height="180.0" rx="0" fill="#e3dcc8"/>
+<rect x="40.0" y="290.0" width="800.0" height="60.0" rx="0" fill="#9a8f86"/>
+<line x1="40.0" y1="140.0" x2="840.0" y2="140.0" stroke="#cfc6ae" stroke-width="1"/>
+<line x1="40.0" y1="165.0" x2="840.0" y2="165.0" stroke="#cfc6ae" stroke-width="1"/>
+<line x1="40.0" y1="190.0" x2="840.0" y2="190.0" stroke="#cfc6ae" stroke-width="1"/>
+<line x1="40.0" y1="215.0" x2="840.0" y2="215.0" stroke="#cfc6ae" stroke-width="1"/>
+<line x1="40.0" y1="240.0" x2="840.0" y2="240.0" stroke="#cfc6ae" stroke-width="1"/>
+<line x1="40.0" y1="265.0" x2="840.0" y2="265.0" stroke="#cfc6ae" stroke-width="1"/>
+<path d="M40,110 L140,110 Q170,180 200,110 L280,110 Q300,140 330,140 Q360,140 380,110 L460,110 Q480,160 520,165 Q560,160 580,110 L840,110" fill="none" stroke="#14161c" stroke-width="1.5"/>
+<polygon points="600.0,110.0 605.0,96.0 610.0,110.0" fill="#bfb49a"/>
+<polygon points="614.0,110.0 619.0,96.0 624.0,110.0" fill="#bfb49a"/>
+<polygon points="628.0,110.0 633.0,96.0 638.0,110.0" fill="#bfb49a"/>
+<polygon points="642.0,110.0 647.0,96.0 652.0,110.0" fill="#bfb49a"/>
+<polygon points="656.0,110.0 661.0,96.0 666.0,110.0" fill="#bfb49a"/>
+<polygon points="670.0,110.0 675.0,96.0 680.0,110.0" fill="#bfb49a"/>
+<polygon points="684.0,110.0 689.0,96.0 694.0,110.0" fill="#bfb49a"/>
+<polygon points="698.0,110.0 703.0,96.0 708.0,110.0" fill="#bfb49a"/>
+<polygon points="712.0,110.0 717.0,96.0 722.0,110.0" fill="#bfb49a"/>
+<polygon points="726.0,110.0 731.0,96.0 736.0,110.0" fill="#bfb49a"/>
+<polygon points="740.0,110.0 745.0,96.0 750.0,110.0" fill="#bfb49a"/>
+<polygon points="754.0,110.0 759.0,96.0 764.0,110.0" fill="#bfb49a"/>
+<path d="M200,85 Q230,100 245,112" fill="none" stroke="#1f4fd1" stroke-width="3"/>
+<path d="M245,112 L250,200" fill="none" stroke="#1f4fd1" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M40,330 Q300,320 520,330 Q700,335 840,330" fill="none" stroke="#1f4fd1" stroke-width="5"/>
+<rect x="141.7" y="159.5" width="56.6" height="15.5" fill="#ffffff"/>
+<text x="170.0" y="170.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Sinkhole</text>
+<rect x="146.9" y="69.5" width="126.2" height="15.5" fill="#ffffff"/>
+<text x="210.0" y="80.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Disappearing stream</text>
+<rect x="276.1" y="149.5" width="157.8" height="15.5" fill="#ffffff"/>
+<text x="355.0" y="160.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Uvala (joined sinkholes)</text>
+<rect x="479.1" y="174.5" width="81.9" height="15.5" fill="#ffffff"/>
+<text x="520.0" y="185.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Karst valley</text>
+<rect x="629.6" y="79.5" width="100.9" height="15.5" fill="#ffffff"/>
+<text x="680.0" y="90.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Carren (lapies)</text>
+<rect x="688.5" y="189.5" width="62.9" height="15.5" fill="#ffffff"/>
+<text x="720.0" y="200.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Limestone</text>
+<rect x="100.1" y="301.5" width="119.9" height="15.5" fill="#ffffff"/>
+<text x="160.0" y="312.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Shale (impervious)</text>
+<rect x="409.5" y="344.5" width="221.1" height="15.5" fill="#ffffff"/>
+<text x="520.0" y="355.0" font-size="11.5" fill="#14161c" font-weight="700" text-anchor="middle">Deeply entrenched permanent stream</text>
+</svg>

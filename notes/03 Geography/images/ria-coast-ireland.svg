@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="470" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.76: Ria coast of south-west Ireland</text>
+<rect x="40.0" y="45.0" width="520.0" height="400.0" rx="0" fill="#dbe8fb"/>
+<path d="M405.0,333.0 L251.3,385.5 L128.7,372.1 L198.9,279.3 L153.7,188.9 L271.6,119.3 L337.1,77.7 L409.7,74.1 L502.6,129.0 L456.2,190.1 L470.5,253.6 L405.0,333.0Z M552.8,84.0 L560.0,74.9 L560.0,92.3 L552.8,84.0Z M509.2,61.8 L508.2,45.0 L527.8,45.0 L509.2,61.8Z M536.8,356.9 L560.0,349.8 L560.0,390.3 L536.8,356.9Z " fill="#f1ecdf" stroke="#14161c" stroke-width="1"/>
+<path d="M131,392 L183,378" fill="none" stroke="#4a7fc0" stroke-width="5"/>
+<rect x="185.0" y="372.3" width="66.5" height="15.0" fill="#ffffff"/>
+<text x="188.0" y="382.3" font-size="11" fill="#1f4fd1" font-weight="700">Bantry Bay</text>
+<path d="M127,374 L174,365" fill="none" stroke="#4a7fc0" stroke-width="5"/>
+<rect x="176.3" y="359.0" width="84.7" height="15.0" fill="#ffffff"/>
+<text x="179.3" y="369.0" font-size="11" fill="#1f4fd1" font-weight="700">Kenmare River</text>
+<path d="M118,352 L161,345" fill="none" stroke="#4a7fc0" stroke-width="5"/>
+<rect x="163.3" y="339.4" width="66.5" height="15.0" fill="#ffffff"/>
+<text x="166.3" y="349.4" font-size="11" fill="#1f4fd1" font-weight="700">Dingle Bay</text>
+<path d="M274,378 L278,365" fill="none" stroke="#4a7fc0" stroke-width="5"/>
+<rect x="280.3" y="359.0" width="78.6" height="15.0" fill="#ffffff"/>
+<text x="283.3" y="369.0" font-size="11" fill="#1f4fd1" font-weight="700">Cork Harbour</text>
+<rect x="273.9" y="242.4" width="52.2" height="16.0" fill="#ffffff"/>
+<text x="300.0" y="253.4" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">IRELAND</text>
+<rect x="356.9" y="104.7" width="111.6" height="16.0" fill="#ffffff"/>
+<text x="412.7" y="115.7" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">NORTHERN IRELAND</text>
+<circle cx="479.4" cy="125.0" r="4.0" fill="#14161c"/>
+<rect x="482.4" y="118.0" width="52.2" height="16.0" fill="#ffffff"/>
+<text x="485.4" y="129.0" font-size="12" fill="#14161c" font-weight="700">Belfast</text>
+<circle cx="450.8" cy="236.1" r="4.0" fill="#14161c"/>
+<rect x="453.8" y="229.1" width="45.6" height="16.0" fill="#ffffff"/>
+<text x="456.8" y="240.1" font-size="12" fill="#14161c" font-weight="700">Dublin</text>
+<text x="580.0" y="90.0" font-size="12" fill="#14161c">Ria: the seaward end of a river valley</text>
+<text x="580.0" y="110.0" font-size="12" fill="#14161c">drowned by a rise in sea level</text>
+<text x="580.0" y="130.0" font-size="12" fill="#14161c">(Spanish 'ría').</text>
+<text x="580.0" y="150.0" font-size="12" fill="#14161c"></text>
+<text x="580.0" y="170.0" font-size="12" fill="#14161c">Funnel-shaped, getting shallower</text>
+<text x="580.0" y="190.0" font-size="12" fill="#14161c">inland; ridges between rias run</text>
+<text x="580.0" y="210.0" font-size="12" fill="#14161c">at right angles to the coast.</text>
+<text x="580.0" y="230.0" font-size="12" fill="#14161c"></text>
+<text x="580.0" y="250.0" font-size="12" fill="#14161c">Examples: SW Ireland (Cork Harbour),</text>
+<text x="580.0" y="270.0" font-size="12" fill="#14161c">NW Spain (Galicia), Brittany,</text>
+<text x="580.0" y="290.0" font-size="12" fill="#14161c">SW England (Devon, Cornwall).</text>
+</svg>

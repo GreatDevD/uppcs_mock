@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="300" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.55: Crag and tail (after Born and Evans, 1998)</text>
+<rect x="40.0" y="200.0" width="800.0" height="70.0" rx="0" fill="#b5a394"/>
+<path d="M220,200 L240,110 L300,95 L340,120 Q520,170 760,200 Z" fill="#e9d9a8" stroke="#14161c" stroke-width="1.5"/>
+<path d="M220,200 L240,110 L300,95 L340,120 L360,200 Z" fill="#6b5a4a" stroke="#14161c" stroke-width="1.5"/>
+<line x1="60.0" y1="80.0" x2="200.0" y2="80.0" stroke="#1f4fd1" stroke-width="3"/>
+<polygon points="200.0,80.0 191.9,83.9 191.9,76.1" fill="#1f4fd1"/>
+<text x="130.0" y="70.0" font-size="12" fill="#1f4fd1" font-weight="700" text-anchor="middle">Ice flow</text>
+<rect x="311.9" y="64.0" width="316.2" height="16.0" fill="#ffffff"/>
+<text x="470.0" y="75.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Crag – resistant bedrock (roche moutonnée-like)</text>
+<rect x="359.0" y="139.0" width="402.0" height="16.0" fill="#ffffff"/>
+<text x="560.0" y="150.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Tail – softer bedrock and sub-glacial till (pressure shadow)</text>
+<rect x="557.8" y="184.0" width="164.4" height="16.0" fill="#ffffff"/>
+<text x="640.0" y="195.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Present-day land surface</text>
+<rect x="397.4" y="239.0" width="85.2" height="16.0" fill="#ffffff"/>
+<text x="440.0" y="250.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Soft bedrock</text>
+<text x="440.0" y="290.0" font-size="11" fill="#5b6275" text-anchor="middle">The hard crag shelters softer rock behind it, so a tapering tail points down-ice (e.g. Edinburgh Castle rock and Royal Mile).</text>
+</svg>
