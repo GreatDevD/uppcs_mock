@@ -1,0 +1,952 @@
+{
+ "id": "2026-12-26_subject-economy-02-growth-development",
+ "title": "Economy 02 Growth, development and happiness – Prelims special",
+ "kind": "subject",
+ "subject": "economy",
+ "date": "2026-12-26",
+ "durationMinutes": 28,
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about economic growth:",
+   "question_hi": "आर्थिक वृद्धि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The term 'growth' has come into economics from the life sciences.",
+    "The most important feature of economic growth is that it can be quantified.",
+    "Economic growth is always positive."
+   ],
+   "statements_hi": [
+    "'वृद्धि' (growth) शब्द अर्थशास्त्र में जीव विज्ञान से आया है।",
+    "आर्थिक वृद्धि की सबसे महत्वपूर्ण विशेषता यह है कि इसे मात्रा में मापा जा सकता है।",
+    "आर्थिक वृद्धि सदैव धनात्मक होती है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Growth is a value-neutral term. It can also be negative, which is called 'negative growth'.",
+   "explanation_hi": "वृद्धि मूल्य-तटस्थ शब्द है। यह ऋणात्मक भी हो सकती है, जिसे 'ऋणात्मक वृद्धि' कहते हैं।"
+  },
+  {
+   "no": 2,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about economic development:",
+   "question_hi": "आर्थिक विकास के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Economic development is a purely quantitative concept.",
+    "Development has not been possible without conscious public policy.",
+    "The Gulf countries were the first clear example of growth without comparable development."
+   ],
+   "statements_hi": [
+    "आर्थिक विकास पूर्णतः मात्रात्मक अवधारणा है।",
+    "सुनियोजित सार्वजनिक नीति के बिना विकास संभव नहीं हुआ है।",
+    "खाड़ी देश समान विकास के बिना वृद्धि के पहले स्पष्ट उदाहरण थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "Development is both quantitative and qualitative, so statement 1 is wrong.",
+   "explanation_hi": "विकास मात्रात्मक और गुणात्मक दोनों है, इसलिए कथन 1 गलत है।"
+  },
+  {
+   "no": 3,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about the Human Development Index (HDI):",
+   "question_hi": "मानव विकास सूचकांक (HDI) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was first published in the Human Development Report of 1990.",
+    "It uses GDP per capita at the market exchange rate.",
+    "It is the geometric mean of three dimension indices."
+   ],
+   "statements_hi": [
+    "यह पहली बार 1990 की मानव विकास रिपोर्ट में प्रकाशित हुआ।",
+    "इसमें बाजार विनिमय दर पर प्रति व्यक्ति GDP का प्रयोग होता है।",
+    "यह तीन आयाम सूचकांकों का ज्यामितीय माध्य है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "HDI uses GNI per capita in PPP dollars, not GDP at the market exchange rate.",
+   "explanation_hi": "HDI में PPP डॉलर में प्रति व्यक्ति GNI का प्रयोग होता है, बाजार विनिमय दर पर GDP का नहीं।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "economy",
+   "question": "With reference to the Human Development Report 2026, consider the following statements:",
+   "question_hi": "मानव विकास रिपोर्ट 2026 के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "India is ranked 127th.",
+    "India is placed in the medium human development category.",
+    "Iceland is ranked first."
+   ],
+   "statements_hi": [
+    "भारत 127वें स्थान पर है।",
+    "भारत को मध्यम मानव विकास श्रेणी में रखा गया है।",
+    "आइसलैंड प्रथम स्थान पर है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "With an HDI of 0.700 India entered the high category (0.700-0.799) for the first time.",
+   "explanation_hi": "0.700 के HDI के साथ भारत पहली बार उच्च श्रेणी (0.700-0.799) में आया।"
+  },
+  {
+   "no": 5,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about Gross National Happiness (GNH):",
+   "question_hi": "सकल राष्ट्रीय प्रसन्नता (GNH) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The concept was developed by Nepal.",
+    "Good governance is one of its parameters.",
+    "The country following it has rejected the UNDP's idea of human development."
+   ],
+   "statements_hi": [
+    "यह अवधारणा नेपाल ने विकसित की।",
+    "सुशासन इसके मानदंडों में से एक है।",
+    "इसका पालन करने वाले देश ने UNDP के मानव विकास के विचार को अस्वीकार किया है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "GNH belongs to Bhutan, which follows it since 1972 without rejecting the UNDP's human development idea.",
+   "explanation_hi": "GNH भूटान की अवधारणा है, जो UNDP के मानव विकास विचार को अस्वीकार किए बिना 1972 से इसका पालन करता है।"
+  },
+  {
+   "no": 6,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about the World Happiness Report:",
+   "question_hi": "विश्व प्रसन्नता रिपोर्ट के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The first report was published in 2012.",
+    "Its rankings use data from the Gallup World Poll.",
+    "Generosity is one of its six explanatory variables."
+   ],
+   "statements_hi": [
+    "पहली रिपोर्ट 2012 में प्रकाशित हुई।",
+    "इसकी रैंकिंग में Gallup World Poll के आँकड़ों का प्रयोग होता है।",
+    "उदारता इसके छह व्याख्यात्मक चरों में से एक है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "All three are correct. No report was published in 2014.",
+   "explanation_hi": "तीनों कथन सही हैं। 2014 में कोई रिपोर्ट प्रकाशित नहीं हुई।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about 'nudge':",
+   "question_hi": "'नज' (nudge) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The concept was popularised by Richard Thaler and C.R. Sunstein.",
+    "It changes behaviour mainly through fines and penalties.",
+    "Thalinomics was presented in the Economic Survey 2018-19."
+   ],
+   "statements_hi": [
+    "इस अवधारणा को रिचर्ड थेलर और सी.आर. सनस्टीन ने लोकप्रिय किया।",
+    "यह मुख्यतः जुर्माने और दंड से व्यवहार बदलता है।",
+    "थालीनॉमिक्स आर्थिक समीक्षा 2018-19 में प्रस्तुत किया गया।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "A",
+   "explanation": "A nudge uses indirect suggestion, not penalties. Thalinomics came in the Economic Survey 2019-20.",
+   "explanation_hi": "नज अप्रत्यक्ष सुझाव से काम करता है, दंड से नहीं। थालीनॉमिक्स आर्थिक समीक्षा 2019-20 में आया।"
+  },
+  {
+   "no": 8,
+   "type": "statements",
+   "subject": "economy",
+   "question": "With reference to the report 'Mind, Society, and Behaviour' (2015), consider the following statements:",
+   "question_hi": "'Mind, Society, and Behaviour' (2015) रिपोर्ट के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was published by the World Bank.",
+    "Its example from India showed that loan default fell when repayment meetings were changed from weekly to monthly.",
+    "It cited a fall in open defecation after a Community-Led Total Sanitation programme."
+   ],
+   "statements_hi": [
+    "इसे विश्व बैंक ने प्रकाशित किया।",
+    "इसके भारतीय उदाहरण में ऋण चूक तब घटी जब पुनर्भुगतान बैठकें साप्ताहिक से मासिक की गईं।",
+    "इसमें समुदाय-नेतृत्व संपूर्ण स्वच्छता कार्यक्रम के बाद खुले में शौच घटने का उल्लेख था।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Default became three times less likely when meetings changed from monthly to weekly, not the reverse.",
+   "explanation_hi": "चूक की संभावना तब तीन गुना घटी जब बैठकें मासिक से साप्ताहिक हुईं, इसका उलटा नहीं।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following statements about the WELLBY approach:",
+   "question_hi": "WELLBY दृष्टिकोण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was introduced in the first Human Development Report.",
+    "It takes into account both the quality and the length of life.",
+    "Unlike it, the QALY concept counts only health-related quality of life."
+   ],
+   "statements_hi": [
+    "यह पहली मानव विकास रिपोर्ट में प्रस्तुत किया गया।",
+    "यह जीवन की गुणवत्ता और अवधि दोनों को ध्यान में रखता है।",
+    "इसके विपरीत QALY अवधारणा केवल स्वास्थ्य-संबंधी जीवन गुणवत्ता गिनती है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "WELLBY was introduced in the World Happiness Report 2021.",
+   "explanation_hi": "WELLBY को विश्व प्रसन्नता रिपोर्ट 2021 में प्रस्तुत किया गया।"
+  },
+  {
+   "no": 10,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Life expectancy at birth",
+    "Infant mortality rate",
+    "Mean years of schooling",
+    "Literacy rate"
+   ],
+   "statements_hi": [
+    "जन्म के समय जीवन प्रत्याशा",
+    "शिशु मृत्यु दर",
+    "स्कूली शिक्षा के औसत वर्ष",
+    "साक्षरता दर"
+   ],
+   "prompt": "How many of the above are indicators of the Human Development Index?",
+   "prompt_hi": "उपर्युक्त में से कितने मानव विकास सूचकांक के संकेतक हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "The four HDI indicators are life expectancy, mean years of schooling, expected years of schooling and GNI per capita.",
+   "explanation_hi": "HDI के चार संकेतक हैं: जीवन प्रत्याशा, स्कूली शिक्षा के औसत वर्ष, प्रत्याशित वर्ष और प्रति व्यक्ति GNI।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Social support",
+    "Generosity",
+    "Unemployment rate",
+    "Freedom to make life choices"
+   ],
+   "statements_hi": [
+    "सामाजिक सहयोग",
+    "उदारता",
+    "बेरोजगारी दर",
+    "जीवन के निर्णय लेने की स्वतंत्रता"
+   ],
+   "prompt": "How many of the above are among the six variables used in the World Happiness Report?",
+   "prompt_hi": "उपर्युक्त में से कितने विश्व प्रसन्नता रिपोर्ट के छह चरों में शामिल हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "The other three variables are GDP per capita, healthy life expectancy and perception of corruption.",
+   "explanation_hi": "अन्य तीन चर हैं: प्रति व्यक्ति GDP, स्वस्थ जीवन प्रत्याशा और भ्रष्टाचार की धारणा।"
+  },
+  {
+   "no": 12,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Higher real per capita income",
+    "Good governance",
+    "Environmental protection",
+    "Cultural promotion"
+   ],
+   "statements_hi": [
+    "अधिक वास्तविक प्रति व्यक्ति आय",
+    "सुशासन",
+    "पर्यावरण संरक्षण",
+    "सांस्कृतिक संवर्धन"
+   ],
+   "prompt": "How many of the above are parameters of Gross National Happiness?",
+   "prompt_hi": "उपर्युक्त में से कितने सकल राष्ट्रीय प्रसन्नता के मानदंड हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are parameters of Bhutan's Gross National Happiness.",
+   "explanation_hi": "चारों भूटान की सकल राष्ट्रीय प्रसन्नता के मानदंड हैं।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following measures:",
+   "question_hi": "निम्नलिखित उपायों पर विचार कीजिए:",
+   "statements": [
+    "Keeping people enrolled in a savings plan by default, with freedom to leave",
+    "Imposing a fine for littering",
+    "Giving a cash subsidy for toilets",
+    "Banning a product by law"
+   ],
+   "statements_hi": [
+    "लोगों को बचत योजना में डिफ़ॉल्ट रूप से नामांकित रखना, छोड़ने की स्वतंत्रता के साथ",
+    "कचरा फैलाने पर जुर्माना लगाना",
+    "शौचालय के लिए नकद सब्सिडी देना",
+    "कानून द्वारा किसी उत्पाद पर प्रतिबंध"
+   ],
+   "prompt": "How many of the above are examples of a 'nudge'?",
+   "prompt_hi": "उपर्युक्त में से कितने 'नज' के उदाहरण हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Only the default option is a nudge. Fines, subsidies and bans work through money or law.",
+   "explanation_hi": "केवल डिफ़ॉल्ट विकल्प नज है। जुर्माना, सब्सिडी और प्रतिबंध धन या कानून से काम करते हैं।"
+  },
+  {
+   "no": 14,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "People compare themselves with others",
+    "People adapt to higher income",
+    "Gains go mostly to those at the top",
+    "Life expectancy falls as income rises"
+   ],
+   "statements_hi": [
+    "लोग दूसरों से अपनी तुलना करते हैं",
+    "लोग ऊँची आय के अभ्यस्त हो जाते हैं",
+    "लाभ मुख्यतः शीर्ष लोगों को मिलता है",
+    "आय बढ़ने पर जीवन प्रत्याशा घटती है"
+   ],
+   "prompt": "How many of the above explain the Easterlin paradox?",
+   "prompt_hi": "उपर्युक्त में से कितने ईस्टरलिन विरोधाभास की व्याख्या करते हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "The fourth real reason is insecurity and loss of social trust, not falling life expectancy.",
+   "explanation_hi": "चौथा वास्तविक कारण असुरक्षा और सामाजिक विश्वास में कमी है, घटती जीवन प्रत्याशा नहीं।"
+  },
+  {
+   "no": 15,
+   "type": "statements",
+   "subject": "economy",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Gender Inequality Index",
+    "World Development Report",
+    "Planetary pressures-adjusted HDI",
+    "World Happiness Report"
+   ],
+   "statements_hi": [
+    "लैंगिक असमानता सूचकांक",
+    "विश्व विकास रिपोर्ट",
+    "ग्रहीय दबाव-समायोजित HDI",
+    "विश्व प्रसन्नता रिपोर्ट"
+   ],
+   "prompt": "How many of the above are brought out by the UNDP?",
+   "prompt_hi": "उपर्युक्त में से कितने UNDP द्वारा जारी किए जाते हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "The World Development Report is by the World Bank; the World Happiness Report is by the Wellbeing Research Centre, Oxford, with partners.",
+   "explanation_hi": "विश्व विकास रिपोर्ट विश्व बैंक की है; विश्व प्रसन्नता रिपोर्ट ऑक्सफोर्ड के वेलबीइंग रिसर्च सेंटर और सहयोगियों की।"
+  },
+  {
+   "no": 16,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Higher economic growth does not automatically lead to higher development.",
+   "assertion_hi": "अधिक आर्थिक वृद्धि अपने आप अधिक विकास नहीं लाती।",
+   "reason": "Turning income into better health and education needs conscious public policy.",
+   "reason_hi": "आय को बेहतर स्वास्थ्य और शिक्षा में बदलने के लिए सुनियोजित सार्वजनिक नीति चाहिए।",
+   "answer": "A",
+   "explanation": "Without policy the income may not reach health, education and nutrition, so R explains A.",
+   "explanation_hi": "नीति के बिना आय स्वास्थ्य, शिक्षा और पोषण तक नहीं पहुँचती, इसलिए R, A की सही व्याख्या है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "The HDI uses the logarithm of income.",
+   "assertion_hi": "HDI में आय के लघुगणक का प्रयोग होता है।",
+   "reason": "The importance of additional income diminishes as income rises.",
+   "reason_hi": "आय बढ़ने पर अतिरिक्त आय का महत्व घटता जाता है।",
+   "answer": "A",
+   "explanation": "The logarithm gives less weight to extra income at high levels, so R explains A.",
+   "explanation_hi": "लघुगणक ऊँचे स्तर पर अतिरिक्त आय को कम भार देता है, इसलिए R, A की सही व्याख्या है।"
+  },
+  {
+   "no": 18,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "The HDI has been criticised as an incomplete measure of development.",
+   "assertion_hi": "HDI की विकास के अपूर्ण माप के रूप में आलोचना हुई है।",
+   "reason": "The first Human Development Report was published by the UNDP in 1990.",
+   "reason_hi": "पहली मानव विकास रिपोर्ट UNDP ने 1990 में प्रकाशित की।",
+   "answer": "B",
+   "explanation": "Both are true. The criticism is because it leaves out culture, governance, environment and ethics.",
+   "explanation_hi": "दोनों सत्य हैं। आलोचना का कारण संस्कृति, शासन, पर्यावरण और नैतिकता का छूटना है।"
+  },
+  {
+   "no": 19,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "The WELLBY approach counts only the health-related quality of life of a patient.",
+   "assertion_hi": "WELLBY दृष्टिकोण केवल रोगी की स्वास्थ्य-संबंधी जीवन गुणवत्ता गिनता है।",
+   "reason": "The concept of Quality-Adjusted Life Years (QALYs) is used by health economists.",
+   "reason_hi": "गुणवत्ता-समायोजित जीवन वर्ष (QALY) की अवधारणा स्वास्थ्य अर्थशास्त्री प्रयोग करते हैं।",
+   "answer": "D",
+   "explanation": "WELLBY counts total well-being. It is the QALY that counts only health-related quality of life.",
+   "explanation_hi": "WELLBY संपूर्ण कल्याण गिनता है। केवल स्वास्थ्य-संबंधी गुणवत्ता QALY गिनता है।"
+  },
+  {
+   "no": 20,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Bhutan has rejected the UNDP's idea of human development.",
+   "assertion_hi": "भूटान ने UNDP के मानव विकास के विचार को अस्वीकार कर दिया है।",
+   "reason": "Gross National Happiness includes ethical and cultural values.",
+   "reason_hi": "सकल राष्ट्रीय प्रसन्नता में नैतिक और सांस्कृतिक मूल्य शामिल हैं।",
+   "answer": "D",
+   "explanation": "Bhutan follows GNH without rejecting the UNDP's idea. R is true.",
+   "explanation_hi": "भूटान UNDP के विचार को अस्वीकार किए बिना GNH का पालन करता है। R सत्य है।"
+  },
+  {
+   "no": 21,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "In the World Bank's example from India, loan default fell when microfinance groups met weekly instead of monthly.",
+   "assertion_hi": "विश्व बैंक के भारतीय उदाहरण में माइक्रोफाइनेंस समूहों की बैठक मासिक के बजाय साप्ताहिक होने पर ऋण चूक घटी।",
+   "reason": "A nudge changes behaviour through legal punishment.",
+   "reason_hi": "नज कानूनी दंड के माध्यम से व्यवहार बदलता है।",
+   "answer": "C",
+   "explanation": "A is true. R is false because a nudge works through gentle suggestion, not punishment.",
+   "explanation_hi": "A सत्य है। R गलत है क्योंकि नज हल्के सुझाव से काम करता है, दंड से नहीं।"
+  },
+  {
+   "no": 22,
+   "type": "assertion_reason",
+   "subject": "economy",
+   "assertion": "Average happiness in the United States has stayed nearly unchanged since 1960.",
+   "assertion_hi": "1960 से संयुक्त राज्य अमेरिका में औसत प्रसन्नता लगभग अपरिवर्तित रही है।",
+   "reason": "The per capita GNP of the United States has risen about three times since 1960.",
+   "reason_hi": "1960 से संयुक्त राज्य अमेरिका की प्रति व्यक्ति GNP लगभग तीन गुना बढ़ी है।",
+   "answer": "B",
+   "explanation": "Both are true and together form the paradox, but rising income does not explain why happiness stayed flat. Comparison, unequal gains, low trust and adaptation do.",
+   "explanation_hi": "दोनों सत्य हैं और मिलकर विरोधाभास बनाते हैं, पर बढ़ती आय प्रसन्नता के स्थिर रहने का कारण नहीं है। कारण तुलना, असमान लाभ, कम विश्वास और अभ्यस्तता हैं।"
+  },
+  {
+   "no": 23,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Thinker or body",
+   "listIHeading_hi": "विचारक या संस्था",
+   "listIIHeading": "Idea",
+   "listIIHeading_hi": "विचार",
+   "listI": [
+    "W. Arthur Lewis",
+    "ILO",
+    "Amartya Sen",
+    "Richard Easterlin"
+   ],
+   "listI_hi": [
+    "डब्ल्यू. आर्थर लुईस",
+    "ILO",
+    "अमर्त्य सेन",
+    "रिचर्ड ईस्टरलिन"
+   ],
+   "listII": [
+    "Basic needs",
+    "Rising national income does not raise happiness after basic needs are met",
+    "Development as human freedom from servitude",
+    "Capabilities and entitlements"
+   ],
+   "listII_hi": [
+    "मूलभूत आवश्यकताएँ",
+    "मूल आवश्यकताएँ पूरी होने के बाद बढ़ती राष्ट्रीय आय प्रसन्नता नहीं बढ़ाती",
+    "दासता से मुक्ति के रूप में विकास",
+    "क्षमताएँ और हकदारी"
+   ],
+   "options": [
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "answer": "A",
+   "explanation": "Lewis 1963, ILO 1976, Sen 1983 onwards, Easterlin 1974.",
+   "explanation_hi": "लुईस 1963, ILO 1976, सेन 1983 से, ईस्टरलिन 1974।"
+  },
+  {
+   "no": 24,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Report",
+   "listIHeading_hi": "रिपोर्ट",
+   "listIIHeading": "Published by",
+   "listIIHeading_hi": "प्रकाशक",
+   "listI": [
+    "Human Development Report",
+    "World Development Report",
+    "World Economic Outlook",
+    "Economic Survey of India"
+   ],
+   "listI_hi": [
+    "मानव विकास रिपोर्ट",
+    "विश्व विकास रिपोर्ट",
+    "विश्व आर्थिक परिदृश्य",
+    "भारत की आर्थिक समीक्षा"
+   ],
+   "listII": [
+    "IMF",
+    "Ministry of Finance",
+    "World Bank",
+    "UNDP"
+   ],
+   "listII_hi": [
+    "IMF",
+    "वित्त मंत्रालय",
+    "विश्व बैंक",
+    "UNDP"
+   ],
+   "options": [
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-3, C-1, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "answer": "D",
+   "explanation": "The human one is by the UNDP; the 'development' one is by the World Bank.",
+   "explanation_hi": "'मानव विकास' वाली UNDP की और 'विश्व विकास' वाली विश्व बैंक की है।"
+  },
+  {
+   "no": 25,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "HDI indicator",
+   "listIHeading_hi": "HDI संकेतक",
+   "listIIHeading": "Maximum goalpost at present",
+   "listIIHeading_hi": "वर्तमान अधिकतम सीमा",
+   "listI": [
+    "Life expectancy at birth",
+    "Mean years of schooling",
+    "Expected years of schooling",
+    "GNI per capita"
+   ],
+   "listI_hi": [
+    "जन्म के समय जीवन प्रत्याशा",
+    "स्कूली शिक्षा के औसत वर्ष",
+    "स्कूली शिक्षा के प्रत्याशित वर्ष",
+    "प्रति व्यक्ति GNI"
+   ],
+   "listII": [
+    "75,000 PPP dollars",
+    "15 years",
+    "85 years",
+    "18 years"
+   ],
+   "listII_hi": [
+    "75,000 PPP डॉलर",
+    "15 वर्ष",
+    "85 वर्ष",
+    "18 वर्ष"
+   ],
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "answer": "B",
+   "explanation": "Minimums are 20 years, 0, 0 and 100 PPP dollars.",
+   "explanation_hi": "न्यूनतम सीमाएँ 20 वर्ष, 0, 0 और 100 PPP डॉलर हैं।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Book",
+   "listIHeading_hi": "पुस्तक",
+   "listIIHeading": "Author",
+   "listIIHeading_hi": "लेखक",
+   "listI": [
+    "Development as Freedom",
+    "Nudge",
+    "The Theory of Economic Growth",
+    "Trust: The Social Virtues and the Creation of Prosperity"
+   ],
+   "listI_hi": [
+    "डेवलपमेंट एज फ्रीडम",
+    "नज",
+    "द थ्योरी ऑफ इकोनॉमिक ग्रोथ",
+    "ट्रस्ट: द सोशल वर्च्यूज़ एंड द क्रिएशन ऑफ प्रॉस्पेरिटी"
+   ],
+   "listII": [
+    "W. Arthur Lewis",
+    "Amartya Sen",
+    "Francis Fukuyama",
+    "Richard Thaler and C.R. Sunstein"
+   ],
+   "listII_hi": [
+    "डब्ल्यू. आर्थर लुईस",
+    "अमर्त्य सेन",
+    "फ्रांसिस फुकुयामा",
+    "रिचर्ड थेलर और सी.आर. सनस्टीन"
+   ],
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "answer": "A",
+   "explanation": "Sen's book came in 1999 and Nudge in 2008.",
+   "explanation_hi": "सेन की पुस्तक 1999 में और Nudge 2008 में आई।"
+  },
+  {
+   "no": 27,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Human development category",
+   "listIHeading_hi": "मानव विकास श्रेणी",
+   "listIIHeading": "HDI value at present",
+   "listIIHeading_hi": "वर्तमान HDI मान",
+   "listI": [
+    "Very high",
+    "High",
+    "Medium",
+    "Low"
+   ],
+   "listI_hi": [
+    "अति उच्च",
+    "उच्च",
+    "मध्यम",
+    "निम्न"
+   ],
+   "listII": [
+    "0.550 to 0.699",
+    "0.800 and above",
+    "Below 0.550",
+    "0.700 to 0.799"
+   ],
+   "listII_hi": [
+    "0.550 से 0.699",
+    "0.800 और अधिक",
+    "0.550 से कम",
+    "0.700 से 0.799"
+   ],
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "D",
+   "explanation": "India (0.700) is now just inside the high category.",
+   "explanation_hi": "भारत (0.700) अब उच्च श्रेणी की आरंभिक सीमा पर है।"
+  },
+  {
+   "no": 28,
+   "type": "match",
+   "subject": "economy",
+   "question": "Match List-I with List-II and select the correct answer using the codes given below:",
+   "question_hi": "सूची-I को सूची-II से सुमेलित कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+   "listIHeading": "Term",
+   "listIHeading_hi": "शब्द",
+   "listIIHeading": "Meaning",
+   "listIIHeading_hi": "अर्थ",
+   "listI": [
+    "Broken windows theory",
+    "Minimalism",
+    "Anthropocene",
+    "Economic man"
+   ],
+   "listI_hi": [
+    "ब्रोकन विंडोज़ सिद्धांत",
+    "न्यूनतमवाद",
+    "एंथ्रोपोसीन",
+    "आर्थिक मानव"
+   ],
+   "listII": [
+    "Person who acts rationally for self-interest",
+    "Age in which humans drive changes in Earth's systems",
+    "Checking small offences prevents bigger crimes",
+    "Living with less consumption"
+   ],
+   "listII_hi": [
+    "स्वहित के लिए तार्किक ढंग से कार्य करने वाला व्यक्ति",
+    "वह युग जिसमें मनुष्य पृथ्वी की प्रणालियों में बदलाव का मुख्य कारक है",
+    "छोटे अपराध रोकने से बड़े अपराध रुकते हैं",
+    "कम उपभोग के साथ जीना"
+   ],
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "answer": "C",
+   "explanation": "Anthropocene is a popular term but has not been accepted as an official geological epoch.",
+   "explanation_hi": "एंथ्रोपोसीन प्रचलित शब्द है पर आधिकारिक भूवैज्ञानिक युग के रूप में स्वीकृत नहीं।"
+  },
+  {
+   "no": 29,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following in chronological order:",
+   "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "First Human Development Report",
+    "Bhutan begins to follow Gross National Happiness",
+    "First World Happiness Report",
+    "Easterlin's article on growth and happiness"
+   ],
+   "items_hi": [
+    "पहली मानव विकास रिपोर्ट",
+    "भूटान द्वारा सकल राष्ट्रीय प्रसन्नता का पालन आरंभ",
+    "पहली विश्व प्रसन्नता रिपोर्ट",
+    "वृद्धि और प्रसन्नता पर ईस्टरलिन का लेख"
+   ],
+   "options": [
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "answer": "D",
+   "explanation": "1972 (GNH), 1974 (Easterlin), 1990 (HDR), 2012 (WHR).",
+   "explanation_hi": "1972 (GNH), 1974 (ईस्टरलिन), 1990 (HDR), 2012 (WHR)।"
+  },
+  {
+   "no": 30,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following events related to happiness and well-being in chronological order:",
+   "question_hi": "प्रसन्नता और कल्याण से संबंधित निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "UN General Assembly resolution on happiness",
+    "OECD Guidelines on measuring subjective well-being",
+    "First World Happiness Report",
+    "Introduction of the WELLBY approach"
+   ],
+   "items_hi": [
+    "प्रसन्नता पर UN महासभा का प्रस्ताव",
+    "व्यक्तिपरक कल्याण मापने के OECD दिशानिर्देश",
+    "पहली विश्व प्रसन्नता रिपोर्ट",
+    "WELLBY दृष्टिकोण की प्रस्तुति"
+   ],
+   "options": [
+    "1, 3, 2, 4",
+    "1, 2, 3, 4",
+    "3, 1, 2, 4",
+    "1, 3, 4, 2"
+   ],
+   "answer": "A",
+   "explanation": "July 2011, April 2012, 2013 and 2021.",
+   "explanation_hi": "जुलाई 2011, अप्रैल 2012, 2013 और 2021।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following in chronological order:",
+   "question_hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Nobel Prize to Richard Thaler",
+    "World Development Report 'Mind, Society, and Behaviour'",
+    "Publication of the book 'Nudge'",
+    "Economic Survey chapter proposing BADLAV"
+   ],
+   "items_hi": [
+    "रिचर्ड थेलर को नोबेल पुरस्कार",
+    "विश्व विकास रिपोर्ट 'Mind, Society, and Behaviour'",
+    "'Nudge' पुस्तक का प्रकाशन",
+    "BADLAV का प्रस्ताव देने वाला आर्थिक समीक्षा का अध्याय"
+   ],
+   "options": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "3, 1, 2, 4",
+    "3, 2, 4, 1"
+   ],
+   "answer": "B",
+   "explanation": "2008, 2015, 2017 and 2019 (Economic Survey 2018-19).",
+   "explanation_hi": "2008, 2015, 2017 और 2019 (आर्थिक समीक्षा 2018-19)।"
+  },
+  {
+   "no": 32,
+   "type": "chronology",
+   "subject": "economy",
+   "question": "Arrange the following countries from the best to the lowest HDI rank in the Human Development Report 2026:",
+   "question_hi": "मानव विकास रिपोर्ट 2026 में निम्नलिखित देशों को सर्वोत्तम से निम्नतम HDI स्थान के क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Bangladesh",
+    "Pakistan",
+    "China",
+    "Sri Lanka"
+   ],
+   "items_hi": [
+    "बांग्लादेश",
+    "पाकिस्तान",
+    "चीन",
+    "श्रीलंका"
+   ],
+   "options": [
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 1, 2",
+    "3, 4, 2, 1"
+   ],
+   "answer": "C",
+   "explanation": "China 74, Sri Lanka 91, Bangladesh 134, Pakistan 166. India is 127.",
+   "explanation_hi": "चीन 74, श्रीलंका 91, बांग्लादेश 134, पाकिस्तान 166। भारत 127 पर है।"
+  },
+  {
+   "no": 33,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "In 1999, a satirical index by scholars of the London School of Economics, based partly on the sale of locks, found which country to be the most developed?",
+   "question_hi": "1999 में लंदन स्कूल ऑफ इकोनॉमिक्स के विद्वानों के एक व्यंग्यात्मक सूचकांक में, जो अंशतः तालों की बिक्री पर आधारित था, कौन-सा देश सर्वाधिक विकसित पाया गया?",
+   "options": [
+    "Bangladesh",
+    "Norway",
+    "Bhutan",
+    "Sweden"
+   ],
+   "answer": "A",
+   "explanation": "It was meant to show that the result of an index depends on the factors chosen. The USA, Norway and Sweden came near the bottom.",
+   "explanation_hi": "इसका उद्देश्य दिखाना था कि सूचकांक का परिणाम चुने गए कारकों पर निर्भर है। अमेरिका, नॉर्वे और स्वीडन सबसे नीचे के स्थानों में रहे।"
+  },
+  {
+   "no": 34,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "The first UN high-level meeting on happiness and well-being, held in April 2012, was chaired by the Prime Minister of which country?",
+   "question_hi": "अप्रैल 2012 में प्रसन्नता और कल्याण पर हुई पहली UN उच्च स्तरीय बैठक की अध्यक्षता किस देश के प्रधानमंत्री ने की?",
+   "options": [
+    "Finland",
+    "Bhutan",
+    "Denmark",
+    "India"
+   ],
+   "answer": "B",
+   "explanation": "Bhutan had followed Gross National Happiness since 1972. The first World Happiness Report came out at the same time.",
+   "explanation_hi": "भूटान 1972 से सकल राष्ट्रीय प्रसन्नता का पालन कर रहा था। पहली विश्व प्रसन्नता रिपोर्ट भी इसी समय आई।"
+  },
+  {
+   "no": 35,
+   "type": "mcq",
+   "subject": "economy",
+   "question": "If life expectancy at birth in a country is 55 years and the goalposts are 20 and 85 years, what is its health index in the HDI?",
+   "question_hi": "यदि किसी देश में जन्म के समय जीवन प्रत्याशा 55 वर्ष है और सीमाएँ 20 तथा 85 वर्ष हैं, तो HDI में उसका स्वास्थ्य सूचकांक कितना होगा?",
+   "options": [
+    "0.647",
+    "0.412",
+    "0.551",
+    "0.538"
+   ],
+   "answer": "D",
+   "explanation": "(55 - 20) / (85 - 20) = 35/65 = 0.538. The older goalpost of 83.57 gave 0.551.",
+   "explanation_hi": "(55 - 20) / (85 - 20) = 35/65 = 0.538। पुरानी सीमा 83.57 से 0.551 आता था।"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 334" font-family="Hind, Arial, sans-serif">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6275"/></marker></defs>
+<rect width="880" height="334" rx="14" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#14161c" text-anchor="start">Easterlin paradox (sketch of the idea, not to scale)</text>
+<text x="210" y="66" font-size="15" font-weight="700" fill="#14161c" text-anchor="middle">At one point of time</text>
+<text x="640" y="66" font-size="15" font-weight="700" fill="#14161c" text-anchor="middle">Over time (USA since 1960)</text>
+<line x1="60" y1="250" x2="370" y2="250" stroke="#5b6275" stroke-width="2"/>
+<line x1="60" y1="84" x2="60" y2="250" stroke="#5b6275" stroke-width="2"/>
+<line x1="470" y1="250" x2="790" y2="250" stroke="#5b6275" stroke-width="2"/>
+<line x1="470" y1="84" x2="470" y2="250" stroke="#5b6275" stroke-width="2"/>
+<line x1="425" y1="60" x2="425" y2="290" stroke="#c9d3ec" stroke-width="1.5"/>
+<rect x="105" y="190" width="70" height="60" rx="4" fill="#c9d3ec"/><rect x="245" y="110" width="70" height="140" rx="4" fill="#1f4fd1"/>
+<text x="140" y="272" font-size="13" font-weight="400" fill="#14161c" text-anchor="middle">Poorer person</text>
+<text x="280" y="272" font-size="13" font-weight="400" fill="#14161c" text-anchor="middle">Richer person</text>
+<text x="140" y="182" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">less happy</text>
+<text x="280" y="102" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">happier</text>
+<path d="M470 215 C580 200 680 160 780 100" fill="none" stroke="#1f4fd1" stroke-width="4"/>
+<line x1="470" y1="226" x2="780" y2="226" stroke="#e2412b" stroke-width="4"/>
+<text x="655" y="128" font-size="13.5" font-weight="700" fill="#1f4fd1" text-anchor="end">Income: about 3 times</text>
+<text x="770" y="244" font-size="13" font-weight="700" fill="#e2412b" text-anchor="end">Average happiness: flat</text>
+<text x="470" y="272" font-size="13" font-weight="400" fill="#14161c" text-anchor="middle">1960</text>
+<text x="775" y="272" font-size="13" font-weight="400" fill="#14161c" text-anchor="middle">about 2010</text>
+<text x="76" y="100" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="start">Happiness</text>
+<text x="440" y="316" font-size="13.5" font-weight="400" fill="#14161c" text-anchor="middle">Why: comparison, gains to the top, less social trust, adaptation</text>
+</svg>

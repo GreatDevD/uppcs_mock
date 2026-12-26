@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 316" font-family="Hind, Arial, sans-serif">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6275"/></marker></defs>
+<rect width="880" height="316" rx="14" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#14161c" text-anchor="start">Growth and development support each other</text>
+<rect x="30" y="70" width="200" height="92" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="130.0" y="97" font-size="16" font-weight="700" fill="#1f4fd1" text-anchor="middle">Economic growth</text>
+<text x="130.0" y="118" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">more output and income</text>
+<text x="130.0" y="136" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">(quantity)</text>
+<rect x="340" y="70" width="200" height="92" rx="10" fill="#f4f7ff" stroke="#5b6275" stroke-width="1.5"/>
+<text x="440.0" y="97" font-size="16" font-weight="700" fill="#5b6275" text-anchor="middle">Public policy</text>
+<text x="440.0" y="118" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">spends the income on</text>
+<text x="440.0" y="136" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">people</text>
+<rect x="650" y="70" width="200" height="92" rx="10" fill="#f4f7ff" stroke="#e2412b" stroke-width="1.5"/>
+<text x="750.0" y="97" font-size="16" font-weight="700" fill="#e2412b" text-anchor="middle">Development</text>
+<text x="750.0" y="118" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">health, education, nutrition</text>
+<text x="750.0" y="136" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">(quantity + quality)</text>
+<line x1="234" y1="116" x2="332" y2="116" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<line x1="544" y1="116" x2="642" y2="116" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="283" y="106" font-size="12.5" font-weight="400" fill="#14161c" text-anchor="middle">income</text>
+<text x="593" y="106" font-size="12.5" font-weight="400" fill="#14161c" text-anchor="middle">services</text>
+<path d="M750 166 L750 215 L130 215 L130 172" fill="none" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<text x="440" y="206" font-size="13.5" font-weight="700" fill="#e2412b" text-anchor="middle">healthy, educated people raise growth again</text>
+<rect x="30" y="240" width="820" height="58" rx="10" fill="#fff5f3" stroke="#e2412b" stroke-width="1.5"/>
+<text x="440" y="264" font-size="13.5" font-weight="400" fill="#14161c" text-anchor="middle">If policy is missing: growth stays high for some time, development stays low,</text>
+<text x="440" y="284" font-size="13.5" font-weight="400" fill="#14161c" text-anchor="middle">and in the end growth also falls</text>
+</svg>

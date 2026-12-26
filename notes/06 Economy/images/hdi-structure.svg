@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" font-family="Hind, Arial, sans-serif">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5b6275"/></marker></defs>
+<rect width="880" height="370" rx="14" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="700" fill="#14161c" text-anchor="start">Human Development Index: 3 dimensions, 4 indicators, 1 number</text>
+<rect x="24" y="52" width="250" height="38" rx="10" fill="#1f4fd1"/>
+<text x="149.0" y="77" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Health</text>
+<rect x="294" y="52" width="292" height="38" rx="10" fill="#1f4fd1"/>
+<text x="440.0" y="77" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Education</text>
+<rect x="606" y="52" width="250" height="38" rx="10" fill="#1f4fd1"/>
+<text x="731.0" y="77" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Standard of living</text>
+<rect x="24" y="112" width="250" height="76" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="149.0" y="139" font-size="16" font-weight="700" fill="#1f4fd1" text-anchor="middle">Life expectancy at birth</text>
+<text x="149.0" y="160" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">20 to 85 years</text>
+<rect x="294" y="112" width="140" height="76" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="364" y="134" font-size="14" font-weight="700" fill="#1f4fd1" text-anchor="middle">Mean years</text>
+<text x="364" y="154" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">adults aged 25+</text>
+<text x="364" y="174" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">0 to 15 years</text>
+<rect x="446" y="112" width="140" height="76" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="516" y="134" font-size="14" font-weight="700" fill="#1f4fd1" text-anchor="middle">Expected years</text>
+<text x="516" y="154" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">school-entry age</text>
+<text x="516" y="174" font-size="12" font-weight="400" fill="#5b6275" text-anchor="middle">0 to 18 years</text>
+<rect x="606" y="112" width="250" height="76" rx="10" fill="#f4f7ff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="731.0" y="139" font-size="16" font-weight="700" fill="#1f4fd1" text-anchor="middle">GNI per capita (PPP $)</text>
+<text x="731.0" y="160" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">$100 to $75,000 (log scale)</text>
+<line x1="149" y1="190" x2="149" y2="214" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<rect x="64" y="218" width="170" height="34" rx="10" fill="#ffffff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="149" y="240" font-size="13.5" font-weight="400" fill="#14161c" text-anchor="middle">Health index</text>
+<line x1="440" y1="190" x2="440" y2="214" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<rect x="355" y="218" width="170" height="34" rx="10" fill="#ffffff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="440" y="240" font-size="13.5" font-weight="400" fill="#14161c" text-anchor="middle">Education index</text>
+<line x1="731" y1="190" x2="731" y2="214" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<rect x="646" y="218" width="170" height="34" rx="10" fill="#ffffff" stroke="#1f4fd1" stroke-width="1.5"/>
+<text x="731" y="240" font-size="13.5" font-weight="400" fill="#14161c" text-anchor="middle">Income index</text>
+<line x1="149" y1="254" x2="330" y2="292" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<line x1="440" y1="254" x2="440" y2="288" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<line x1="731" y1="254" x2="550" y2="292" stroke="#5b6275" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="294" width="280" height="58" rx="10" fill="#fff5f3" stroke="#e2412b" stroke-width="1.5"/>
+<text x="440" y="318" font-size="17" font-weight="700" fill="#e2412b" text-anchor="middle">HDI (0 to 1)</text>
+<text x="440" y="340" font-size="12.5" font-weight="400" fill="#5b6275" text-anchor="middle">geometric mean of the three indices</text>
+</svg>
