@@ -98,6 +98,9 @@ STEP 5 – PRELIMS SPECIAL (at least 35 questions)
 - One test file: tests/<today>_subject-<subject>-<NN>-<short-topic>.json
   (e.g. 2026-12-26_subject-geography-12-drainage.json), kind "subject", title
   "<Subject> <NN> <Topic> – Prelims special", exactly as FORMAT.md says.
+- NN is the chapter's own number and must be new for that subject (check tests/ first;
+  never reuse a number), and the words after it name the chapter. The site shows the
+  test as "<Subject> <N> · <Chapter words>", e.g. "History 3 · Vedic Age".
 - At least 35 questions, all from this chapter. Mix: statements code 9, "how many
   are correct" 6, assertion–reason 7, match the following 6, order / chronology 4,
   single fact 3. Answers spread evenly over A–D.

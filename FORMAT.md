@@ -14,7 +14,7 @@ Each test is one JSON file in the `tests/` folder. The site lists every `.json` 
 | UPSSSC VDO/VPO mock (100 questions, 120 min) | `2026-12-25_upsssc-vpo-vdo-full-01.json` |
 | Subject-wise (one subject, daily) | `2026-12-19_subject-polity-01.json` |
 
-The Mock section groups tests by category (Full Length, Sectional, then one group per subject) and names them from the file name: `subject-polity-03` → **Polity 3**, `full-length-02` → **Full Mock 2**, `sectional-history-geography-01` → **History & Geography 1**. So keep the subject and the number at the end of the name. Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
+The Mock section groups tests by category (Full Length, Sectional, then one group per subject) and names them from the file name: `subject-history-03-vedic-age` → **History 3 · Vedic Age**, `subject-polity-03` → **Polity 3**, `full-length-02` → **Full Mock 2**, `sectional-history-geography-01` → **History & Geography 1**. Each subject test gets its own number: `subject-<subject>-<NN>-<chapter-words>`, numbered 01, 02, 03 … per subject without repeats, with one to three words of the chapter after the number. The site shows it as **<Subject> <N> · <Chapter words>**, e.g. `2026-12-26_subject-history-03-vedic-age.json` → **History 3 · Vedic Age**, so tests of one subject never share a name. Starting with the date keeps the newest test at the top. Put the type in the name as well; if `kind` is missing, the site guesses it from the words `full`, `sectional` or `subject` in the name.
 
 ## Test fields
 

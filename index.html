@@ -366,7 +366,12 @@ function testInfo(file){const n=file.replace(/\.json$/i,'');const m=n.match(/^(\
  else if(kind==='sectional'){cat='sectional';const subs=base.replace(/^sectional[-_ ]*/,'').split(/[-_ ]+/).filter(Boolean).map(cap).join(' & ');name=(subs||'Sectional')+(num?' '+num:'')}
  else if(kind==='pyq'){cat='pyq';name=cap(base.replace(/^pyq[-_ ]*/,'').replace(/[-_]+/g,' ')).replace(/\bUppcs\b/,'UPPCS').replace(/\bGs(\d)\b/,'GS-$1')||'Paper'}
  else if(kind==='practice'){cat='practice';name=cap(base.replace(/[-_]+/g,' '))+(num?' '+num:'')}
- else{const s=base.replace(/^subject[-_ ]*/,'');const hit=TSUB.find(([k])=>s===k||s.startsWith(k+'-'));cat=hit?hit[0].replace(/^up$/,'up-special'):(s||'other');name=(hit?hit[1]:cap(s.replace(/[-_]+/g,' ')))+(num?' '+num:'')}
+ else{// subject-<subject>-<NN>[-<chapter words>] → "History 3 · Vedic Age"; also subject-<subject>-<NN>
+  const s=slug.replace(/^subject[-_ ]*/,'');const hit=TSUB.find(([k])=>s===k||s.startsWith(k+'-'));
+  const rest=hit?s.slice(hit[0].length).replace(/^[-_ ]+/,''):s;const m2=rest.match(/^(\d+)(?:[-_ ]+(.*))?$/);
+  const n2=m2?+m2[1]:num,ch=m2&&m2[2]?cap(m2[2].replace(/[-_]+/g,' ')):'';
+  cat=hit?hit[0].replace(/^up$/,'up-special'):((s.replace(/[-_ ]*\d.*$/,''))||'other');
+  name=(hit?hit[1]:cap(cat.replace(/[-_]+/g,' ')))+(n2?' '+n2:'')+(ch?' · '+ch:'');return {file,id:n,date,kind,cat,num:n2,name:name.trim()}}
  return {file,id:n,date,kind,cat,num,name:name.trim()}}
 async function loadTests(force){if(tests&&!force)return tests;const l=await listDir('tests');
  tests=l.filter(x=>x.type==='file'&&/\.json$/i.test(x.name)).map(x=>testInfo(x.name)).sort((a,b)=>b.file.localeCompare(a.file));

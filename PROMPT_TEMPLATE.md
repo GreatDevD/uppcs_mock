@@ -8,14 +8,17 @@ Reply with only the JSON inside a single ```json code block, then one line:
 "File name: <file name>". No other text.
 
 TEST DETAILS
-- Title: <e.g. Polity – Subject Test 03>
+- Title: <e.g. History 03 Vedic Age>
 - Kind: <full | sectional | subject | pyq>
 - Date: <YYYY-MM-DD>
 - Time in minutes: <e.g. 40, or leave blank for 0.8 min per question>
 
 FILE NAME
 <date>_<kind>-<short-name>.json, all lowercase, hyphens instead of spaces.
-Examples: 2026-12-20_full-length-01.json, 2026-12-19_subject-polity-03.json,
+For a subject test: <date>_subject-<subject>-<NN>-<1 to 3 chapter words>.json, where NN is
+the next unused number for that subject (01, 02, 03 …). Never give two tests the same
+subject and number. The site shows it as "History 3 · Vedic Age".
+Examples: 2026-12-20_full-length-01.json, 2026-12-26_subject-history-03-vedic-age.json,
 2026-12-21_sectional-history-geography-02.json
 
 TOP-LEVEL FIELDS
