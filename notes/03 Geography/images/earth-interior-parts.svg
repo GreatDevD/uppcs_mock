@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="470" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.5: Major parts of the Earth's interior (after Thompson &amp; Moses)</text>
+<path d="M120,440 L120,40 A400,400 0 0 1 520,440 Z" fill="#d9c7a6" stroke="#14161c" stroke-width="1"/>
+<path d="M120,440 L120,52 A388,388 0 0 1 508,440 Z" fill="#e7b98a" stroke="#14161c" stroke-width="1"/>
+<path d="M120,440 L120,68 A372,372 0 0 1 492,440 Z" fill="#f0c9a0" stroke="#14161c" stroke-width="1"/>
+<path d="M120,440 L120,95 A345,345 0 0 1 465,440 Z" fill="#d48a5a" stroke="#14161c" stroke-width="1"/>
+<path d="M120,440 L120,215 A225,225 0 0 1 345,440 Z" fill="#f7dc8a" stroke="#14161c" stroke-width="1"/>
+<path d="M120,440 L120,225 A215,215 0 0 1 335,440 Z" fill="#f3c04f" stroke="#14161c" stroke-width="1"/>
+<path d="M120,440 L120,350 A90,90 0 0 1 210,440 Z" fill="#f08a24" stroke="#14161c" stroke-width="1"/>
+<line x1="201.9" y1="54.6" x2="560.0" y2="66.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="201.9" cy="54.6" r="3.0" fill="#14161c"/>
+<text x="566.0" y="70.0" font-size="12.5" fill="#14161c" font-weight="700">Crust: 5–65 km (3–40 mi) thick</text>
+<line x1="274.6" y1="92.9" x2="560.0" y2="118.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="274.6" cy="92.9" r="3.0" fill="#14161c"/>
+<text x="566.0" y="122.0" font-size="12.5" fill="#14161c">Lithosphere: 75–125 km (47–78 mi)</text>
+<line x1="330.4" y1="150.4" x2="560.0" y2="170.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="330.4" cy="150.4" r="3.0" fill="#14161c"/>
+<text x="566.0" y="174.0" font-size="12.5" fill="#14161c">Asthenosphere: 250–700 km (155–435 mi)</text>
+<line x1="325.1" y1="234.9" x2="560.0" y2="222.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="325.1" cy="234.9" r="3.0" fill="#14161c"/>
+<text x="566.0" y="226.0" font-size="12.5" fill="#14161c" font-weight="700">Mantle: about 2,950 km (1,800 mi) thick</text>
+<line x1="293.4" y1="304.6" x2="560.0" y2="274.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="293.4" cy="304.6" r="3.0" fill="#14161c"/>
+<text x="566.0" y="278.0" font-size="12.5" fill="#14161c">Transition zone</text>
+<line x1="261.3" y1="364.9" x2="560.0" y2="326.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="261.3" cy="364.9" r="3.0" fill="#14161c"/>
+<text x="566.0" y="330.0" font-size="12.5" fill="#14161c" font-weight="700">Outer core – liquid Fe-Ni: 2,250 km (1,400 mi)</text>
+<line x1="167.0" y1="422.9" x2="560.0" y2="378.0" stroke="#5b6275" stroke-width="1"/>
+<circle cx="167.0" cy="422.9" r="3.0" fill="#14161c"/>
+<text x="566.0" y="382.0" font-size="12.5" fill="#14161c" font-weight="700">Inner core – solid Fe-Ni: 1,255 km (780 mi) radius</text>
+<text x="566.0" y="452.0" font-size="11" fill="#5b6275">Layer widths not to scale</text>
+<text x="566.0" y="430.0" font-size="13" fill="#1f4fd1" font-weight="700">Total: 6,375 km (3,961 mi) to the centre</text>
+</svg>

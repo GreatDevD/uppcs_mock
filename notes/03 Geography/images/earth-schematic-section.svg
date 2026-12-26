@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="560" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.4: Schematic section of the Earth – depth, density and composition</text>
+<rect x="250.0" y="60.0" width="310.0" height="16.6" rx="0" fill="#d9c7a6" stroke="#14161c" stroke-width="1"/>
+<text x="405.0" y="73.3" font-size="10" fill="#14161c" font-weight="700" text-anchor="middle">Crust</text>
+<rect x="250.0" y="76.6" width="310.0" height="37.2" rx="0" fill="#e7b98a" stroke="#14161c" stroke-width="1"/>
+<text x="405.0" y="100.2" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Upper mantle (to 200 km)</text>
+<rect x="250.0" y="113.8" width="310.0" height="63.2" rx="0" fill="#e29f6a" stroke="#14161c" stroke-width="1"/>
+<text x="405.0" y="150.4" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Transition zone (200–700 km)</text>
+<rect x="250.0" y="177.0" width="310.0" height="165.4" rx="0" fill="#c9774a" stroke="#14161c" stroke-width="1"/>
+<text x="405.0" y="264.7" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Lower mantle</text>
+<rect x="250.0" y="342.4" width="310.0" height="120.8" rx="0" fill="#f3c04f" stroke="#14161c" stroke-width="1"/>
+<text x="405.0" y="407.8" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Outer core (liquid)</text>
+<rect x="250.0" y="463.2" width="310.0" height="56.8" rx="0" fill="#f08a24" stroke="#14161c" stroke-width="1"/>
+<text x="405.0" y="496.6" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Inner core (solid)</text>
+<text x="190.0" y="50.0" font-size="12" fill="#5b6275" font-weight="700" text-anchor="middle">Depth (km)</text>
+<text x="100.0" y="50.0" font-size="12" fill="#5b6275" font-weight="700" text-anchor="middle">Density (g/cm³)</text>
+<line x1="242.0" y1="60.0" x2="250.0" y2="60.0" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="64.0" font-size="12" fill="#14161c" text-anchor="end">0</text>
+<line x1="242.0" y1="76.6" x2="250.0" y2="76.6" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="80.6" font-size="12" fill="#14161c" text-anchor="end">30</text>
+<line x1="242.0" y1="113.8" x2="250.0" y2="113.8" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="117.8" font-size="12" fill="#14161c" text-anchor="end">200</text>
+<line x1="242.0" y1="177.0" x2="250.0" y2="177.0" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="181.0" font-size="12" fill="#14161c" text-anchor="end">700</text>
+<line x1="242.0" y1="342.4" x2="250.0" y2="342.4" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="346.4" font-size="12" fill="#14161c" text-anchor="end">2,900</text>
+<line x1="242.0" y1="463.2" x2="250.0" y2="463.2" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="467.2" font-size="12" fill="#14161c" text-anchor="end">5,150</text>
+<line x1="242.0" y1="520.0" x2="250.0" y2="520.0" stroke="#14161c" stroke-width="1.5"/>
+<text x="238.0" y="524.0" font-size="12" fill="#14161c" text-anchor="end">6,371</text>
+<text x="100.0" y="64.0" font-size="12" fill="#1f4fd1" text-anchor="middle">2.90</text>
+<text x="100.0" y="80.6" font-size="12" fill="#1f4fd1" text-anchor="middle">3.3</text>
+<text x="100.0" y="117.8" font-size="12" fill="#1f4fd1" text-anchor="middle">rapid rise to 4.3</text>
+<text x="100.0" y="251.6" font-size="12" fill="#1f4fd1" text-anchor="middle">gradual rise</text>
+<text x="100.0" y="346.4" font-size="12" fill="#1f4fd1" text-anchor="middle">5.5 | 10.0</text>
+<text x="100.0" y="467.2" font-size="12" fill="#1f4fd1" text-anchor="middle">12.3 | 13.3</text>
+<text x="100.0" y="524.0" font-size="12" fill="#1f4fd1" text-anchor="middle">13.6</text>
+<text x="572.0" y="52.0" font-size="12" fill="#5b6275" font-weight="700">Composition</text>
+<line x1="560.0" y1="70.8" x2="572.0" y2="70.8" stroke="#5b6275" stroke-width="1"/>
+<text x="576.0" y="74.8" font-size="11.5" fill="#14161c">Siliceous rocks</text>
+<line x1="560.0" y1="97.1" x2="572.0" y2="97.1" stroke="#5b6275" stroke-width="1"/>
+<text x="576.0" y="101.1" font-size="11.5" fill="#14161c">Ultramafic rock: olivine and pyroxenes</text>
+<line x1="560.0" y1="145.2" x2="572.0" y2="145.2" stroke="#5b6275" stroke-width="1"/>
+<text x="576.0" y="149.2" font-size="11.5" fill="#14161c">Dense polymorphs of olivine and pyroxenes</text>
+<line x1="560.0" y1="262.8" x2="572.0" y2="262.8" stroke="#5b6275" stroke-width="1"/>
+<text x="576.0" y="266.8" font-size="11.5" fill="#14161c">Dense oxides – periclase (MgO), stishovite (SiO₂)</text>
+<line x1="560.0" y1="399.3" x2="572.0" y2="399.3" stroke="#5b6275" stroke-width="1"/>
+<text x="576.0" y="403.3" font-size="11.5" fill="#14161c">Liquid metal Fe-Ni + a lighter element (e.g. Si)</text>
+<line x1="560.0" y1="494.0" x2="572.0" y2="494.0" stroke="#5b6275" stroke-width="1"/>
+<text x="576.0" y="498.0" font-size="11.5" fill="#14161c">Solid metal (Fe-Ni)</text>
+<text x="440.0" y="548.0" font-size="11" fill="#5b6275" text-anchor="middle">Depth scale stretched near the top so the thin crust shows. Density jumps sharply at 2,900 km (mantle → core).</text>
+</svg>

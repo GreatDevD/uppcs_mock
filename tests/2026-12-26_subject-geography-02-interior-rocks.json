@@ -1,0 +1,1047 @@
+{
+ "id": "2026-12-26_subject-geography-02-interior-rocks",
+ "title": "Geography 02 Interior of the Earth and rocks – Prelims special",
+ "title_hi": "भूगोल 02 पृथ्वी का आंतरिक भाग और चट्टानें – प्रारंभिक परीक्षा विशेष",
+ "kind": "subject",
+ "subject": "geography",
+ "date": "2026-12-26",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "40 UPPCS-pattern questions on the Earth system, interior, seismic waves and rocks (Majid Husain, Chapter 2 part 1, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the four spheres of the Earth:",
+   "question_hi": "पृथ्वी के चार मंडलों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The atmosphere, hydrosphere and lithosphere are abiotic spheres.",
+    "The boundaries between the spheres are sharp and fixed.",
+    "The biosphere extends from the ocean floor to about 8 km into the atmosphere."
+   ],
+   "statements_hi": [
+    "वायुमंडल, जलमंडल और स्थलमंडल अजैविक मंडल हैं।",
+    "मंडलों के बीच की सीमाएँ तीखी और स्थिर हैं।",
+    "जैवमंडल समुद्र तल से वायुमंडल में लगभग 8 km तक फैला है।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The spheres are open systems with transitional boundaries, so statement 2 is wrong.",
+   "explanation_hi": "मंडल संक्रमणकालीन सीमाओं वाले खुले तंत्र हैं, इसलिए कथन 2 गलत है।"
+  },
+  {
+   "no": 2,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the term geomorphology:",
+   "question_hi": "भू-आकृति विज्ञान शब्द के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It arose in the US Geological Survey in the 1880s.",
+    "It is thought to have been coined by J.W. Powell and W.J. McGee.",
+    "Morphometry is the quantitative analysis of landforms."
+   ],
+   "statements_hi": [
+    "यह 1880 के दशक में अमेरिकी भूवैज्ञानिक सर्वेक्षण में आया।",
+    "माना जाता है कि इसे जे.डब्ल्यू. पॉवेल और डब्ल्यू.जे. मैक्गी ने दिया।",
+    "आकारमिति स्थलाकृतियों का मात्रात्मक विश्लेषण है।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "All three are points from the book.",
+   "explanation_hi": "तीनों पुस्तक के बिंदु हैं।"
+  },
+  {
+   "no": 3,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the Earth's interior:",
+   "question_hi": "पृथ्वी के आंतरिक भाग के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The crust makes up less than 1% of the Earth's volume.",
+    "The Gutenberg discontinuity lies at a depth of about 2,900 km.",
+    "The asthenosphere is one of the chemical layers of the Earth."
+   ],
+   "statements_hi": [
+    "भूपर्पटी पृथ्वी के आयतन का 1% से कम है।",
+    "गुटेनबर्ग असांतत्य लगभग 2,900 km गहराई पर है।",
+    "दुर्बलतामंडल पृथ्वी की रासायनिक परतों में से एक है।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "The asthenosphere is a physical (mechanical) layer; the chemical layers are crust, mantle and core.",
+   "explanation_hi": "दुर्बलतामंडल एक भौतिक (यांत्रिक) परत है; रासायनिक परतें भूपर्पटी, मैंटल और क्रोड हैं।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about seismic waves:",
+   "question_hi": "भूकंपीय तरंगों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "P-waves can travel through solids, liquids and gases.",
+    "S-waves are longitudinal waves like sound waves.",
+    "Surface waves are recorded last on a seismograph."
+   ],
+   "statements_hi": [
+    "P-तरंगें ठोस, द्रव और गैस से गुज़र सकती हैं।",
+    "S-तरंगें ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें हैं।",
+    "धरातलीय तरंगें सिस्मोग्राफ़ पर सबसे अंत में दर्ज होती हैं।"
+   ],
+   "options": [
+    "1 and 3 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "S-waves are transverse (particles move at right angles to the ray, like water ripples or light); P-waves are longitudinal like sound.",
+   "explanation_hi": "S-तरंगें अनुप्रस्थ हैं (कण किरण के समकोण पर हिलते हैं, पानी की लहर या प्रकाश जैसे); P-तरंगें ध्वनि जैसी अनुदैर्ध्य हैं।"
+  },
+  {
+   "no": 5,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about shadow zones:",
+   "question_hi": "छाया क्षेत्रों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The P-wave shadow zone lies between about 105° and 145° from the epicentre.",
+    "The S-wave shadow zone is smaller than the P-wave shadow zone.",
+    "Beyond 145° from the epicentre only P-waves are recorded."
+   ],
+   "statements_hi": [
+    "P-तरंग छाया क्षेत्र अधिकेंद्र से लगभग 105° और 145° के बीच है।",
+    "S-तरंग छाया क्षेत्र P-तरंग छाया क्षेत्र से छोटा है।",
+    "अधिकेंद्र से 145° के बाद केवल P-तरंगें दर्ज होती हैं।"
+   ],
+   "options": [
+    "2 only",
+    "1 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "The S shadow covers everything beyond 105°, so it is much larger than the P shadow belt.",
+   "explanation_hi": "S छाया 105° के बाद सब कुछ ढकती है, इसलिए यह P छाया पट्टी से बहुत बड़ी है।"
+  },
+  {
+   "no": 6,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the core:",
+   "question_hi": "क्रोड के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The core is made mainly of nickel and iron.",
+    "The inner core is solid because it is cooler than the outer core.",
+    "The flow of the liquid outer core produces the Earth's magnetic field."
+   ],
+   "statements_hi": [
+    "क्रोड मुख्यतः निकल और लोहे से बना है।",
+    "आंतरिक क्रोड ठोस है क्योंकि यह बाह्य क्रोड से ठंडा है।",
+    "द्रव बाह्य क्रोड का प्रवाह पृथ्वी का चुंबकीय क्षेत्र बनाता है।"
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "The inner core is hotter still; it is solid because of enormous pressure.",
+   "explanation_hi": "आंतरिक क्रोड और भी गर्म है; यह भारी दाब के कारण ठोस है।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about igneous rocks:",
+   "question_hi": "आग्नेय चट्टानों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "They usually contain fossils.",
+    "Intrusive igneous rocks have larger crystals than extrusive ones.",
+    "Most lava plateaus were formed by fissure eruptions."
+   ],
+   "statements_hi": [
+    "इनमें प्रायः जीवाश्म होते हैं।",
+    "अंतर्वेधी आग्नेय चट्टानों के क्रिस्टल बहिर्वेधी चट्टानों से बड़े होते हैं।",
+    "अधिकांश लावा पठार दरारी उद्गारों से बने।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Igneous rocks are not fossiliferous. Slow cooling at depth gives large crystals; fissure (quiet) eruptions built the lava plateaus.",
+   "explanation_hi": "आग्नेय चट्टानों में जीवाश्म नहीं होते। गहराई में धीमी ठंडक से बड़े क्रिस्टल बनते हैं; दरारी (शांत) उद्गारों ने लावा पठार बनाए।"
+  },
+  {
+   "no": 8,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about intrusive forms:",
+   "question_hi": "अंतर्वेधी रूपों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "A batholith has an exposed area of 100 sq km or more.",
+    "A laccolith has a domed roof and a flat floor.",
+    "A lopolith is a dome-shaped intrusion."
+   ],
+   "statements_hi": [
+    "बैथोलिथ का खुला क्षेत्र 100 वर्ग km या अधिक होता है।",
+    "लैकोलिथ की छत गुंबदाकार और तल समतल होता है।",
+    "लोपोलिथ गुंबदाकार अंतर्वेधन है।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "A lopolith is saucer-shaped (concave basin), the opposite of a laccolith.",
+   "explanation_hi": "लोपोलिथ तश्तरी के आकार का (अवतल द्रोणी) होता है, लैकोलिथ का उल्टा।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about loess:",
+   "question_hi": "लोएस के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Loess is a wind-blown silt deposited far from its source.",
+    "Loess is well stratified.",
+    "Loess deposits are most extensive in northern China."
+   ],
+   "statements_hi": [
+    "लोएस अपने स्रोत से दूर जमा पवन-उड़ाई गाद है।",
+    "लोएस भली-भाँति स्तरित होता है।",
+    "लोएस निक्षेप उत्तरी चीन में सबसे विस्तृत हैं।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only"
+   ],
+   "answer": "B",
+   "explanation": "Loess is unstratified – that lack of layering is the evidence of its wind origin.",
+   "explanation_hi": "लोएस अस्तरित होता है – परतों का न होना ही इसकी पवन-उत्पत्ति का प्रमाण है।"
+  },
+  {
+   "no": 10,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about metamorphic rocks:",
+   "question_hi": "कायांतरित चट्टानों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Fossils are usually destroyed during metamorphism.",
+    "Marble is formed from sandstone.",
+    "Slate is a low-grade metamorphic rock formed from shale."
+   ],
+   "statements_hi": [
+    "कायांतरण में प्रायः जीवाश्म नष्ट हो जाते हैं।",
+    "संगमरमर बलुआ पत्थर से बनता है।",
+    "स्लेट शेल से बनी निम्न-श्रेणी कायांतरित चट्टान है।"
+   ],
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Marble forms from limestone; sandstone becomes quartzite.",
+   "explanation_hi": "संगमरमर चूना पत्थर से बनता है; बलुआ पत्थर क्वार्ट्ज़ाइट बनता है।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Seismic waves",
+    "Meteorites",
+    "Deep mines and boreholes",
+    "Gravity and magnetism"
+   ],
+   "statements_hi": [
+    "भूकंपीय तरंगें",
+    "उल्कापिंड",
+    "गहरी खदानें और बोरहोल",
+    "गुरुत्व और चुंबकत्व"
+   ],
+   "prompt": "How many of the above are indirect sources of information about the Earth's interior?",
+   "prompt_hi": "उपर्युक्त में से कितने पृथ्वी के आंतरिक भाग की जानकारी के अप्रत्यक्ष स्रोत हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Seismic waves, meteorites and gravity/magnetism are indirect sources; mines and boreholes are direct (but shallow).",
+   "explanation_hi": "भूकंपीय तरंगें, उल्कापिंड और गुरुत्व/चुंबकत्व अप्रत्यक्ष स्रोत हैं; खदानें और बोरहोल प्रत्यक्ष (पर उथले) हैं।"
+  },
+  {
+   "no": 12,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Lithosphere",
+    "Asthenosphere",
+    "Mantle",
+    "Mesosphere"
+   ],
+   "statements_hi": [
+    "स्थलमंडल",
+    "दुर्बलतामंडल",
+    "मैंटल",
+    "मध्यमंडल"
+   ],
+   "prompt": "How many of the above are layers based on physical (mechanical) state?",
+   "prompt_hi": "उपर्युक्त में से कितनी परतें भौतिक (यांत्रिक) अवस्था पर आधारित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Lithosphere, asthenosphere and mesosphere are physical layers; the mantle is a chemical layer.",
+   "explanation_hi": "स्थलमंडल, दुर्बलतामंडल और मध्यमंडल भौतिक परतें हैं; मैंटल रासायनिक परत है।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Batholith",
+    "Sill",
+    "Stock",
+    "Phacolith"
+   ],
+   "statements_hi": [
+    "बैथोलिथ",
+    "सिल",
+    "स्टॉक",
+    "फैकोलिथ"
+   ],
+   "prompt": "How many of the above are intrusive igneous forms?",
+   "prompt_hi": "उपर्युक्त में से कितने अंतर्वेधी आग्नेय रूप हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four cooled inside the crust, so all are intrusive; only lava that cools on the surface (e.g. plateau basalt) is extrusive.",
+   "explanation_hi": "चारों भूपर्पटी के अंदर ठंडे हुए, इसलिए सभी अंतर्वेधी हैं; केवल सतह पर ठंडा लावा (जैसे पठारी बेसाल्ट) बहिर्वेधी है।"
+  },
+  {
+   "no": 14,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Gneiss",
+    "Shale",
+    "Quartzite",
+    "Granite"
+   ],
+   "statements_hi": [
+    "नाइस",
+    "शेल",
+    "क्वार्ट्ज़ाइट",
+    "ग्रेनाइट"
+   ],
+   "prompt": "How many of the above are metamorphic rocks?",
+   "prompt_hi": "उपर्युक्त में से कितनी कायांतरित चट्टानें हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Gneiss and quartzite are metamorphic; shale is sedimentary and granite igneous.",
+   "explanation_hi": "नाइस और क्वार्ट्ज़ाइट कायांतरित हैं; शेल अवसादी और ग्रेनाइट आग्नेय है।"
+  },
+  {
+   "no": 15,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following features of rocks:",
+   "question_hi": "चट्टानों की निम्नलिखित विशेषताओं पर विचार कीजिए:",
+   "statements": [
+    "Layers (strata)",
+    "Fossils",
+    "Porosity",
+    "Crystalline texture formed from magma"
+   ],
+   "statements_hi": [
+    "परतें (स्तर)",
+    "जीवाश्म",
+    "सरंध्रता",
+    "मैग्मा से बना क्रिस्टलीय गठन"
+   ],
+   "prompt": "How many of the above are typical of sedimentary rocks?",
+   "prompt_hi": "उपर्युक्त में से कितनी अवसादी चट्टानों की विशिष्ट विशेषताएँ हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Strata, fossils and porosity mark sedimentary rocks; crystalline texture from magma marks igneous rocks.",
+   "explanation_hi": "स्तर, जीवाश्म और सरंध्रता अवसादी चट्टानों के लक्षण हैं; मैग्मा से बना क्रिस्टलीय गठन आग्नेय का।"
+  },
+  {
+   "no": 16,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following regions:",
+   "question_hi": "निम्नलिखित क्षेत्रों पर विचार कीजिए:",
+   "statements": [
+    "Deccan",
+    "Columbia plateau",
+    "Paraná (Brazil)",
+    "Iceland"
+   ],
+   "statements_hi": [
+    "दक्कन",
+    "कोलंबिया पठार",
+    "पराना (ब्राज़ील)",
+    "आइसलैंड"
+   ],
+   "prompt": "How many of the above are lava (basalt) plateaus?",
+   "prompt_hi": "उपर्युक्त में से कितने लावा (बेसाल्ट) पठार हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are shown as lava plateaus in Fig 2.9 (Iceland lies on the Mid-Atlantic Ridge). Tibet, by contrast, was raised by plate collision.",
+   "explanation_hi": "चित्र 2.9 में चारों लावा पठार दिखाए गए हैं (आइसलैंड मध्य-अटलांटिक कटक पर है)। इसके विपरीत तिब्बत प्लेट टकराव से उठा।"
+  },
+  {
+   "no": 17,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following minerals:",
+   "question_hi": "निम्नलिखित खनिजों पर विचार कीजिए:",
+   "statements": [
+    "Topaz",
+    "Calcite",
+    "Corundum",
+    "Apatite"
+   ],
+   "statements_hi": [
+    "टोपाज़",
+    "कैल्साइट",
+    "कोरंडम",
+    "एपेटाइट"
+   ],
+   "prompt": "How many of the above are harder than quartz on the Mohs scale?",
+   "prompt_hi": "मोह्स पैमाने पर उपर्युक्त में से कितने क्वार्ट्ज़ से कठोर हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Quartz is 7; topaz (8) and corundum (9) are harder, while calcite (3) and apatite (5) are softer.",
+   "explanation_hi": "क्वार्ट्ज़ 7 है; टोपाज़ (8) और कोरंडम (9) अधिक कठोर हैं, जबकि कैल्साइट (3) और एपेटाइट (5) नरम हैं।"
+  },
+  {
+   "no": 18,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): S-waves are not recorded on the side of the Earth opposite the focus beyond about 105°.",
+   "assertion_hi": "अभिकथन (A): फोकस के विपरीत पृथ्वी की ओर लगभग 105° के बाद S-तरंगें दर्ज नहीं होतीं।",
+   "reason": "Reason (R): S-waves cannot pass through the liquid outer core.",
+   "reason_hi": "कारण (R): S-तरंगें द्रव बाह्य क्रोड से नहीं गुज़र सकतीं।",
+   "answer": "A",
+   "explanation": "R correctly explains A – this is the proof of the liquid outer core.",
+   "explanation_hi": "R, A की सही व्याख्या है – यही द्रव बाह्य क्रोड का प्रमाण है।"
+  },
+  {
+   "no": 19,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Surface waves are the most destructive earthquake waves.",
+   "assertion_hi": "अभिकथन (A): धरातलीय तरंगें सबसे विनाशकारी भूकंपीय तरंगें हैं।",
+   "reason": "Reason (R): Surface waves are the fastest of all seismic waves.",
+   "reason_hi": "कारण (R): धरातलीय तरंगें सभी भूकंपीय तरंगों में सबसे तेज़ हैं।",
+   "answer": "C",
+   "explanation": "Surface waves are the slowest; they are destructive because they move the ground surface with large, long waves.",
+   "explanation_hi": "धरातलीय तरंगें सबसे धीमी हैं; वे विनाशकारी हैं क्योंकि बड़ी, लंबी तरंगों से सतह को हिलाती हैं।"
+  },
+  {
+   "no": 20,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Loess has no stratification.",
+   "assertion_hi": "अभिकथन (A): लोएस में स्तरीकरण नहीं होता।",
+   "reason": "Reason (R): Loess is deposited by wind.",
+   "reason_hi": "कारण (R): लोएस पवन द्वारा जमा होता है।",
+   "answer": "A",
+   "explanation": "Wind drops dust as an even blanket, so there are no water-laid layers; lack of stratification proves wind origin.",
+   "explanation_hi": "पवन धूल को समान चादर की तरह गिराती है, इसलिए जल-जनित परतें नहीं बनतीं; स्तरीकरण का अभाव पवन-उत्पत्ति सिद्ध करता है।"
+  },
+  {
+   "no": 21,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Igneous rocks do not contain fossils.",
+   "assertion_hi": "अभिकथन (A): आग्नेय चट्टानों में जीवाश्म नहीं होते।",
+   "reason": "Reason (R): Igneous rocks are formed by the cooling of molten magma.",
+   "reason_hi": "कारण (R): आग्नेय चट्टानें पिघले मैग्मा के ठंडा होने से बनती हैं।",
+   "answer": "A",
+   "explanation": "Any organism would be destroyed by molten rock, so no fossils survive.",
+   "explanation_hi": "कोई भी जीव पिघली चट्टान में नष्ट हो जाता, इसलिए कोई जीवाश्म नहीं बचता।"
+  },
+  {
+   "no": 22,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): The inner core of the Earth is solid.",
+   "assertion_hi": "अभिकथन (A): पृथ्वी का आंतरिक क्रोड ठोस है।",
+   "reason": "Reason (R): The temperature of the inner core is lower than that of the outer core.",
+   "reason_hi": "कारण (R): आंतरिक क्रोड का तापमान बाह्य क्रोड से कम है।",
+   "answer": "C",
+   "explanation": "The inner core is hotter; it stays solid because of enormous pressure.",
+   "explanation_hi": "आंतरिक क्रोड अधिक गर्म है; यह भारी दाब के कारण ठोस रहता है।"
+  },
+  {
+   "no": 23,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): The lithosphere is thicker than the crust.",
+   "assertion_hi": "अभिकथन (A): स्थलमंडल भूपर्पटी से मोटा है।",
+   "reason": "Reason (R): The lithosphere includes the crust and the rigid uppermost part of the mantle.",
+   "reason_hi": "कारण (R): स्थलमंडल में भूपर्पटी और मैंटल का कठोर सबसे ऊपरी भाग शामिल है।",
+   "answer": "A",
+   "explanation": "Crust 5–65 km; lithosphere 75–125 km because it adds the rigid top mantle.",
+   "explanation_hi": "भूपर्पटी 5–65 km; स्थलमंडल 75–125 km क्योंकि इसमें कठोर ऊपरी मैंटल जुड़ता है।"
+  },
+  {
+   "no": 24,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Sedimentary rocks cover about three-fourths of the land surface.",
+   "assertion_hi": "अभिकथन (A): अवसादी चट्टानें स्थल सतह के लगभग तीन-चौथाई भाग को ढकती हैं।",
+   "reason": "Reason (R): Sedimentary rocks make up most of the volume of the Earth's crust.",
+   "reason_hi": "कारण (R): अवसादी चट्टानें पृथ्वी की भूपर्पटी के आयतन का अधिकांश भाग हैं।",
+   "answer": "C",
+   "explanation": "They form a thin surface cover – only about 5% of crustal volume; igneous and metamorphic rocks dominate the volume.",
+   "explanation_hi": "ये एक पतला सतही आवरण हैं – भूपर्पटी आयतन का केवल लगभग 5%; आयतन में आग्नेय और कायांतरित चट्टानें प्रमुख हैं।"
+  },
+  {
+   "no": 25,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): The black soil of the Deccan is rich in clay and retains moisture.",
+   "assertion_hi": "अभिकथन (A): दक्कन की काली मिट्टी मृत्तिका से भरपूर है और नमी रोकती है।",
+   "reason": "Reason (R): It is formed by the weathering of basalt laid down by fissure eruptions.",
+   "reason_hi": "कारण (R): यह दरारी उद्गारों से बिछे बेसाल्ट के अपक्षय से बनी है।",
+   "answer": "B",
+   "explanation": "Both are true, but the reason explains the soil's origin, not why it retains moisture (that is due to its clay content).",
+   "explanation_hi": "दोनों सही हैं, पर कारण मिट्टी की उत्पत्ति बताता है, नमी रोकने का कारण नहीं (वह मृत्तिका की मात्रा से है)।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Boundary",
+   "listIHeading_hi": "सीमा",
+   "listIIHeading": "Between",
+   "listIIHeading_hi": "किनके बीच",
+   "listI": [
+    "Conrad",
+    "Moho",
+    "Gutenberg",
+    "Lehmann"
+   ],
+   "listI_hi": [
+    "कोनराड",
+    "मोहो",
+    "गुटेनबर्ग",
+    "लेहमैन"
+   ],
+   "listII": [
+    "Outer and inner core",
+    "Upper and lower crust",
+    "Mantle and outer core",
+    "Crust and mantle"
+   ],
+   "listII_hi": [
+    "बाह्य और आंतरिक क्रोड",
+    "ऊपरी और निचली भूपर्पटी",
+    "मैंटल और बाह्य क्रोड",
+    "भूपर्पटी और मैंटल"
+   ],
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "answer": "A",
+   "explanation": "Conrad – sial/sima; Moho – crust/mantle; Gutenberg – mantle/core; Lehmann – outer/inner core.",
+   "explanation_hi": "कोनराड – सियाल/सीमा; मोहो – भूपर्पटी/मैंटल; गुटेनबर्ग – मैंटल/क्रोड; लेहमैन – बाह्य/आंतरिक क्रोड।"
+  },
+  {
+   "no": 27,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Parent rock",
+   "listIHeading_hi": "जनक चट्टान",
+   "listIIHeading": "Metamorphic rock",
+   "listIIHeading_hi": "कायांतरित चट्टान",
+   "listI": [
+    "Limestone",
+    "Sandstone",
+    "Shale",
+    "Basalt"
+   ],
+   "listI_hi": [
+    "चूना पत्थर",
+    "बलुआ पत्थर",
+    "शेल",
+    "बेसाल्ट"
+   ],
+   "listII": [
+    "Quartzite",
+    "Amphibolite",
+    "Marble",
+    "Slate"
+   ],
+   "listII_hi": [
+    "क्वार्ट्ज़ाइट",
+    "एम्फ़िबोलाइट",
+    "संगमरमर",
+    "स्लेट"
+   ],
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "D",
+   "explanation": "Limestone – marble; sandstone – quartzite; shale – slate; basalt – amphibolite (Fig 2.11).",
+   "explanation_hi": "चूना पत्थर – संगमरमर; बलुआ पत्थर – क्वार्ट्ज़ाइट; शेल – स्लेट; बेसाल्ट – एम्फ़िबोलाइट (चित्र 2.11)।"
+  },
+  {
+   "no": 28,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Intrusive form",
+   "listIHeading_hi": "अंतर्वेधी रूप",
+   "listIIHeading": "Example (book)",
+   "listIIHeading_hi": "उदाहरण (पुस्तक)",
+   "listI": [
+    "Sill",
+    "Lopolith",
+    "Phacolith",
+    "Batholith"
+   ],
+   "listI_hi": [
+    "सिल",
+    "लोपोलिथ",
+    "फैकोलिथ",
+    "बैथोलिथ"
+   ],
+   "listII": [
+    "Aswan, Egypt",
+    "Palisades, Hudson valley",
+    "Bayalan, Ajmer",
+    "Bushveld, South Africa"
+   ],
+   "listII_hi": [
+    "असवान, मिस्र",
+    "पैलिसेड्स, हडसन घाटी",
+    "बयालन, अजमेर",
+    "बुशवेल्ड, दक्षिण अफ्रीका"
+   ],
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "A",
+   "explanation": "Palisades sill (about 300 m); Bushveld lopolith; Bayalan phacolith; Aswan batholith (Table 2.1).",
+   "explanation_hi": "पैलिसेड्स सिल (लगभग 300 m); बुशवेल्ड लोपोलिथ; बयालन फैकोलिथ; असवान बैथोलिथ (तालिका 2.1)।"
+  },
+  {
+   "no": 29,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Moraine",
+   "listIHeading_hi": "हिमोढ़",
+   "listIIHeading": "Position",
+   "listIIHeading_hi": "स्थिति",
+   "listI": [
+    "Lateral",
+    "Medial",
+    "Ground",
+    "Terminal"
+   ],
+   "listI_hi": [
+    "पार्श्विक",
+    "मध्यवर्ती",
+    "तलीय",
+    "अंतस्थ"
+   ],
+   "listII": [
+    "At the snout",
+    "Under the glacier",
+    "Along the sides",
+    "Where two glaciers join"
+   ],
+   "listII_hi": [
+    "थूथन पर",
+    "हिमनद के नीचे",
+    "किनारों के साथ",
+    "जहाँ दो हिमनद मिलते हैं"
+   ],
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "answer": "C",
+   "explanation": "Lateral – sides; medial – junction of two glaciers; ground – bed; terminal – snout.",
+   "explanation_hi": "पार्श्विक – किनारे; मध्यवर्ती – दो हिमनदों का संगम; तलीय – तल; अंतस्थ – थूथन।"
+  },
+  {
+   "no": 30,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Seismic wave",
+   "listIHeading_hi": "भूकंपीय तरंग",
+   "listIIHeading": "Property",
+   "listIIHeading_hi": "गुण",
+   "listI": [
+    "P-wave",
+    "S-wave",
+    "Love wave",
+    "Rayleigh wave"
+   ],
+   "listI_hi": [
+    "P-तरंग",
+    "S-तरंग",
+    "लव तरंग",
+    "रैले तरंग"
+   ],
+   "listII": [
+    "Rolls the ground like ocean waves",
+    "Travels only through solids",
+    "Shakes the ground side to side",
+    "Compressional, like sound"
+   ],
+   "listII_hi": [
+    "समुद्री लहरों की तरह ज़मीन लुढ़काती है",
+    "केवल ठोस से गुज़रती है",
+    "ज़मीन को अगल-बगल हिलाती है",
+    "संपीडन, ध्वनि जैसी"
+   ],
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "answer": "D",
+   "explanation": "P compressional; S solids only; Love side to side; Rayleigh rolling.",
+   "explanation_hi": "P संपीडन; S केवल ठोस; लव अगल-बगल; रैले लुढ़कन।"
+  },
+  {
+   "no": 31,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Lava plateau",
+   "listIHeading_hi": "लावा पठार",
+   "listIIHeading": "Region",
+   "listIIHeading_hi": "क्षेत्र",
+   "listI": [
+    "Deccan",
+    "Columbia",
+    "Paraná",
+    "Abyssinian"
+   ],
+   "listI_hi": [
+    "दक्कन",
+    "कोलंबिया",
+    "पराना",
+    "एबिसीनियाई"
+   ],
+   "listII": [
+    "North-east Africa",
+    "South America",
+    "Peninsular India",
+    "North-west USA"
+   ],
+   "listII_hi": [
+    "उत्तर-पूर्वी अफ्रीका",
+    "दक्षिण अमेरिका",
+    "प्रायद्वीपीय भारत",
+    "उत्तर-पश्चिमी USA"
+   ],
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "answer": "B",
+   "explanation": "Deccan – India; Columbia – NW USA; Paraná – Brazil; Abyssinian – Ethiopia (Fig 2.9).",
+   "explanation_hi": "दक्कन – भारत; कोलंबिया – उत्तर-पश्चिमी USA; पराना – ब्राज़ील; एबिसीनियाई – इथियोपिया (चित्र 2.9)।"
+  },
+  {
+   "no": 32,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Sphere",
+   "listIHeading_hi": "मंडल",
+   "listIIHeading": "Description",
+   "listIIHeading_hi": "विवरण",
+   "listI": [
+    "Atmosphere",
+    "Hydrosphere",
+    "Lithosphere",
+    "Biosphere"
+   ],
+   "listI_hi": [
+    "वायुमंडल",
+    "जलमंडल",
+    "स्थलमंडल",
+    "जैवमंडल"
+   ],
+   "listII": [
+    "Crust and upper mantle",
+    "Gaseous envelope held by gravity",
+    "Web of organisms and environment",
+    "Water in three states"
+   ],
+   "listII_hi": [
+    "भूपर्पटी और ऊपरी मैंटल",
+    "गुरुत्व से बँधा गैसीय आवरण",
+    "जीवों और पर्यावरण का जाल",
+    "तीन अवस्थाओं में जल"
+   ],
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "answer": "C",
+   "explanation": "Atmosphere – gaseous envelope; hydrosphere – water; lithosphere – crust + upper mantle; biosphere – web of life.",
+   "explanation_hi": "वायुमंडल – गैसीय आवरण; जलमंडल – जल; स्थलमंडल – भूपर्पटी + ऊपरी मैंटल; जैवमंडल – जीवन का जाल।"
+  },
+  {
+   "no": 33,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following boundaries from the surface downward:",
+   "question_hi": "निम्नलिखित सीमाओं को सतह से नीचे की ओर व्यवस्थित कीजिए:",
+   "items": [
+    "Gutenberg",
+    "Repetti",
+    "Lehmann",
+    "Moho"
+   ],
+   "items_hi": [
+    "गुटेनबर्ग",
+    "रेपेटी",
+    "लेहमैन",
+    "मोहो"
+   ],
+   "options": [
+    "4, 1, 2, 3",
+    "4, 2, 1, 3",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1"
+   ],
+   "answer": "B",
+   "explanation": "Moho (about 35 km) → Repetti (about 700 km) → Gutenberg (2,900 km) → Lehmann (5,150 km).",
+   "explanation_hi": "मोहो (लगभग 35 km) → रेपेटी (लगभग 700 km) → गुटेनबर्ग (2,900 km) → लेहमैन (5,150 km)।"
+  },
+  {
+   "no": 34,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the waves in the order in which they reach a seismograph:",
+   "question_hi": "तरंगों को उस क्रम में व्यवस्थित कीजिए जिसमें वे सिस्मोग्राफ़ तक पहुँचती हैं:",
+   "items": [
+    "S-waves",
+    "Surface waves",
+    "P-waves"
+   ],
+   "items_hi": [
+    "S-तरंगें",
+    "धरातलीय तरंगें",
+    "P-तरंगें"
+   ],
+   "options": [
+    "3, 1, 2",
+    "1, 3, 2",
+    "3, 2, 1",
+    "2, 1, 3"
+   ],
+   "answer": "A",
+   "explanation": "P first, then S, surface waves last (Fig 2.2).",
+   "explanation_hi": "पहले P, फिर S, धरातलीय तरंगें अंत में (चित्र 2.2)।"
+  },
+  {
+   "no": 35,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following rocks in order of increasing grade of metamorphism of shale:",
+   "question_hi": "शेल के कायांतरण की बढ़ती श्रेणी के क्रम में निम्नलिखित चट्टानों को व्यवस्थित कीजिए:",
+   "items": [
+    "Schist",
+    "Gneiss",
+    "Slate",
+    "Phyllite"
+   ],
+   "items_hi": [
+    "शिस्ट",
+    "नाइस",
+    "स्लेट",
+    "फ़िलाइट"
+   ],
+   "options": [
+    "3, 1, 4, 2",
+    "4, 3, 1, 2",
+    "3, 4, 2, 1",
+    "3, 4, 1, 2"
+   ],
+   "answer": "D",
+   "explanation": "Slate → phyllite → schist → gneiss.",
+   "explanation_hi": "स्लेट → फ़िलाइट → शिस्ट → नाइस।"
+  },
+  {
+   "no": 36,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following minerals in order of increasing hardness:",
+   "question_hi": "निम्नलिखित खनिजों को बढ़ती कठोरता के क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Quartz",
+    "Gypsum",
+    "Fluorite",
+    "Corundum"
+   ],
+   "items_hi": [
+    "क्वार्ट्ज़",
+    "जिप्सम",
+    "फ्लोराइट",
+    "कोरंडम"
+   ],
+   "options": [
+    "2, 1, 3, 4",
+    "2, 3, 4, 1",
+    "2, 3, 1, 4",
+    "3, 2, 1, 4"
+   ],
+   "answer": "C",
+   "explanation": "Gypsum 2 → fluorite 4 → quartz 7 → corundum 9.",
+   "explanation_hi": "जिप्सम 2 → फ्लोराइट 4 → क्वार्ट्ज़ 7 → कोरंडम 9।"
+  },
+  {
+   "no": 37,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The deepest hole drilled into the Earth, about 12 km, is located in",
+   "question_hi": "पृथ्वी में खोदा गया सबसे गहरा छेद, लगभग 12 km, कहाँ स्थित है?",
+   "options": [
+    "USA",
+    "Germany",
+    "Russia",
+    "South Africa"
+   ],
+   "answer": "C",
+   "explanation": "The Kola Superdeep Borehole is in north-west Russia.",
+   "explanation_hi": "कोला सुपरडीप बोरहोल उत्तर-पश्चिमी रूस में है।"
+  },
+  {
+   "no": 38,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which element is the most abundant by weight in the Earth's crust?",
+   "question_hi": "भार के अनुसार पृथ्वी की भूपर्पटी में सबसे अधिक कौन-सा तत्व है?",
+   "options": [
+    "Silicon",
+    "Oxygen",
+    "Iron",
+    "Aluminium"
+   ],
+   "answer": "B",
+   "explanation": "Oxygen 46.6% > silicon 27.7% > aluminium 8.1% > iron 5%.",
+   "explanation_hi": "ऑक्सीजन 46.6% > सिलिकॉन 27.7% > एल्युमिनियम 8.1% > लोहा 5%।"
+  },
+  {
+   "no": 39,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Makrana in Rajasthan is famous for which rock?",
+   "question_hi": "राजस्थान का मकराना किस चट्टान के लिए प्रसिद्ध है?",
+   "options": [
+    "Slate",
+    "Quartzite",
+    "Granite",
+    "Marble"
+   ],
+   "answer": "D",
+   "explanation": "Makrana marble (metamorphosed limestone) was used in the Taj Mahal.",
+   "explanation_hi": "मकराना संगमरमर (कायांतरित चूना पत्थर) ताजमहल में लगा।"
+  },
+  {
+   "no": 40,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Where is the sharpest increase in density inside the Earth?",
+   "question_hi": "पृथ्वी के अंदर घनत्व में सबसे तेज़ वृद्धि कहाँ होती है?",
+   "options": [
+    "Mantle–core boundary",
+    "Moho",
+    "Base of the asthenosphere",
+    "Outer core–inner core boundary"
+   ],
+   "answer": "A",
+   "explanation": "Density jumps from about 5.5 to 10.0 at about 2,900 km (Fig 2.4).",
+   "explanation_hi": "लगभग 2,900 km पर घनत्व लगभग 5.5 से 10.0 हो जाता है (चित्र 2.4)।"
+  }
+ ]
+}
