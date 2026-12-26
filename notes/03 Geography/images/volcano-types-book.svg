@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="560" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.24: Types of volcano</text>
+<rect x="30.0" y="200.0" width="260.0" height="40.0" rx="0" fill="#efe4cf" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="160.0" cy="235.0" rx="40.0" ry="12.0" fill="#e2412b"/>
+<polygon points="30.0,200.0 290.0,200.0 280.0,188.0 40.0,188.0" fill="#7b3b2c"/>
+<rect x="157.0" y="188.0" width="6.0" height="47.0" rx="0" fill="#e2412b"/>
+<text x="160.0" y="180.0" font-size="11" fill="#14161c" text-anchor="middle">Fissure</text>
+<text x="160.0" y="262.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Fissure volcano</text>
+<text x="160.0" y="278.0" font-size="11" fill="#5b6275" text-anchor="middle">flat basalt flows from a long crack</text>
+<rect x="310.0" y="200.0" width="260.0" height="40.0" rx="0" fill="#efe4cf" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="440.0" cy="235.0" rx="40.0" ry="12.0" fill="#e2412b"/>
+<path d="M310,200 Q440,110 570,200 Z" fill="#7b3b2c" stroke="#14161c" stroke-width="1.5"/>
+<rect x="437.0" y="145.0" width="6.0" height="90.0" rx="0" fill="#e2412b"/>
+<text x="440.0" y="138.0" font-size="11" fill="#14161c" text-anchor="middle">Vent</text>
+<text x="440.0" y="262.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Shield volcano</text>
+<text x="440.0" y="278.0" font-size="11" fill="#5b6275" text-anchor="middle">gentle slope of runny basalt</text>
+<rect x="590.0" y="200.0" width="260.0" height="40.0" rx="0" fill="#efe4cf" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="720.0" cy="235.0" rx="40.0" ry="12.0" fill="#e2412b"/>
+<path d="M650,200 C660,110 780,110 790,200 Z" fill="#8a5a4a" stroke="#14161c" stroke-width="1.5"/>
+<rect x="717.0" y="140.0" width="6.0" height="95.0" rx="0" fill="#e2412b"/>
+<text x="720.0" y="262.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Dome volcano</text>
+<text x="720.0" y="278.0" font-size="11" fill="#5b6275" text-anchor="middle">steep convex slope; thick lava</text>
+<rect x="30.0" y="450.0" width="260.0" height="40.0" rx="0" fill="#efe4cf" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="160.0" cy="485.0" rx="40.0" ry="12.0" fill="#e2412b"/>
+<polygon points="80.0,450.0 145.0,370.0 175.0,370.0 240.0,450.0" fill="#5a4a44" stroke="#14161c"/>
+<circle cx="100.0" cy="391.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="109.0" cy="398.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="118.0" cy="405.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="127.0" cy="412.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="136.0" cy="419.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="145.0" cy="426.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="154.0" cy="433.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="163.0" cy="440.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="172.0" cy="433.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="181.0" cy="426.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="190.0" cy="419.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="199.0" cy="412.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="208.0" cy="405.0" r="2.5" fill="#d9c7a6"/>
+<circle cx="217.0" cy="398.0" r="2.5" fill="#d9c7a6"/>
+<rect x="157.0" y="375.0" width="6.0" height="110.0" rx="0" fill="#e2412b"/>
+<text x="160.0" y="362.0" font-size="11" fill="#14161c" text-anchor="middle">Vent</text>
+<text x="160.0" y="512.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Ash-cinder cone</text>
+<text x="160.0" y="528.0" font-size="11" fill="#5b6275" text-anchor="middle">fine ash + cinders, steep, small</text>
+<rect x="310.0" y="450.0" width="260.0" height="40.0" rx="0" fill="#efe4cf" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="440.0" cy="485.0" rx="40.0" ry="12.0" fill="#e2412b"/>
+<polygon points="330.0,450.0 430.0,340.0 450.0,340.0 550.0,450.0" fill="#7b3b2c" stroke="#14161c"/>
+<polygon points="342.0,450.0 430.0,354.0 450.0,354.0 538.0,450.0" fill="#b9a38a" stroke="#14161c"/>
+<polygon points="354.0,450.0 430.0,368.0 450.0,368.0 526.0,450.0" fill="#7b3b2c" stroke="#14161c"/>
+<polygon points="366.0,450.0 430.0,382.0 450.0,382.0 514.0,450.0" fill="#b9a38a" stroke="#14161c"/>
+<polygon points="378.0,450.0 430.0,396.0 450.0,396.0 502.0,450.0" fill="#7b3b2c" stroke="#14161c"/>
+<rect x="437.0" y="340.0" width="6.0" height="145.0" rx="0" fill="#e2412b"/>
+<line x1="440.0" y1="420.0" x2="490.0" y2="400.0" stroke="#e2412b" stroke-width="3"/>
+<text x="510.0" y="395.0" font-size="10.5" fill="#14161c">Branch pipe</text>
+<text x="350.0" y="370.0" font-size="10.5" fill="#14161c">Ash / lava layers</text>
+<text x="440.0" y="512.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Composite (strato) volcano</text>
+<text x="440.0" y="528.0" font-size="11" fill="#5b6275" text-anchor="middle">layers of ash and lava; branch pipes</text>
+<rect x="590.0" y="450.0" width="260.0" height="40.0" rx="0" fill="#efe4cf" stroke="#14161c" stroke-width="1.5"/>
+<ellipse cx="720.0" cy="485.0" rx="40.0" ry="12.0" fill="#e2412b"/>
+<polygon points="610.0,450.0 660.0,380.0 690.0,410.0 750.0,410.0 780.0,380.0 830.0,450.0" fill="#7b3b2c" stroke="#14161c"/>
+<polygon points="700.0,450.0 720.0,418.0 740.0,450.0" fill="#5a4a44" stroke="#14161c"/>
+<rect x="718.0" y="430.0" width="4.0" height="55.0" rx="0" fill="#e2412b"/>
+<text x="720.0" y="400.0" font-size="11" fill="#14161c" font-weight="700" text-anchor="middle">Caldera</text>
+<text x="635.0" y="372.0" font-size="10.5" fill="#14161c">Old cone</text>
+<text x="740.0" y="440.0" font-size="10.5" fill="#fff">New cone</text>
+<text x="720.0" y="512.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Caldera</text>
+<text x="720.0" y="528.0" font-size="11" fill="#5b6275" text-anchor="middle">old cone collapsed; new cone inside</text>
+<text x="440.0" y="552.0" font-size="11" fill="#5b6275" text-anchor="middle">Red ellipse = magma chamber. Runny basaltic lava → gentle forms; thick silica-rich lava → steep, explosive forms.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="340" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.18: Transform (conservative) plate boundary – plates slide past</text>
+<polygon points="120.0,170.0 440.0,170.0 520.0,110.0 200.0,110.0" fill="#e8dcc4" stroke="#14161c"/>
+<polygon points="120.0,170.0 440.0,170.0 440.0,260.0 120.0,260.0" fill="#d9c7a6" stroke="#14161c"/>
+<polygon points="440.0,170.0 760.0,170.0 840.0,110.0 520.0,110.0" fill="#e3d3b5" stroke="#14161c"/>
+<polygon points="440.0,170.0 760.0,170.0 760.0,260.0 440.0,260.0" fill="#cdb791" stroke="#14161c"/>
+<polygon points="760.0,170.0 840.0,110.0 840.0,200.0 760.0,260.0" fill="#b99f78" stroke="#14161c"/>
+<line x1="440.0" y1="170.0" x2="520.0" y2="110.0" stroke="#e2412b" stroke-width="3"/>
+<line x1="440.0" y1="170.0" x2="440.0" y2="260.0" stroke="#e2412b" stroke-width="3"/>
+<line x1="250.0" y1="165.0" x2="320.0" y2="112.0" stroke="#1f4fd1" stroke-width="4"/>
+<polygon points="320.0,112.0 315.9,120.0 311.2,113.8" fill="#1f4fd1"/>
+<line x1="700.0" y1="112.0" x2="630.0" y2="165.0" stroke="#1f4fd1" stroke-width="4"/>
+<polygon points="630.0,165.0 634.1,157.0 638.8,163.2" fill="#1f4fd1"/>
+<text x="480.0" y="95.0" font-size="12" fill="#e2412b" font-weight="700" text-anchor="middle">Fault line (e.g. San Andreas, California)</text>
+<text x="280.0" y="215.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Plate A</text>
+<text x="600.0" y="215.0" font-size="13" fill="#14161c" font-weight="700" text-anchor="middle">Plate B</text>
+<text x="440.0" y="295.0" font-size="12" fill="#5b6275" text-anchor="middle">No crust made or destroyed; friction locks the plates, then sudden slips cause earthquakes.</text>
+</svg>

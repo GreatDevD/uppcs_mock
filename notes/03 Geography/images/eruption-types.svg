@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Hind, Arial, sans-serif">
+<rect width="880" height="330" rx="14" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#14161c" font-weight="700">Fig 2.25: Types of volcanic eruptions – from quiet to most explosive</text>
+<rect x="22.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<rect x="28.0" y="222.0" width="100.0" height="8.0" rx="0" fill="#7b3b2c"/>
+<path d="M78,210 q-8,-10 0,-18 q8,-8 0,-16" fill="none" stroke="#f08a24" stroke-width="3"/>
+<text x="78.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Icelandic</text>
+<text x="78.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">quiet fissure flow</text>
+<rect x="142.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="152.0,230.0 198.0,201.0 244.0,230.0" fill="#7b3b2c" stroke="#14161c"/>
+<path d="M198,201 q-8,-10 0,-18 q8,-8 0,-16" fill="none" stroke="#f08a24" stroke-width="3"/>
+<text x="198.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Hawaiian</text>
+<text x="198.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">fluid, quiet</text>
+<rect x="262.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="272.0,230.0 318.0,192.0 364.0,230.0" fill="#7b3b2c" stroke="#14161c"/>
+<circle cx="302.0" cy="177.0" r="3.0" fill="#f08a24"/>
+<circle cx="309.0" cy="165.0" r="3.0" fill="#f08a24"/>
+<circle cx="316.0" cy="153.0" r="3.0" fill="#f08a24"/>
+<circle cx="323.0" cy="177.0" r="3.0" fill="#f08a24"/>
+<circle cx="330.0" cy="165.0" r="3.0" fill="#f08a24"/>
+<circle cx="337.0" cy="153.0" r="3.0" fill="#f08a24"/>
+<text x="318.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Strombolian</text>
+<text x="318.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">small blasts</text>
+<rect x="382.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="392.0,230.0 438.0,183.0 484.0,230.0" fill="#7b3b2c" stroke="#14161c"/>
+<circle cx="438.0" cy="149.0" r="24.0" fill="#9a9a9a" opacity="0.8"/>
+<circle cx="427.0" cy="150.0" r="16.8" fill="#7a7a7a" opacity="0.7"/>
+<text x="438.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Vulcanian</text>
+<text x="438.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">gas explosions</text>
+<rect x="502.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="512.0,230.0 558.0,174.0 604.0,230.0" fill="#7b3b2c" stroke="#14161c"/>
+<circle cx="558.0" cy="137.0" r="28.0" fill="#9a9a9a" opacity="0.8"/>
+<circle cx="547.0" cy="135.0" r="19.6" fill="#7a7a7a" opacity="0.7"/>
+<text x="558.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Vesuvian</text>
+<text x="558.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">huge ash cloud</text>
+<rect x="622.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="632.0,230.0 678.0,165.0 724.0,230.0" fill="#7b3b2c" stroke="#14161c"/>
+<circle cx="678.0" cy="125.0" r="32.0" fill="#9a9a9a" opacity="0.8"/>
+<circle cx="667.0" cy="120.0" r="22.4" fill="#7a7a7a" opacity="0.7"/>
+<text x="678.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Vulcanian (viscous)</text>
+<text x="678.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">very violent</text>
+<rect x="742.0" y="60.0" width="110.0" height="190.0" rx="6" fill="#f6f1e4" stroke="#5b6275" stroke-width="1.5"/>
+<polygon points="752.0,230.0 798.0,156.0 844.0,230.0" fill="#7b3b2c" stroke="#14161c"/>
+<circle cx="798.0" cy="113.0" r="36.0" fill="#9a9a9a" opacity="0.8"/>
+<circle cx="787.0" cy="105.0" r="25.2" fill="#7a7a7a" opacity="0.7"/>
+<path d="M802,161 Q827,176 847,228" fill="none" stroke="#e2412b" stroke-width="8" opacity="0.6"/>
+<text x="798.0" y="272.0" font-size="12" fill="#14161c" font-weight="700" text-anchor="middle">Pelean</text>
+<text x="798.0" y="288.0" font-size="10.5" fill="#5b6275" text-anchor="middle">nuée ardente</text>
+<line x1="30.0" y1="312.0" x2="850.0" y2="312.0" stroke="#e2412b" stroke-width="2.5"/>
+<polygon points="850.0,312.0 841.9,315.9 841.9,308.1" fill="#e2412b"/>
+<text x="440.0" y="306.0" font-size="11.5" fill="#e2412b" font-weight="700" text-anchor="middle">Increasing violence (and lava viscosity) →</text>
+</svg>

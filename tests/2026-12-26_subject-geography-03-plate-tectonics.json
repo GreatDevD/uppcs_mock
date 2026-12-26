@@ -1,0 +1,1039 @@
+{
+ "id": "2026-12-26_subject-geography-03-plate-tectonics",
+ "title": "Geography 03 Plate tectonics and endogenic landforms – Prelims special",
+ "title_hi": "भूगोल 03 प्लेट विवर्तनिकी और अंतर्जात स्थलाकृतियाँ – प्रारंभिक परीक्षा विशेष",
+ "kind": "subject",
+ "subject": "geography",
+ "date": "2026-12-26",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "40 UPPCS-pattern questions on continental drift, plates, volcanoes, earthquakes and mountains (Majid Husain, Chapter 2 part 2, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about Wegener's theory:",
+   "question_hi": "वेगनर के सिद्धांत के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Pangaea was surrounded by an ocean called Panthalassa.",
+    "India was a part of Laurasia.",
+    "The theory was rejected mainly because it lacked a convincing mechanism."
+   ],
+   "statements_hi": [
+    "पैंजिया पैंथालासा नामक महासागर से घिरा था।",
+    "भारत लॉरेशिया का भाग था।",
+    "सिद्धांत मुख्यतः विश्वसनीय क्रियाविधि के अभाव में अस्वीकार हुआ।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "India was part of Gondwanaland, the southern half of Pangaea.",
+   "explanation_hi": "भारत पैंजिया के दक्षिणी भाग गोंडवानालैंड का हिस्सा था।"
+  },
+  {
+   "no": 2,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about fossil evidence of drift:",
+   "question_hi": "विस्थापन के जीवाश्म प्रमाण के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Mesosaurus was a freshwater reptile found in Brazil and southern Africa.",
+    "Glossopteris is found on all southern continents.",
+    "Lystrosaurus fossils are found in North America and Europe."
+   ],
+   "statements_hi": [
+    "मेसोसॉरस ब्राज़ील और दक्षिणी अफ्रीका में मिला मीठे पानी का सरीसृप था।",
+    "ग्लोसोप्टेरिस सभी दक्षिणी महाद्वीपों पर मिलता है।",
+    "लिस्ट्रोसॉरस के जीवाश्म उत्तरी अमेरिका और यूरोप में मिलते हैं।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Lystrosaurus is found in Africa, India and Antarctica – Gondwana continents.",
+   "explanation_hi": "लिस्ट्रोसॉरस अफ्रीका, भारत और अंटार्कटिका – गोंडवाना महाद्वीपों – में मिलता है।"
+  },
+  {
+   "no": 3,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about sea-floor spreading:",
+   "question_hi": "सागर-तल प्रसरण के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It was proposed by Harry Hess.",
+    "Rocks are oldest near the mid-ocean ridges.",
+    "Sediments are thinnest near the mid-ocean ridges."
+   ],
+   "statements_hi": [
+    "इसे हैरी हेस ने प्रस्तुत किया।",
+    "मध्य-महासागरीय कटकों के पास चट्टानें सबसे पुरानी हैं।",
+    "मध्य-महासागरीय कटकों के पास अवसाद सबसे पतले हैं।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "Rocks are youngest at the ridges, where new crust forms.",
+   "explanation_hi": "कटकों पर, जहाँ नई भूपर्पटी बनती है, चट्टानें सबसे नई हैं।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about plate boundaries:",
+   "question_hi": "प्लेट सीमाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Crust is destroyed at convergent boundaries.",
+    "Crust is created at transform boundaries.",
+    "The Mid-Atlantic Ridge is a divergent boundary."
+   ],
+   "statements_hi": [
+    "अभिसारी सीमाओं पर भूपर्पटी नष्ट होती है।",
+    "रूपांतर सीमाओं पर भूपर्पटी बनती है।",
+    "मध्य-अटलांटिक कटक एक अपसारी सीमा है।"
+   ],
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "At transform boundaries crust is neither created nor destroyed.",
+   "explanation_hi": "रूपांतर सीमाओं पर भूपर्पटी न बनती है न नष्ट होती है।"
+  },
+  {
+   "no": 5,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about the Ring of Fire:",
+   "question_hi": "अग्नि वलय के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The concept was given by Hugo Benioff in 1940.",
+    "It surrounds much of the Atlantic Ocean.",
+    "The Benioff zone slopes down at about 45° towards island arcs or continents."
+   ],
+   "statements_hi": [
+    "यह अवधारणा ह्यूगो बेनिऑफ़ ने 1940 में दी।",
+    "यह अटलांटिक महासागर के अधिकांश भाग को घेरता है।",
+    "बेनिऑफ़ क्षेत्र द्वीप चापों या महाद्वीपों की ओर लगभग 45° पर नीचे ढलता है।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The Ring of Fire surrounds the Pacific Ocean.",
+   "explanation_hi": "अग्नि वलय प्रशांत महासागर को घेरता है।"
+  },
+  {
+   "no": 6,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about volcanoes:",
+   "question_hi": "ज्वालामुखियों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Shield volcanoes are made of low-silica basaltic lava.",
+    "Volcanic domes erupt quietly because their lava is very fluid.",
+    "A caldera forms when the summit of a volcano collapses."
+   ],
+   "statements_hi": [
+    "शील्ड ज्वालामुखी कम सिलिका वाले बेसाल्टी लावा से बनते हैं।",
+    "ज्वालामुखी गुंबद शांति से फटते हैं क्योंकि उनका लावा बहुत तरल होता है।",
+    "काल्डेरा तब बनता है जब ज्वालामुखी का शीर्ष ढह जाता है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Domes have viscous, silica-rich lava and are highly explosive.",
+   "explanation_hi": "गुंबदों का लावा श्यान और सिलिका-समृद्ध होता है और वे अत्यधिक विस्फोटक होते हैं।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about types of eruption:",
+   "question_hi": "उद्गार के प्रकारों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The classification into Hawaiian, Strombolian, Vulcanian and Pelean was given by Lacroix.",
+    "Nuée ardente is typical of the Pelean type.",
+    "Hawaiian eruptions are the most explosive."
+   ],
+   "statements_hi": [
+    "हवाईयन, स्ट्रॉम्बोलियन, वल्केनियन और पीलियन वर्गीकरण लैक्रोआ ने दिया।",
+    "न्यूए आर्डेंट पीलियन प्रकार की विशेषता है।",
+    "हवाईयन उद्गार सबसे विस्फोटक होते हैं।"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Hawaiian eruptions are the quietest; Pelean the most violent.",
+   "explanation_hi": "हवाईयन उद्गार सबसे शांत हैं; पीलियन सबसे उग्र।"
+  },
+  {
+   "no": 8,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about earthquake measurement:",
+   "question_hi": "भूकंप मापन के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Richter scale measures intensity, i.e., damage.",
+    "On the Richter scale an increase of one unit means about 10 times the wave amplitude.",
+    "The Modified Mercalli scale runs from I to XII."
+   ],
+   "statements_hi": [
+    "रिक्टर पैमाना तीव्रता, अर्थात क्षति, मापता है।",
+    "रिक्टर पैमाने पर एक इकाई की वृद्धि का अर्थ लगभग 10 गुना तरंग आयाम है।",
+    "संशोधित मरकैली पैमाना I से XII तक है।"
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Richter measures magnitude (energy); Mercalli measures intensity (damage).",
+   "explanation_hi": "रिक्टर परिमाण (ऊर्जा) मापता है; मरकैली तीव्रता (क्षति)।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about seismic zones of India (as of December 2026):",
+   "question_hi": "भारत के भूकंपीय क्षेत्रों के बारे में निम्नलिखित कथनों पर विचार कीजिए (दिसंबर 2026 तक):",
+   "statements": [
+    "The zone map in force is that of IS 1893 (Part 1):2016.",
+    "Delhi lies in Zone V.",
+    "The 2025 code that added Zone VI was withdrawn in March 2026."
+   ],
+   "statements_hi": [
+    "लागू क्षेत्र मानचित्र IS 1893 (भाग 1):2016 का है।",
+    "दिल्ली क्षेत्र V में है।",
+    "क्षेत्र VI जोड़ने वाली 2025 की संहिता मार्च 2026 में वापस ली गई।"
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "Delhi is in Zone IV.",
+   "explanation_hi": "दिल्ली क्षेत्र IV में है।"
+  },
+  {
+   "no": 10,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following statements about continental shields:",
+   "question_hi": "महाद्वीपीय शील्डों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "They were formed in the Pre-Cambrian period.",
+    "They are zones of frequent volcanic activity today.",
+    "The Angara shield lies in Siberia."
+   ],
+   "statements_hi": [
+    "ये प्री-कैम्ब्रियन काल में बने।",
+    "ये आज बार-बार ज्वालामुखी गतिविधि के क्षेत्र हैं।",
+    "अंगारा शील्ड साइबेरिया में है।"
+   ],
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "Shields are stable with little tectonic activity today.",
+   "explanation_hi": "शील्ड आज स्थिर हैं और उनमें विवर्तनिक हलचल कम है।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Andes",
+    "Himalaya",
+    "Alps",
+    "Mid-Atlantic Ridge"
+   ],
+   "statements_hi": [
+    "एंडीज़",
+    "हिमालय",
+    "आल्प्स",
+    "मध्य-अटलांटिक कटक"
+   ],
+   "prompt": "How many of the above were formed at convergent plate boundaries?",
+   "prompt_hi": "उपर्युक्त में से कितने अभिसारी प्लेट सीमाओं पर बने?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Andes, Himalaya and Alps formed at convergent boundaries; the Mid-Atlantic Ridge is divergent.",
+   "explanation_hi": "एंडीज़, हिमालय और आल्प्स अभिसारी सीमाओं पर बने; मध्य-अटलांटिक कटक अपसारी है।"
+  },
+  {
+   "no": 12,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following volcanoes:",
+   "question_hi": "निम्नलिखित ज्वालामुखियों पर विचार कीजिए:",
+   "statements": [
+    "Vesuvius",
+    "Kilimanjaro",
+    "Arthur's Seat",
+    "Barren Island"
+   ],
+   "statements_hi": [
+    "विसूवियस",
+    "किलिमंजारो",
+    "आर्थर्स सीट",
+    "बैरन द्वीप"
+   ],
+   "prompt": "How many of the above are described in the book as dormant volcanoes?",
+   "prompt_hi": "उपर्युक्त में से कितने पुस्तक में प्रसुप्त ज्वालामुखी बताए गए हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "The book treats Vesuvius and Kilimanjaro as dormant; Arthur's Seat is extinct and Barren Island active.",
+   "explanation_hi": "पुस्तक विसूवियस और किलिमंजारो को प्रसुप्त मानती है; आर्थर्स सीट विलुप्त और बैरन द्वीप सक्रिय है।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following dams:",
+   "question_hi": "निम्नलिखित बाँधों पर विचार कीजिए:",
+   "statements": [
+    "Koyna",
+    "Hoover",
+    "Kariba",
+    "Nurek"
+   ],
+   "statements_hi": [
+    "कोयना",
+    "हूवर",
+    "करीबा",
+    "नुरेक"
+   ],
+   "prompt": "How many of the above are linked with reservoir-induced seismicity?",
+   "prompt_hi": "उपर्युक्त में से कितने जलाशय-प्रेरित भूकंपीयता से जुड़े हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are cited in the book as examples of reservoir-induced earthquakes.",
+   "explanation_hi": "चारों पुस्तक में जलाशय-प्रेरित भूकंपों के उदाहरण के रूप में दिए गए हैं।"
+  },
+  {
+   "no": 14,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following plates:",
+   "question_hi": "निम्नलिखित प्लेटों पर विचार कीजिए:",
+   "statements": [
+    "Nazca",
+    "Cocos",
+    "Caribbean",
+    "Arabian"
+   ],
+   "statements_hi": [
+    "नाज़्का",
+    "कोकोस",
+    "कैरिबियन",
+    "अरब"
+   ],
+   "prompt": "How many of the above lie off the west coast of South America?",
+   "prompt_hi": "उपर्युक्त में से कितनी दक्षिण अमेरिका के पश्चिमी तट के पास हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Only the Nazca plate borders South America on the Pacific side; Cocos is off Central America, Caribbean in the Caribbean Sea, Arabian in Asia.",
+   "explanation_hi": "केवल नाज़्का प्लेट प्रशांत की ओर दक्षिण अमेरिका से लगती है; कोकोस मध्य अमेरिका के पास, कैरिबियन कैरिबियन सागर में, अरब एशिया में।"
+  },
+  {
+   "no": 15,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following mountains:",
+   "question_hi": "निम्नलिखित पर्वतों पर विचार कीजिए:",
+   "statements": [
+    "Vosges",
+    "Black Forest",
+    "Fuji",
+    "Aravalli"
+   ],
+   "statements_hi": [
+    "वॉसजेस",
+    "ब्लैक फ़ॉरेस्ट",
+    "फ़ूजी",
+    "अरावली"
+   ],
+   "prompt": "How many of the above are block mountains?",
+   "prompt_hi": "उपर्युक्त में से कितने खंड पर्वत हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Vosges and Black Forest are block (horst) mountains; Fuji is volcanic; Aravalli is an old fold (residual) range.",
+   "explanation_hi": "वॉसजेस और ब्लैक फ़ॉरेस्ट खंड (हॉर्स्ट) पर्वत हैं; फ़ूजी ज्वालामुखी; अरावली प्राचीन वलित (अवशिष्ट) श्रेणी।"
+  },
+  {
+   "no": 16,
+   "type": "statements",
+   "subject": "geography",
+   "question": "Consider the following:",
+   "question_hi": "निम्नलिखित पर विचार कीजिए:",
+   "statements": [
+    "Mauna Loa",
+    "Iceland volcanoes",
+    "Mount St Helens",
+    "Mount Fuji"
+   ],
+   "statements_hi": [
+    "मौना लोआ",
+    "आइसलैंड के ज्वालामुखी",
+    "माउंट सेंट हेलेंस",
+    "माउंट फ़ूजी"
+   ],
+   "prompt": "How many of the above are located at subduction zones?",
+   "prompt_hi": "उपर्युक्त में से कितने क्षेपण क्षेत्रों में स्थित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Mount St Helens and Fuji are subduction volcanoes; Mauna Loa is a hot spot and Iceland lies on a spreading ridge.",
+   "explanation_hi": "माउंट सेंट हेलेंस और फ़ूजी क्षेपण ज्वालामुखी हैं; मौना लोआ तप्त स्थल पर और आइसलैंड प्रसरण कटक पर है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Wegener's continental drift theory was not accepted in his time.",
+   "assertion_hi": "अभिकथन (A): वेगनर का महाद्वीपीय विस्थापन सिद्धांत उनके समय में स्वीकार नहीं हुआ।",
+   "reason": "Reason (R): The forces he proposed to move the continents were far too weak.",
+   "reason_hi": "कारण (R): महाद्वीपों को खिसकाने के लिए प्रस्तावित बल बहुत कमज़ोर थे।",
+   "answer": "A",
+   "explanation": "The missing mechanism was the main objection.",
+   "explanation_hi": "क्रियाविधि का अभाव मुख्य आपत्ति थी।"
+  },
+  {
+   "no": 18,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Oceanic crust sinks beneath continental crust at convergent boundaries.",
+   "assertion_hi": "अभिकथन (A): अभिसारी सीमाओं पर महासागरीय भूपर्पटी महाद्वीपीय भूपर्पटी के नीचे धँसती है।",
+   "reason": "Reason (R): Oceanic crust is denser and thinner than continental crust.",
+   "reason_hi": "कारण (R): महासागरीय भूपर्पटी महाद्वीपीय भूपर्पटी से अधिक घनी और पतली है।",
+   "answer": "A",
+   "explanation": "Being denser, oceanic crust is subducted.",
+   "explanation_hi": "अधिक घनी होने से महासागरीय भूपर्पटी का क्षेपण होता है।"
+  },
+  {
+   "no": 19,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Shield volcanoes have gentle slopes.",
+   "assertion_hi": "अभिकथन (A): शील्ड ज्वालामुखियों की ढाल कोमल होती है।",
+   "reason": "Reason (R): They are built of highly viscous, silica-rich lava.",
+   "reason_hi": "कारण (R): वे अत्यधिक श्यान, सिलिका-समृद्ध लावा से बने होते हैं।",
+   "answer": "C",
+   "explanation": "Shield lava is fluid and low in silica; viscous lava builds steep domes.",
+   "explanation_hi": "शील्ड का लावा तरल और कम सिलिका वाला है; श्यान लावा खड़े गुंबद बनाता है।"
+  },
+  {
+   "no": 20,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Hawaii has active volcanoes.",
+   "assertion_hi": "अभिकथन (A): हवाई में सक्रिय ज्वालामुखी हैं।",
+   "reason": "Reason (R): Hawaii lies on a convergent plate boundary.",
+   "reason_hi": "कारण (R): हवाई अभिसारी प्लेट सीमा पर स्थित है।",
+   "answer": "C",
+   "explanation": "Hawaii is a hot-spot volcano in the middle of the Pacific plate.",
+   "explanation_hi": "हवाई प्रशांत प्लेट के बीच तप्त स्थल ज्वालामुखी है।"
+  },
+  {
+   "no": 21,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): The Koyna earthquake of 1967 occurred in the stable peninsular block.",
+   "assertion_hi": "अभिकथन (A): 1967 का कोयना भूकंप स्थिर प्रायद्वीपीय खंड में आया।",
+   "reason": "Reason (R): The filling of the Koyna reservoir is believed to have triggered it.",
+   "reason_hi": "कारण (R): माना जाता है कि कोयना जलाशय भरने से यह प्रेरित हुआ।",
+   "answer": "A",
+   "explanation": "Reservoir loading explains an earthquake in an otherwise stable area.",
+   "explanation_hi": "जलाशय का भार अन्यथा स्थिर क्षेत्र में भूकंप को समझाता है।"
+  },
+  {
+   "no": 22,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): Mid-ocean ridges are called constructive plate margins.",
+   "assertion_hi": "अभिकथन (A): मध्य-महासागरीय कटक रचनात्मक प्लेट सीमांत कहलाते हैं।",
+   "reason": "Reason (R): High fold mountains are built along them.",
+   "reason_hi": "कारण (R): इनके साथ ऊँचे वलित पर्वत बनते हैं।",
+   "answer": "C",
+   "explanation": "They are constructive because new crust is added; fold mountains form at convergent margins.",
+   "explanation_hi": "ये रचनात्मक हैं क्योंकि नई भूपर्पटी जुड़ती है; वलित पर्वत अभिसारी सीमांतों पर बनते हैं।"
+  },
+  {
+   "no": 23,
+   "type": "assertion_reason",
+   "subject": "geography",
+   "assertion": "Assertion (A): The Narmada and Tapi form estuaries rather than deltas.",
+   "assertion_hi": "अभिकथन (A): नर्मदा और तापी डेल्टा के स्थान पर ज्वारनदमुख बनाती हैं।",
+   "reason": "Reason (R): They flow westward through rift valleys.",
+   "reason_hi": "कारण (R): वे भ्रंश घाटियों से पश्चिम की ओर बहती हैं।",
+   "answer": "A",
+   "explanation": "Flowing fast through narrow rift valleys of hard rock, they carry little sediment, so no delta builds up; tides keep the mouths open as estuaries.",
+   "explanation_hi": "कठोर चट्टानों की सँकरी भ्रंश घाटियों में तेज़ बहने से वे कम अवसाद लाती हैं, इसलिए डेल्टा नहीं बनता; ज्वार मुहानों को ज्वारनदमुख के रूप में खुला रखते हैं।"
+  },
+  {
+   "no": 24,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Fossil",
+   "listIHeading_hi": "जीवाश्म",
+   "listIIHeading": "Found in",
+   "listIIHeading_hi": "कहाँ मिला",
+   "listI": [
+    "Mesosaurus",
+    "Cynognathus",
+    "Lystrosaurus",
+    "Glossopteris"
+   ],
+   "listI_hi": [
+    "मेसोसॉरस",
+    "साइनोग्नेथस",
+    "लिस्ट्रोसॉरस",
+    "ग्लोसोप्टेरिस"
+   ],
+   "listII": [
+    "All southern continents",
+    "Africa, India, Antarctica",
+    "Brazil and southern Africa",
+    "Argentina and South Africa"
+   ],
+   "listII_hi": [
+    "सभी दक्षिणी महाद्वीप",
+    "अफ्रीका, भारत, अंटार्कटिका",
+    "ब्राज़ील और दक्षिणी अफ्रीका",
+    "अर्जेंटीना और दक्षिण अफ्रीका"
+   ],
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "answer": "D",
+   "explanation": "Fig 2.13(b): Mesosaurus – Brazil–Africa; Cynognathus – Argentina–South Africa; Lystrosaurus – Africa–India–Antarctica; Glossopteris – all.",
+   "explanation_hi": "चित्र 2.13(b): मेसोसॉरस – ब्राज़ील–अफ्रीका; साइनोग्नेथस – अर्जेंटीना–दक्षिण अफ्रीका; लिस्ट्रोसॉरस – अफ्रीका–भारत–अंटार्कटिका; ग्लोसोप्टेरिस – सभी।"
+  },
+  {
+   "no": 25,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Volcano type",
+   "listIHeading_hi": "ज्वालामुखी प्रकार",
+   "listIIHeading": "Example (book)",
+   "listIIHeading_hi": "उदाहरण (पुस्तक)",
+   "listI": [
+    "Shield",
+    "Composite",
+    "Caldera",
+    "Fissure"
+   ],
+   "listI_hi": [
+    "शील्ड",
+    "मिश्रित",
+    "काल्डेरा",
+    "दरारी"
+   ],
+   "listII": [
+    "Taal Lake",
+    "Holuhraun",
+    "Mauna Loa",
+    "Mount Fuji"
+   ],
+   "listII_hi": [
+    "ताल झील",
+    "होलुहरॉन",
+    "मौना लोआ",
+    "माउंट फ़ूजी"
+   ],
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "A",
+   "explanation": "Table 2.5: Mauna Loa shield; Fuji composite; Taal caldera; Holuhraun fissure.",
+   "explanation_hi": "तालिका 2.5: मौना लोआ शील्ड; फ़ूजी मिश्रित; ताल काल्डेरा; होलुहरॉन दरारी।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Boundary type",
+   "listIHeading_hi": "सीमा प्रकार",
+   "listIIHeading": "Example",
+   "listIIHeading_hi": "उदाहरण",
+   "listI": [
+    "Ocean–continent convergent",
+    "Ocean–ocean convergent",
+    "Divergent",
+    "Transform"
+   ],
+   "listI_hi": [
+    "महासागर–महाद्वीप अभिसारी",
+    "महासागर–महासागर अभिसारी",
+    "अपसारी",
+    "रूपांतर"
+   ],
+   "listII": [
+    "San Andreas Fault",
+    "Iceland",
+    "Japan",
+    "Andes"
+   ],
+   "listII_hi": [
+    "सैन एंड्रियास भ्रंश",
+    "आइसलैंड",
+    "जापान",
+    "एंडीज़"
+   ],
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "answer": "B",
+   "explanation": "Andes – ocean–continent; Japan – ocean–ocean; Iceland – divergent; San Andreas – transform.",
+   "explanation_hi": "एंडीज़ – महासागर–महाद्वीप; जापान – महासागर–महासागर; आइसलैंड – अपसारी; सैन एंड्रियास – रूपांतर।"
+  },
+  {
+   "no": 27,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Shield",
+   "listIHeading_hi": "शील्ड",
+   "listIIHeading": "Region",
+   "listIIHeading_hi": "क्षेत्र",
+   "listI": [
+    "Canadian",
+    "Angara",
+    "Scandinavian",
+    "Brazilian"
+   ],
+   "listI_hi": [
+    "कैनेडियन",
+    "अंगारा",
+    "स्कैंडिनेवियाई",
+    "ब्राज़ीलियाई"
+   ],
+   "listII": [
+    "Fennoscandia",
+    "Around Hudson Bay",
+    "Eastern South America",
+    "Central Siberia"
+   ],
+   "listII_hi": [
+    "फ़ेनोस्कैंडिया",
+    "हडसन खाड़ी के चारों ओर",
+    "पूर्वी दक्षिण अमेरिका",
+    "मध्य साइबेरिया"
+   ],
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "answer": "C",
+   "explanation": "Canadian – Hudson Bay; Angara – Siberia; Scandinavian – Fennoscandia; Brazilian – eastern South America (Fig 2.22).",
+   "explanation_hi": "कैनेडियन – हडसन खाड़ी; अंगारा – साइबेरिया; स्कैंडिनेवियाई – फ़ेनोस्कैंडिया; ब्राज़ीलियाई – पूर्वी दक्षिण अमेरिका (चित्र 2.22)।"
+  },
+  {
+   "no": 28,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Mountain",
+   "listIHeading_hi": "पर्वत",
+   "listIIHeading": "Type",
+   "listIIHeading_hi": "प्रकार",
+   "listI": [
+    "Black Hills",
+    "Vosges",
+    "Kilimanjaro",
+    "Alps"
+   ],
+   "listI_hi": [
+    "ब्लैक हिल्स",
+    "वॉसजेस",
+    "किलिमंजारो",
+    "आल्प्स"
+   ],
+   "listII": [
+    "Folded",
+    "Volcanic",
+    "Block",
+    "Dome"
+   ],
+   "listII_hi": [
+    "वलित",
+    "ज्वालामुखी",
+    "खंड",
+    "गुंबद"
+   ],
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "D",
+   "explanation": "Black Hills – dome; Vosges – block; Kilimanjaro – volcanic; Alps – folded.",
+   "explanation_hi": "ब्लैक हिल्स – गुंबद; वॉसजेस – खंड; किलिमंजारो – ज्वालामुखी; आल्प्स – वलित।"
+  },
+  {
+   "no": 29,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Scientist",
+   "listIHeading_hi": "वैज्ञानिक",
+   "listIIHeading": "Contribution",
+   "listIIHeading_hi": "योगदान",
+   "listI": [
+    "Alfred Wegener",
+    "Harry Hess",
+    "Hugo Benioff",
+    "Alfred Lacroix"
+   ],
+   "listI_hi": [
+    "अल्फ्रेड वेगनर",
+    "हैरी हेस",
+    "ह्यूगो बेनिऑफ़",
+    "अल्फ्रेड लैक्रोआ"
+   ],
+   "listII": [
+    "Classification of eruptions",
+    "Continental drift",
+    "Ring of Fire / deep-quake zones",
+    "Sea-floor spreading"
+   ],
+   "listII_hi": [
+    "उद्गारों का वर्गीकरण",
+    "महाद्वीपीय विस्थापन",
+    "अग्नि वलय / गहरे भूकंप क्षेत्र",
+    "सागर-तल प्रसरण"
+   ],
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "A",
+   "explanation": "Wegener – drift; Hess – spreading; Benioff – Ring of Fire; Lacroix – eruption types (1908).",
+   "explanation_hi": "वेगनर – विस्थापन; हेस – प्रसरण; बेनिऑफ़ – अग्नि वलय; लैक्रोआ – उद्गार प्रकार (1908)।"
+  },
+  {
+   "no": 30,
+   "type": "match",
+   "subject": "geography",
+   "listIHeading": "Earthquake",
+   "listIHeading_hi": "भूकंप",
+   "listIIHeading": "Year",
+   "listIIHeading_hi": "वर्ष",
+   "listI": [
+    "Shaanxi",
+    "Tangshan",
+    "Bhuj",
+    "Gorkha"
+   ],
+   "listI_hi": [
+    "शान्शी",
+    "तांगशान",
+    "भुज",
+    "गोरखा"
+   ],
+   "listII": [
+    "2015",
+    "2001",
+    "1556",
+    "1976"
+   ],
+   "listII_hi": [
+    "2015",
+    "2001",
+    "1556",
+    "1976"
+   ],
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "C",
+   "explanation": "Shaanxi 1556; Tangshan 1976; Bhuj 2001; Gorkha (Nepal) 2015.",
+   "explanation_hi": "शान्शी 1556; तांगशान 1976; भुज 2001; गोरखा (नेपाल) 2015।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following in chronological order:",
+   "question_hi": "निम्नलिखित को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Plate tectonics theory",
+    "Sea-floor spreading (Hess)",
+    "Continental drift (Wegener)",
+    "Ring of Fire concept (Benioff)"
+   ],
+   "items_hi": [
+    "प्लेट विवर्तनिकी सिद्धांत",
+    "सागर-तल प्रसरण (हेस)",
+    "महाद्वीपीय विस्थापन (वेगनर)",
+    "अग्नि वलय अवधारणा (बेनिऑफ़)"
+   ],
+   "options": [
+    "3, 4, 2, 1",
+    "3, 2, 4, 1",
+    "4, 3, 2, 1",
+    "3, 4, 1, 2"
+   ],
+   "answer": "A",
+   "explanation": "Wegener (1912–15) → Benioff (1940) → Hess (1960) → plate tectonics (1967).",
+   "explanation_hi": "वेगनर (1912–15) → बेनिऑफ़ (1940) → हेस (1960) → प्लेट विवर्तनिकी (1967)।"
+  },
+  {
+   "no": 32,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the eruption types in order of increasing violence:",
+   "question_hi": "उद्गार प्रकारों को बढ़ती उग्रता के क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Vulcanian",
+    "Hawaiian",
+    "Pelean",
+    "Strombolian"
+   ],
+   "items_hi": [
+    "वल्केनियन",
+    "हवाईयन",
+    "पीलियन",
+    "स्ट्रॉम्बोलियन"
+   ],
+   "options": [
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "answer": "C",
+   "explanation": "Hawaiian → Strombolian → Vulcanian → Pelean.",
+   "explanation_hi": "हवाईयन → स्ट्रॉम्बोलियन → वल्केनियन → पीलियन।"
+  },
+  {
+   "no": 33,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following plates in decreasing order of area (Table 2.4):",
+   "question_hi": "निम्नलिखित प्लेटों को क्षेत्रफल के घटते क्रम में व्यवस्थित कीजिए (तालिका 2.4):",
+   "items": [
+    "African",
+    "Pacific",
+    "South American",
+    "Eurasian"
+   ],
+   "items_hi": [
+    "अफ्रीकी",
+    "प्रशांत",
+    "दक्षिण अमेरिकी",
+    "यूरेशियाई"
+   ],
+   "options": [
+    "2, 1, 4, 3",
+    "2, 4, 3, 1",
+    "4, 2, 1, 3",
+    "2, 4, 1, 3"
+   ],
+   "answer": "D",
+   "explanation": "Pacific (103.3) > Eurasian (67.8) > African (61.3) > South American (43.6) million sq km.",
+   "explanation_hi": "प्रशांत (103.3) > यूरेशियाई (67.8) > अफ्रीकी (61.3) > दक्षिण अमेरिकी (43.6) मिलियन वर्ग km।"
+  },
+  {
+   "no": 34,
+   "type": "chronology",
+   "subject": "geography",
+   "question": "Arrange the following earthquakes in chronological order:",
+   "question_hi": "निम्नलिखित भूकंपों को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Latur",
+    "Koyna",
+    "Tohoku",
+    "Kanto"
+   ],
+   "items_hi": [
+    "लातूर",
+    "कोयना",
+    "तोहोकू",
+    "कांतो"
+   ],
+   "options": [
+    "4, 2, 1, 3",
+    "2, 4, 1, 3",
+    "4, 1, 2, 3",
+    "4, 2, 3, 1"
+   ],
+   "answer": "A",
+   "explanation": "Kanto 1923 → Koyna 1967 → Latur 1993 → Tohoku 2011.",
+   "explanation_hi": "कांतो 1923 → कोयना 1967 → लातूर 1993 → तोहोकू 2011।"
+  },
+  {
+   "no": 35,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which is the largest lithospheric plate?",
+   "question_hi": "सबसे बड़ी स्थलमंडलीय प्लेट कौन-सी है?",
+   "options": [
+    "Eurasian",
+    "North American",
+    "Pacific",
+    "African"
+   ],
+   "answer": "C",
+   "explanation": "Pacific – about 103.3 million sq km (Table 2.4).",
+   "explanation_hi": "प्रशांत – लगभग 103.3 मिलियन वर्ग km (तालिका 2.4)।"
+  },
+  {
+   "no": 36,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The San Andreas Fault is an example of which boundary?",
+   "question_hi": "सैन एंड्रियास भ्रंश किस सीमा का उदाहरण है?",
+   "options": [
+    "Transform",
+    "Convergent",
+    "Divergent",
+    "Hot spot"
+   ],
+   "answer": "A",
+   "explanation": "Plates slide past each other along it.",
+   "explanation_hi": "इसके साथ प्लेटें एक-दूसरे के बगल से सरकती हैं।"
+  },
+  {
+   "no": 37,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "Which is India's only active volcano?",
+   "question_hi": "भारत का एकमात्र सक्रिय ज्वालामुखी कौन-सा है?",
+   "options": [
+    "Narcondam",
+    "Barren Island",
+    "Dhinodhar",
+    "Baratang"
+   ],
+   "answer": "B",
+   "explanation": "Barren Island (Andaman Sea); Narcondam is dormant; Baratang has mud volcanoes.",
+   "explanation_hi": "बैरन द्वीप (अंडमान सागर); नारकोंडम प्रसुप्त है; बाराटांग में पंक ज्वालामुखी हैं।"
+  },
+  {
+   "no": 38,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The 1902 eruption that gave its name to the most violent eruption type occurred at",
+   "question_hi": "1902 का वह उद्गार जिसने सबसे उग्र उद्गार प्रकार को नाम दिया, कहाँ हुआ?",
+   "options": [
+    "Stromboli",
+    "Vesuvius",
+    "Krakatoa",
+    "Mont Pelée"
+   ],
+   "answer": "D",
+   "explanation": "Mont Pelée, Martinique – Pelean type, nuée ardente.",
+   "explanation_hi": "माउंट पेली, मार्टीनिक – पीलियन प्रकार, न्यूए आर्डेंट।"
+  },
+  {
+   "no": 39,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "The deadliest earthquake recorded in history struck",
+   "question_hi": "इतिहास में दर्ज सबसे घातक भूकंप कहाँ आया?",
+   "options": [
+    "Kanto, Japan",
+    "Shaanxi, China",
+    "Tangshan, China",
+    "Lisbon, Portugal"
+   ],
+   "answer": "B",
+   "explanation": "Shaanxi, 1556 – about 8.3 lakh deaths.",
+   "explanation_hi": "शान्शी, 1556 – लगभग 8.3 लाख मृत्यु।"
+  },
+  {
+   "no": 40,
+   "type": "mcq",
+   "subject": "geography",
+   "question": "A cinder cone volcano is usually less than about",
+   "question_hi": "सिंडर शंकु ज्वालामुखी प्रायः लगभग कितने से कम ऊँचा होता है?",
+   "options": [
+    "1,000 m",
+    "2,000 m",
+    "150 m",
+    "450 m"
+   ],
+   "answer": "D",
+   "explanation": "Table 2.5: under 450 m (1,500 ft).",
+   "explanation_hi": "तालिका 2.5: 450 m (1,500 फ़ुट) से कम।"
+  }
+ ]
+}
