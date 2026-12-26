@@ -1,0 +1,940 @@
+{
+ "id": "2026-12-26_subject-history-03-vedic-age",
+ "title": "History 03 Vedic Age – Prelims special",
+ "kind": "subject",
+ "subject": "history",
+ "date": "2026-12-26",
+ "marksPerQuestion": 1.3333,
+ "negativeFraction": 0.3333,
+ "instructions": "35 UPPCS-pattern questions on the Vedic Age (book Chapter 3, with corrected facts). Each question carries 1.33 marks; one-third is deducted for a wrong answer.",
+ "questions": [
+  {
+   "no": 1,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Later Vedic religion:",
+   "question_hi": "उत्तर वैदिक धर्म के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Prajapati came to occupy the supreme position.",
+    "Pushan came to be regarded as the god of the Shudras.",
+    "Sacrifices became more elaborate and frequent."
+   ],
+   "statements_hi": [
+    "प्रजापति को सर्वोच्च स्थान मिला।",
+    "पूषन को शूद्रों का देवता माना जाने लगा।",
+    "यज्ञ अधिक विस्तृत और बारंबार हुए।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "All three are correct. Indra and Agni lost their earlier importance.",
+   "explanation_hi": "तीनों सही हैं। इंद्र और अग्नि का पहले जैसा महत्व नहीं रहा।"
+  },
+  {
+   "no": 2,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Rig Vedic people had a well-developed iron technology.",
+   "assertion_hi": "ऋग्वैदिक लोगों के पास विकसित लौह तकनीक थी।",
+   "reason": "The term ayas in the Rig Veda refers to copper or bronze.",
+   "reason_hi": "ऋग्वेद में अयस शब्द ताँबे या काँसे के लिए है।",
+   "answer": "D",
+   "explanation": "Iron came into use around 1000 BCE as Krishna or Shyama Ayas.",
+   "explanation_hi": "लोहा लगभग 1000 ई.पू. में कृष्ण या श्याम अयस के नाम से उपयोग में आया।"
+  },
+  {
+   "no": 3,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Royal sacrifice or rite",
+   "listIHeading_hi": "राजकीय यज्ञ या संस्कार",
+   "listIIHeading": "Feature",
+   "listIIHeading_hi": "विशेषता",
+   "listI": [
+    "Rajasuya",
+    "Vajapeya",
+    "Ashvamedha",
+    "Upanayana"
+   ],
+   "listI_hi": [
+    "राजसूय",
+    "वाजपेय",
+    "अश्वमेध",
+    "उपनयन"
+   ],
+   "listII": [
+    "Horse allowed to roam",
+    "Investiture with the sacred thread",
+    "Chariot race",
+    "Royal consecration"
+   ],
+   "listII_hi": [
+    "स्वतंत्र छोड़ा गया घोड़ा",
+    "यज्ञोपवीत धारण",
+    "रथ दौड़",
+    "राज्याभिषेक"
+   ],
+   "answer": "D",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "explanation": "Rajasuya – consecration; Vajapeya – chariot race; Ashvamedha – horse; Upanayana – sacred thread.",
+   "explanation_hi": "राजसूय – अभिषेक; वाजपेय – रथ दौड़; अश्वमेध – घोड़ा; उपनयन – यज्ञोपवीत।"
+  },
+  {
+   "no": 4,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Later Vedic period:",
+   "question_hi": "उत्तर वैदिक काल के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Vidatha became more powerful than the Sabha and Samiti.",
+    "The king maintained a large standing army.",
+    "Wars were fought for territory."
+   ],
+   "statements_hi": [
+    "विदथ सभा और समिति से अधिक शक्तिशाली हो गई।",
+    "राजा बड़ी स्थायी सेना रखता था।",
+    "युद्ध भूमि के लिए लड़े जाते थे।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "3 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only"
+   ],
+   "answer": "A",
+   "explanation": "The Vidatha disappeared, and even now there was no standing army.",
+   "explanation_hi": "विदथ लुप्त हो गई, और अब भी स्थायी सेना नहीं थी।"
+  },
+  {
+   "no": 5,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following parts of Vedic literature in the traditional order, from earliest to latest:",
+   "question_hi": "वैदिक साहित्य के निम्नलिखित भागों को पारंपरिक क्रम में, सबसे पहले से बाद तक, व्यवस्थित कीजिए:",
+   "items": [
+    "Upanishad",
+    "Brahmana",
+    "Aranyaka",
+    "Samhita"
+   ],
+   "items_hi": [
+    "उपनिषद",
+    "ब्राह्मण",
+    "आरण्यक",
+    "संहिता"
+   ],
+   "answer": "D",
+   "options": [
+    "1, 2, 3, 4",
+    "4, 1, 2, 3",
+    "2, 4, 3, 1",
+    "4, 2, 3, 1"
+   ],
+   "explanation": "Samhita → Brahmana → Aranyaka → Upanishad (Vedanta, the end of the Vedas).",
+   "explanation_hi": "संहिता → ब्राह्मण → आरण्यक → उपनिषद (वेदांत, वेदों का अंत)।"
+  },
+  {
+   "no": 6,
+   "type": "mcq",
+   "subject": "history",
+   "question": "Which pottery is most closely associated with the Later Vedic culture?",
+   "question_hi": "कौन-सा मृद्भांड उत्तर वैदिक संस्कृति से सबसे अधिक जुड़ा है?",
+   "answer": "B",
+   "options": [
+    "Northern Black Polished Ware",
+    "Painted Grey Ware",
+    "Ochre Coloured Pottery",
+    "Cord-marked pottery"
+   ],
+   "explanation": "It is called the PGW–Iron Phase culture. NBPW belongs to the following Mahajanapada age.",
+   "explanation_hi": "इसे PGW–लौह चरण संस्कृति कहते हैं। NBPW अगले महाजनपद काल का है।"
+  },
+  {
+   "no": 7,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Vedanga and subject:",
+   "question_hi": "वेदांग और विषय के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Shiksha – Phonetics",
+    "Nirukta – Etymology",
+    "Kalpa – Ritual",
+    "Chhanda – Metrics"
+   ],
+   "statements_hi": [
+    "शिक्षा – उच्चारण",
+    "निरुक्त – व्युत्पत्ति",
+    "कल्प – कर्मकांड",
+    "छंद – छंद-विधान"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "All four are correct. The remaining two are Jyotisha (astronomy) and Vyakarana (grammar).",
+   "explanation_hi": "चारों सही हैं। शेष दो हैं ज्योतिष (खगोल) और व्याकरण।"
+  },
+  {
+   "no": 8,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Large-scale sacrifices strengthened the Later Vedic chief.",
+   "assertion_hi": "बड़े यज्ञों ने उत्तर वैदिक मुखिया को शक्तिशाली बनाया।",
+   "reason": "Sacrifices such as the Ashvamedha were performed only inside the household.",
+   "reason_hi": "अश्वमेध जैसे यज्ञ केवल घर के भीतर किए जाते थे।",
+   "answer": "C",
+   "explanation": "Ashvamedha, Rajasuya and Vajapeya were public royal sacrifices attended by people of the whole kingdom.",
+   "explanation_hi": "अश्वमेध, राजसूय और वाजपेय सार्वजनिक राजकीय यज्ञ थे जिनमें पूरे राज्य के लोग आते थे।"
+  },
+  {
+   "no": 9,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about Rig Vedic polity:",
+   "question_hi": "ऋग्वैदिक राजव्यवस्था के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The office of the Rajan was strictly hereditary.",
+    "Bali was a voluntary offering to the chief.",
+    "There was a regular officer to administer justice."
+   ],
+   "statements_hi": [
+    "राजन का पद पूर्णतः वंशानुगत था।",
+    "बलि मुखिया को दी जाने वाली स्वैच्छिक भेंट थी।",
+    "न्याय करने के लिए नियमित अधिकारी था।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "A",
+   "explanation": "The chief was chosen from the clan. No officer of justice or tax is mentioned.",
+   "explanation_hi": "मुखिया कुल से चुना जाता था। न्याय या कर अधिकारी का उल्लेख नहीं है।"
+  },
+  {
+   "no": 10,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Vedic institution",
+   "listIHeading_hi": "वैदिक संस्था",
+   "listIIHeading": "Description",
+   "listIIHeading_hi": "विवरण",
+   "listI": [
+    "Sabha",
+    "Samiti",
+    "Vidatha",
+    "Gramini"
+   ],
+   "listI_hi": [
+    "सभा",
+    "समिति",
+    "विदथ",
+    "ग्रामणी"
+   ],
+   "listII": [
+    "Tribal assembly with diverse functions",
+    "Broad folk assembly",
+    "Leader of the village and fighting unit",
+    "Small body of elites"
+   ],
+   "listII_hi": [
+    "विविध कार्यों वाली कबीलाई सभा",
+    "व्यापक जन सभा",
+    "गाँव और युद्ध इकाई का नेता",
+    "अभिजात वर्ग की छोटी संस्था"
+   ],
+   "answer": "A",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "explanation": "Sabha – elite; Samiti – folk; Vidatha – diverse functions; Gramini was an officer.",
+   "explanation_hi": "सभा – अभिजात; समिति – जन; विदथ – विविध कार्य; ग्रामणी एक अधिकारी था।"
+  },
+  {
+   "no": 11,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Rig Veda:",
+   "question_hi": "ऋग्वेद के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Mandalas II to VII are its oldest part.",
+    "Mandala IX is devoted to Soma.",
+    "The Purusha Sukta occurs in Mandala I."
+   ],
+   "statements_hi": [
+    "मंडल II से VII इसका सबसे पुराना भाग हैं।",
+    "मंडल IX सोम को समर्पित है।",
+    "पुरुष सूक्त मंडल I में है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "The Purusha Sukta is in Mandala X, a late addition. II–VII are the family books.",
+   "explanation_hi": "पुरुष सूक्त मंडल X में है, जो बाद में जुड़ा। II–VII वंश मंडल हैं।"
+  },
+  {
+   "no": 12,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Marriage within the same gotra was forbidden in the Later Vedic age.",
+   "assertion_hi": "उत्तर वैदिक काल में सगोत्र विवाह वर्जित था।",
+   "reason": "The gotra system was abolished in the Later Vedic age.",
+   "reason_hi": "उत्तर वैदिक काल में गोत्र व्यवस्था समाप्त कर दी गई।",
+   "answer": "C",
+   "explanation": "The gotra system appeared and grew in this age; it came to mean descent from a common ancestor.",
+   "explanation_hi": "गोत्र व्यवस्था इसी काल में प्रकट और विकसित हुई; इसका अर्थ एक पूर्वज से वंश हो गया।"
+  },
+  {
+   "no": 13,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Later Vedic economy:",
+   "question_hi": "उत्तर वैदिक अर्थव्यवस्था के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Iron was called Krishna Ayas.",
+    "Sangrihitri was the collector of taxes.",
+    "Kshatriyas were the main tribute payers.",
+    "Regular coins had completely replaced barter."
+   ],
+   "statements_hi": [
+    "लोहे को कृष्ण अयस कहा जाता था।",
+    "संग्रहीतृ कर संग्राहक था।",
+    "क्षत्रिय मुख्य करदाता थे।",
+    "नियमित सिक्कों ने वस्तु-विनिमय को पूरी तरह हटा दिया था।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Vaishyas were the only tribute payers, and exchange was still by barter with niskha as a unit of value.",
+   "explanation_hi": "केवल वैश्य करदाता थे, और विनिमय अब भी वस्तु-विनिमय से था; निष्क मूल्य की इकाई थी।"
+  },
+  {
+   "no": 14,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following rivers of Punjab from west to east:",
+   "question_hi": "पंजाब की निम्नलिखित नदियों को पश्चिम से पूर्व क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Vitasta",
+    "Parushni",
+    "Shutudri",
+    "Asikni"
+   ],
+   "items_hi": [
+    "वितस्ता",
+    "परुष्णी",
+    "शुतुद्रि",
+    "अस्किनी"
+   ],
+   "answer": "A",
+   "options": [
+    "1, 4, 2, 3",
+    "1, 4, 3, 2",
+    "4, 2, 1, 3",
+    "1, 2, 4, 3"
+   ],
+   "explanation": "Jhelum → Chenab → Ravi → (Beas) → Sutlej.",
+   "explanation_hi": "झेलम → चिनाब → रावी → (ब्यास) → सतलुज।"
+  },
+  {
+   "no": 15,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Region",
+   "listIHeading_hi": "क्षेत्र",
+   "listIIHeading": "Title of the king",
+   "listIIHeading_hi": "राजा की उपाधि",
+   "listI": [
+    "North",
+    "East",
+    "West",
+    "South"
+   ],
+   "listI_hi": [
+    "उत्तर",
+    "पूर्व",
+    "पश्चिम",
+    "दक्षिण"
+   ],
+   "listII": [
+    "Svarat",
+    "Virat",
+    "Bhoja",
+    "Samrat"
+   ],
+   "listII_hi": [
+    "स्वराट",
+    "विराट",
+    "भोज",
+    "सम्राट"
+   ],
+   "answer": "D",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "explanation": "North – Virat; east – Samrat; west – Svarat; south – Bhoja; middle – Raja.",
+   "explanation_hi": "उत्तर – विराट; पूर्व – सम्राट; पश्चिम – स्वराट; दक्षिण – भोज; मध्य – राजा।"
+  },
+  {
+   "no": 16,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about women in the Rig Vedic age:",
+   "question_hi": "ऋग्वैदिक काल में स्त्रियों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "They composed hymns.",
+    "They could attend the Vidatha.",
+    "Widow remarriage was known.",
+    "Purdah was widely practised."
+   ],
+   "statements_hi": [
+    "उन्होंने सूक्त रचे।",
+    "वे विदथ में भाग ले सकती थीं।",
+    "विधवा पुनर्विवाह ज्ञात था।",
+    "पर्दा व्यापक रूप से प्रचलित था।"
+   ],
+   "prompt": "How many of the above statements are correct?",
+   "prompt_hi": "उपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "There is no instance of purdah, sati or child marriage in the Rig Veda.",
+   "explanation_hi": "ऋग्वेद में पर्दा, सती या बाल विवाह का उदाहरण नहीं है।"
+  },
+  {
+   "no": 17,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Rig Vedic wars were called Gavishthi.",
+   "assertion_hi": "ऋग्वैदिक युद्ध गविष्टि कहलाते थे।",
+   "reason": "Cattle were the main form of wealth and wars were fought to win them.",
+   "reason_hi": "पशु धन का मुख्य रूप थे और युद्ध उन्हें पाने के लिए होते थे।",
+   "answer": "A",
+   "explanation": "Gavishthi literally means search for cows; both are true and R explains A.",
+   "explanation_hi": "गविष्टि का शाब्दिक अर्थ गायों की खोज है; दोनों सही हैं और R, A की व्याख्या करता है।"
+  },
+  {
+   "no": 18,
+   "type": "mcq",
+   "subject": "history",
+   "question": "The rows of hearths that suggest large joint families in the Later Vedic age were found at Ahichchhatra and:",
+   "question_hi": "उत्तर वैदिक काल के बड़े संयुक्त परिवारों का संकेत देने वाली चूल्हों की पंक्तियाँ अहिच्छत्र और किस स्थान पर मिलीं?",
+   "answer": "C",
+   "options": [
+    "Alamgirpur",
+    "Koldihwa",
+    "Atranjikhera",
+    "Sarai Nahar Rai"
+   ],
+   "explanation": "Atranjikhera (Etah) and Ahichchhatra (Bareilly) are both in western Uttar Pradesh.",
+   "explanation_hi": "अतरंजीखेड़ा (एटा) और अहिच्छत्र (बरेली) दोनों पश्चिमी उत्तर प्रदेश में हैं।"
+  },
+  {
+   "no": 19,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of concept and source:",
+   "question_hi": "अवधारणा और स्रोत के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Doctrine of Trimurti – Chhandogya Upanishad",
+    "Sabha and Samiti as twin daughters of Prajapati – Rig Veda",
+    "The Great Flood – Shatapatha Brahmana",
+    "Samsara – Jabala Upanishad"
+   ],
+   "statements_hi": [
+    "त्रिमूर्ति सिद्धांत – छांदोग्य उपनिषद",
+    "सभा और समिति प्रजापति की जुड़वाँ पुत्रियाँ – ऋग्वेद",
+    "महाप्रलय – शतपथ ब्राह्मण",
+    "संसार (पुनर्जन्म) – जाबाल उपनिषद"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "A",
+   "explanation": "Trimurti – Maitrayani; Sabha and Samiti as twins – Atharva Veda; Samsara – Brihadaranyaka. Only the third is correct.",
+   "explanation_hi": "त्रिमूर्ति – मैत्रायणी; सभा-समिति जुड़वाँ – अथर्ववेद; संसार – बृहदारण्यक। केवल तीसरा सही है।"
+  },
+  {
+   "no": 20,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Rig Vedic economy:",
+   "question_hi": "ऋग्वैदिक अर्थव्यवस्था के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Cattle were the chief measure of wealth.",
+    "Land was the usual gift made to priests.",
+    "Yava (barley) is the only grain mentioned."
+   ],
+   "statements_hi": [
+    "पशु धन का मुख्य मापदंड थे।",
+    "पुरोहितों को सामान्यतः भूमि दान में दी जाती थी।",
+    "यव (जौ) एकमात्र उल्लेखित अनाज है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "Gifts to priests were cows and women slaves, not land; there was no private ownership of land.",
+   "explanation_hi": "पुरोहितों को गाय और दासियाँ दी जाती थीं, भूमि नहीं; भूमि पर निजी स्वामित्व नहीं था।"
+  },
+  {
+   "no": 21,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Vedic river",
+   "listIHeading_hi": "वैदिक नदी",
+   "listIIHeading": "Modern name",
+   "listIIHeading_hi": "आधुनिक नाम",
+   "listI": [
+    "Vitasta",
+    "Asikni",
+    "Parushni",
+    "Vipasha"
+   ],
+   "listI_hi": [
+    "वितस्ता",
+    "अस्किनी",
+    "परुष्णी",
+    "विपाशा"
+   ],
+   "listII": [
+    "Chenab",
+    "Beas",
+    "Jhelum",
+    "Ravi"
+   ],
+   "listII_hi": [
+    "चिनाब",
+    "ब्यास",
+    "झेलम",
+    "रावी"
+   ],
+   "answer": "C",
+   "options": [
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "explanation": "Vitasta – Jhelum; Asikni – Chenab; Parushni – Ravi; Vipasha – Beas; Shutudri is the Sutlej.",
+   "explanation_hi": "वितस्ता – झेलम; अस्किनी – चिनाब; परुष्णी – रावी; विपाशा – ब्यास; शुतुद्रि सतलुज है।"
+  },
+  {
+   "no": 22,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following Rig Vedic social units from the smallest to the largest:",
+   "question_hi": "निम्नलिखित ऋग्वैदिक सामाजिक इकाइयों को सबसे छोटी से सबसे बड़ी क्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Jana",
+    "Kula",
+    "Grama",
+    "Vis"
+   ],
+   "items_hi": [
+    "जन",
+    "कुल",
+    "ग्राम",
+    "विश"
+   ],
+   "answer": "B",
+   "options": [
+    "1, 3, 4, 2",
+    "2, 3, 4, 1",
+    "1, 2, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "explanation": "Kula (family) → Grama (village) → Vis (clan) → Jana (tribe).",
+   "explanation_hi": "कुल (परिवार) → ग्राम (गाँव) → विश (कुल-समूह) → जन (कबीला)।"
+  },
+  {
+   "no": 23,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the two epics:",
+   "question_hi": "दोनों महाकाव्यों के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "The Mahabharata contains a section on the story of Rama.",
+    "The Ramayana describes the Mahabharata war.",
+    "Historians consider the society of the Mahabharata to be of an earlier stage than that of the Ramayana."
+   ],
+   "statements_hi": [
+    "महाभारत में राम कथा का एक खंड है।",
+    "रामायण में महाभारत युद्ध का वर्णन है।",
+    "इतिहासकार महाभारत के समाज को रामायण से पहले की अवस्था का मानते हैं।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "The Ramayana mentions the Kurus and Hastinapur but not the war. The story of Rama in the Mahabharata is the Ramopakhyana.",
+   "explanation_hi": "रामायण में कुरु और हस्तिनापुर का उल्लेख है पर युद्ध का नहीं। महाभारत की राम कथा रामोपाख्यान है।"
+  },
+  {
+   "no": 24,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Vedangas are not counted as Shruti.",
+   "assertion_hi": "वेदांगों को श्रुति नहीं माना जाता।",
+   "reason": "They are considered to be of human origin.",
+   "reason_hi": "उन्हें मानव रचित माना जाता है।",
+   "answer": "A",
+   "explanation": "Both are true and R is the reason. They are written as short Sutras.",
+   "explanation_hi": "दोनों सही हैं और R कारण है। वे छोटे सूत्रों में लिखे हैं।"
+  },
+  {
+   "no": 25,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Veda and Upaveda:",
+   "question_hi": "वेद और उपवेद के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Rig Veda – Ayurveda",
+    "Sama Veda – Dhanur Veda",
+    "Yajur Veda – Gandharva Veda",
+    "Atharva Veda – Shilpa Veda"
+   ],
+   "statements_hi": [
+    "ऋग्वेद – आयुर्वेद",
+    "सामवेद – धनुर्वेद",
+    "यजुर्वेद – गांधर्ववेद",
+    "अथर्ववेद – शिल्पवेद"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "Sama – Gandharva Veda (music); Yajur – Dhanur Veda (archery). The other two are as given in the book.",
+   "explanation_hi": "साम – गांधर्ववेद (संगीत); यजुर् – धनुर्वेद (धनुर्विद्या)। अन्य दोनों सही हैं।"
+  },
+  {
+   "no": 26,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Language",
+   "listIHeading_hi": "भाषा",
+   "listIIHeading": "Family",
+   "listIIHeading_hi": "परिवार",
+   "listI": [
+    "Brahui",
+    "Santhali",
+    "Bodo",
+    "Kashmiri"
+   ],
+   "listI_hi": [
+    "ब्राहुई",
+    "संथाली",
+    "बोडो",
+    "कश्मीरी"
+   ],
+   "listII": [
+    "Indo-European",
+    "Tibeto-Burmese",
+    "Dravidian",
+    "Austro-Asiatic"
+   ],
+   "listII_hi": [
+    "भारोपीय",
+    "तिब्बती-बर्मी",
+    "द्रविड़",
+    "ऑस्ट्रो-एशियाई"
+   ],
+   "answer": "C",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "explanation": "Brahui is a Dravidian language of Balochistan; Santhali is Austro-Asiatic; Bodo Tibeto-Burmese; Kashmiri Indo-European.",
+   "explanation_hi": "ब्राहुई बलूचिस्तान की द्रविड़ भाषा है; संथाली ऑस्ट्रो-एशियाई; बोडो तिब्बती-बर्मी; कश्मीरी भारोपीय।"
+  },
+  {
+   "no": 27,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following statements about the Yajur Veda:",
+   "question_hi": "यजुर्वेद के बारे में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "It deals with the procedure of sacrifices.",
+    "The Shukla branch contains both mantras and prose commentary.",
+    "The Shatapatha Brahmana is attached to it."
+   ],
+   "statements_hi": [
+    "यह यज्ञ की विधि से संबंधित है।",
+    "शुक्ल शाखा में मंत्र और गद्य व्याख्या दोनों हैं।",
+    "शतपथ ब्राह्मण इससे संबद्ध है।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "Shukla has only mantras; the Krishna branch has prose as well.",
+   "explanation_hi": "शुक्ल में केवल मंत्र हैं; गद्य कृष्ण शाखा में है।"
+  },
+  {
+   "no": 28,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "The Vedas are called Shruti.",
+   "assertion_hi": "वेदों को श्रुति कहा जाता है।",
+   "reason": "The Rig Veda is divided into ten Mandalas.",
+   "reason_hi": "ऋग्वेद दस मंडलों में विभाजित है।",
+   "answer": "B",
+   "explanation": "Both are true, but the name Shruti comes from the texts being heard and passed on orally.",
+   "explanation_hi": "दोनों सही हैं, पर श्रुति नाम सुनकर मौखिक रूप से आगे बढ़ाने के कारण है।"
+  },
+  {
+   "no": 29,
+   "type": "mcq",
+   "subject": "history",
+   "question": "The Battle of Ten Kings was fought on the bank of which river?",
+   "question_hi": "दस राजाओं का युद्ध किस नदी के तट पर हुआ?",
+   "answer": "A",
+   "options": [
+    "Parushni",
+    "Saraswati",
+    "Vitasta",
+    "Sadanira"
+   ],
+   "explanation": "Sudas, the Bharata chief, won it on the Parushni (Ravi).",
+   "explanation_hi": "भरत प्रमुख सुदास ने इसे परुष्णी (रावी) पर जीता।"
+  },
+  {
+   "no": 30,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to the Upanishads, consider the following statements:",
+   "question_hi": "उपनिषदों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "'Satyameva Jayate' is taken from the Mandukya Upanishad.",
+    "The four ashramas are first mentioned together in the Jabala Upanishad.",
+    "They stress knowledge of the self over sacrifice."
+   ],
+   "statements_hi": [
+    "'सत्यमेव जयते' मांडूक्य उपनिषद से लिया गया है।",
+    "चारों आश्रमों का एक साथ उल्लेख जाबाल उपनिषद में है।",
+    "वे यज्ञ की अपेक्षा आत्मज्ञान पर बल देते हैं।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "'Satyameva Jayate' is from the Mundaka Upanishad. The Chhandogya mentions only three ashramas.",
+   "explanation_hi": "'सत्यमेव जयते' मुंडक उपनिषद से है। छांदोग्य में केवल तीन आश्रम हैं।"
+  },
+  {
+   "no": 31,
+   "type": "chronology",
+   "subject": "history",
+   "question": "Arrange the following in chronological order:",
+   "question_hi": "निम्नलिखित को कालक्रम में व्यवस्थित कीजिए:",
+   "items": [
+    "Composition of the family books of the Rig Veda",
+    "Composition of the major Puranas",
+    "Introduction of iron in the Later Vedic culture",
+    "Compilation of the Upanishads (as dated in standard books)"
+   ],
+   "items_hi": [
+    "ऋग्वेद के वंश मंडलों की रचना",
+    "प्रमुख पुराणों की रचना",
+    "उत्तर वैदिक संस्कृति में लोहे का आगमन",
+    "उपनिषदों का संकलन (मानक पुस्तकों की तिथि)"
+   ],
+   "answer": "A",
+   "options": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "4, 3, 2, 1",
+    "1, 2, 4, 3"
+   ],
+   "explanation": "Family books 1500–1000 BCE → iron c. 1000 BCE → Upanishads c. 600 BCE → Puranas about the 4th–6th centuries CE.",
+   "explanation_hi": "वंश मंडल 1500–1000 ई.पू. → लोहा लगभग 1000 ई.पू. → उपनिषद लगभग 600 ई.पू. → पुराण लगभग 4थी–6ठी शताब्दी ई.।"
+  },
+  {
+   "no": 32,
+   "type": "statements",
+   "subject": "history",
+   "question": "With reference to Rig Vedic religion, consider the following statements:",
+   "question_hi": "ऋग्वैदिक धर्म के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:",
+   "statements": [
+    "Varuna was regarded as the upholder of rita.",
+    "The Gayatri Mantra is addressed to Savitri.",
+    "Gods were worshipped in temples through images."
+   ],
+   "statements_hi": [
+    "वरुण को ऋत का रक्षक माना जाता था।",
+    "गायत्री मंत्र सवितृ को समर्पित है।",
+    "देवताओं की पूजा मंदिरों में मूर्तियों से होती थी।"
+   ],
+   "prompt": "Which of the statements given above is/are correct?",
+   "prompt_hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "There was neither temple nor idol worship; yajnas were held in the open.",
+   "explanation_hi": "मंदिर या मूर्तिपूजा नहीं थी; यज्ञ खुले में होते थे।"
+  },
+  {
+   "no": 33,
+   "type": "match",
+   "subject": "history",
+   "listIHeading": "Veda",
+   "listIHeading_hi": "वेद",
+   "listIIHeading": "Priest",
+   "listIIHeading_hi": "पुरोहित",
+   "listI": [
+    "Rig Veda",
+    "Sama Veda",
+    "Yajur Veda",
+    "Atharva Veda"
+   ],
+   "listI_hi": [
+    "ऋग्वेद",
+    "सामवेद",
+    "यजुर्वेद",
+    "अथर्ववेद"
+   ],
+   "listII": [
+    "Brahma",
+    "Hotri",
+    "Udgatri",
+    "Adhvaryu"
+   ],
+   "listII_hi": [
+    "ब्रह्मा",
+    "होतृ",
+    "उद्गाता",
+    "अध्वर्यु"
+   ],
+   "answer": "D",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "explanation": "Rig – Hotri; Sama – Udgatri; Yajur – Adhvaryu; Atharva – Brahma.",
+   "explanation_hi": "ऋक् – होतृ; साम – उद्गाता; यजुर् – अध्वर्यु; अथर्व – ब्रह्मा।"
+  },
+  {
+   "no": 34,
+   "type": "assertion_reason",
+   "subject": "history",
+   "assertion": "Rig Vedic society was completely egalitarian.",
+   "assertion_hi": "ऋग्वैदिक समाज पूर्णतः समतावादी था।",
+   "reason": "Division by labour and gender, and slavery, existed in Rig Vedic society.",
+   "reason_hi": "ऋग्वैदिक समाज में श्रम और लिंग के आधार पर विभाजन तथा दासता थी।",
+   "answer": "D",
+   "explanation": "A is false because of the very facts stated in R.",
+   "explanation_hi": "R में बताए तथ्यों के कारण ही A गलत है।"
+  },
+  {
+   "no": 35,
+   "type": "statements",
+   "subject": "history",
+   "question": "Consider the following pairs of Vedic term and meaning:",
+   "question_hi": "वैदिक शब्द और अर्थ के निम्नलिखित युग्मों पर विचार कीजिए:",
+   "statements": [
+    "Goghna – Guest",
+    "Duhitri – Daughter",
+    "Sita – Sickle",
+    "Takshan – Carpenter"
+   ],
+   "statements_hi": [
+    "गोघ्न – अतिथि",
+    "दुहितृ – पुत्री",
+    "सीता – हँसिया",
+    "तक्षन – बढ़ई"
+   ],
+   "prompt": "How many of the above pairs are correctly matched?",
+   "prompt_hi": "उपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": "C",
+   "explanation": "Sita means the furrow made by the plough; the sickle is Srini.",
+   "explanation_hi": "सीता का अर्थ हल की रेखा है; हँसिया सृणि है।"
+  }
+ ]
+}
